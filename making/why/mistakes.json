@@ -1,0 +1,408 @@
+{
+ "mistake/cell_sensor_off": {
+  "words": "ee0515ac4c",
+  "how": "cut"
+ },
+ "mistake/latch_open": {
+  "words": "3c5c295eed",
+  "how": "cut"
+ },
+ "mistake/latch_not_home": {
+  "words": "1521b47494",
+  "how": "cut"
+ },
+ "mistake/lead_count_not_reset": {
+  "words": "65a640c61a",
+  "how": "cut"
+ },
+ "mistake/lead_count_reset_only": {
+  "words": "ed8246f8a0",
+  "how": "cut"
+ },
+ "mistake/plate_pad_missing": {
+  "words": "f4bb5494e8",
+  "how": "cut"
+ },
+ "mistake/fan_plug_forgotten": {
+  "words": "65e524c309",
+  "how": "cut"
+ },
+ "mistake/plate_seal_missing": {
+  "words": "f69d2b1d91",
+  "how": "cut"
+ },
+ "mistake/precharge_missing": {
+  "words": "ec04b2ac31",
+  "how": "cut"
+ },
+ "mistake/capacitor_reversed": {
+  "words": "2611197df0",
+  "how": "cut"
+ },
+ "mistake/brake_switch_shorted": {
+  "words": "46c362a50f",
+  "how": "cut"
+ },
+ "mistake/watchdog_silent": {
+  "words": "da42f992c8",
+  "how": "cut"
+ },
+ "mistake/pack_wire_broken": {
+  "words": "8568478cd3",
+  "how": "cut"
+ },
+ "mistake/charge_switch_shorted": {
+  "words": "8092e4b4b4",
+  "how": "cut"
+ },
+ "mistake/capacitor_reversed_no_precharge": {
+  "words": "acc63dbc1e",
+  "how": "cut"
+ },
+ "mistake/one_nut_both": {
+  "words": "0c43b13527",
+  "how": "cut"
+ },
+ "mistake/nut_no_tab": {
+  "words": "d62969e4b3",
+  "how": "cut"
+ },
+ "mistake/nut_missing": {
+  "words": "af5a07c9f0",
+  "how": "taken out",
+  "by": "python making/why/drive.py nut_missing",
+  "saw": "screw pulled forward: with the nut stops after .01 mm, without it free for 8; sleeve pushed back: 0 mm against the nut's washer, without them free for 5, so nothing presses it, and it is the only thing between hub and screw (gap .94). The brake's hub is held on the screw by its own key: blocked after 1 degree, without that key free",
+  "written": "after"
+ },
+ "mistake/taper_missing": {
+  "words": "4bf26df4b2",
+  "how": "taken out",
+  "by": "python making/why/drive.py taper_missing",
+  "saw": "with the sleeve hub and screw are joined without a gap; without it .94 mm all round, free to turn, and no other piece touches both. The brake's hub stays blocked on the screw after 1 degree by its own key",
+  "written": "after"
+ },
+ "mistake/brake_key_missing": {
+  "words": "416a8d659a",
+  "how": "cut"
+ },
+ "mistake/thrust_swapped": {
+  "words": "e5f7ea053b",
+  "how": "cut"
+ },
+ "mistake/ball_bearing_reversed": {
+  "words": "c42703c8fb",
+  "how": "cut"
+ },
+ "mistake/disc_greased": {
+  "words": "95e59e3d38",
+  "how": "cut"
+ },
+ "mistake/springs_three": {
+  "words": "77d0558378",
+  "how": "taken out",
+  "by": "python making/why/drive.py springs_three",
+  "saw": "six nests of one kind press the brake, nothing else does; three left: .50 of the force, and torque goes with force",
+  "written": "after"
+ },
+ "mistake/spring_nest": {
+  "words": "a11687f85a",
+  "how": "cut"
+ },
+ "mistake/spring_one": {
+  "words": "414d919845",
+  "how": "cut"
+ },
+ "mistake/spring_inner_one": {
+  "words": "da17b15f19",
+  "how": "cut"
+ },
+ "mistake/release_tight": {
+  "words": "ab12462b4c",
+  "how": "cut"
+ },
+ "mistake/release_half": {
+  "words": "df24001a8a",
+  "how": "cut"
+ },
+ "mistake/gaiter_missing": {
+  "words": "9a828b9eeb",
+  "how": "cut"
+ },
+ "mistake/gaiter_torn": {
+  "words": "c91b31b03b",
+  "how": "cut"
+ },
+ "mistake/brake_shim_missing": {
+  "words": "8cff560c7c",
+  "how": "cut"
+ },
+ "mistake/brake_shim_three": {
+  "words": "2017e34de9",
+  "how": "cut"
+ },
+ "mistake/balls_ten": {
+  "words": "5cf0d64163",
+  "how": "cut"
+ },
+ "mistake/balls_three": {
+  "words": "62917dc2a1",
+  "how": "taken out",
+  "by": "python making/why/drive.py balls_three",
+  "saw": "own Hertz sum: 18 balls take 7,135 N, 16 take 6,342, 11 % less; the largest push in our walks is 5,788 N, where the brake slips",
+  "written": "after"
+ },
+ "mistake/cross_pin_missing": {
+  "words": "1c5e43f034",
+  "how": "taken out",
+  "by": "python making/why/drive.py cross_pin_missing; node making/why/walk.mjs --pull",
+  "saw": "eye pulled out: with the pin 0 mm, without it free for 15; pressed in it stops after .05 either way. In the first swing of the computed walk the drive pulls with 480 N at 80 kg, 380 at 100",
+  "written": "after"
+ },
+ "mistake/flange_half": {
+  "words": "01b9e26402",
+  "how": "cut"
+ },
+ "mistake/set_screws_missing": {
+  "words": "4ff5112b8a",
+  "how": "cut"
+ },
+ "mistake/magnet_9deg": {
+  "words": "7f06e7b4c3",
+  "how": "cut"
+ },
+ "mistake/magnet_18deg": {
+  "words": "f60ca3c213",
+  "how": "cut"
+ },
+ "mistake/magnet_3deg": {
+  "words": "37d740d269",
+  "how": "cut"
+ },
+ "mistake/rotor_magnet_flipped": {
+  "words": "5fdea594d6",
+  "how": "cut"
+ },
+ "mistake/phases_swapped": {
+  "words": "dbb026109f",
+  "how": "taken out",
+  "by": "python making/why/phases.py phases_swapped",
+  "saw": "leads right: 1.0 of the torque all round; two changed over: mean 0, swinging from -1 to +1, 40 changes of sign a turn, so it is held at some places and thrown at others",
+  "written": "after"
+ },
+ "mistake/wound_delta": {
+  "words": "bc27731e27",
+  "how": "cut"
+ },
+ "mistake/star_end_swapped": {
+  "words": "e1798204a4",
+  "how": "taken out",
+  "by": "python making/why/phases.py star_end_swapped",
+  "saw": "right: 1.0 all round. One end turned: mean .333, from -.333 to 1.0, 20 lows a turn; voltages between the leads when turned by hand 1.73 1.73 1.73, with the mistake 1.73 1.00 1.00",
+  "written": "after"
+ },
+ "mistake/star_end_open": {
+  "words": "f8b36a3d76",
+  "how": "cut"
+ },
+ "mistake/stator_unglued": {
+  "words": "4331a2c730",
+  "how": "cut"
+ },
+ "mistake/stator_spots": {
+  "words": "850de362bf",
+  "how": "cut"
+ },
+ "mistake/sensor_loose": {
+  "words": "696b37fc43",
+  "how": "cut"
+ },
+ "mistake/knee_angle_data_swapped": {
+  "words": "287435cb6f",
+  "how": "cut"
+ },
+ "mistake/knee_angle_power_swapped": {
+  "words": "a5eeae8c09",
+  "how": "cut"
+ },
+ "mistake/knee_angle_magnet_loose": {
+  "words": "1e28eb0372",
+  "how": "cut"
+ },
+ "mistake/ankle_angle_data_swapped": {
+  "words": "cae1cf9473",
+  "how": "cut"
+ },
+ "mistake/ankle_angle_power_swapped": {
+  "words": "f1442ec4fa",
+  "how": "cut"
+ },
+ "mistake/ankle_angle_magnet_loose": {
+  "words": "1e28eb0372",
+  "how": "cut"
+ },
+ "mistake/orders_stop_leads_joined": {
+  "words": "d6a8a282bd",
+  "how": "cut"
+ },
+ "mistake/ball_ring_greased": {
+  "words": "6c16d842c6",
+  "how": "cut"
+ },
+ "mistake/ankle_discs_dry": {
+  "words": "d63908a94c",
+  "how": "cut"
+ },
+ "mistake/knee_discs_dry": {
+  "words": "1732f6b5de",
+  "how": "cut"
+ },
+ "mistake/resin_missing": {
+  "words": "ad5e35d058",
+  "how": "cut"
+ },
+ "mistake/resin_bubble": {
+  "words": "00ed9df743",
+  "how": "cut"
+ },
+ "mistake/ankle_keeper_missing": {
+  "words": "b403bf1272",
+  "how": "cut"
+ },
+ "mistake/ankle_bearing_reversed": {
+  "words": "c8e737b94a",
+  "how": "cut"
+ },
+ "mistake/ankle_nut_ring_missing": {
+  "words": "5dd61ba756",
+  "how": "cut"
+ },
+ "mistake/ankle_ball_row_missing": {
+  "words": "2f5a0abdcc",
+  "how": "cut"
+ },
+ "mistake/ankle_key_missing": {
+  "words": "79a6606237",
+  "how": "cut"
+ },
+ "mistake/ankle_stop_ring_missing": {
+  "words": "b0353482b0",
+  "how": "taken out",
+  "by": "python making/why/drive.py ankle_stop_ring_missing",
+  "saw": "tube driven back, toes down: with the ring it stops on rubber after 16.2 mm (20 degrees), without it on the housing's metal lip after 16.5; nearer than that nothing touches either way",
+  "written": "after"
+ },
+ "mistake/cell_wires_swapped": {
+  "words": "7179da8b9b",
+  "how": "cut"
+ },
+ "mistake/ankle_phases_swapped": {
+  "words": "d3cd8bce1a",
+  "how": "taken out",
+  "by": "python making/why/phases.py phases_swapped",
+  "saw": "same windings and magnets as the knee's (18 coils, 20 magnets in v2/out/adrive.json): mean torque 0 instead of 1.0, swinging from -1 to +1",
+  "written": "after"
+ },
+ "mistake/eye_nut_loose": {
+  "words": "6f7bf40ab0",
+  "how": "cut"
+ },
+ "mistake/rod_forgotten": {
+  "words": "e1e636d551",
+  "how": "cut"
+ },
+ "mistake/stop_rule_fails_ankle_toes_walk": {
+  "words": "11b5d7532e",
+  "how": "cut"
+ },
+ "mistake/stop_rule_fails_ankle_toes_free": {
+  "words": "11b5d7532e",
+  "how": "cut"
+ },
+ "mistake/trunnion_thread_1mm": {
+  "words": "e8d17462c1",
+  "how": "cut"
+ },
+ "mistake/knee_lip_thin": {
+  "words": "50efeeb111",
+  "how": "cut"
+ },
+ "mistake/knee_trunnion_thin": {
+  "words": "636867af47",
+  "how": "cut"
+ },
+ "mistake/trunnion_screw_loose": {
+  "words": "c5f18a44e5",
+  "how": "cut"
+ },
+ "mistake/battery_cut_and_board_stops": {
+  "words": "a594314a62",
+  "how": "cut"
+ },
+ "mistake/cap_can_wire_off": {
+  "words": "59c341cf4a",
+  "how": "cut"
+ },
+ "mistake/wiper_missing": {
+  "words": "2d0cae624f",
+  "how": "cut"
+ },
+ "mistake/high_boot": {
+  "words": "b40402124e",
+  "how": "cut"
+ },
+ "mistake/shoe_without_wedge": {
+  "words": "b792a9339e",
+  "how": "cut"
+ },
+ "mistake/foot_screw_loose": {
+  "words": "e855428a16",
+  "how": "cut"
+ },
+ "mistake/helper_spring_missing": {
+  "words": "53869b337e",
+  "how": "cut"
+ },
+ "mistake/disc_broken": {
+  "words": "6b246ee3a0",
+  "how": "cut"
+ },
+ "mistake/end_cap_missing": {
+  "words": "dd910c2f3e",
+  "how": "cut"
+ },
+ "mistake/heel_bond_lets_go": {
+  "words": "3e64f55849",
+  "how": "cut"
+ },
+ "mistake/cross_bar_forgotten": {
+  "words": "d526d60161",
+  "how": "cut"
+ },
+ "mistake/cross_bar_slipped": {
+  "words": "cbb377498b",
+  "how": "cut"
+ },
+ "mistake/loom_phases_swapped": {
+  "words": "66c9806729",
+  "how": "taken out",
+  "by": "python making/why/phases.py phases_swapped",
+  "saw": "the motor's three leads changed over anywhere between board and winding: mean torque 0 instead of 1.0, swinging from -1 to +1, 40 changes of sign a turn",
+  "written": "after"
+ },
+ "mistake/plug_not_seated": {
+  "words": "da03ff60f7",
+  "how": "cut"
+ },
+ "mistake/sensor_lead_broken": {
+  "words": "06aa2afe5b",
+  "how": "cut"
+ },
+ "mistake/wire_trapped": {
+  "words": "7b1e172448",
+  "how": "cut"
+ },
+ "mistake/tie_forgotten": {
+  "words": "b1e76c0088",
+  "how": "cut"
+ }
+}

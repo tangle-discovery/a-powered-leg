@@ -1,0 +1,400 @@
+{
+ "made_by": "analysis/leg2/gaiter.py",
+ "about": "python analysis/leg2/gaiter.py     the knitted sleeve behind the knee: does it meet crank, rod or thigh while the knee bends 0 to 112 degrees? About a minute; writes gaiter.json and gaiter_shapes.npz\nNot solved, only laid: every column of the cloth keeps its length between the bead, which rides on the drive's neck, and the hem, which stands still in the slot. What is slack stands up or hangs down as a bow, and both are tried against every drawn solid near it; where it is short the knit is drawn out.\nASSUMED: the knit gives half its length without effort. It is no seal: the air has its own duct. It may leak, wrinkle and tear; the leg walks on. Real wrinkles lie otherwise than this bow.\n(An earlier moulded silicone wall was to seal. In the solver of analysis/leg2/boot.py it broke off between 23 and 45 degrees.)",
+ "rows": [
+  {
+   "knee_deg": 0,
+   "drive_deg": 0.0,
+   "slack": "up",
+   "closed_mesh": true,
+   "z": [
+    423.7,
+    429.3
+   ],
+   "cloth_mm": [
+    7.2,
+    15.0
+   ],
+   "bow_mm": 4.5,
+   "drawn_out": 0.97,
+   "distance_mm": [
+    3.1,
+    22.5
+   ],
+   "meets_mm3": {
+    "covers/gaiter_bar": 0.7
+   }
+  },
+  {
+   "knee_deg": 0,
+   "drive_deg": 0.0,
+   "slack": "down",
+   "closed_mesh": true,
+   "z": [
+    419.6,
+    424.9
+   ],
+   "cloth_mm": [
+    7.2,
+    15.0
+   ],
+   "bow_mm": 4.5,
+   "drawn_out": 0.97,
+   "distance_mm": [
+    3.1,
+    22.5
+   ],
+   "meets_mm3": {
+    "covers/gaiter_bar": 0.6
+   }
+  },
+  {
+   "knee_deg": 15,
+   "drive_deg": -2.5,
+   "slack": "up",
+   "closed_mesh": true,
+   "z": [
+    423.0,
+    428.4
+   ],
+   "cloth_mm": [
+    7.2,
+    15.0
+   ],
+   "bow_mm": 4.6,
+   "drawn_out": 1.14,
+   "distance_mm": [
+    3.1,
+    22.5
+   ],
+   "meets_mm3": {}
+  },
+  {
+   "knee_deg": 15,
+   "drive_deg": -2.5,
+   "slack": "down",
+   "closed_mesh": true,
+   "z": [
+    418.6,
+    425.7
+   ],
+   "cloth_mm": [
+    7.2,
+    15.0
+   ],
+   "bow_mm": 4.6,
+   "drawn_out": 1.14,
+   "distance_mm": [
+    3.1,
+    22.5
+   ],
+   "meets_mm3": {}
+  },
+  {
+   "knee_deg": 30,
+   "drive_deg": -4.5,
+   "slack": "up",
+   "closed_mesh": true,
+   "z": [
+    422.0,
+    429.4
+   ],
+   "cloth_mm": [
+    7.2,
+    15.0
+   ],
+   "bow_mm": 6.0,
+   "drawn_out": 1.33,
+   "distance_mm": [
+    3.1,
+    22.5
+   ],
+   "meets_mm3": {}
+  },
+  {
+   "knee_deg": 30,
+   "drive_deg": -4.5,
+   "slack": "down",
+   "closed_mesh": true,
+   "z": [
+    416.6,
+    425.9
+   ],
+   "cloth_mm": [
+    7.2,
+    15.0
+   ],
+   "bow_mm": 6.0,
+   "drawn_out": 1.33,
+   "distance_mm": [
+    3.1,
+    22.5
+   ],
+   "meets_mm3": {}
+  },
+  {
+   "knee_deg": 45,
+   "drive_deg": -5.7,
+   "slack": "up",
+   "closed_mesh": true,
+   "z": [
+    421.3,
+    429.4
+   ],
+   "cloth_mm": [
+    7.2,
+    15.0
+   ],
+   "bow_mm": 6.6,
+   "drawn_out": 1.46,
+   "distance_mm": [
+    3.1,
+    22.5
+   ],
+   "meets_mm3": {
+    "kdrive/upper": 0.1
+   }
+  },
+  {
+   "knee_deg": 45,
+   "drive_deg": -5.7,
+   "slack": "down",
+   "closed_mesh": true,
+   "z": [
+    416.0,
+    426.0
+   ],
+   "cloth_mm": [
+    7.2,
+    15.0
+   ],
+   "bow_mm": 6.6,
+   "drawn_out": 1.46,
+   "distance_mm": [
+    3.1,
+    22.5
+   ],
+   "meets_mm3": {}
+  },
+  {
+   "knee_deg": 60,
+   "drive_deg": -6.1,
+   "slack": "up",
+   "closed_mesh": true,
+   "z": [
+    421.1,
+    429.4
+   ],
+   "cloth_mm": [
+    7.2,
+    15.0
+   ],
+   "bow_mm": 6.7,
+   "drawn_out": 1.5,
+   "distance_mm": [
+    3.1,
+    22.5
+   ],
+   "meets_mm3": {
+    "kdrive/upper": 2.4
+   }
+  },
+  {
+   "knee_deg": 60,
+   "drive_deg": -6.1,
+   "slack": "down",
+   "closed_mesh": true,
+   "z": [
+    415.7,
+    426.0
+   ],
+   "cloth_mm": [
+    7.2,
+    15.0
+   ],
+   "bow_mm": 6.7,
+   "drawn_out": 1.5,
+   "distance_mm": [
+    3.1,
+    22.5
+   ],
+   "meets_mm3": {}
+  },
+  {
+   "knee_deg": 75,
+   "drive_deg": -5.2,
+   "slack": "up",
+   "closed_mesh": true,
+   "z": [
+    421.6,
+    429.4
+   ],
+   "cloth_mm": [
+    7.2,
+    15.0
+   ],
+   "bow_mm": 6.4,
+   "drawn_out": 1.41,
+   "distance_mm": [
+    3.1,
+    22.5
+   ],
+   "meets_mm3": {}
+  },
+  {
+   "knee_deg": 75,
+   "drive_deg": -5.2,
+   "slack": "down",
+   "closed_mesh": true,
+   "z": [
+    416.2,
+    426.0
+   ],
+   "cloth_mm": [
+    7.2,
+    15.0
+   ],
+   "bow_mm": 6.4,
+   "drawn_out": 1.41,
+   "distance_mm": [
+    3.1,
+    22.5
+   ],
+   "meets_mm3": {}
+  },
+  {
+   "knee_deg": 90,
+   "drive_deg": -3.0,
+   "slack": "up",
+   "closed_mesh": true,
+   "z": [
+    422.8,
+    428.7
+   ],
+   "cloth_mm": [
+    7.2,
+    15.0
+   ],
+   "bow_mm": 5.0,
+   "drawn_out": 1.18,
+   "distance_mm": [
+    3.1,
+    22.5
+   ],
+   "meets_mm3": {}
+  },
+  {
+   "knee_deg": 90,
+   "drive_deg": -3.0,
+   "slack": "down",
+   "closed_mesh": true,
+   "z": [
+    418.1,
+    425.7
+   ],
+   "cloth_mm": [
+    7.2,
+    15.0
+   ],
+   "bow_mm": 5.0,
+   "drawn_out": 1.18,
+   "distance_mm": [
+    3.1,
+    22.5
+   ],
+   "meets_mm3": {}
+  },
+  {
+   "knee_deg": 100,
+   "drive_deg": -0.6,
+   "slack": "up",
+   "closed_mesh": true,
+   "z": [
+    423.7,
+    428.8
+   ],
+   "cloth_mm": [
+    7.2,
+    15.0
+   ],
+   "bow_mm": 4.0,
+   "drawn_out": 1.0,
+   "distance_mm": [
+    3.1,
+    22.5
+   ],
+   "meets_mm3": {
+    "covers/gaiter_bar": 0.4
+   }
+  },
+  {
+   "knee_deg": 100,
+   "drive_deg": -0.6,
+   "slack": "down",
+   "closed_mesh": true,
+   "z": [
+    420.2,
+    425.0
+   ],
+   "cloth_mm": [
+    7.2,
+    15.0
+   ],
+   "bow_mm": 4.0,
+   "drawn_out": 1.0,
+   "distance_mm": [
+    3.1,
+    22.5
+   ],
+   "meets_mm3": {
+    "covers/gaiter_bar": 0.3
+   }
+  },
+  {
+   "knee_deg": 112,
+   "drive_deg": 3.0,
+   "slack": "up",
+   "closed_mesh": true,
+   "z": [
+    423.7,
+    431.1
+   ],
+   "cloth_mm": [
+    7.2,
+    15.0
+   ],
+   "bow_mm": 6.9,
+   "drawn_out": 1.5,
+   "distance_mm": [
+    3.1,
+    22.5
+   ],
+   "meets_mm3": {
+    "covers/gaiter_bar": 0.2
+   }
+  },
+  {
+   "knee_deg": 112,
+   "drive_deg": 3.0,
+   "slack": "down",
+   "closed_mesh": true,
+   "z": [
+    416.8,
+    425.4
+   ],
+   "cloth_mm": [
+    7.2,
+    15.0
+   ],
+   "bow_mm": 6.9,
+   "drawn_out": 1.5,
+   "distance_mm": [
+    3.1,
+    22.5
+   ],
+   "meets_mm3": {
+    "covers/gaiter_bar": 0.2
+   }
+  }
+ ]
+}

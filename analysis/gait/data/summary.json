@@ -1,0 +1,541 @@
+{
+ "level_0.8": {
+  "stride_s": 1.5306,
+  "n": 29,
+  "able_bodied_masses": {
+   "knee_Nm_per_kg": {
+    "max": 0.329,
+    "at_pct": 16,
+    "min": -0.225,
+    "min_at_pct": 1
+   },
+   "knee_W_per_kg": {
+    "max": 0.135,
+    "at_pct": 1,
+    "min": -0.48,
+    "min_at_pct": 60
+   },
+   "ankle_Nm_per_kg": {
+    "max": 1.348,
+    "at_pct": 49,
+    "min": -0.098,
+    "min_at_pct": 5
+   },
+   "ankle_W_per_kg": {
+    "max": 2.159,
+    "at_pct": 56,
+    "min": -0.47,
+    "min_at_pct": 37
+   },
+   "knee_work_per_stride": {
+    "positive_J_per_kg": 0.0298,
+    "negative_J_per_kg": -0.1334
+   },
+   "ankle_work_per_stride": {
+    "positive_J_per_kg": 0.3111,
+    "negative_J_per_kg": -0.1308
+   }
+  },
+  "prosthesis_masses": {
+   "knee_Nm_per_kg": {
+    "max": 0.33,
+    "at_pct": 16,
+    "min": -0.236,
+    "min_at_pct": 1
+   },
+   "knee_W_per_kg": {
+    "max": 0.142,
+    "at_pct": 1,
+    "min": -0.507,
+    "min_at_pct": 60
+   },
+   "ankle_Nm_per_kg": {
+    "max": 1.349,
+    "at_pct": 49,
+    "min": -0.096,
+    "min_at_pct": 5
+   },
+   "ankle_W_per_kg": {
+    "max": 2.163,
+    "at_pct": 56,
+    "min": -0.47,
+    "min_at_pct": 37
+   },
+   "knee_work_per_stride": {
+    "positive_J_per_kg": 0.0284,
+    "negative_J_per_kg": -0.1176
+   },
+   "ankle_work_per_stride": {
+    "positive_J_per_kg": 0.3112,
+    "negative_J_per_kg": -0.1309
+   }
+  },
+  "speeds_rad_per_s": {
+   "knee": {
+    "max": 3.851,
+    "at_pct": 63,
+    "min": -4.002,
+    "min_at_pct": 86
+   },
+   "ankle": {
+    "max": 2.498,
+    "at_pct": 71,
+    "min": -3.362,
+    "min_at_pct": 59
+   }
+  },
+  "grf_v": {
+   "max": 10.194,
+   "at_pct": 47,
+   "min": 0.0,
+   "min_at_pct": 76
+  },
+  "cop_x_m": {
+   "max": 0.125,
+   "at_pct": 48,
+   "min": -0.014,
+   "min_at_pct": 1
+  }
+ },
+ "level_1.25": {
+  "stride_s": 1.131,
+  "n": 29,
+  "able_bodied_masses": {
+   "knee_Nm_per_kg": {
+    "max": 0.557,
+    "at_pct": 14,
+    "min": -0.275,
+    "min_at_pct": 1
+   },
+   "knee_W_per_kg": {
+    "max": 0.438,
+    "at_pct": 1,
+    "min": -0.983,
+    "min_at_pct": 58
+   },
+   "ankle_Nm_per_kg": {
+    "max": 1.508,
+    "at_pct": 47,
+    "min": -0.137,
+    "min_at_pct": 6
+   },
+   "ankle_W_per_kg": {
+    "max": 3.721,
+    "at_pct": 54,
+    "min": -0.572,
+    "min_at_pct": 37
+   },
+   "knee_work_per_stride": {
+    "positive_J_per_kg": 0.0745,
+    "negative_J_per_kg": -0.242
+   },
+   "ankle_work_per_stride": {
+    "positive_J_per_kg": 0.4004,
+    "negative_J_per_kg": -0.1135
+   }
+  },
+  "prosthesis_masses": {
+   "knee_Nm_per_kg": {
+    "max": 0.565,
+    "at_pct": 13,
+    "min": -0.281,
+    "min_at_pct": 1
+   },
+   "knee_W_per_kg": {
+    "max": 0.447,
+    "at_pct": 1,
+    "min": -0.945,
+    "min_at_pct": 58
+   },
+   "ankle_Nm_per_kg": {
+    "max": 1.509,
+    "at_pct": 47,
+    "min": -0.134,
+    "min_at_pct": 6
+   },
+   "ankle_W_per_kg": {
+    "max": 3.73,
+    "at_pct": 54,
+    "min": -0.573,
+    "min_at_pct": 37
+   },
+   "knee_work_per_stride": {
+    "positive_J_per_kg": 0.0719,
+    "negative_J_per_kg": -0.2047
+   },
+   "ankle_work_per_stride": {
+    "positive_J_per_kg": 0.4007,
+    "negative_J_per_kg": -0.1136
+   }
+  },
+  "speeds_rad_per_s": {
+   "knee": {
+    "max": 5.342,
+    "at_pct": 61,
+    "min": -5.878,
+    "min_at_pct": 87
+   },
+   "ankle": {
+    "max": 2.723,
+    "at_pct": 70,
+    "min": -4.859,
+    "min_at_pct": 57
+   }
+  },
+  "grf_v": {
+   "max": 10.912,
+   "at_pct": 46,
+   "min": -0.011,
+   "min_at_pct": 66
+  },
+  "cop_x_m": {
+   "max": 0.127,
+   "at_pct": 45,
+   "min": -0.012,
+   "min_at_pct": 1
+  }
+ },
+ "level_1.6": {
+  "stride_s": 0.9682,
+  "n": 21,
+  "able_bodied_masses": {
+   "knee_Nm_per_kg": {
+    "max": 0.819,
+    "at_pct": 13,
+    "min": -0.359,
+    "min_at_pct": 1
+   },
+   "knee_W_per_kg": {
+    "max": 0.792,
+    "at_pct": 16,
+    "min": -1.514,
+    "min_at_pct": 90
+   },
+   "ankle_Nm_per_kg": {
+    "max": 1.6,
+    "at_pct": 46,
+    "min": -0.173,
+    "min_at_pct": 6
+   },
+   "ankle_W_per_kg": {
+    "max": 4.77,
+    "at_pct": 52,
+    "min": -0.389,
+    "min_at_pct": 35
+   },
+   "knee_work_per_stride": {
+    "positive_J_per_kg": 0.1258,
+    "negative_J_per_kg": -0.3634
+   },
+   "ankle_work_per_stride": {
+    "positive_J_per_kg": 0.4647,
+    "negative_J_per_kg": -0.0765
+   }
+  },
+  "prosthesis_masses": {
+   "knee_Nm_per_kg": {
+    "max": 0.835,
+    "at_pct": 13,
+    "min": -0.36,
+    "min_at_pct": 1
+   },
+   "knee_W_per_kg": {
+    "max": 0.801,
+    "at_pct": 16,
+    "min": -1.455,
+    "min_at_pct": 8
+   },
+   "ankle_Nm_per_kg": {
+    "max": 1.602,
+    "at_pct": 46,
+    "min": -0.17,
+    "min_at_pct": 6
+   },
+   "ankle_W_per_kg": {
+    "max": 4.781,
+    "at_pct": 52,
+    "min": -0.39,
+    "min_at_pct": 35
+   },
+   "knee_work_per_stride": {
+    "positive_J_per_kg": 0.1215,
+    "negative_J_per_kg": -0.3073
+   },
+   "ankle_work_per_stride": {
+    "positive_J_per_kg": 0.4648,
+    "negative_J_per_kg": -0.0765
+   }
+  },
+  "speeds_rad_per_s": {
+   "knee": {
+    "max": 6.363,
+    "at_pct": 60,
+    "min": -6.953,
+    "min_at_pct": 87
+   },
+   "ankle": {
+    "max": 3.511,
+    "at_pct": 66,
+    "min": -5.69,
+    "min_at_pct": 56
+   }
+  },
+  "grf_v": {
+   "max": 11.369,
+   "at_pct": 46,
+   "min": -0.037,
+   "min_at_pct": 65
+  },
+  "cop_x_m": {
+   "max": 0.128,
+   "at_pct": 42,
+   "min": -0.013,
+   "min_at_pct": 0
+  }
+ },
+ "stair_up": {
+  "stride_s": 1.1888,
+  "n": 14,
+  "able_bodied_masses": {
+   "knee_Nm_per_kg": {
+    "max": 1.216,
+    "at_pct": 15,
+    "min": -0.428,
+    "min_at_pct": 54
+   },
+   "knee_W_per_kg": {
+    "max": 3.79,
+    "at_pct": 17,
+    "min": -0.736,
+    "min_at_pct": 97
+   },
+   "ankle_Nm_per_kg": {
+    "max": 1.179,
+    "at_pct": 53,
+    "min": -0.052,
+    "min_at_pct": 69
+   },
+   "ankle_W_per_kg": {
+    "max": 2.881,
+    "at_pct": 57,
+    "min": -0.32,
+    "min_at_pct": 6
+   },
+   "knee_work_per_stride": {
+    "positive_J_per_kg": 0.8113,
+    "negative_J_per_kg": -0.1304
+   },
+   "ankle_work_per_stride": {
+    "positive_J_per_kg": 0.4968,
+    "negative_J_per_kg": -0.0261
+   }
+  },
+  "prosthesis_masses": {
+   "knee_Nm_per_kg": {
+    "max": 1.241,
+    "at_pct": 15,
+    "min": -0.443,
+    "min_at_pct": 55
+   },
+   "knee_W_per_kg": {
+    "max": 3.871,
+    "at_pct": 17,
+    "min": -0.541,
+    "min_at_pct": 97
+   },
+   "ankle_Nm_per_kg": {
+    "max": 1.18,
+    "at_pct": 53,
+    "min": -0.045,
+    "min_at_pct": 69
+   },
+   "ankle_W_per_kg": {
+    "max": 2.886,
+    "at_pct": 57,
+    "min": -0.321,
+    "min_at_pct": 6
+   },
+   "knee_work_per_stride": {
+    "positive_J_per_kg": 0.7988,
+    "negative_J_per_kg": -0.1042
+   },
+   "ankle_work_per_stride": {
+    "positive_J_per_kg": 0.4994,
+    "negative_J_per_kg": -0.0262
+   }
+  },
+  "speeds_rad_per_s": {
+   "knee": {
+    "max": 7.069,
+    "at_pct": 72,
+    "min": -3.315,
+    "min_at_pct": 20
+   },
+   "ankle": {
+    "max": 3.843,
+    "at_pct": 76,
+    "min": -3.336,
+    "min_at_pct": 60
+   }
+  },
+  "grf_v": {
+   "max": 10.993,
+   "at_pct": 52,
+   "min": 0.0,
+   "min_at_pct": 0
+  },
+  "cop_x_m": {
+   "max": 0.196,
+   "at_pct": 64,
+   "min": 0.067,
+   "min_at_pct": 2
+  }
+ },
+ "stair_down": {
+  "stride_s": 1.0598,
+  "n": 15,
+  "able_bodied_masses": {
+   "knee_Nm_per_kg": {
+    "max": 1.111,
+    "at_pct": 50,
+    "min": -0.278,
+    "min_at_pct": 88
+   },
+   "knee_W_per_kg": {
+    "max": 0.358,
+    "at_pct": 70,
+    "min": -4.749,
+    "min_at_pct": 53
+   },
+   "ankle_Nm_per_kg": {
+    "max": 1.198,
+    "at_pct": 50,
+    "min": -0.045,
+    "min_at_pct": 96
+   },
+   "ankle_W_per_kg": {
+    "max": 2.142,
+    "at_pct": 57,
+    "min": -4.475,
+    "min_at_pct": 8
+   },
+   "knee_work_per_stride": {
+    "positive_J_per_kg": 0.0389,
+    "negative_J_per_kg": -1.1795
+   },
+   "ankle_work_per_stride": {
+    "positive_J_per_kg": 0.1703,
+    "negative_J_per_kg": -0.8517
+   }
+  },
+  "prosthesis_masses": {
+   "knee_Nm_per_kg": {
+    "max": 1.151,
+    "at_pct": 50,
+    "min": -0.222,
+    "min_at_pct": 89
+   },
+   "knee_W_per_kg": {
+    "max": 0.285,
+    "at_pct": 71,
+    "min": -4.879,
+    "min_at_pct": 53
+   },
+   "ankle_Nm_per_kg": {
+    "max": 1.198,
+    "at_pct": 50,
+    "min": -0.047,
+    "min_at_pct": 68
+   },
+   "ankle_W_per_kg": {
+    "max": 2.13,
+    "at_pct": 57,
+    "min": -4.482,
+    "min_at_pct": 8
+   },
+   "knee_work_per_stride": {
+    "positive_J_per_kg": 0.0377,
+    "negative_J_per_kg": -1.1415
+   },
+   "ankle_work_per_stride": {
+    "positive_J_per_kg": 0.1695,
+    "negative_J_per_kg": -0.8532
+   }
+  },
+  "speeds_rad_per_s": {
+   "knee": {
+    "max": 4.697,
+    "at_pct": 56,
+    "min": -7.404,
+    "min_at_pct": 80
+   },
+   "ankle": {
+    "max": 5.879,
+    "at_pct": 5,
+    "min": -4.122,
+    "min_at_pct": 81
+   }
+  },
+  "grf_v": {
+   "max": 13.785,
+   "at_pct": 12,
+   "min": 0.0,
+   "min_at_pct": 0
+  },
+  "cop_x_m": {
+   "max": 0.146,
+   "at_pct": 2,
+   "min": 0.086,
+   "min_at_pct": 12
+  }
+ },
+ "stumble": {
+  "stride_s": 2.470096481280739,
+  "n": 1,
+  "inferred_mass_kg": 62.59315068493151,
+  "knee_Nm_per_kg": {
+   "max": 1.653,
+   "at_pct": 122.0,
+   "min": -0.723,
+   "min_at_pct": 114.0
+  },
+  "ankle_Nm_per_kg": {
+   "max": 1.442,
+   "at_pct": 52.0,
+   "min": -0.156,
+   "min_at_pct": 12.0
+  },
+  "knee_W_per_kg": {
+   "max": 1.413,
+   "at_pct": 98.0,
+   "min": -4.776,
+   "min_at_pct": 106.0
+  },
+  "ankle_W_per_kg": {
+   "max": 3.619,
+   "at_pct": 58.0,
+   "min": -1.348,
+   "min_at_pct": 48.0
+  },
+  "knee_work": {
+   "positive_J_per_kg": 0.4404,
+   "negative_J_per_kg": -1.0574
+  },
+  "ankle_work": {
+   "positive_J_per_kg": 0.5983,
+   "negative_J_per_kg": -0.2664
+  },
+  "grf_v": {
+   "max": 19.32,
+   "at_pct": 126.0,
+   "min": 0.0,
+   "min_at_pct": 62.0
+  },
+  "knee_speed": {
+   "max": 5.133,
+   "at_pct": 62.0,
+   "min": -10.074,
+   "min_at_pct": 104.0
+  }
+ }
+}

@@ -1,0 +1,43 @@
+The pull on the knee drive's screw, computed, nothing built. 24 December 2026, network heel4 (no gate passed), leg 043f545 with right.pull_limit_N = 1850. Made by check/pull.mjs and check/pull_out.mjs, seeds 504 and 803, 400 events; faults: seed 504, 20 events of each kind, each with the fault at nine moments. Rotor and screw taken as stiff. The drive's own springiness can make the short peaks higher or lower: analysis/leg2/drivepull.mjs, only a range, since its damping is assumed.
+
+== the program works, 1,850 N (node walker/check/pull.mjs walker 504,803 200)
+block, sound foot: 100 events, 0 fall, drive gave way in 0; program's pull at most 1850 N; real pull middle 1884, most 2170 N, over 1,859 N in 50; before the event at most 942 N
+   the most: 803:77, 98 kg, {"s":4.037,"bent_deg":-1,"motor_N":1850,"friction_N":-50,"rotor_N":428,"brake_N":0,"joint_drives":false,"deg_s":52}, 57 ms over 1,859 N
+block, machine foot: 100 events, 0 fall, drive gave way in 0; program's pull at most 1850 N; real pull middle 1209, most 1820 N, over 1,859 N in 0; before the event at most 909 N
+   the most: 504:96, 96 kg, {"s":5.78,"bent_deg":14.5,"motor_N":1850,"friction_N":54,"rotor_N":-79,"brake_N":0,"joint_drives":true,"deg_s":-78}, 0 ms over 1,859 N
+shove from behind: 100 events, 1 fall, drive gave way in 0; program's pull at most 1850 N; real pull middle 1087, most 1903 N, over 1,859 N in 2; before the event at most 923 N
+   the most: 504:70, 99 kg, {"s":3.96,"bent_deg":2.5,"motor_N":1850,"friction_N":51,"rotor_N":-6,"brake_N":0,"joint_drives":true,"deg_s":-61}, 66 ms over 1,859 N
+shove from the front: 100 events, 2 fall, drive gave way in 0; program's pull at most 1850 N; real pull middle 929, most 1929 N, over 1,859 N in 2; before the event at most 941 N
+   the most: 803:27, 91 kg, {"s":4.01,"bent_deg":8.6,"motor_N":1797,"friction_N":49,"rotor_N":62,"brake_N":0,"joint_drives":true,"deg_s":-29}, 5 ms over 1,859 N
+
+== the program is out or the motor turns the wrong way; the bearing dents and goes on carrying (node walker/check/pull_out.mjs walker 504 80)
+joined, block, sound foot: 180 runs, 46 fall within 2 s; real pull middle 1539, most 2735 N, over 1,859 N in 17, over the rating of 2,789 N in 0; over 1,859 N at one stretch for 5 ms at the longest, 7 ms together in one run
+   the most: 504:17, fault 0.2 s after, 88 kg, {"s":5.764,"bent_deg":1.5,"motor_N":1148,"friction_N":59,"rotor_N":1113,"brake_N":0,"joint_drives":true,"deg_s":-164}, 7 ms over 1,859 N
+joined, block, machine foot: 180 runs, 90 fall within 2 s; real pull middle 1318, most 2258 N, over 1,859 N in 7, over the rating of 2,789 N in 0; over 1,859 N at one stretch for 4 ms at the longest, 7 ms together in one run
+   the most: 504:48, fault 0.5 s after, 64 kg, {"s":4.538,"bent_deg":6,"motor_N":1324,"friction_N":54,"rotor_N":537,"brake_N":0,"joint_drives":true,"deg_s":-92}, 7 ms over 1,859 N
+joined, shove from behind: 180 runs, 28 fall within 2 s; real pull middle 1527, most 2659 N, over 1,859 N in 34, over the rating of 2,789 N in 0; over 1,859 N at one stretch for 5 ms at the longest, 9 ms together in one run
+   the most: 504:54, fault 0.5 s after, 87 kg, {"s":5.454,"bent_deg":6.6,"motor_N":1239,"friction_N":51,"rotor_N":964,"brake_N":0,"joint_drives":true,"deg_s":-60}, 2 ms over 1,859 N
+joined, shove from the front: 180 runs, 9 fall within 2 s; real pull middle 1317, most 2360 N, over 1,859 N in 22, over the rating of 2,789 N in 0; over 1,859 N at one stretch for 5 ms at the longest, 5 ms together in one run
+   the most: 504:3, fault 0.1 s after, 100 kg, {"s":4.354,"bent_deg":14.3,"motor_N":1238,"friction_N":51,"rotor_N":713,"brake_N":0,"joint_drives":true,"deg_s":-54}, 5 ms over 1,859 N
+joined, level walking: 180 runs, 16 fall within 2 s; real pull middle 1271, most 2174 N, over 1,859 N in 16, over the rating of 2,789 N in 0; over 1,859 N at one stretch for 4 ms at the longest, 4 ms together in one run
+   the most: 504:68, fault 0.7 s after, 79 kg, {"s":5.216,"bent_deg":4.5,"motor_N":1314,"friction_N":55,"rotor_N":474,"brake_N":0,"joint_drives":true,"deg_s":-103}, 4 ms over 1,859 N
+board, block, sound foot: 180 runs, 42 fall within 2 s; real pull middle 1642, most 2682 N, over 1,859 N in 24, over the rating of 2,789 N in 0; over 1,859 N at one stretch for 10 ms at the longest, 10 ms together in one run
+   the most: 504:69, fault 0 s after, 71 kg, {"s":5.579,"bent_deg":-1.2,"motor_N":716,"friction_N":48,"rotor_N":1510,"brake_N":0,"joint_drives":true,"deg_s":-28}, 1 ms over 1,859 N
+board, block, machine foot: 180 runs, 86 fall within 2 s; real pull middle 1329, most 2240 N, over 1,859 N in 10, over the rating of 2,789 N in 0; over 1,859 N at one stretch for 4 ms at the longest, 4 ms together in one run
+   the most: 504:48, fault 0.5 s after, 64 kg, {"s":4.528,"bent_deg":4.2,"motor_N":1325,"friction_N":53,"rotor_N":521,"brake_N":0,"joint_drives":true,"deg_s":-89}, 4 ms over 1,859 N
+board, shove from behind: 180 runs, 28 fall within 2 s; real pull middle 1529, most 2744 N, over 1,859 N in 32, over the rating of 2,789 N in 0; over 1,859 N at one stretch for 8 ms at the longest, 9 ms together in one run
+   the most: 504:54, fault 0.5 s after, 87 kg, {"s":5.462,"bent_deg":3.8,"motor_N":1291,"friction_N":55,"rotor_N":980,"brake_N":0,"joint_drives":true,"deg_s":-115}, 3 ms over 1,859 N
+board, shove from the front: 180 runs, 7 fall within 2 s; real pull middle 1308, most 2160 N, over 1,859 N in 20, over the rating of 2,789 N in 0; over 1,859 N at one stretch for 4 ms at the longest, 4 ms together in one run
+   the most: 504:51, fault 0.5 s after, 96 kg, {"s":3.657,"bent_deg":2.3,"motor_N":1325,"friction_N":54,"rotor_N":452,"brake_N":0,"joint_drives":true,"deg_s":-95}, 4 ms over 1,859 N
+board, level walking: 180 runs, 14 fall within 2 s; real pull middle 1273, most 2185 N, over 1,859 N in 16, over the rating of 2,789 N in 0; over 1,859 N at one stretch for 4 ms at the longest, 4 ms together in one run
+   the most: 504:68, fault 0.7 s after, 79 kg, {"s":5.218,"bent_deg":4.9,"motor_N":1321,"friction_N":54,"rotor_N":477,"brake_N":0,"joint_drives":true,"deg_s":-97}, 3 ms over 1,859 N
+wrong way, block, sound foot: 180 runs, 74 fall within 2 s; real pull middle 4559, most 5335 N, over 1,859 N in 95, over the rating of 2,789 N in 95; over 1,859 N at one stretch for 161 ms at the longest, 594 ms together in one run
+   the most: 504:5, fault 0.2 s after, 60 kg, {"s":5.144,"bent_deg":115.2,"motor_N":3194,"friction_N":-95,"rotor_N":2620,"brake_N":0,"joint_drives":false,"deg_s":1107}, 283 ms over 1,859 N
+wrong way, block, machine foot: 180 runs, 123 fall within 2 s; real pull middle 4872, most 5291 N, over 1,859 N in 128, over the rating of 2,789 N in 128; over 1,859 N at one stretch for 523 ms at the longest, 712 ms together in one run
+   the most: 504:48, fault 0.5 s after, 64 kg, {"s":5.566,"bent_deg":115.6,"motor_N":3180,"friction_N":-94,"rotor_N":2584,"brake_N":0,"joint_drives":false,"deg_s":1109}, 469 ms over 1,859 N
+wrong way, shove from behind: 180 runs, 75 fall within 2 s; real pull middle 1130, most 5325 N, over 1,859 N in 88, over the rating of 2,789 N in 88; over 1,859 N at one stretch for 129 ms at the longest, 466 ms together in one run
+   the most: 504:10, fault 0.2 s after, 68 kg, {"s":3.548,"bent_deg":115.4,"motor_N":3194,"friction_N":-95,"rotor_N":2607,"brake_N":0,"joint_drives":false,"deg_s":1117}, 294 ms over 1,859 N
+wrong way, shove from the front: 180 runs, 67 fall within 2 s; real pull middle 4833, most 5333 N, over 1,859 N in 100, over the rating of 2,789 N in 100; over 1,859 N at one stretch for 137 ms at the longest, 746 ms together in one run
+   the most: 504:79, fault 0.3 s after, 71 kg, {"s":4.19,"bent_deg":115.3,"motor_N":3193,"friction_N":-96,"rotor_N":2620,"brake_N":0,"joint_drives":false,"deg_s":1141}, 623 ms over 1,859 N
+wrong way, level walking: 180 runs, 86 fall within 2 s; real pull middle 4866, most 5406 N, over 1,859 N in 106, over the rating of 2,789 N in 106; over 1,859 N at one stretch for 136 ms at the longest, 656 ms together in one run
+   the most: 504:48, fault 0.3 s after, 64 kg, {"s":3.815,"bent_deg":115.7,"motor_N":3197,"friction_N":-91,"rotor_N":2696,"brake_N":0,"joint_drives":false,"deg_s":1033}, 249 ms over 1,859 N

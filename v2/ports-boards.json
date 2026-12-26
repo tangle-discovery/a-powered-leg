@@ -1,0 +1,1803 @@
+{
+ "units": "mm, leg coordinates: x forward, y left, z up. at: middle of the mouth, or for a stud its top face; out: which way the plug leaves; wide: the line along which its ways lie",
+ "ports": [
+  {
+   "name": "ankle_phase_A",
+   "board": "ankle stage",
+   "carries": "motor phase",
+   "at": [
+    16.75,
+    10.16,
+    212.33
+   ],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "wire end through the plated hole, 2.7 wide, from the rear; laid flat upwards over the board's top edge; soldered on the bench, before the stage goes on its plate",
+   "maker": "16AWG_TERM"
+  },
+  {
+   "name": "ankle_power_minus",
+   "board": "ankle stage",
+   "carries": "battery minus",
+   "at": [
+    16.75,
+    5.08,
+    212.33
+   ],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "wire end through the plated hole, 2.7 wide, from the rear; laid flat upwards over the board's top edge; soldered on the bench, before the stage goes on its plate",
+   "maker": "16AWG_TERM"
+  },
+  {
+   "name": "ankle_phase_B",
+   "board": "ankle stage",
+   "carries": "motor phase",
+   "at": [
+    16.75,
+    0.0,
+    212.33
+   ],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "wire end through the plated hole, 2.7 wide, from the rear; laid flat upwards over the board's top edge; soldered on the bench, before the stage goes on its plate",
+   "maker": "16AWG_TERM"
+  },
+  {
+   "name": "ankle_power_plus",
+   "board": "ankle stage",
+   "carries": "battery plus",
+   "at": [
+    16.75,
+    -5.08,
+    212.33
+   ],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "wire end through the plated hole, 2.7 wide, from the rear; laid flat upwards over the board's top edge; soldered on the bench, before the stage goes on its plate",
+   "maker": "16AWG_TERM"
+  },
+  {
+   "name": "ankle_phase_C",
+   "board": "ankle stage",
+   "carries": "motor phase",
+   "at": [
+    16.75,
+    -10.16,
+    212.33
+   ],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "wire end through the plated hole, 2.7 wide, from the rear; laid flat upwards over the board's top edge; soldered on the bench, before the stage goes on its plate",
+   "maker": "16AWG_TERM"
+  },
+  {
+   "name": "ankle_can",
+   "board": "ankle stage",
+   "carries": "CAN high, CAN low, ground: three thin wires",
+   "at": [
+    17.1,
+    -15.4,
+    181.1
+   ],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    0,
+    1
+   ],
+   "mate": "pads 2.0 apart at the rear, those of CAN2 (S3B-PH-SM4-TB), left without a socket; soldered on the bench, before the stage goes on its plate",
+   "maker": ""
+  },
+  {
+   "name": "ankle_motor_sensor",
+   "board": "ankle stage",
+   "carries": "the motor's own angle sensor: 3.3 V, ground, clock, MISO, MOSI, select: AUX2, holes AUX2H: 3.3 V 4, ground 6, clock A 7, MISO B 5, MOSI C 3, select D 1, read in the schematic of the maker",
+   "at": [
+    17.1,
+    20.3,
+    206.65
+   ],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    0,
+    1
+   ],
+   "mate": "through holes 1.27 apart in two rows of four (AUX2H), from the rear; soldered on the bench, before the stage goes on its plate",
+   "maker": ""
+  },
+  {
+   "name": "ankle_winding",
+   "board": "ankle stage",
+   "carries": "winding temperature sensor",
+   "at": [
+    17.1,
+    19.7,
+    175.3
+   ],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "two through holes TEMP, from the rear; soldered on the bench, before the stage goes on its plate",
+   "maker": ""
+  },
+  {
+   "name": "knee_phase_A",
+   "board": "knee stage",
+   "carries": "motor phase",
+   "at": [
+    20.95,
+    10.16,
+    270.83
+   ],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "wire end through the plated hole, 2.7 wide, from the rear; laid flat upwards over the board's top edge; soldered on the bench, before the stage goes on its plate",
+   "maker": "16AWG_TERM"
+  },
+  {
+   "name": "knee_power_minus",
+   "board": "knee stage",
+   "carries": "battery minus",
+   "at": [
+    20.95,
+    5.08,
+    270.83
+   ],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "wire end through the plated hole, 2.7 wide, from the rear; laid flat upwards over the board's top edge; soldered on the bench, before the stage goes on its plate",
+   "maker": "16AWG_TERM"
+  },
+  {
+   "name": "knee_phase_B",
+   "board": "knee stage",
+   "carries": "motor phase",
+   "at": [
+    20.95,
+    0.0,
+    270.83
+   ],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "wire end through the plated hole, 2.7 wide, from the rear; laid flat upwards over the board's top edge; soldered on the bench, before the stage goes on its plate",
+   "maker": "16AWG_TERM"
+  },
+  {
+   "name": "knee_power_plus",
+   "board": "knee stage",
+   "carries": "battery plus",
+   "at": [
+    20.95,
+    -5.08,
+    270.83
+   ],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "wire end through the plated hole, 2.7 wide, from the rear; laid flat upwards over the board's top edge; soldered on the bench, before the stage goes on its plate",
+   "maker": "16AWG_TERM"
+  },
+  {
+   "name": "knee_phase_C",
+   "board": "knee stage",
+   "carries": "motor phase",
+   "at": [
+    20.95,
+    -10.16,
+    270.83
+   ],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "wire end through the plated hole, 2.7 wide, from the rear; laid flat upwards over the board's top edge; soldered on the bench, before the stage goes on its plate",
+   "maker": "16AWG_TERM"
+  },
+  {
+   "name": "knee_can",
+   "board": "knee stage",
+   "carries": "CAN high, CAN low, ground: three thin wires",
+   "at": [
+    21.3,
+    -15.4,
+    239.6
+   ],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    0,
+    1
+   ],
+   "mate": "pads 2.0 apart at the rear, those of CAN2 (S3B-PH-SM4-TB), left without a socket; soldered on the bench, before the stage goes on its plate",
+   "maker": ""
+  },
+  {
+   "name": "knee_motor_sensor",
+   "board": "knee stage",
+   "carries": "the motor's own angle sensor: 3.3 V, ground, clock, MISO, MOSI, select: AUX2, holes AUX2H: 3.3 V 4, ground 6, clock A 7, MISO B 5, MOSI C 3, select D 1, read in the schematic of the maker",
+   "at": [
+    21.3,
+    20.3,
+    265.15
+   ],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    0,
+    1
+   ],
+   "mate": "through holes 1.27 apart in two rows of four (AUX2H), from the rear; soldered on the bench, before the stage goes on its plate",
+   "maker": ""
+  },
+  {
+   "name": "knee_winding",
+   "board": "knee stage",
+   "carries": "winding temperature sensor",
+   "at": [
+    21.3,
+    19.7,
+    233.8
+   ],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "two through holes TEMP, from the rear; soldered on the bench, before the stage goes on its plate",
+   "maker": ""
+  },
+  {
+   "name": "heat_ankle_drive",
+   "board": "cooling plate",
+   "carries": "temperature sensor 10 kohm of this drive, two thin wires",
+   "at": [
+    16.09,
+    -20.0,
+    220.1
+   ],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "its own two wires, 0.6 thick, led to main_frame_heat",
+   "maker": ""
+  },
+  {
+   "name": "heat_knee_drive",
+   "board": "cooling plate",
+   "carries": "temperature sensor 10 kohm of this drive, two thin wires",
+   "at": [
+    20.29,
+    -20.0,
+    221.4
+   ],
+   "out": [
+    0,
+    0,
+    -1
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "its own two wires, 0.6 thick, led to main_frame_heat",
+   "maker": ""
+  },
+  {
+   "name": "main_knee_node",
+   "board": "main board",
+   "carries": "1 5 V, 2 ground, 3 CAN high, 4 CAN low, 5 the pack's thin wire: to the knee node's J1",
+   "at": [
+    14.45,
+    -22.2,
+    270.0
+   ],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "5-way, pitch 1.25 mm, goes in along -x, before the cooling plate goes in",
+   "maker": "",
+   "ref": "J1",
+   "contacts": [
+    {
+     "contact": 1,
+     "what": "5 V",
+     "net": "+5V",
+     "at": [
+      14.45,
+      -24.7,
+      270.0
+     ]
+    },
+    {
+     "contact": 2,
+     "what": "ground",
+     "net": "GND",
+     "at": [
+      14.45,
+      -23.45,
+      270.0
+     ]
+    },
+    {
+     "contact": 3,
+     "what": "high",
+     "net": "CAN_NODE_H",
+     "at": [
+      14.45,
+      -22.2,
+      270.0
+     ]
+    },
+    {
+     "contact": 4,
+     "what": "low",
+     "net": "CAN_NODE_L",
+     "at": [
+      14.45,
+      -20.95,
+      270.0
+     ]
+    },
+    {
+     "contact": 5,
+     "what": "pack's wire",
+     "net": "LINE",
+     "at": [
+      14.45,
+      -19.7,
+      270.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "main_knee_angle",
+   "board": "main board",
+   "carries": "knee angle sensor",
+   "at": [
+    14.45,
+    -13.0,
+    270.0
+   ],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "4-way, pitch 1.25 mm, goes in along -x, before the cooling plate goes in",
+   "maker": "",
+   "ref": "J2",
+   "contacts": [
+    {
+     "contact": 1,
+     "what": "3.3 V",
+     "net": "+3V3_KNEE",
+     "at": [
+      14.45,
+      -14.875,
+      270.0
+     ]
+    },
+    {
+     "contact": 2,
+     "what": "from the sensor",
+     "net": "KNEE_RX",
+     "at": [
+      14.45,
+      -13.625,
+      270.0
+     ]
+    },
+    {
+     "contact": 3,
+     "what": "to the sensor",
+     "net": "KNEE_TX",
+     "at": [
+      14.45,
+      -12.375,
+      270.0
+     ]
+    },
+    {
+     "contact": 4,
+     "what": "ground",
+     "net": "GND",
+     "at": [
+      14.45,
+      -11.125,
+      270.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "main_load_cell",
+   "board": "main board",
+   "carries": "load cell bridge",
+   "at": [
+    14.45,
+    -4.6,
+    270.0
+   ],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "4-way, pitch 1.25 mm, goes in along -x, before the cooling plate goes in",
+   "maker": "",
+   "ref": "J3",
+   "contacts": [
+    {
+     "contact": 1,
+     "what": "supply",
+     "net": "+3V3_LOAD",
+     "at": [
+      14.45,
+      -6.475,
+      270.0
+     ]
+    },
+    {
+     "contact": 2,
+     "what": "signal up",
+     "net": "LOAD_P",
+     "at": [
+      14.45,
+      -5.225,
+      270.0
+     ]
+    },
+    {
+     "contact": 3,
+     "what": "signal down",
+     "net": "LOAD_N",
+     "at": [
+      14.45,
+      -3.975,
+      270.0
+     ]
+    },
+    {
+     "contact": 4,
+     "what": "ground",
+     "net": "GND",
+     "at": [
+      14.45,
+      -2.725,
+      270.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "main_brake",
+   "board": "main board",
+   "carries": "brake coil, switched by Q1 and Q2",
+   "at": [
+    14.45,
+    3.8,
+    270.0
+   ],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "2-way, pitch 2.5 mm, goes in along -x, before the cooling plate goes in",
+   "maker": "",
+   "ref": "J5",
+   "contacts": [
+    {
+     "contact": 1,
+     "what": "coil, upper end",
+     "net": "COIL_P",
+     "at": [
+      14.45,
+      2.55,
+      270.0
+     ]
+    },
+    {
+     "contact": 2,
+     "what": "coil, chopped end",
+     "net": "COIL_B",
+     "at": [
+      14.45,
+      5.05,
+      270.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "main_feed",
+   "board": "main board",
+   "carries": "1 battery plus behind its own fuse, 2 minus, 3 the pack's thin wire (pack_wire)",
+   "at": [
+    14.45,
+    13.4,
+    270.0
+   ],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "3-way, pitch 2.5 mm, goes in along -x, before the cooling plate goes in; its latch slot sits 2.6 beside the middle towards contact 3, so that it goes in one way round only and no other plug fits",
+   "maker": "",
+   "ref": "J10",
+   "contacts": [
+    {
+     "contact": 1,
+     "what": "plus",
+     "net": "VBAT",
+     "at": [
+      14.45,
+      10.9,
+      270.0
+     ]
+    },
+    {
+     "contact": 2,
+     "what": "minus",
+     "net": "GND",
+     "at": [
+      14.45,
+      13.4,
+      270.0
+     ]
+    },
+    {
+     "contact": 3,
+     "what": "pack's wire",
+     "net": "LINE",
+     "at": [
+      14.45,
+      15.9,
+      270.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "main_fan_left",
+   "board": "main board",
+   "carries": "left fan: 12 V, ground, speed signal, speed order",
+   "at": [
+    14.45,
+    22.9,
+    270.0
+   ],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "4-way, pitch 1.25 mm, goes in along -x, before the cooling plate goes in",
+   "maker": "",
+   "ref": "J4",
+   "contacts": [
+    {
+     "contact": 1,
+     "what": "12 V",
+     "net": "+12V",
+     "at": [
+      14.45,
+      21.025,
+      270.0
+     ]
+    },
+    {
+     "contact": 2,
+     "what": "ground",
+     "net": "GND",
+     "at": [
+      14.45,
+      22.275,
+      270.0
+     ]
+    },
+    {
+     "contact": 3,
+     "what": "speed signal",
+     "net": "FAN_LEFT_SPEED",
+     "at": [
+      14.45,
+      23.525,
+      270.0
+     ]
+    },
+    {
+     "contact": 4,
+     "what": "speed order, one for both fans",
+     "net": "FAN_ORDER",
+     "at": [
+      14.45,
+      24.775,
+      270.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "main_ankle_angle",
+   "board": "main board",
+   "carries": "ankle angle sensor",
+   "at": [
+    14.45,
+    -15.8,
+    263.4
+   ],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "6-way, pitch 1.25 mm, goes in along -x, before the cooling plate goes in",
+   "maker": "",
+   "ref": "J6",
+   "contacts": [
+    {
+     "contact": 1,
+     "what": "3.3 V",
+     "net": "+3V3_ANKLE",
+     "at": [
+      14.45,
+      -18.925,
+      263.4
+     ]
+    },
+    {
+     "contact": 2,
+     "what": "ground",
+     "net": "GND",
+     "at": [
+      14.45,
+      -17.675,
+      263.4
+     ]
+    },
+    {
+     "contact": 3,
+     "what": "from the sensor",
+     "net": "ANKLE_RX",
+     "at": [
+      14.45,
+      -16.425,
+      263.4
+     ]
+    },
+    {
+     "contact": 4,
+     "what": "to the sensor",
+     "net": "ANKLE_TX",
+     "at": [
+      14.45,
+      -15.175,
+      263.4
+     ]
+    },
+    {
+     "contact": 5,
+     "what": "ground",
+     "net": "GND",
+     "at": [
+      14.45,
+      -13.925,
+      263.4
+     ]
+    },
+    {
+     "contact": 6,
+     "what": "3.3 V",
+     "net": "+3V3_ANKLE",
+     "at": [
+      14.45,
+      -12.675,
+      263.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "main_fan_right",
+   "board": "main board",
+   "carries": "right fan: 12 V, ground, speed signal, speed order",
+   "at": [
+    14.45,
+    -6.1,
+    263.4
+   ],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "4-way, pitch 1.25 mm, goes in along -x, before the cooling plate goes in",
+   "maker": "",
+   "ref": "J7",
+   "contacts": [
+    {
+     "contact": 1,
+     "what": "12 V",
+     "net": "+12V",
+     "at": [
+      14.45,
+      -7.975,
+      263.4
+     ]
+    },
+    {
+     "contact": 2,
+     "what": "ground",
+     "net": "GND",
+     "at": [
+      14.45,
+      -6.725,
+      263.4
+     ]
+    },
+    {
+     "contact": 3,
+     "what": "speed signal",
+     "net": "FAN_RIGHT_SPEED",
+     "at": [
+      14.45,
+      -5.475,
+      263.4
+     ]
+    },
+    {
+     "contact": 4,
+     "what": "speed order, one for both fans",
+     "net": "FAN_ORDER",
+     "at": [
+      14.45,
+      -4.225,
+      263.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "main_frame_heat",
+   "board": "main board",
+   "carries": "four temperature sensors with one common ground: one on each side frame, one under each motor drive",
+   "at": [
+    14.45,
+    3.6,
+    263.4
+   ],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "6-way, pitch 1.25 mm, goes in along -x, before the cooling plate goes in",
+   "maker": "",
+   "ref": "J8",
+   "contacts": [
+    {
+     "contact": 1,
+     "what": "frame left",
+     "net": "HEAT_1",
+     "at": [
+      14.45,
+      0.475,
+      263.4
+     ]
+    },
+    {
+     "contact": 2,
+     "what": "frame right",
+     "net": "HEAT_2",
+     "at": [
+      14.45,
+      1.725,
+      263.4
+     ]
+    },
+    {
+     "contact": 3,
+     "what": "ankle drive",
+     "net": "HEAT_3",
+     "at": [
+      14.45,
+      2.975,
+      263.4
+     ]
+    },
+    {
+     "contact": 4,
+     "what": "knee drive",
+     "net": "HEAT_4",
+     "at": [
+      14.45,
+      4.225,
+      263.4
+     ]
+    },
+    {
+     "contact": 5,
+     "what": "ground",
+     "net": "GND",
+     "at": [
+      14.45,
+      5.475,
+      263.4
+     ]
+    },
+    {
+     "contact": 6,
+     "what": "spare",
+     "net": "spare, no wire",
+     "at": [
+      14.45,
+      6.725,
+      263.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "main_drives_can",
+   "board": "main board",
+   "carries": "CAN to both motor drives, three wires each: 1 to 3 knee high, low, ground; 4 to 6 ankle",
+   "at": [
+    14.45,
+    15.0,
+    263.4
+   ],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "6-way, pitch 1.25 mm, goes in along -x, before the cooling plate goes in",
+   "maker": "",
+   "ref": "J9",
+   "contacts": [
+    {
+     "contact": 1,
+     "what": "knee high",
+     "net": "CAN_DRV_H",
+     "at": [
+      14.45,
+      11.875,
+      263.4
+     ]
+    },
+    {
+     "contact": 2,
+     "what": "knee low",
+     "net": "CAN_DRV_L",
+     "at": [
+      14.45,
+      13.125,
+      263.4
+     ]
+    },
+    {
+     "contact": 3,
+     "what": "knee ground",
+     "net": "GND",
+     "at": [
+      14.45,
+      14.375,
+      263.4
+     ]
+    },
+    {
+     "contact": 4,
+     "what": "ankle high",
+     "net": "CAN_DRV_H",
+     "at": [
+      14.45,
+      15.625,
+      263.4
+     ]
+    },
+    {
+     "contact": 5,
+     "what": "ankle low",
+     "net": "CAN_DRV_L",
+     "at": [
+      14.45,
+      16.875,
+      263.4
+     ]
+    },
+    {
+     "contact": 6,
+     "what": "ankle ground",
+     "net": "GND",
+     "at": [
+      14.45,
+      18.125,
+      263.4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "main_feed_plus",
+   "board": "fuse board",
+   "carries": "plus behind the main board's fuse: 0.34 mm2 to main_feed contact 1",
+   "at": [
+    12.24,
+    1.4,
+    278.0
+   ],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "wire end from the front through the plated hole, 1.2 wide, soldered on the bench",
+   "maker": ""
+  },
+  {
+   "name": "feed_in",
+   "board": "fuse board",
+   "carries": "plus from the pack, one branch for both fuses",
+   "at": [
+    12.24,
+    13.0,
+    278.0
+   ],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "wire end from the front through the plated hole, 1.7 wide, soldered on the bench",
+   "maker": ""
+  },
+  {
+   "name": "node_feed_plus",
+   "board": "fuse board",
+   "carries": "plus behind the knee node's fuse: 0.5 mm2 to the node; the charging current comes back through it",
+   "at": [
+    12.24,
+    24.6,
+    278.0
+   ],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "wire end from the front through the plated hole, 1.3 wide, soldered on the bench",
+   "maker": ""
+  },
+  {
+   "name": "fan_left",
+   "board": "fan left",
+   "carries": "12 V, ground, speed signal, speed order: the fan's own four leads",
+   "at": [
+    -8.0,
+    36.0,
+    376.0
+   ],
+   "out": [
+    0,
+    0,
+    -1
+   ],
+   "wide": [
+    1,
+    0,
+    0
+   ],
+   "mate": "leads of the fan, 26 gauge as its maker fits them, led to main_fan_left; they begin on boards/fan_solder, side by side 0.9 apart, 6.8 from the fan axis, and run in the channel of one spoke to this corner, their middle 36.4 from the middle plane of the leg",
+   "maker": ""
+  },
+  {
+   "name": "fan_right",
+   "board": "fan right",
+   "carries": "12 V, ground, speed signal, speed order: the fan's own four leads",
+   "at": [
+    -8.0,
+    -36.0,
+    376.0
+   ],
+   "out": [
+    0,
+    0,
+    -1
+   ],
+   "wide": [
+    1,
+    0,
+    0
+   ],
+   "mate": "leads of the fan, 26 gauge as its maker fits them, led to main_fan_right; they begin on boards/fan_solder, side by side 0.9 apart, 6.8 from the fan axis, and run in the channel of one spoke to this corner, their middle 36.4 from the middle plane of the leg",
+   "maker": ""
+  },
+  {
+   "name": "capacitor_left",
+   "board": "capacitor",
+   "carries": "battery plus and minus",
+   "at": [
+    -18.5,
+    32.0,
+    338.0
+   ],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    0,
+    1
+   ],
+   "mate": "two wire ends 5 apart, the upper one plus, the lower one minus with the stripe on the can beside it, soldered to a branch of the battery wires and sleeved on the bench, 1.5 mm2 at most",
+   "maker": ""
+  },
+  {
+   "name": "capacitor_right",
+   "board": "capacitor",
+   "carries": "battery plus and minus",
+   "at": [
+    -4.0,
+    -32.0,
+    354.5
+   ],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    0,
+    1
+   ],
+   "mate": "two wire ends 5 apart, the upper one plus, the lower one minus with the stripe on the can beside it, soldered to a branch of the battery wires and sleeved on the bench, 1.5 mm2 at most",
+   "maker": ""
+  },
+  {
+   "name": "heat_left",
+   "board": "frame",
+   "carries": "temperature sensor 10 kohm of this side frame, two thin wires",
+   "at": [
+    -26.46,
+    29.61,
+    213.59
+   ],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    0,
+    1
+   ],
+   "mate": "its own two wires, 0.6 thick, led to main_frame_heat",
+   "maker": ""
+  },
+  {
+   "name": "heat_right",
+   "board": "frame",
+   "carries": "temperature sensor 10 kohm of this side frame, two thin wires",
+   "at": [
+    -26.46,
+    -29.61,
+    213.59
+   ],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    0,
+    1
+   ],
+   "mate": "its own two wires, 0.6 thick, led to main_frame_heat",
+   "maker": ""
+  },
+  {
+   "name": "pack_wire",
+   "board": "pack socket",
+   "carries": "the pack's thin wire: 3 V in use, up to 54 V in a fault",
+   "at": [
+    1.5,
+    18.0,
+    284.1
+   ],
+   "out": [
+    0,
+    0,
+    -1
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "wire 0.6 outside, pushed into the small barrel from below and crimped",
+   "maker": ""
+  },
+  {
+   "name": "pack_plus",
+   "board": "pack socket",
+   "carries": "battery +",
+   "at": [
+    2.0,
+    22.0,
+    283.2
+   ],
+   "out": [
+    0,
+    0,
+    -1
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "wire up to 2.5 mm2 pushed into the barrel from below and crimped before the socket is screwed down, sleeve",
+   "maker": ""
+  },
+  {
+   "name": "pack_minus",
+   "board": "pack socket",
+   "carries": "battery -",
+   "at": [
+    2.0,
+    14.0,
+    283.2
+   ],
+   "out": [
+    0,
+    0,
+    -1
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "wire up to 2.5 mm2 pushed into the barrel from below and crimped before the socket is screwed down, sleeve",
+   "maker": ""
+  },
+  {
+   "name": "node_trunk",
+   "board": "knee node",
+   "carries": "1 5 V, 2 ground, 3 CAN high, 4 CAN low, 5 the pack's thin wire: from the main board",
+   "at": [
+    26.35,
+    -24.6,
+    456.4
+   ],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    0,
+    1
+   ],
+   "mate": "5-way, pitch 1.25 mm, goes in along -x",
+   "maker": "",
+   "ref": "J1",
+   "contacts": [
+    {
+     "contact": 1,
+     "what": "5 V",
+     "net": "+5V",
+     "at": [
+      26.35,
+      -24.6,
+      453.9
+     ]
+    },
+    {
+     "contact": 2,
+     "what": "ground",
+     "net": "GND",
+     "at": [
+      26.35,
+      -24.6,
+      455.15
+     ]
+    },
+    {
+     "contact": 3,
+     "what": "high",
+     "net": "CAN_H",
+     "at": [
+      26.35,
+      -24.6,
+      456.4
+     ]
+    },
+    {
+     "contact": 4,
+     "what": "low",
+     "net": "CAN_L",
+     "at": [
+      26.35,
+      -24.6,
+      457.65
+     ]
+    },
+    {
+     "contact": 5,
+     "what": "pack's wire",
+     "net": "LINE",
+     "at": [
+      26.35,
+      -24.6,
+      458.9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "node_supply",
+   "board": "knee node",
+   "carries": "battery + and -, also carries the charging current",
+   "at": [
+    26.35,
+    -24.6,
+    445.7
+   ],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    0,
+    1
+   ],
+   "mate": "2-way, pitch 3.9 mm, goes in along -x",
+   "maker": "",
+   "ref": "J3",
+   "contacts": [
+    {
+     "contact": 1,
+     "what": "plus",
+     "net": "VBAT",
+     "at": [
+      26.35,
+      -24.6,
+      443.75
+     ]
+    },
+    {
+     "contact": 2,
+     "what": "minus",
+     "net": "GND",
+     "at": [
+      26.35,
+      -24.6,
+      447.65
+     ]
+    }
+   ]
+  },
+  {
+   "name": "node_thigh",
+   "board": "knee node",
+   "carries": "thigh cable",
+   "at": [
+    26.35,
+    24.6,
+    455.0
+   ],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "wide": [
+    0,
+    0,
+    1
+   ],
+   "mate": "4-way, pitch 1.25 mm, goes in along -x",
+   "maker": "",
+   "ref": "J2",
+   "contacts": [
+    {
+     "contact": 1,
+     "what": "supply",
+     "net": "+3V3",
+     "at": [
+      26.35,
+      24.6,
+      453.125
+     ]
+    },
+    {
+     "contact": 2,
+     "what": "signal +",
+     "net": "LOAD_P",
+     "at": [
+      26.35,
+      24.6,
+      454.375
+     ]
+    },
+    {
+     "contact": 3,
+     "what": "signal -",
+     "net": "LOAD_N",
+     "at": [
+      26.35,
+      24.6,
+      455.625
+     ]
+    },
+    {
+     "contact": 4,
+     "what": "ground",
+     "net": "GND",
+     "at": [
+      26.35,
+      24.6,
+      456.875
+     ]
+    }
+   ]
+  },
+  {
+   "name": "node_key",
+   "board": "knee node",
+   "carries": "film tail of the power key, 4 contacts, pitch 1, 4.4 wide, 0.3 thick",
+   "at": [
+    22.8,
+    13.6,
+    462.5
+   ],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "wide": [
+    0,
+    1,
+    0
+   ],
+   "mate": "the bare tail: comes over the top edge and goes down into the socket, 2 deep, then the latch is turned down. The film's tail now ends at y 6, z 462.8 on the panel's inside (covers.py). The socket cannot stand at y 6: the charge socket's flange, 9.8 in radius about z 455, fills that place; 13.6 is as near as it goes. So the film needs a side step of 7.6 to +y in its cut shape and 60 of free length past z 462.8, which folds behind the panel; mated by hand before the front cover closes",
+   "maker": ""
+  }
+ ],
+ "frame_holes": [
+  {
+   "for_": "plate",
+   "thread": "M2, 3.6 deep",
+   "at": [
+    16.96,
+    -26.57,
+    192.0
+   ],
+   "along": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "for_": "plate",
+   "thread": "M2, 3.6 deep",
+   "at": [
+    18.22,
+    -28.67,
+    210.5
+   ],
+   "along": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "for_": "plate",
+   "thread": "M2, 3.6 deep",
+   "at": [
+    18.58,
+    -31.1,
+    233.8
+   ],
+   "along": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "for_": "plate",
+   "thread": "M2, 3.6 deep",
+   "at": [
+    18.62,
+    -33.22,
+    254.2
+   ],
+   "along": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "for_": "plate",
+   "thread": "M2, 3.6 deep",
+   "at": [
+    16.96,
+    26.57,
+    192.0
+   ],
+   "along": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "for_": "plate",
+   "thread": "M2, 3.6 deep",
+   "at": [
+    18.22,
+    28.67,
+    210.5
+   ],
+   "along": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "for_": "plate",
+   "thread": "M2, 3.6 deep",
+   "at": [
+    18.58,
+    31.1,
+    233.8
+   ],
+   "along": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "for_": "plate",
+   "thread": "M2, 3.6 deep",
+   "at": [
+    18.62,
+    33.22,
+    254.2
+   ],
+   "along": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "for_": "tray",
+   "thread": "M2, 3.6 deep",
+   "at": [
+    18.63,
+    -33.69,
+    259.2
+   ],
+   "along": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "for_": "tray",
+   "thread": "M2, 3.6 deep",
+   "at": [
+    18.63,
+    33.69,
+    259.2
+   ],
+   "along": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "for_": "knee node",
+   "thread": "M2, 3.6 deep",
+   "at": [
+    22.65,
+    -40.0,
+    440.5
+   ],
+   "along": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "for_": "knee node",
+   "thread": "M2, 3.6 deep",
+   "at": [
+    24.26,
+    -39.5,
+    455.6
+   ],
+   "along": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "for_": "knee node",
+   "thread": "M2, 3.6 deep",
+   "at": [
+    22.65,
+    40.0,
+    440.5
+   ],
+   "along": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "for_": "knee node",
+   "thread": "M2, 3.6 deep",
+   "at": [
+    24.26,
+    39.5,
+    455.6
+   ],
+   "along": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "for_": "pack socket",
+   "thread": "M2, 3 deep",
+   "at": [
+    5.1,
+    18.0,
+    285.8
+   ],
+   "along": [
+    0,
+    0,
+    -1
+   ],
+   "note": "flat shelf top at z 285.8, x 3.9 to 7.5, y 9.5 to 26.3; behind x 3.8 the shelf stays open between y 11.5 and 24.5 down to z 270 for the two barrels and their wires"
+  },
+  {
+   "for_": "pack socket",
+   "hole": "2.0 round, 2 deep",
+   "at": [
+    5.2,
+    11.0,
+    285.8
+   ],
+   "along": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "for_": "pack socket",
+   "hole": "2.0 round, 2 deep",
+   "at": [
+    5.2,
+    25.0,
+    285.8
+   ],
+   "along": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ]
+}

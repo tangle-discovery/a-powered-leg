@@ -1,0 +1,1975 @@
+{
+ "solids_of_commit": "6a0df59",
+ "condition": "with the space behind the knee closed; that part is drawn, its leak not yet measured; limits count the air behind the guards as in the leg with its knee top shut, which is decided but not drawn; the leg as drawn today (open there) carries less, 4 to 13 kg by a quick sum",
+ "made_from": "f74634b0b088",
+ "kind": "computed",
+ "kg": 100,
+ "charge": 10,
+ "rows": {
+  "as decided, stages still on the frame": {
+   "boards_at_the_foot_C": {
+    "knee": 76,
+    "ankle": 70
+   },
+   "frame_C": 65,
+   "0.25 min": {
+    "knee_Nm": 12.0,
+    "asked": 121.6,
+    "most_short_Nm": 109.6,
+    "bites": "board",
+    "board_C": 73,
+    "winding_C": 71,
+    "share": 0.11,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 75,
+    "winding_C": 72,
+    "share": 0.01,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 1.5,
+    "asked": 121.6,
+    "most_short_Nm": 120.1,
+    "bites": "board",
+    "board_C": 74,
+    "winding_C": 71,
+    "share": 0.04,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 7.3,
+    "asked": 121.6,
+    "most_short_Nm": 114.3,
+    "bites": "board",
+    "board_C": 73,
+    "winding_C": 71,
+    "share": 0.08,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "as decided, stages on their own plate, 0.4 W/K": {
+   "boards_at_the_foot_C": {
+    "knee": 63,
+    "ankle": 55
+   },
+   "frame_C": 80,
+   "0.25 min": {
+    "knee_Nm": 89.0,
+    "asked": 121.6,
+    "most_short_Nm": 34.6,
+    "bites": "copper",
+    "board_C": 67,
+    "winding_C": 108,
+    "share": 0.94,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 61.6,
+    "asked": 121.6,
+    "most_short_Nm": 60.0,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 115,
+    "share": 0.52,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 56.0,
+    "asked": 121.6,
+    "most_short_Nm": 65.6,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 116,
+    "share": 0.48,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 46.5,
+    "asked": 121.6,
+    "most_short_Nm": 75.1,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 117,
+    "share": 0.39,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "maker's margin 25 K instead of 7 on the boards": {
+   "boards_at_the_foot_C": {
+    "knee": 63,
+    "ankle": 55
+   },
+   "frame_C": 80,
+   "0.25 min": {
+    "knee_Nm": 79.2,
+    "asked": 121.6,
+    "most_short_Nm": 42.4,
+    "bites": "board",
+    "board_C": 67,
+    "winding_C": 108,
+    "share": 0.69,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 57.6,
+    "asked": 121.6,
+    "most_short_Nm": 64.0,
+    "bites": "board",
+    "board_C": 67,
+    "winding_C": 110,
+    "share": 0.49,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 53.7,
+    "asked": 121.6,
+    "most_short_Nm": 67.9,
+    "bites": "board",
+    "board_C": 67,
+    "winding_C": 113,
+    "share": 0.45,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 45.0,
+    "asked": 121.6,
+    "most_short_Nm": 76.6,
+    "bites": "board",
+    "board_C": 68,
+    "winding_C": 115,
+    "share": 0.38,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "plate twice as good, 0.8 W/K": {
+   "boards_at_the_foot_C": {
+    "knee": 57,
+    "ankle": 50
+   },
+   "frame_C": 79,
+   "0.25 min": {
+    "knee_Nm": 89.1,
+    "asked": 121.6,
+    "most_short_Nm": 34.5,
+    "bites": "copper",
+    "board_C": 61,
+    "winding_C": 108,
+    "share": 0.96,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 62.4,
+    "asked": 121.6,
+    "most_short_Nm": 59.3,
+    "bites": "copper",
+    "board_C": 63,
+    "winding_C": 115,
+    "share": 0.53,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 56.8,
+    "asked": 121.6,
+    "most_short_Nm": 64.8,
+    "bites": "copper",
+    "board_C": 62,
+    "winding_C": 115,
+    "share": 0.48,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 47.1,
+    "asked": 121.6,
+    "most_short_Nm": 74.5,
+    "bites": "copper",
+    "board_C": 62,
+    "winding_C": 117,
+    "share": 0.4,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "plate four times as good, 1.6 W/K": {
+   "boards_at_the_foot_C": {
+    "knee": 54,
+    "ankle": 47
+   },
+   "frame_C": 79,
+   "0.25 min": {
+    "knee_Nm": 89.2,
+    "asked": 121.6,
+    "most_short_Nm": 34.5,
+    "bites": "copper",
+    "board_C": 58,
+    "winding_C": 107,
+    "share": 0.97,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 62.9,
+    "asked": 121.6,
+    "most_short_Nm": 58.8,
+    "bites": "copper",
+    "board_C": 60,
+    "winding_C": 115,
+    "share": 0.54,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 57.3,
+    "asked": 121.6,
+    "most_short_Nm": 64.3,
+    "bites": "copper",
+    "board_C": 59,
+    "winding_C": 115,
+    "share": 0.49,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 47.5,
+    "asked": 121.6,
+    "most_short_Nm": 74.1,
+    "bites": "copper",
+    "board_C": 59,
+    "winding_C": 117,
+    "share": 0.4,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "chips pressed twice as well (both faces of the board)": {
+   "boards_at_the_foot_C": {
+    "knee": 54,
+    "ankle": 53
+   },
+   "frame_C": 80,
+   "0.25 min": {
+    "knee_Nm": 89.0,
+    "asked": 121.6,
+    "most_short_Nm": 34.6,
+    "bites": "copper",
+    "board_C": 56,
+    "winding_C": 108,
+    "share": 0.94,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 61.6,
+    "asked": 121.6,
+    "most_short_Nm": 60.0,
+    "bites": "copper",
+    "board_C": 56,
+    "winding_C": 115,
+    "share": 0.52,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 56.0,
+    "asked": 121.6,
+    "most_short_Nm": 65.6,
+    "bites": "copper",
+    "board_C": 57,
+    "winding_C": 116,
+    "share": 0.48,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 46.5,
+    "asked": 121.6,
+    "most_short_Nm": 75.1,
+    "bites": "copper",
+    "board_C": 58,
+    "winding_C": 117,
+    "share": 0.39,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "board losses halved (larger transistors, a larger board)": {
+   "boards_at_the_foot_C": {
+    "knee": 54,
+    "ankle": 50
+   },
+   "frame_C": 79,
+   "0.25 min": {
+    "knee_Nm": 89.1,
+    "asked": 121.6,
+    "most_short_Nm": 34.6,
+    "bites": "copper",
+    "board_C": 56,
+    "winding_C": 108,
+    "share": 0.96,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 62.1,
+    "asked": 121.6,
+    "most_short_Nm": 59.5,
+    "bites": "copper",
+    "board_C": 56,
+    "winding_C": 115,
+    "share": 0.53,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 56.5,
+    "asked": 121.6,
+    "most_short_Nm": 65.1,
+    "bites": "copper",
+    "board_C": 56,
+    "winding_C": 115,
+    "share": 0.48,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 46.9,
+    "asked": 121.6,
+    "most_short_Nm": 74.7,
+    "bites": "copper",
+    "board_C": 58,
+    "winding_C": 117,
+    "share": 0.4,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "board losses 1.45 times higher (the other published table)": {
+   "boards_at_the_foot_C": {
+    "knee": 71,
+    "ankle": 60
+   },
+   "frame_C": 80,
+   "0.25 min": {
+    "knee_Nm": 42.9,
+    "asked": 121.6,
+    "most_short_Nm": 78.7,
+    "bites": "board",
+    "board_C": 75,
+    "winding_C": 106,
+    "share": 0.36,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 44.3,
+    "asked": 121.6,
+    "most_short_Nm": 77.3,
+    "bites": "board",
+    "board_C": 73,
+    "winding_C": 103,
+    "share": 0.37,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 40.2,
+    "asked": 121.6,
+    "most_short_Nm": 81.4,
+    "bites": "board",
+    "board_C": 73,
+    "winding_C": 104,
+    "share": 0.34,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 35.4,
+    "asked": 121.6,
+    "most_short_Nm": 86.2,
+    "bites": "board",
+    "board_C": 73,
+    "winding_C": 106,
+    "share": 0.3,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "knee motor in delta, ankle in star": {
+   "boards_at_the_foot_C": {
+    "knee": 72,
+    "ankle": 58
+   },
+   "frame_C": 79,
+   "0.25 min": {
+    "knee_Nm": 24.5,
+    "asked": 121.6,
+    "most_short_Nm": 97.1,
+    "bites": "board",
+    "board_C": 73,
+    "winding_C": 97,
+    "share": 0.21,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 35.7,
+    "asked": 121.6,
+    "most_short_Nm": 85.9,
+    "bites": "board",
+    "board_C": 72,
+    "winding_C": 97,
+    "share": 0.3,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 33.7,
+    "asked": 121.6,
+    "most_short_Nm": 87.9,
+    "bites": "board",
+    "board_C": 73,
+    "winding_C": 99,
+    "share": 0.28,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 31.6,
+    "asked": 121.6,
+    "most_short_Nm": 90.0,
+    "bites": "board",
+    "board_C": 73,
+    "winding_C": 101,
+    "share": 0.27,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 24.1,
+    "100 kg copper": 13.9
+   }
+  },
+  "twelve cells instead of ten (44 V, 50 V full)": {
+   "boards_at_the_foot_C": {
+    "knee": 64,
+    "ankle": 55
+   },
+   "frame_C": 80,
+   "0.25 min": {
+    "knee_Nm": 98.1,
+    "asked": 121.6,
+    "most_short_Nm": 23.5,
+    "bites": "copper",
+    "board_C": 69,
+    "winding_C": 110,
+    "share": 0.92,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 62.6,
+    "asked": 121.6,
+    "most_short_Nm": 59.0,
+    "bites": "copper",
+    "board_C": 70,
+    "winding_C": 115,
+    "share": 0.53,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 56.3,
+    "asked": 121.6,
+    "most_short_Nm": 65.4,
+    "bites": "copper",
+    "board_C": 69,
+    "winding_C": 116,
+    "share": 0.48,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 46.7,
+    "asked": 121.6,
+    "most_short_Nm": 74.9,
+    "bites": "copper",
+    "board_C": 70,
+    "winding_C": 117,
+    "share": 0.4,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 23.0,
+    "100 kg copper": 14.0
+   }
+  },
+  "two strings of ten cells (twice the pack)": {
+   "boards_at_the_foot_C": {
+    "knee": 63,
+    "ankle": 55
+   },
+   "frame_C": 80,
+   "0.25 min": {
+    "knee_Nm": 96.9,
+    "asked": 121.6,
+    "most_short_Nm": 25.2,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 110,
+    "share": 0.9,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 62.6,
+    "asked": 121.6,
+    "most_short_Nm": 59.0,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 115,
+    "share": 0.53,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 56.1,
+    "asked": 121.6,
+    "most_short_Nm": 65.5,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 116,
+    "share": 0.48,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 46.6,
+    "asked": 121.6,
+    "most_short_Nm": 75.0,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 117,
+    "share": 0.4,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "fresh cells: no ageing of their resistance": {
+   "boards_at_the_foot_C": {
+    "knee": 63,
+    "ankle": 55
+   },
+   "frame_C": 79,
+   "0.25 min": {
+    "knee_Nm": 96.2,
+    "asked": 121.6,
+    "most_short_Nm": 27.1,
+    "bites": "copper",
+    "board_C": 67,
+    "winding_C": 109,
+    "share": 0.93,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 62.5,
+    "asked": 121.6,
+    "most_short_Nm": 59.2,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 115,
+    "share": 0.53,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 56.3,
+    "asked": 121.6,
+    "most_short_Nm": 65.3,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 116,
+    "share": 0.48,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 46.8,
+    "asked": 121.6,
+    "most_short_Nm": 74.8,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 117,
+    "share": 0.4,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "bigger knee motor, ILM70x10 (does not fit as drawn)": {
+   "boards_at_the_foot_C": {
+    "knee": 60,
+    "ankle": 53
+   },
+   "frame_C": 71,
+   "0.25 min": {
+    "knee_Nm": 107.7,
+    "asked": 121.6,
+    "most_short_Nm": 16.7,
+    "bites": "battery sag",
+    "board_C": 64,
+    "winding_C": 90,
+    "share": 1.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 106.3,
+    "asked": 121.6,
+    "most_short_Nm": 18.0,
+    "bites": "battery sag",
+    "board_C": 68,
+    "winding_C": 99,
+    "share": 1.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 104.6,
+    "asked": 121.6,
+    "most_short_Nm": 19.4,
+    "bites": "copper",
+    "board_C": 71,
+    "winding_C": 109,
+    "share": 0.81,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 79.0,
+    "asked": 121.6,
+    "most_short_Nm": 42.6,
+    "bites": "copper",
+    "board_C": 71,
+    "winding_C": 114,
+    "share": 0.56,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 5.0,
+    "80 kg all": 18.9,
+    "100 kg copper": 7.7
+   }
+  },
+  "drives held off, cans to the shells": {
+   "boards_at_the_foot_C": {
+    "knee": 64,
+    "ankle": 57
+   },
+   "frame_C": 64,
+   "0.25 min": {
+    "knee_Nm": 88.7,
+    "asked": 121.6,
+    "most_short_Nm": 35.0,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 111,
+    "share": 0.89,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 58.5,
+    "asked": 121.6,
+    "most_short_Nm": 63.1,
+    "bites": "copper",
+    "board_C": 69,
+    "winding_C": 115,
+    "share": 0.5,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 50.9,
+    "asked": 121.6,
+    "most_short_Nm": 70.7,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 116,
+    "share": 0.43,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 43.6,
+    "asked": 121.6,
+    "most_short_Nm": 78.0,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 118,
+    "share": 0.37,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "blower 1.0 l/s, whole height and cans; losses 1.45": {
+   "boards_at_the_foot_C": {
+    "knee": 61,
+    "ankle": 57
+   },
+   "frame_C": 76,
+   "0.25 min": {
+    "knee_Nm": 89.8,
+    "asked": 121.6,
+    "most_short_Nm": 33.9,
+    "bites": "battery sag",
+    "board_C": 66,
+    "winding_C": 103,
+    "share": 1.0,
+    "ankle_Nm": 47.1,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 70.2,
+    "asked": 121.6,
+    "most_short_Nm": 51.4,
+    "bites": "copper",
+    "board_C": 69,
+    "winding_C": 114,
+    "share": 0.6,
+    "ankle_Nm": 39.1,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 64.3,
+    "asked": 121.6,
+    "most_short_Nm": 57.4,
+    "bites": "copper",
+    "board_C": 67,
+    "winding_C": 114,
+    "share": 0.55,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 56.7,
+    "asked": 121.6,
+    "most_short_Nm": 65.0,
+    "bites": "copper",
+    "board_C": 66,
+    "winding_C": 115,
+    "share": 0.48,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "blower 3 l/s, whole height and cans; losses 1.45": {
+   "boards_at_the_foot_C": {
+    "knee": 62,
+    "ankle": 60
+   },
+   "frame_C": 76,
+   "0.25 min": {
+    "knee_Nm": 89.9,
+    "asked": 121.6,
+    "most_short_Nm": 33.8,
+    "bites": "battery sag",
+    "board_C": 66,
+    "winding_C": 102,
+    "share": 1.0,
+    "ankle_Nm": 68.8,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 71.4,
+    "asked": 121.6,
+    "most_short_Nm": 50.2,
+    "bites": "copper",
+    "board_C": 69,
+    "winding_C": 114,
+    "share": 0.62,
+    "ankle_Nm": 64.8,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 64.7,
+    "asked": 121.6,
+    "most_short_Nm": 56.9,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 114,
+    "share": 0.55,
+    "ankle_Nm": 35.3,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 59.8,
+    "asked": 121.6,
+    "most_short_Nm": 61.9,
+    "bites": "copper",
+    "board_C": 65,
+    "winding_C": 115,
+    "share": 0.51,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "blower 1.0 l/s, the hour before at 1.2 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 61,
+    "ankle": 57
+   },
+   "frame_C": 76,
+   "0.25 min": {
+    "knee_Nm": 89.8,
+    "asked": 121.6,
+    "most_short_Nm": 33.8,
+    "bites": "battery sag",
+    "board_C": 66,
+    "winding_C": 103,
+    "share": 1.0,
+    "ankle_Nm": 49.4,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 70.6,
+    "asked": 121.6,
+    "most_short_Nm": 51.0,
+    "bites": "copper",
+    "board_C": 69,
+    "winding_C": 114,
+    "share": 0.61,
+    "ankle_Nm": 41.2,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 64.4,
+    "asked": 121.6,
+    "most_short_Nm": 57.2,
+    "bites": "copper",
+    "board_C": 67,
+    "winding_C": 114,
+    "share": 0.55,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 56.8,
+    "asked": 121.6,
+    "most_short_Nm": 64.8,
+    "bites": "copper",
+    "board_C": 66,
+    "winding_C": 115,
+    "share": 0.48,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "blower 1.0 l/s, ankle not cut for a warm frame": {
+   "boards_at_the_foot_C": {
+    "knee": 61,
+    "ankle": 57
+   },
+   "frame_C": 76,
+   "0.25 min": {
+    "knee_Nm": 89.8,
+    "asked": 121.6,
+    "most_short_Nm": 33.9,
+    "bites": "battery sag",
+    "board_C": 66,
+    "winding_C": 103,
+    "share": 1.0,
+    "ankle_Nm": 47.1,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 70.2,
+    "asked": 121.6,
+    "most_short_Nm": 51.4,
+    "bites": "copper",
+    "board_C": 69,
+    "winding_C": 114,
+    "share": 0.6,
+    "ankle_Nm": 39.1,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 64.3,
+    "asked": 121.6,
+    "most_short_Nm": 57.4,
+    "bites": "copper",
+    "board_C": 67,
+    "winding_C": 114,
+    "share": 0.55,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 56.7,
+    "asked": 121.6,
+    "most_short_Nm": 65.0,
+    "bites": "copper",
+    "board_C": 66,
+    "winding_C": 115,
+    "share": 0.48,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "C chosen leg, 60 % charge": {
+   "boards_at_the_foot_C": {
+    "knee": 61,
+    "ankle": 56
+   },
+   "frame_C": 76,
+   "0.25 min": {
+    "knee_Nm": 103.0,
+    "asked": 121.6,
+    "most_short_Nm": 19.8,
+    "bites": "voltage",
+    "board_C": 67,
+    "winding_C": 105,
+    "share": 1.0,
+    "ankle_Nm": 47.8,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 68.8,
+    "asked": 121.6,
+    "most_short_Nm": 52.9,
+    "bites": "copper",
+    "board_C": 69,
+    "winding_C": 114,
+    "share": 0.59,
+    "ankle_Nm": 38.7,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 63.9,
+    "asked": 121.6,
+    "most_short_Nm": 57.7,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 114,
+    "share": 0.55,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 56.3,
+    "asked": 121.6,
+    "most_short_Nm": 65.3,
+    "bites": "copper",
+    "board_C": 67,
+    "winding_C": 115,
+    "share": 0.48,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "C chosen leg, 30 % charge": {
+   "boards_at_the_foot_C": {
+    "knee": 61,
+    "ankle": 56
+   },
+   "frame_C": 76,
+   "0.25 min": {
+    "knee_Nm": 97.6,
+    "asked": 121.6,
+    "most_short_Nm": 26.5,
+    "bites": "voltage",
+    "board_C": 66,
+    "winding_C": 104,
+    "share": 1.0,
+    "ankle_Nm": 47.8,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 69.1,
+    "asked": 121.6,
+    "most_short_Nm": 52.6,
+    "bites": "copper",
+    "board_C": 69,
+    "winding_C": 114,
+    "share": 0.59,
+    "ankle_Nm": 39.2,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 64.0,
+    "asked": 121.6,
+    "most_short_Nm": 57.6,
+    "bites": "copper",
+    "board_C": 67,
+    "winding_C": 114,
+    "share": 0.55,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 56.3,
+    "asked": 121.6,
+    "most_short_Nm": 65.3,
+    "bites": "copper",
+    "board_C": 66,
+    "winding_C": 115,
+    "share": 0.48,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "C larger cells 21700, 0.6 of the resistance (assumed), +0.2 kg": {
+   "boards_at_the_foot_C": {
+    "knee": 61,
+    "ankle": 57
+   },
+   "frame_C": 76,
+   "0.25 min": {
+    "knee_Nm": 99.1,
+    "asked": 121.6,
+    "most_short_Nm": 24.7,
+    "bites": "voltage",
+    "board_C": 66,
+    "winding_C": 105,
+    "share": 1.0,
+    "ankle_Nm": 48.6,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 68.9,
+    "asked": 121.6,
+    "most_short_Nm": 52.7,
+    "bites": "copper",
+    "board_C": 69,
+    "winding_C": 114,
+    "share": 0.59,
+    "ankle_Nm": 39.7,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 64.0,
+    "asked": 121.6,
+    "most_short_Nm": 57.6,
+    "bites": "copper",
+    "board_C": 67,
+    "winding_C": 114,
+    "share": 0.55,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 56.5,
+    "asked": 121.6,
+    "most_short_Nm": 65.2,
+    "bites": "copper",
+    "board_C": 66,
+    "winding_C": 115,
+    "share": 0.48,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "C two strings of ten, +0.52 kg": {
+   "boards_at_the_foot_C": {
+    "knee": 61,
+    "ankle": 57
+   },
+   "frame_C": 76,
+   "0.25 min": {
+    "knee_Nm": 101.0,
+    "asked": 121.6,
+    "most_short_Nm": 22.4,
+    "bites": "voltage",
+    "board_C": 67,
+    "winding_C": 105,
+    "share": 1.0,
+    "ankle_Nm": 47.9,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 68.8,
+    "asked": 121.6,
+    "most_short_Nm": 52.9,
+    "bites": "copper",
+    "board_C": 69,
+    "winding_C": 114,
+    "share": 0.59,
+    "ankle_Nm": 39.0,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 63.9,
+    "asked": 121.6,
+    "most_short_Nm": 57.7,
+    "bites": "copper",
+    "board_C": 67,
+    "winding_C": 114,
+    "share": 0.55,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 56.3,
+    "asked": 121.6,
+    "most_short_Nm": 65.3,
+    "bites": "copper",
+    "board_C": 66,
+    "winding_C": 115,
+    "share": 0.48,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "C twelve cells, +0.1 kg": {
+   "boards_at_the_foot_C": {
+    "knee": 63,
+    "ankle": 58
+   },
+   "frame_C": 76,
+   "0.25 min": {
+    "knee_Nm": 102.8,
+    "asked": 121.6,
+    "most_short_Nm": 20.1,
+    "bites": "battery sag",
+    "board_C": 68,
+    "winding_C": 105,
+    "share": 1.0,
+    "ankle_Nm": 47.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 69.0,
+    "asked": 121.6,
+    "most_short_Nm": 52.6,
+    "bites": "copper",
+    "board_C": 70,
+    "winding_C": 114,
+    "share": 0.59,
+    "ankle_Nm": 38.7,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 64.1,
+    "asked": 121.6,
+    "most_short_Nm": 57.5,
+    "bites": "copper",
+    "board_C": 69,
+    "winding_C": 114,
+    "share": 0.55,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 56.4,
+    "asked": 121.6,
+    "most_short_Nm": 65.2,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 115,
+    "share": 0.48,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 23.0,
+    "100 kg copper": 14.0
+   }
+  },
+  "C half the resistance in leads and board (15 mOhm)": {
+   "boards_at_the_foot_C": {
+    "knee": 61,
+    "ankle": 56
+   },
+   "frame_C": 76,
+   "0.25 min": {
+    "knee_Nm": 91.0,
+    "asked": 121.6,
+    "most_short_Nm": 32.8,
+    "bites": "battery sag",
+    "board_C": 66,
+    "winding_C": 103,
+    "share": 1.0,
+    "ankle_Nm": 47.8,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 69.8,
+    "asked": 121.6,
+    "most_short_Nm": 51.8,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 114,
+    "share": 0.6,
+    "ankle_Nm": 39.6,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 64.0,
+    "asked": 121.6,
+    "most_short_Nm": 57.6,
+    "bites": "copper",
+    "board_C": 67,
+    "winding_C": 114,
+    "share": 0.55,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 56.3,
+    "asked": 121.6,
+    "most_short_Nm": 65.3,
+    "bites": "copper",
+    "board_C": 66,
+    "winding_C": 115,
+    "share": 0.48,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "C ankle motor off while climbing": {
+   "boards_at_the_foot_C": {
+    "knee": 61,
+    "ankle": 56
+   },
+   "frame_C": 76,
+   "0.25 min": {
+    "knee_Nm": 89.8,
+    "asked": 121.6,
+    "most_short_Nm": 33.9,
+    "bites": "battery sag",
+    "board_C": 65,
+    "winding_C": 103,
+    "share": 1.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 70.0,
+    "asked": 121.6,
+    "most_short_Nm": 51.6,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 114,
+    "share": 0.6,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 64.2,
+    "asked": 121.6,
+    "most_short_Nm": 57.4,
+    "bites": "copper",
+    "board_C": 67,
+    "winding_C": 114,
+    "share": 0.55,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 56.5,
+    "asked": 121.6,
+    "most_short_Nm": 65.1,
+    "bites": "copper",
+    "board_C": 66,
+    "winding_C": 115,
+    "share": 0.48,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "C no current against the magnets": {
+   "boards_at_the_foot_C": {
+    "knee": 61,
+    "ankle": 56
+   },
+   "frame_C": 76,
+   "0.25 min": {
+    "knee_Nm": 85.3,
+    "asked": 121.6,
+    "most_short_Nm": 39.5,
+    "bites": "voltage",
+    "board_C": 65,
+    "winding_C": 101,
+    "share": 1.0,
+    "ankle_Nm": 47.8,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 79.9,
+    "asked": 121.6,
+    "most_short_Nm": 41.7,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 113,
+    "share": 0.7,
+    "ankle_Nm": 41.2,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 65.2,
+    "asked": 121.6,
+    "most_short_Nm": 56.4,
+    "bites": "copper",
+    "board_C": 67,
+    "winding_C": 114,
+    "share": 0.56,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 57.7,
+    "asked": 121.6,
+    "most_short_Nm": 64.0,
+    "bites": "copper",
+    "board_C": 65,
+    "winding_C": 115,
+    "share": 0.49,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "C knee in delta": {
+   "boards_at_the_foot_C": {
+    "knee": 72,
+    "ankle": 60
+   },
+   "frame_C": 76,
+   "0.25 min": {
+    "knee_Nm": 24.2,
+    "asked": 121.6,
+    "most_short_Nm": 97.5,
+    "bites": "board",
+    "board_C": 73,
+    "winding_C": 92,
+    "share": 0.21,
+    "ankle_Nm": 48.9,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 36.7,
+    "asked": 121.6,
+    "most_short_Nm": 84.9,
+    "bites": "board",
+    "board_C": 72,
+    "winding_C": 92,
+    "share": 0.3,
+    "ankle_Nm": 46.6,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 34.8,
+    "asked": 121.6,
+    "most_short_Nm": 86.8,
+    "bites": "board",
+    "board_C": 73,
+    "winding_C": 94,
+    "share": 0.29,
+    "ankle_Nm": 39.3,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 36.7,
+    "asked": 121.6,
+    "most_short_Nm": 85.0,
+    "bites": "board",
+    "board_C": 73,
+    "winding_C": 96,
+    "share": 0.3,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 24.1,
+    "100 kg copper": 13.9
+   }
+  },
+  "C rested leg, no walk before": {
+   "boards_at_the_foot_C": {
+    "knee": 38,
+    "ankle": 39
+   },
+   "frame_C": 30,
+   "0.25 min": {
+    "knee_Nm": 98.8,
+    "asked": 121.6,
+    "most_short_Nm": 25.1,
+    "bites": "battery sag",
+    "board_C": 45,
+    "winding_C": 44,
+    "share": 1.0,
+    "ankle_Nm": 117.9,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 96.2,
+    "asked": 121.6,
+    "most_short_Nm": 27.7,
+    "bites": "battery sag",
+    "board_C": 54,
+    "winding_C": 61,
+    "share": 1.0,
+    "ankle_Nm": 117.9,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 93.0,
+    "asked": 121.6,
+    "most_short_Nm": 30.7,
+    "bites": "battery sag",
+    "board_C": 63,
+    "winding_C": 82,
+    "share": 1.0,
+    "ankle_Nm": 117.9,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 69.9,
+    "asked": 121.6,
+    "most_short_Nm": 51.7,
+    "bites": "copper",
+    "board_C": 72,
+    "winding_C": 113,
+    "share": 0.6,
+    "ankle_Nm": 40.7,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "blower arrangement with the blower dead": {
+   "boards_at_the_foot_C": {
+    "knee": 77,
+    "ankle": 77
+   },
+   "frame_C": 65,
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 77,
+    "winding_C": 70,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 76,
+    "winding_C": 70,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 76,
+    "winding_C": 70,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 75,
+    "winding_C": 68,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "field in the shin, no blower, no guard; board losses 1.45": {
+   "boards_at_the_foot_C": {
+    "knee": 93,
+    "ankle": 92
+   },
+   "frame_C": 61,
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 92,
+    "winding_C": 66,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 92,
+    "winding_C": 66,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 92,
+    "winding_C": 66,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 93,
+    "winding_C": 65,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  }
+ },
+ "together": {
+  "bigger motor + two strings": {
+   "boards_at_the_foot_C": {
+    "knee": 60,
+    "ankle": 53
+   },
+   "frame_C": 71,
+   "0.25 min": {
+    "knee_Nm": 121.6,
+    "asked": 121.6,
+    "most_short_Nm": 0.0,
+    "bites": "nothing",
+    "board_C": 65,
+    "winding_C": 90,
+    "share": 1.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 120.7,
+    "asked": 121.6,
+    "most_short_Nm": 3.6,
+    "bites": "voltage",
+    "board_C": 70,
+    "winding_C": 101,
+    "share": 1.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 104.2,
+    "asked": 121.6,
+    "most_short_Nm": 17.4,
+    "bites": "copper",
+    "board_C": 71,
+    "winding_C": 110,
+    "share": 0.76,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 78.8,
+    "asked": 121.6,
+    "most_short_Nm": 42.8,
+    "bites": "copper",
+    "board_C": 71,
+    "winding_C": 114,
+    "share": 0.55,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 5.0,
+    "80 kg all": 18.9,
+    "100 kg copper": 7.7
+   }
+  },
+  "bigger motor + two strings + plate 0.8": {
+   "boards_at_the_foot_C": {
+    "knee": 55,
+    "ankle": 48
+   },
+   "frame_C": 71,
+   "0.25 min": {
+    "knee_Nm": 121.6,
+    "asked": 121.6,
+    "most_short_Nm": 0.0,
+    "bites": "nothing",
+    "board_C": 60,
+    "winding_C": 90,
+    "share": 1.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 120.8,
+    "asked": 121.6,
+    "most_short_Nm": 3.5,
+    "bites": "voltage",
+    "board_C": 65,
+    "winding_C": 101,
+    "share": 1.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 105.7,
+    "asked": 121.6,
+    "most_short_Nm": 15.9,
+    "bites": "copper",
+    "board_C": 66,
+    "winding_C": 110,
+    "share": 0.78,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 79.9,
+    "asked": 121.6,
+    "most_short_Nm": 41.7,
+    "bites": "copper",
+    "board_C": 66,
+    "winding_C": 114,
+    "share": 0.56,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 5.0,
+    "80 kg all": 18.9,
+    "100 kg copper": 7.7
+   }
+  }
+ },
+ "each_limit_alone": {
+  "battery and voltage only": {
+   "1": 86.7,
+   "10": 77.4
+  },
+  "with the winding's limit": {
+   "1": 60.0,
+   "10": 33.6
+  },
+  "with the drive board's limit": {
+   "1": 86.7,
+   "10": 36.5
+  }
+ },
+ "old_leg": {
+  "stage on the frame": {
+   "at_the_foot_C": 75,
+   "0.25 min": {
+    "knee_Nm": 36.9,
+    "asked": 121.6,
+    "board_C": 88,
+    "share": 0.37
+   },
+   "1 min": {
+    "knee_Nm": 7.7,
+    "asked": 121.6,
+    "board_C": 82,
+    "share": 0.08
+   },
+   "3 min": {
+    "knee_Nm": 1.8,
+    "asked": 121.6,
+    "board_C": 73,
+    "share": 0.07
+   },
+   "10 min": {
+    "knee_Nm": 1.8,
+    "asked": 121.6,
+    "board_C": 74,
+    "share": 0.07
+   }
+  },
+  "stage on its own plate, 0.4 W/K": {
+   "at_the_foot_C": 64,
+   "0.25 min": {
+    "knee_Nm": 83.7,
+    "asked": 121.6,
+    "board_C": 72,
+    "share": 0.77
+   },
+   "1 min": {
+    "knee_Nm": 54.5,
+    "asked": 121.6,
+    "board_C": 71,
+    "share": 0.5
+   },
+   "3 min": {
+    "knee_Nm": 48.6,
+    "asked": 121.6,
+    "board_C": 72,
+    "share": 0.44
+   },
+   "10 min": {
+    "knee_Nm": 42.8,
+    "asked": 121.6,
+    "board_C": 72,
+    "share": 0.38
+   }
+  },
+  "in our cooling, every limit of ours, motors in delta": {
+   "at_the_foot_C": 70,
+   "0.25 min": {
+    "knee_Nm": 36.9,
+    "asked": 121.6,
+    "bites": "board",
+    "board_C": 77,
+    "winding_C": 92,
+    "share": 0.33
+   },
+   "1 min": {
+    "knee_Nm": 31.1,
+    "asked": 121.6,
+    "bites": "board",
+    "board_C": 73,
+    "winding_C": 89,
+    "share": 0.31
+   },
+   "3 min": {
+    "knee_Nm": 36.9,
+    "asked": 121.6,
+    "bites": "board",
+    "board_C": 72,
+    "winding_C": 91,
+    "share": 0.35
+   },
+   "10 min": {
+    "knee_Nm": 36.9,
+    "asked": 121.6,
+    "bites": "board",
+    "board_C": 72,
+    "winding_C": 96,
+    "share": 0.36
+   }
+  },
+  "note": "the hour before is walked at the old sum's 1.51 Nm/kg; compare with our row 'blower 1.0 l/s, whole height and cans; losses 1.45', the same hour; the old leg's knee has the SAME crank 54, lead 4 and motor size as this one: what differs is star for delta, the boards' way out for their heat, and that our sum counts the needles' rubbing, which the old one left out (4.6 Nm of its 98.6 on this stair; the rest of the gap is warmer windings)",
+  "without_the_board_limit_Nm": 100.5,
+  "assumed": "same comb and same frame temperature as ours; windings held at the old sum's 72 and 105 C, so its copper limit is not counted, which favours it; both its stages lose as much as the knee's"
+ },
+ "drag": {
+  "swing_of_a_published_knee": {
+   "0.8 m/s, scaled": {
+    "swing_ours_J": -3.46,
+    "swing_measured_J": [
+     -0.003,
+     0.04
+    ],
+    "swing_work_at_the_joint_J": -7.37,
+    "stride_ours_J": 14.39,
+    "stride_measured_J": 14.7,
+    "missing_W": 0.2,
+    "stride_s": 1.53
+   },
+   "0.8 m/s, their peaks": {
+    "swing_ours_J": -2.66,
+    "swing_measured_J": [
+     -0.003,
+     0.04
+    ],
+    "swing_work_at_the_joint_J": -6.09,
+    "stride_ours_J": 15.22,
+    "stride_measured_J": 14.7,
+    "missing_W": -0.3,
+    "stride_s": 1.53
+   },
+   "1.2 m/s, scaled": {
+    "swing_ours_J": -2.32,
+    "swing_measured_J": [
+     -0.21,
+     0.21
+    ],
+    "swing_work_at_the_joint_J": -6.14,
+    "stride_ours_J": 8.16,
+    "stride_measured_J": 14.3,
+    "missing_W": 5.4,
+    "stride_s": 1.13
+   },
+   "1.2 m/s, their peaks": {
+    "swing_ours_J": -1.85,
+    "swing_measured_J": [
+     -0.21,
+     0.21
+    ],
+    "swing_work_at_the_joint_J": -5.04,
+    "stride_ours_J": 8.73,
+    "stride_measured_J": 14.3,
+    "missing_W": 4.9,
+    "stride_s": 1.13
+   },
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13015942/",
+   "note": "moments and motion inside stance are able people's, theirs are only drawn, not listed"
+  },
+  "swing_W": {
+   "all_rubbing": 6.0,
+   "preload_and_constant_drag": 2.7,
+   "growing_with_speed": 1.5
+  },
+  "anchor": "a powered knee with the same motor size, two rolling bearings and a ball screw takes 1.1 Nm to turn by hand, cogging included: https://pmc.ncbi.nlm.nih.gov/articles/PMC13015942/ ; our constants give, for its ratio of 35, the number below",
+  "ours_for_it_Nm": 1.2,
+  "measured_Nm": 1.1,
+  "still_assumed": "the part that grows with speed (fitted to the sheet's best efficiency, 87 %), and wipers and our own bearings"
+ }
+}

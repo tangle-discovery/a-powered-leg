@@ -1,0 +1,3842 @@
+{
+ "board": "motor drive, moteus n1 r1.3, by mjbots",
+ "maker": "bought; the circuit is the maker's",
+ "source": "https://github.com/mjbots/moteus/tree/main/hw/n1 , Apache License 2.0",
+ "state": "Circuit complete and published by its maker. Ours are only the wires, the voltages and the open points. Nothing measured.",
+ "copies": [
+  {
+   "name": "ankle",
+   "board": "boards/n1_board[0]"
+  },
+  {
+   "name": "knee",
+   "board": "boards/n1_board[1]"
+  }
+ ],
+ "drawn": "boards/n1_",
+ "ground": [ "V-", "GND" ],
+ "nets": {
+  "V+": {
+   "V": [ 0, 54 ],
+   "usual": 42,
+   "A": 29,
+   "why": "full pack 42 V; the drive's software gives up at 54 V. 29 A: largest pack peak on stairs, computed (electric.json)"
+  },
+  "V-": {
+   "V": [ 0, 0 ],
+   "A": 29
+  },
+  "GND": {
+   "V": [ 0, 0 ]
+  },
+  "+5V": {
+   "V": [ 5, 5 ]
+  },
+  "+3V3": {
+   "V": [ 3.3, 3.3 ]
+  },
+  "SHA": {
+   "V": [ 0, 54 ],
+   "A": 73.4,
+   "why": "knee's test at switch-on: 73.4 A for 0.1 s, computed"
+  },
+  "SHB": {
+   "V": [ 0, 54 ],
+   "A": 73.4,
+   "why": "knee's test at switch-on: 73.4 A for 0.1 s, computed"
+  },
+  "SHC": {
+   "V": [ 0, 54 ],
+   "A": 73.4,
+   "why": "knee's test at switch-on: 73.4 A for 0.1 s, computed"
+  },
+  "VCP": {
+   "V": [ 0, 70 ],
+   "why": "V+ and 16 V"
+  },
+  "CPH": {
+   "V": [ 0, 70 ]
+  },
+  "CPL": {
+   "V": [ 0, 54 ]
+  },
+  "VGLS": {
+   "V": [ 0, 18 ]
+  },
+  "DVDD": {
+   "V": [ 0, 5.75 ]
+  },
+  "5V_CONV_VCC": {
+   "V": [ 0, 5.5 ]
+  },
+  "5V_SWITCH": {
+   "V": [ 0, 54 ]
+  },
+  "3V3_SWITCH": {
+   "V": [ 0, 5 ]
+  },
+  "CAN_P": {
+   "V": [ -2, 7 ]
+  },
+  "CAN_N": {
+   "V": [ -2, 7 ]
+  },
+  "SXA_P": {
+   "V": [ -0.5, 0.5 ]
+  },
+  "SXB_P": {
+   "V": [ -0.5, 0.5 ]
+  },
+  "SXC_P": {
+   "V": [ -0.5, 0.5 ]
+  },
+  "SXA_N": {
+   "V": [ -0.5, 0.5 ]
+  },
+  "SXB_N": {
+   "V": [ -0.5, 0.5 ]
+  },
+  "SXC_N": {
+   "V": [ -0.5, 0.5 ]
+  },
+  "GHA": {
+   "V": [ 0, 70 ]
+  },
+  "GHA_D": {
+   "V": [ 0, 70 ]
+  },
+  "GHB": {
+   "V": [ 0, 70 ]
+  },
+  "GHB_D": {
+   "V": [ 0, 70 ]
+  },
+  "GHC": {
+   "V": [ 0, 70 ]
+  },
+  "GHC_D": {
+   "V": [ 0, 70 ]
+  },
+  "GLA": {
+   "V": [ -1, 18 ]
+  },
+  "GLA_D": {
+   "V": [ -1, 18 ]
+  },
+  "GLB": {
+   "V": [ -1, 18 ]
+  },
+  "GLB_D": {
+   "V": [ -1, 18 ]
+  },
+  "GLC": {
+   "V": [ -1, 18 ]
+  },
+  "GLC_D": {
+   "V": [ -1, 18 ]
+  }
+ },
+ "order": [ "our wires", "battery in", "half bridge A", "half bridge B", "half bridge C", "gate driver", "processor", "sensing", "sensor lines", "CAN", "5 V", "3.3 V", "lights", "not used by us", "sockets, left out", "board" ],
+ "signal_V": [ 0, 5 ],
+ "parts": [
+  {
+   "ref": "U3",
+   "block": "processor",
+   "does": "reads currents and angle, turns the field",
+   "value": "STM32G474CEU6",
+   "maker": null,
+   "number": "STM32G474CEU6",
+   "package": "QFN50P700X700X60-49N",
+   "at": [ 32.19, 31.94, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "VBAT", "+3V3" ],
+    [ "2", "PC13", "DRV8323_MOSI" ],
+    [ "3", "PC14-OSC32_IN", "MOTOR_ENABLE" ],
+    [ "4", "PC15-OSC32_OUT", "MOTOR_HIZ" ],
+    [ "5", "PF0-OSC_IN", "AUX2_B" ],
+    [ "6", "PF1-OSC_OUT", "AUX2_A" ],
+    [ "7", "PG10-NRST", "NRST" ],
+    [ "8", "PA0", "MOTOR1" ],
+    [ "9", "PA1", "MOTOR2" ],
+    [ "10", "PA2", "MOTOR3" ],
+    [ "11", "PA3", "FCUR1" ],
+    [ "12", "PA4", "DAC" ],
+    [ "13", "PA5", "AUX1_A" ],
+    [ "14", "PA6", "FCUR2" ],
+    [ "15", "PA7", "AUX1_C" ],
+    [ "16", "PC4", "AUX2_C" ],
+    [ "17", "PB0", "DRV8323_CS" ],
+    [ "18", "PB1", "FCUR3" ],
+    [ "19", "PB2", "AS5047_CS" ],
+    [ "20", "VREF+", "+3V3" ],
+    [ "21", "VDDA", "+3V3" ],
+    [ "22", "PB10", "RS422_RE" ],
+    [ "23", "VDD_1", "+3V3" ],
+    [ "24", "PB11", "RS422_DE" ],
+    [ "25", "PB12", "VTEMP_FET" ],
+    [ "26", "PB13", "MOTOR_FAULT" ],
+    [ "27", "PB14", "AUX1_A" ],
+    [ "28", "PB15", "LED1" ],
+    [ "29", "PC6", "LED2" ],
+    [ "30", "PA8", "VTEMP_MOT" ],
+    [ "31", "PA9", "VBAT_SENSE" ],
+    [ "32", "PA10", "AUX2_B" ],
+    [ "33", "PA11", "AUX2_C" ],
+    [ "34", "PA12", "AUX2_I2C_PULLUP" ],
+    [ "35", "VDD_2", "+3V3" ],
+    [ "36", "PA13", "SWDIO" ],
+    [ "37", "PA14", "SWCLK" ],
+    [ "38", "PA15", "AUX1_D" ],
+    [ "39", "PC10", "DRV8323_SCLK" ],
+    [ "40", "PC11", "DRV8323_MISO" ],
+    [ "41", "PB3", "AUX1_E" ],
+    [ "42", "PB4", "AUX1_B" ],
+    [ "43", "PB5", "CAN_RX" ],
+    [ "44", "PB6", "CAN_TX" ],
+    [ "45", "PB7", "AUX2_D" ],
+    [ "46", "PB8-BOOT0", "AUX1_I2C_PULLUP" ],
+    [ "47", "PB9", "AUX1_E" ],
+    [ "48", "VDD_3", "+3V3" ],
+    [ "49", "THERMALPAD", "GND" ]
+   ]
+  },
+  {
+   "ref": "C8",
+   "block": "3.3 V",
+   "does": "holds 3.3 V beside a chip",
+   "value": "0.1uF",
+   "maker": null,
+   "number": "MF-CAP-0402-0.1uF",
+   "package": "C0402",
+   "at": [ 34.87, 37.42, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+3V3" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "C7",
+   "block": "3.3 V",
+   "does": "holds 3.3 V beside a chip",
+   "value": "0.1uF",
+   "maker": null,
+   "number": "MF-CAP-0402-0.1uF",
+   "package": "C0402",
+   "at": [ 36.16, 27.83, 270.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+3V3" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "C12",
+   "block": "3.3 V",
+   "does": "holds 3.3 V beside a chip",
+   "value": "0.1uF",
+   "maker": null,
+   "number": "MF-CAP-0402-0.1uF",
+   "package": "C0402",
+   "at": [ 26.76, 35.72, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+3V3" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "C11",
+   "block": "3.3 V",
+   "does": "holds 3.3 V beside a chip",
+   "value": "1uF",
+   "maker": null,
+   "number": "MF-CAP-0402-1uF",
+   "package": "C0402",
+   "at": [ 26.31, 34.94, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+3V3" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "C13",
+   "block": "3.3 V",
+   "does": "holds 3.3 V beside a chip",
+   "value": "10uF",
+   "maker": null,
+   "number": "MF-CAP-1206-10uF",
+   "package": "C1206",
+   "at": [ 41.69, 38.2, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "GND" ],
+    [ "P$2", "P$2", "+3V3" ]
+   ]
+  },
+  {
+   "ref": "C10",
+   "block": "3.3 V",
+   "does": "holds 3.3 V beside a chip",
+   "value": "4.7uF",
+   "maker": null,
+   "number": "CL10A475KP8NNNC",
+   "package": "C0603",
+   "at": [ 27.41, 32.16, 270.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+3V3" ],
+    [ "P$2", "P$2", "GND" ]
+   ],
+   "rated": {
+    "across": 10,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C9",
+   "block": "processor",
+   "does": "holds the reset still",
+   "value": "0.1uF",
+   "maker": null,
+   "number": "MF-CAP-0402-0.1uF",
+   "package": "C0402",
+   "at": [ 41.78, 30.95, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "NRST" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "C34",
+   "block": "sensing",
+   "does": "calms a current reading",
+   "value": "1000pF",
+   "maker": null,
+   "number": "MF-CAP-0402-1nF",
+   "package": "C0402",
+   "at": [ 28.66, 19.81, 0.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "FCUR1" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "R22",
+   "block": "sensing",
+   "does": "calms a current reading",
+   "value": "22",
+   "maker": null,
+   "number": "MF-RES-0402-22",
+   "package": "R0402",
+   "at": [ 27.59, 20.9, 0.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "CUR1" ],
+    [ "P$2", "P$2", "FCUR1" ]
+   ]
+  },
+  {
+   "ref": "R23",
+   "block": "sensing",
+   "does": "calms a current reading",
+   "value": "22",
+   "maker": null,
+   "number": "MF-RES-0402-22",
+   "package": "R0402",
+   "at": [ 26.2, 19.8, 0.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "CUR2" ],
+    [ "P$2", "P$2", "FCUR2" ]
+   ]
+  },
+  {
+   "ref": "R24",
+   "block": "sensing",
+   "does": "calms a current reading",
+   "value": "22",
+   "maker": null,
+   "number": "MF-RES-0402-22",
+   "package": "R0402",
+   "at": [ 25.51, 18.8, 0.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "CUR3" ],
+    [ "P$2", "P$2", "FCUR3" ]
+   ]
+  },
+  {
+   "ref": "C35",
+   "block": "sensing",
+   "does": "calms a current reading",
+   "value": "1000pF",
+   "maker": null,
+   "number": "MF-CAP-0402-1nF",
+   "package": "C0402",
+   "at": [ 27.65, 18.79, 0.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "FCUR2" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "C36",
+   "block": "sensing",
+   "does": "calms a current reading",
+   "value": "1000pF",
+   "maker": null,
+   "number": "MF-CAP-0402-1nF",
+   "package": "C0402",
+   "at": [ 26.66, 17.79, 0.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "FCUR3" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "U5",
+   "block": "not used by us",
+   "does": "the board's own angle chip; ours sits behind each motor",
+   "value": "AS5147",
+   "maker": "AMS",
+   "number": "AS5047P-ATSM",
+   "package": "TSSOP14",
+   "at": [ 23.0, 23.0, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "CS/", "AS5047_CS" ],
+    [ "2", "CLK", "AUX1_A" ],
+    [ "3", "MISO", "AUX1_B" ],
+    [ "4", "MOSI", "AUX1_C" ],
+    [ "5", "TEST", "GND" ],
+    [ "6", "B", null ],
+    [ "7", "A", null ],
+    [ "8", "PWM", null ],
+    [ "9", "9", null ],
+    [ "10", "10", null ],
+    [ "11", "VDD5V", "N_3" ],
+    [ "12", "VDD3V", "+3V3" ],
+    [ "13", "GND", "GND" ],
+    [ "14", "I", null ]
+   ]
+  },
+  {
+   "ref": "C15",
+   "block": "3.3 V",
+   "does": "holds 3.3 V beside a chip",
+   "value": "0.1uF",
+   "maker": null,
+   "number": "MF-CAP-0402-0.1uF",
+   "package": "C0402",
+   "at": [ 27.14, 21.87, 270.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+3V3" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "C37",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "0.1uF 100V",
+   "maker": "MURATA",
+   "number": "GCJ188R72A104KA01D",
+   "package": "C0603",
+   "at": [ 22.14, 29.71, 135.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C39",
+   "block": "gate driver",
+   "does": "holds one of the driver's own voltages",
+   "value": "0.1uF 100V",
+   "maker": "MURATA",
+   "number": "GCJ188R72A104KA01D",
+   "package": "C0603",
+   "at": [ 23.51, 30.75, 315.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "CPH" ],
+    [ "P$2", "P$2", "CPL" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   },
+   "sees": {
+    "V": 54,
+    "why": "flying capacitor of the charge pump: up to V+"
+   }
+  },
+  {
+   "ref": "C38",
+   "block": "gate driver",
+   "does": "holds one of the driver's own voltages",
+   "value": "1uF",
+   "maker": "TDK",
+   "number": "C1608X7R1E105K080AE",
+   "package": "C0603",
+   "at": [ 21.34, 28.88, 315.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "VCP" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "sees": {
+    "V": 16,
+    "why": "VCP stands at most 16 V over V+ (driver's sheet)"
+   }
+  },
+  {
+   "ref": "C42",
+   "block": "3.3 V",
+   "does": "holds 3.3 V beside a chip",
+   "value": "0.1uF",
+   "maker": null,
+   "number": "MF-CAP-0402-0.1uF",
+   "package": "C0402",
+   "at": [ 27.46, 21.96, 180.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "GND" ],
+    [ "P$2", "P$2", "+3V3" ]
+   ]
+  },
+  {
+   "ref": "C41",
+   "block": "gate driver",
+   "does": "holds one of the driver's own voltages",
+   "value": "1uF",
+   "maker": null,
+   "number": "MF-CAP-0402-1uF",
+   "package": "C0402",
+   "at": [ 25.97, 29.01, 315.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V-" ],
+    [ "P$2", "P$2", "DVDD" ]
+   ],
+   "sees": {
+    "V": 5.75,
+    "why": "DVDD, at most 5.75 V (driver's sheet)"
+   }
+  },
+  {
+   "ref": "C43",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "0.47uF 100V",
+   "maker": "KYOCERA",
+   "number": "08051C474KAT2A",
+   "package": "C0805",
+   "at": [ 21.49, 32.13, 45.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "R25",
+   "block": "gate driver",
+   "does": "pulls the line up",
+   "value": "2k",
+   "maker": null,
+   "number": "MF-RES-0402-2K",
+   "package": "R0402",
+   "at": [ 35.41, 25.84, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+3V3" ],
+    [ "P$2", "P$2", "DRV8323_MISO" ]
+   ]
+  },
+  {
+   "ref": "R26",
+   "block": "gate driver",
+   "does": "pulls the line up",
+   "value": "2k",
+   "maker": null,
+   "number": "MF-RES-0402-2K",
+   "package": "R0402",
+   "at": [ 38.41, 27.14, 180.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+3V3" ],
+    [ "P$2", "P$2", "MOTOR_FAULT" ]
+   ]
+  },
+  {
+   "ref": "C40",
+   "block": "gate driver",
+   "does": "holds one of the driver's own voltages",
+   "value": "1uF",
+   "maker": "TDK",
+   "number": "C1608X7R1E105K080AE",
+   "package": "C0603",
+   "at": [ 24.88, 31.07, 315.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V-" ],
+    [ "P$2", "P$2", "VGLS" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "sees": {
+    "V": 18,
+    "why": "VGLS to minus, at most 18 V (driver's sheet)"
+   }
+  },
+  {
+   "ref": "U7",
+   "block": "gate driver",
+   "does": "drives six gates, amplifies three shunts, stops on too much current",
+   "value": "DRV8353S",
+   "maker": "TI",
+   "number": "DRV8353FSRTAR",
+   "package": "WQFN-40",
+   "at": [ 24.39, 25.0, 45.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "PAD", "PAD", "V-" ],
+    [ "16", "GHC", "GHC" ],
+    [ "15", "GHB", "GHB" ],
+    [ "14", "SHB", "SHB" ],
+    [ "13", "GLB", "GLB" ],
+    [ "20", "SNC", "SXC_N" ],
+    [ "19", "SPC", "SXC_P" ],
+    [ "18", "GLC", "GLC" ],
+    [ "17", "SHC", "SHC" ],
+    [ "12", "SPB", "SXB_P" ],
+    [ "11", "SNB", "SXB_N" ],
+    [ "5", "VCP", "VCP" ],
+    [ "6", "GHA", "GHA" ],
+    [ "7", "SHA", "SHA" ],
+    [ "8", "GLA", "GLA" ],
+    [ "1", "CPL", "CPL" ],
+    [ "2", "CPH", "CPH" ],
+    [ "3", "VM", "V+" ],
+    [ "4", "VDRAIN", "V+" ],
+    [ "9", "SPA", "SXA_P" ],
+    [ "10", "SNA", "SXA_N" ],
+    [ "26", "FAULT", "MOTOR_FAULT" ],
+    [ "25", "AGND", "GND" ],
+    [ "24", "VREF", "+3V3" ],
+    [ "23", "SOA", "CUR1" ],
+    [ "30", "CS", "DRV8323_CS" ],
+    [ "29", "SCLK", "DRV8323_SCLK" ],
+    [ "28", "MOSI", "DRV8323_MOSI" ],
+    [ "27", "MISO", "DRV8323_MISO" ],
+    [ "22", "SOB", "CUR2" ],
+    [ "21", "SOC", "CUR3" ],
+    [ "35", "INLB", "MOTOR_HIZ" ],
+    [ "36", "INHC", "MOTOR3" ],
+    [ "37", "INLC", "MOTOR_HIZ" ],
+    [ "38", "DVDD", "DVDD" ],
+    [ "31", "ENABLE", "MOTOR_ENABLE" ],
+    [ "32", "INHA", "MOTOR1" ],
+    [ "33", "INLA", "MOTOR_HIZ" ],
+    [ "34", "INHB", "MOTOR2" ],
+    [ "39", "GND", "V-" ],
+    [ "40", "VGLS", "VGLS" ]
+   ],
+   "rated": {
+    "V": {
+     "VM": 75,
+     "VDRAIN": 100,
+     "SHA": 100,
+     "SHB": 100,
+     "SHC": 100,
+     "DVDD": 5.75,
+     "VGLS": 18
+    },
+    "at": "sheet",
+    "link": "https://www.ti.com/lit/ds/symlink/drv8353f.pdf"
+   }
+  },
+  {
+   "ref": "SH4",
+   "block": "battery in",
+   "does": "copper bridge: the one place where the logic's ground meets battery minus",
+   "value": "SHORTMEDIUM",
+   "maker": null,
+   "number": null,
+   "package": "SHORT_TOP-MEDIUM",
+   "at": [ 42.94, 10.6, 180.0, "back" ],
+   "fitted": false,
+   "pins": [
+    [ "1", "P$1", "V-" ],
+    [ "2", "P$2", "GND" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper",
+   "copper": true
+  },
+  {
+   "ref": "R15",
+   "block": "sensing",
+   "does": "divides the battery's voltage",
+   "value": "100k 1%",
+   "maker": "Yageo",
+   "number": "RC0402FR-07100KL",
+   "package": "R0402",
+   "at": [ 22.26, 35.53, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "VBAT_SENSE" ],
+    [ "P$2", "P$2", "V+" ]
+   ]
+  },
+  {
+   "ref": "R16",
+   "block": "sensing",
+   "does": "divides the battery's voltage",
+   "value": "4.7k 1%",
+   "maker": "Yageo",
+   "number": "RC0402FR-074K7L",
+   "package": "R0402",
+   "at": [ 22.25, 34.37, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "GND" ],
+    [ "P$2", "P$2", "VBAT_SENSE" ]
+   ]
+  },
+  {
+   "ref": "R17",
+   "block": "sensing",
+   "does": "feels the warmth beside the switches",
+   "value": "47k NTC",
+   "maker": "Murata",
+   "number": "NCP15WB473F03RC",
+   "package": "R0402",
+   "at": [ 12.71, 36.45, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+3V3" ],
+    [ "P$2", "P$2", "VTEMP_FET" ]
+   ]
+  },
+  {
+   "ref": "R18",
+   "block": "sensing",
+   "does": "its divider",
+   "value": "10k 1%",
+   "maker": "Yageo",
+   "number": "RC0402FR-0710KL",
+   "package": "R0402",
+   "at": [ 24.92, 37.95, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "VTEMP_FET" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "C32",
+   "block": "sensing",
+   "does": "calms that reading",
+   "value": "0.1uF",
+   "maker": null,
+   "number": "MF-CAP-0402-0.1uF",
+   "package": "C0402",
+   "at": [ 23.64, 37.94, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "VTEMP_FET" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "C31",
+   "block": "sensing",
+   "does": "calms that reading",
+   "value": "0.01uF",
+   "maker": null,
+   "number": "MF-CAP-0402-0.01uF",
+   "package": "C0402",
+   "at": [ 22.25, 33.24, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "VBAT_SENSE" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "J1",
+   "block": "sockets, left out",
+   "does": "battery plug",
+   "value": "XT30XT30PW_MALE",
+   "maker": null,
+   "number": "XT30PW-M",
+   "package": "XT30PW_MALE",
+   "at": [ 33.4, 13.0, 180.0, "front" ],
+   "fitted": false,
+   "pins": [
+    [ "1", "1", "V+" ],
+    [ "2", "2", "V-" ],
+    [ "M1", "M1", null ],
+    [ "M2", "M2", null ]
+   ],
+   "left_out": "by us: wires are soldered from the rear instead"
+  },
+  {
+   "ref": "J2",
+   "block": "board",
+   "does": "mounting hole or test point",
+   "value": "XT30XT30PW_MALE",
+   "maker": null,
+   "number": "XT30PW-M",
+   "package": "XT30PW_MALE",
+   "at": [ 19.8, 13.0, 180.0, "back" ],
+   "fitted": false,
+   "pins": [
+    [ "1", "1", "V+" ],
+    [ "2", "2", "V-" ],
+    [ "M1", "M1", null ],
+    [ "M2", "M2", null ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "M1",
+   "block": "board",
+   "does": "mounting hole or test point",
+   "value": "MOUNT",
+   "maker": null,
+   "number": null,
+   "package": "M2.5MOUNT",
+   "at": [ 3.0, 3.0, 0.0, "front" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", null ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "M2",
+   "block": "board",
+   "does": "mounting hole or test point",
+   "value": "MOUNT",
+   "maker": null,
+   "number": null,
+   "package": "M2.5MOUNT",
+   "at": [ 3.0, 43.0, 0.0, "front" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", null ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "M3",
+   "block": "board",
+   "does": "mounting hole or test point",
+   "value": "MOUNT",
+   "maker": null,
+   "number": null,
+   "package": "M2.5MOUNT",
+   "at": [ 43.0, 3.0, 0.0, "front" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", "N_1" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "M4",
+   "block": "board",
+   "does": "mounting hole or test point",
+   "value": "MOUNT",
+   "maker": null,
+   "number": null,
+   "package": "M2.5MOUNT",
+   "at": [ 43.0, 43.0, 0.0, "front" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", null ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "R1",
+   "block": "board",
+   "does": "mounting hole or test point",
+   "value": "DNP",
+   "maker": null,
+   "number": null,
+   "package": "R0402",
+   "at": [ 39.15, 6.98, 0.0, "back" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", "N_1" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "C1",
+   "block": "board",
+   "does": "mounting hole or test point",
+   "value": "DNP",
+   "maker": null,
+   "number": null,
+   "package": "C0402",
+   "at": [ 39.15, 5.78, 0.0, "back" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", "N_1" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "CAN1",
+   "block": "sockets, left out",
+   "does": "data line",
+   "value": "JST-PH3",
+   "maker": "JST",
+   "number": "S3B-PH-SM4-TB(LF)(SN)",
+   "package": "JST_S3B-PH-SM4-TB(LF)(SN)",
+   "at": [ 19.8, 4.6, 180.0, "front" ],
+   "fitted": false,
+   "pins": [
+    [ "3", "3", "GND" ],
+    [ "2", "2", "CAN_N" ],
+    [ "1", "1", "CAN_P" ],
+    [ "S1", "S1", null ],
+    [ "S2", "S2", null ]
+   ],
+   "left_out": "by us: wires are soldered from the rear instead"
+  },
+  {
+   "ref": "CAN2",
+   "block": "our wires",
+   "does": "data line, soldered to the pads of the left out socket",
+   "value": "JST-PH3",
+   "maker": "JST",
+   "number": "S3B-PH-SM4-TB(LF)(SN)",
+   "package": "JST_S3B-PH-SM4-TB(LF)(SN)",
+   "at": [ 33.4, 4.6, 180.0, "back" ],
+   "fitted": false,
+   "pins": [
+    [ "3", "3", "GND" ],
+    [ "2", "2", "CAN_N" ],
+    [ "1", "1", "CAN_P" ],
+    [ "S1", "S1", null ],
+    [ "S2", "S2", null ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "U4",
+   "block": "CAN",
+   "does": "CAN transceiver: the line to the main board",
+   "value": "TCAN1042HGV",
+   "maker": "TI",
+   "number": "TCAN1057AEVDRQ1",
+   "package": "SOIC8",
+   "at": [ 33.4, 20.0, 270.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "TXD", "CAN_TX" ],
+    [ "2", "GND", "GND" ],
+    [ "3", "VCC", "+5V" ],
+    [ "4", "RXD", "CAN_RX" ],
+    [ "5", "VIO", "+3V3" ],
+    [ "6", "CANL", "CAN_N" ],
+    [ "7", "CANH", "CAN_P" ],
+    [ "8", "STB", "GND" ]
+   ],
+   "rated": {
+    "V": {
+     "VCC": 6,
+     "VIO": 6,
+     "CANH": 58,
+     "CANL": 58
+    },
+    "at": "sheet",
+    "link": "https://www.ti.com/lit/ds/symlink/tcan1057a-q1.pdf"
+   }
+  },
+  {
+   "ref": "SWD",
+   "block": "sockets, left out",
+   "does": "programming",
+   "value": "JST-ZH6",
+   "maker": "JST",
+   "number": "S6B-ZR-SM4A-TF(LF)(SN)",
+   "package": "JST_S6B-ZR-SM4A-TF(LF)(SN)",
+   "at": [ 40.4, 33.0, 270.0, "front" ],
+   "fitted": false,
+   "pins": [
+    [ "4", "4", "GND" ],
+    [ "3", "3", "SWDIO" ],
+    [ "2", "2", "NRST" ],
+    [ "1", "1", null ],
+    [ "5", "5", "SWCLK" ],
+    [ "6", "6", "+3V3" ],
+    [ "P1", "P1", null ],
+    [ "P2", "P2", null ]
+   ],
+   "left_out": "by us: wires are soldered from the rear instead"
+  },
+  {
+   "ref": "AUX2",
+   "block": "sockets, left out",
+   "does": "sensor",
+   "value": "SM07B-GHS-TB(LF)(SN)",
+   "maker": "JST Sales",
+   "number": "SM07B-GHS-TB(LF)(SN)",
+   "package": "JST_SM07B-GHS-TB(LF)(SN)",
+   "at": [ 16.4, 43.0, 180.0, "front" ],
+   "fitted": false,
+   "pins": [
+    [ "1", "1", "+5V" ],
+    [ "2", "2", "+3V3" ],
+    [ "3", "3", "AUX2P_A" ],
+    [ "4", "4", "AUX2P_B" ],
+    [ "5", "5", "AUX2P_C" ],
+    [ "S1", "S1", "N_20" ],
+    [ "6", "6", "AUX2P_D" ],
+    [ "7", "7", "GND" ],
+    [ "S2", "S2", "N_21" ]
+   ],
+   "left_out": "by us: wires are soldered from the rear instead"
+  },
+  {
+   "ref": "AUX1",
+   "block": "sockets, left out",
+   "does": "second sensor",
+   "value": "SM08B-GHS-TB(LF)(SN)",
+   "maker": "JST Sales",
+   "number": "SM08B-GHS-TB(LF)(SN)",
+   "package": "JST_SM08B-GHS-TB(LF)(SN)",
+   "at": [ 31.1, 41.15, 180.0, "front" ],
+   "fitted": false,
+   "pins": [
+    [ "4", "4", "AUX1P_B" ],
+    [ "5", "5", "AUX1P_C" ],
+    [ "6", "6", "AUX1P_D" ],
+    [ "7", "7", "AUX1P_E" ],
+    [ "3", "3", "AUX1P_A" ],
+    [ "2", "2", "+3V3" ],
+    [ "1", "1", "+5V" ],
+    [ "8", "8", "GND" ],
+    [ "SH1", "SHIELD", null ],
+    [ "SH2", "SHIELD", null ]
+   ],
+   "left_out": "by us: wires are soldered from the rear instead"
+  },
+  {
+   "ref": "Q1",
+   "block": "half bridge A",
+   "does": "upper switch: joins the phase to battery plus",
+   "value": "TPH1R204PL_VIAS",
+   "maker": "Toshiba",
+   "number": "TPH2R408QM,L1Q",
+   "package": "SOP_ADVANCE_8_VIAS",
+   "at": [ 8.41, 37.8, 270.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "3", "S", "SHA" ],
+    [ "4", "G", "GHA_D" ],
+    [ "2", "S", "SHA" ],
+    [ "1", "S", "SHA" ],
+    [ "PAD", "D", "V+" ],
+    [ "8", "D", "V+" ],
+    [ "7", "D", "V+" ],
+    [ "6", "D", "V+" ],
+    [ "5", "D", "V+" ]
+   ],
+   "rated": {
+    "across": 80,
+    "A": 120,
+    "at": "memory"
+   }
+  },
+  {
+   "ref": "Q2",
+   "block": "half bridge A",
+   "does": "lower switch: joins the phase to minus",
+   "value": "TPH1R204PLSOP_ADVANCE_8",
+   "maker": "Toshiba",
+   "number": "TPH2R408QM,L1Q",
+   "package": "SOP_ADVANCE_8",
+   "at": [ 8.04, 31.88, 90.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "3", "S", "SXA_P" ],
+    [ "4", "G", "GLA_D" ],
+    [ "2", "S", "SXA_P" ],
+    [ "1", "S", "SXA_P" ],
+    [ "PAD", "D", "SHA" ],
+    [ "8", "D", "SHA" ],
+    [ "7", "D", "SHA" ],
+    [ "6", "D", "SHA" ],
+    [ "5", "D", "SHA" ]
+   ],
+   "rated": {
+    "across": 80,
+    "A": 120,
+    "at": "memory"
+   }
+  },
+  {
+   "ref": "Q3",
+   "block": "half bridge B",
+   "does": "upper switch: joins the phase to battery plus",
+   "value": "TPH1R204PL_VIAS",
+   "maker": "Toshiba",
+   "number": "TPH2R408QM,L1Q",
+   "package": "SOP_ADVANCE_8_VIAS",
+   "at": [ 8.41, 20.04, 270.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "3", "S", "SHB" ],
+    [ "4", "G", "GHB_D" ],
+    [ "2", "S", "SHB" ],
+    [ "1", "S", "SHB" ],
+    [ "PAD", "D", "V+" ],
+    [ "8", "D", "V+" ],
+    [ "7", "D", "V+" ],
+    [ "6", "D", "V+" ],
+    [ "5", "D", "V+" ]
+   ],
+   "rated": {
+    "across": 80,
+    "A": 120,
+    "at": "memory"
+   }
+  },
+  {
+   "ref": "Q4",
+   "block": "half bridge B",
+   "does": "lower switch: joins the phase to minus",
+   "value": "TPH1R204PLSOP_ADVANCE_8",
+   "maker": "Toshiba",
+   "number": "TPH2R408QM,L1Q",
+   "package": "SOP_ADVANCE_8",
+   "at": [ 8.04, 25.96, 90.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "3", "S", "SXB_P" ],
+    [ "4", "G", "GLB_D" ],
+    [ "2", "S", "SXB_P" ],
+    [ "1", "S", "SXB_P" ],
+    [ "PAD", "D", "SHB" ],
+    [ "8", "D", "SHB" ],
+    [ "7", "D", "SHB" ],
+    [ "6", "D", "SHB" ],
+    [ "5", "D", "SHB" ]
+   ],
+   "rated": {
+    "across": 80,
+    "A": 120,
+    "at": "memory"
+   }
+  },
+  {
+   "ref": "Q5",
+   "block": "half bridge C",
+   "does": "upper switch: joins the phase to battery plus",
+   "value": "TPH1R204PL_VIAS",
+   "maker": "Toshiba",
+   "number": "TPH2R408QM,L1Q",
+   "package": "SOP_ADVANCE_8_VIAS",
+   "at": [ 8.41, 14.12, 270.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "3", "S", "SHC" ],
+    [ "4", "G", "GHC_D" ],
+    [ "2", "S", "SHC" ],
+    [ "1", "S", "SHC" ],
+    [ "PAD", "D", "V+" ],
+    [ "8", "D", "V+" ],
+    [ "7", "D", "V+" ],
+    [ "6", "D", "V+" ],
+    [ "5", "D", "V+" ]
+   ],
+   "rated": {
+    "across": 80,
+    "A": 120,
+    "at": "memory"
+   }
+  },
+  {
+   "ref": "Q6",
+   "block": "half bridge C",
+   "does": "lower switch: joins the phase to minus",
+   "value": "TPH1R204PLSOP_ADVANCE_8",
+   "maker": "Toshiba",
+   "number": "TPH2R408QM,L1Q",
+   "package": "SOP_ADVANCE_8",
+   "at": [ 8.04, 8.2, 90.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "3", "S", "SXC_P" ],
+    [ "4", "G", "GLC_D" ],
+    [ "2", "S", "SXC_P" ],
+    [ "1", "S", "SXC_P" ],
+    [ "PAD", "D", "SHC" ],
+    [ "8", "D", "SHC" ],
+    [ "7", "D", "SHC" ],
+    [ "6", "D", "SHC" ],
+    [ "5", "D", "SHC" ]
+   ],
+   "rated": {
+    "across": 80,
+    "A": 120,
+    "at": "memory"
+   }
+  },
+  {
+   "ref": "RA",
+   "block": "half bridge A",
+   "does": "current shunt: the only measure of this phase's current",
+   "value": "0.5mOhm 1% 2W",
+   "maker": "Stackpole Electronics",
+   "number": "HCS1206FTL500",
+   "package": "M1206",
+   "at": [ 13.46, 30.87, 90.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "V-" ],
+    [ "2", "2", "SXA_P" ]
+   ],
+   "rated": {
+    "W": 2,
+    "at": "number"
+   },
+   "sees": {
+    "W": 1.35,
+    "why": "73.4 A peak for 0.1 s at the knee, computed; steady on stairs under 0.1 W"
+   }
+  },
+  {
+   "ref": "SH1",
+   "block": "gate driver",
+   "does": "copper bridge: takes the shunt's voltage straight to the amplifier",
+   "value": "SHORTT5",
+   "maker": null,
+   "number": null,
+   "package": "SHORT_TOP-50",
+   "at": [ 13.36, 30.22, 90.0, "front" ],
+   "fitted": false,
+   "pins": [
+    [ "1", "P$1", "SXA_N" ],
+    [ "2", "P$2", "V-" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper",
+   "copper": true
+  },
+  {
+   "ref": "SH2",
+   "block": "gate driver",
+   "does": "copper bridge: takes the shunt's voltage straight to the amplifier",
+   "value": "SHORTT5",
+   "maker": null,
+   "number": null,
+   "package": "SHORT_TOP-50",
+   "at": [ 15.0, 26.6, 180.0, "front" ],
+   "fitted": false,
+   "pins": [
+    [ "1", "P$1", "SXB_N" ],
+    [ "2", "P$2", "V-" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper",
+   "copper": true
+  },
+  {
+   "ref": "SH3",
+   "block": "gate driver",
+   "does": "copper bridge: takes the shunt's voltage straight to the amplifier",
+   "value": "SHORTT5",
+   "maker": null,
+   "number": null,
+   "package": "SHORT_TOP-50",
+   "at": [ 12.9, 6.6, 90.0, "front" ],
+   "fitted": false,
+   "pins": [
+    [ "1", "P$1", "SXC_N" ],
+    [ "2", "P$2", "V-" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper",
+   "copper": true
+  },
+  {
+   "ref": "RB",
+   "block": "half bridge B",
+   "does": "current shunt: the only measure of this phase's current",
+   "value": "0.5mOhm 1% 2W",
+   "maker": "Stackpole Electronics",
+   "number": "HCS1206FTL500",
+   "package": "M1206",
+   "at": [ 14.4, 26.6, 180.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "V-" ],
+    [ "2", "2", "SXB_P" ]
+   ],
+   "rated": {
+    "W": 2,
+    "at": "number"
+   },
+   "sees": {
+    "W": 1.35,
+    "why": "73.4 A peak for 0.1 s at the knee, computed; steady on stairs under 0.1 W"
+   }
+  },
+  {
+   "ref": "RC",
+   "block": "half bridge C",
+   "does": "current shunt: the only measure of this phase's current",
+   "value": "0.5mOhm 1% 2W",
+   "maker": "Stackpole Electronics",
+   "number": "HCS1206FTL500",
+   "package": "M1206",
+   "at": [ 13.2, 7.2, 90.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "V-" ],
+    [ "2", "2", "SXC_P" ]
+   ],
+   "rated": {
+    "W": 2,
+    "at": "number"
+   },
+   "sees": {
+    "W": 1.35,
+    "why": "73.4 A peak for 0.1 s at the knee, computed; steady on stairs under 0.1 W"
+   }
+  },
+  {
+   "ref": "A",
+   "block": "our wires",
+   "does": "motor phase A",
+   "value": "PAD16AWG_TERM",
+   "maker": null,
+   "number": null,
+   "package": "16AWG_TERM",
+   "at": [ 2.17, 33.16, 90.0, "back" ],
+   "fitted": false,
+   "pins": [
+    [ "1", "P$1", "SHA" ],
+    [ "2", "P$1", "SHA" ],
+    [ "3", "P$1", "SHA" ],
+    [ "4", "P$1", "SHA" ],
+    [ "5", "P$1", "SHA" ],
+    [ "6", "P$1", "SHA" ],
+    [ "7", "P$1", "SHA" ],
+    [ "8", "P$1", "SHA" ],
+    [ "9", "P$1", "SHA" ],
+    [ "12", "P$1", "SHA" ],
+    [ "13", "P$1", "SHA" ],
+    [ "10", "P$1", "SHA" ],
+    [ "11", "P$1", "SHA" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "B",
+   "block": "our wires",
+   "does": "motor phase B",
+   "value": "PAD16AWG_TERM",
+   "maker": null,
+   "number": null,
+   "package": "16AWG_TERM",
+   "at": [ 2.17, 23.0, 90.0, "back" ],
+   "fitted": false,
+   "pins": [
+    [ "1", "P$1", "SHB" ],
+    [ "2", "P$1", "SHB" ],
+    [ "3", "P$1", "SHB" ],
+    [ "4", "P$1", "SHB" ],
+    [ "5", "P$1", "SHB" ],
+    [ "6", "P$1", "SHB" ],
+    [ "7", "P$1", "SHB" ],
+    [ "8", "P$1", "SHB" ],
+    [ "9", "P$1", "SHB" ],
+    [ "12", "P$1", "SHB" ],
+    [ "13", "P$1", "SHB" ],
+    [ "10", "P$1", "SHB" ],
+    [ "11", "P$1", "SHB" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "C",
+   "block": "our wires",
+   "does": "motor phase C",
+   "value": "PAD16AWG_TERM",
+   "maker": null,
+   "number": null,
+   "package": "16AWG_TERM",
+   "at": [ 2.17, 12.84, 90.0, "back" ],
+   "fitted": false,
+   "pins": [
+    [ "1", "P$1", "SHC" ],
+    [ "2", "P$1", "SHC" ],
+    [ "3", "P$1", "SHC" ],
+    [ "4", "P$1", "SHC" ],
+    [ "5", "P$1", "SHC" ],
+    [ "6", "P$1", "SHC" ],
+    [ "7", "P$1", "SHC" ],
+    [ "8", "P$1", "SHC" ],
+    [ "9", "P$1", "SHC" ],
+    [ "12", "P$1", "SHC" ],
+    [ "13", "P$1", "SHC" ],
+    [ "10", "P$1", "SHC" ],
+    [ "11", "P$1", "SHC" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "C44",
+   "block": "half bridge A",
+   "does": "keeps this half bridge's supply still, close to its switches",
+   "value": "0.1uF 100V",
+   "maker": "KYOCERA AVX",
+   "number": "12061C104KAT2A",
+   "package": "C1206",
+   "at": [ 14.32, 35.21, 270.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "SXA_P" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C46",
+   "block": "half bridge C",
+   "does": "keeps this half bridge's supply still, close to its switches",
+   "value": "0.1uF 100V",
+   "maker": "KYOCERA AVX",
+   "number": "12061C104KAT2A",
+   "package": "C1206",
+   "at": [ 13.59, 11.97, 300.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "SXC_P" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "R28",
+   "block": "half bridge A",
+   "does": "slows the upper gate",
+   "value": "7.5",
+   "maker": null,
+   "number": "RC0402FR-077R5L",
+   "package": "R0402",
+   "at": [ 17.3, 35.9, 180.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "GHA" ],
+    [ "P$2", "P$2", "GHA_D" ]
+   ]
+  },
+  {
+   "ref": "R27",
+   "block": "half bridge A",
+   "does": "slows the lower gate",
+   "value": "7.5",
+   "maker": null,
+   "number": "RC0402FR-077R5L",
+   "package": "R0402",
+   "at": [ 17.5, 32.15, 90.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "GLA" ],
+    [ "P$2", "P$2", "GLA_D" ]
+   ]
+  },
+  {
+   "ref": "R30",
+   "block": "half bridge B",
+   "does": "slows the upper gate",
+   "value": "7.5",
+   "maker": null,
+   "number": "RC0402FR-077R5L",
+   "package": "R0402",
+   "at": [ 16.98, 19.75, 225.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "GHB" ],
+    [ "P$2", "P$2", "GHB_D" ]
+   ]
+  },
+  {
+   "ref": "R29",
+   "block": "half bridge B",
+   "does": "slows the lower gate",
+   "value": "7.5",
+   "maker": "Yageo",
+   "number": "RC0805FR-077R5L",
+   "package": "R0805",
+   "at": [ 18.5, 23.54, 135.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "GLB" ],
+    [ "P$2", "P$2", "GLB_D" ]
+   ]
+  },
+  {
+   "ref": "R32",
+   "block": "half bridge C",
+   "does": "slows the upper gate",
+   "value": "7.5",
+   "maker": null,
+   "number": "RC0402FR-077R5L",
+   "package": "R0402",
+   "at": [ 18.02, 18.24, 225.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "GHC" ],
+    [ "P$2", "P$2", "GHC_D" ]
+   ]
+  },
+  {
+   "ref": "R31",
+   "block": "half bridge C",
+   "does": "slows the lower gate",
+   "value": "7.5",
+   "maker": null,
+   "number": "RC0402FR-077R5L",
+   "package": "R0402",
+   "at": [ 20.6, 17.5, 225.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "GLC" ],
+    [ "P$2", "P$2", "GLC_D" ]
+   ]
+  },
+  {
+   "ref": "D4",
+   "block": "half bridge A",
+   "does": "keeps the lower gate from being pulled under minus",
+   "value": "BAT41KFILM",
+   "maker": "ST",
+   "number": "BAT41KFILM",
+   "package": "SODFL1608X70N",
+   "at": [ 16.86, 33.85, 0.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "K", "GLA_D" ],
+    [ "2", "A", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "memory"
+   },
+   "sees": {
+    "V": 20,
+    "why": "gate against source or minus: at most about 20 V"
+   }
+  },
+  {
+   "ref": "D7",
+   "block": "half bridge B",
+   "does": "keeps the lower gate from being pulled under minus",
+   "value": "BAT41KFILM",
+   "maker": "ST",
+   "number": "BAT41KFILM",
+   "package": "SODFL1608X70N",
+   "at": [ 18.9, 26.2, 135.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "K", "GLB_D" ],
+    [ "2", "A", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "memory"
+   },
+   "sees": {
+    "V": 20,
+    "why": "gate against source or minus: at most about 20 V"
+   }
+  },
+  {
+   "ref": "D10",
+   "block": "half bridge C",
+   "does": "keeps the lower gate from being pulled under minus",
+   "value": "BAT41KFILM",
+   "maker": "ST",
+   "number": "BAT41KFILM",
+   "package": "SODFL1608X70N",
+   "at": [ 20.43, 15.83, 225.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "K", "GLC_D" ],
+    [ "2", "A", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "memory"
+   },
+   "sees": {
+    "V": 20,
+    "why": "gate against source or minus: at most about 20 V"
+   }
+  },
+  {
+   "ref": "D3",
+   "block": "half bridge A",
+   "does": "lets the gate empty faster than it fills",
+   "value": "BAT41KFILM",
+   "maker": "ST",
+   "number": "BAT41KFILM",
+   "package": "SODFL1608X70N",
+   "at": [ 16.58, 32.13, 90.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "K", "GLA" ],
+    [ "2", "A", "GLA_D" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "memory"
+   },
+   "sees": {
+    "V": 20,
+    "why": "gate against source or minus: at most about 20 V"
+   }
+  },
+  {
+   "ref": "D6",
+   "block": "half bridge B",
+   "does": "lets the gate empty faster than it fills",
+   "value": "BAT41KFILM",
+   "maker": "ST",
+   "number": "BAT41KFILM",
+   "package": "SODFL1608X70N",
+   "at": [ 17.45, 22.7, 135.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "K", "GLB" ],
+    [ "2", "A", "GLB_D" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "memory"
+   },
+   "sees": {
+    "V": 20,
+    "why": "gate against source or minus: at most about 20 V"
+   }
+  },
+  {
+   "ref": "D9",
+   "block": "half bridge C",
+   "does": "lets the gate empty faster than it fills",
+   "value": "BAT41KFILM",
+   "maker": "ST",
+   "number": "BAT41KFILM",
+   "package": "SODFL1608X70N",
+   "at": [ 22.07, 18.14, 270.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "K", "GLC" ],
+    [ "2", "A", "GLC_D" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "memory"
+   },
+   "sees": {
+    "V": 20,
+    "why": "gate against source or minus: at most about 20 V"
+   }
+  },
+  {
+   "ref": "D5",
+   "block": "half bridge A",
+   "does": "lets the gate empty faster than it fills",
+   "value": "BAT41KFILM",
+   "maker": "ST",
+   "number": "BAT41KFILM",
+   "package": "SODFL1608X70N",
+   "at": [ 17.27, 36.81, 180.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "K", "GHA" ],
+    [ "2", "A", "GHA_D" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "memory"
+   },
+   "sees": {
+    "V": 20,
+    "why": "gate against source or minus: at most about 20 V"
+   }
+  },
+  {
+   "ref": "D8",
+   "block": "half bridge B",
+   "does": "lets the gate empty faster than it fills",
+   "value": "BAT41KFILM",
+   "maker": "ST",
+   "number": "BAT41KFILM",
+   "package": "SODFL1608X70N",
+   "at": [ 17.62, 19.11, 225.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "K", "GHB" ],
+    [ "2", "A", "GHB_D" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "memory"
+   },
+   "sees": {
+    "V": 20,
+    "why": "gate against source or minus: at most about 20 V"
+   }
+  },
+  {
+   "ref": "D11",
+   "block": "half bridge C",
+   "does": "lets the gate empty faster than it fills",
+   "value": "BAT41KFILM",
+   "maker": "ST",
+   "number": "BAT41KFILM",
+   "package": "SODFL1608X70N",
+   "at": [ 18.61, 17.54, 225.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "K", "GHC" ],
+    [ "2", "A", "GHC_D" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "memory"
+   },
+   "sees": {
+    "V": 20,
+    "why": "gate against source or minus: at most about 20 V"
+   }
+  },
+  {
+   "ref": "U1",
+   "block": "5 V",
+   "does": "converter, battery to 5 V",
+   "value": "MAX15062BATA+T",
+   "maker": "Maxim",
+   "number": "MAX15062BATA+T",
+   "package": "21-0487A_MXM",
+   "at": [ 41.4, 10.6, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "VIN", "V+" ],
+    [ "2", "EN/UVLO", "V+" ],
+    [ "3", "VCC", "5V_CONV_VCC" ],
+    [ "4", "FB/VOUT", "+5V" ],
+    [ "5", "MODE", "N_24" ],
+    [ "6", "!RESET", null ],
+    [ "7", "GND", "GND" ],
+    [ "8", "LX", "5V_SWITCH" ]
+   ],
+   "rated": {
+    "V": {
+     "VIN": 60
+    },
+    "at": "memory"
+   }
+  },
+  {
+   "ref": "C3",
+   "block": "5 V",
+   "does": "the converter's own supply",
+   "value": "1uF",
+   "maker": null,
+   "number": "MF-CAP-0603-1uF",
+   "package": "C0603",
+   "at": [ 40.4, 8.6, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "5V_CONV_VCC" ],
+    [ "P$2", "P$2", "GND" ]
+   ],
+   "sees": {
+    "V": 5.5,
+    "why": "the converter's own 5 V supply, assumed"
+   }
+  },
+  {
+   "ref": "C4",
+   "block": "5 V",
+   "does": "holds 5 V",
+   "value": "22uF",
+   "maker": null,
+   "number": "GRM31CR71A226KE15L",
+   "package": "C1206",
+   "at": [ 39.5, 14.8, 270.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+5V" ],
+    [ "P$2", "P$2", "GND" ]
+   ],
+   "rated": {
+    "across": 10,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C2",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "1uF 100V",
+   "maker": "MURATA",
+   "number": "GCM21BC72A105KE36L",
+   "package": "C0805",
+   "at": [ 43.8, 9.6, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C5",
+   "block": "5 V",
+   "does": "holds 5 V",
+   "value": "1uF",
+   "maker": null,
+   "number": "MF-CAP-0402-1uF",
+   "package": "C0402",
+   "at": [ 42.2, 17.8, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+5V" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "L1",
+   "block": "5 V",
+   "does": "coil of that converter",
+   "value": "SRN4018-220M",
+   "maker": "Wurth Electronics",
+   "number": "74404042470",
+   "package": "IND_BOURNS_SRN4018",
+   "at": [ 43.0, 14.8, 270.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+5V" ],
+    [ "2", "2", "5V_SWITCH" ]
+   ]
+  },
+  {
+   "ref": "C6",
+   "block": "3.3 V",
+   "does": "holds 3.3 V beside a chip",
+   "value": "22uF",
+   "maker": "Samsung",
+   "number": "CL31B226KPHNNNE",
+   "package": "C1206",
+   "at": [ 42.8, 22.2, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+3V3" ],
+    [ "P$2", "P$2", "GND" ]
+   ],
+   "rated": {
+    "across": 10,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C45",
+   "block": "half bridge B",
+   "does": "keeps this half bridge's supply still, close to its switches",
+   "value": "0.1uF 100V",
+   "maker": "KYOCERA AVX",
+   "number": "12061C104KAT2A",
+   "package": "C1206",
+   "at": [ 12.8, 23.4, 90.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "SXB_P" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C14",
+   "block": "5 V",
+   "does": "holds 5 V",
+   "value": "0.1uF",
+   "maker": null,
+   "number": "MF-CAP-0402-0.1uF",
+   "package": "C0402",
+   "at": [ 33.4, 24.1, 0.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+5V" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "D2",
+   "block": "lights",
+   "does": "status light",
+   "value": "MF-LED-0603-RED",
+   "maker": null,
+   "number": "MF-LED-0603-GREEN",
+   "package": "LED0603",
+   "at": [ 27.4, 6.4, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "CATHODE", "CATHODE", "LED2" ],
+    [ "ANODE", "ANODE", "N_18" ]
+   ]
+  },
+  {
+   "ref": "D1",
+   "block": "lights",
+   "does": "status light",
+   "value": "MF-LED-0603-RED",
+   "maker": null,
+   "number": "MF-LED-0603-RED",
+   "package": "LED0603",
+   "at": [ 25.8, 6.4, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "CATHODE", "CATHODE", "LED1" ],
+    [ "ANODE", "ANODE", "N_17" ]
+   ]
+  },
+  {
+   "ref": "R20",
+   "block": "lights",
+   "does": "sets its current",
+   "value": "560",
+   "maker": null,
+   "number": "MF-RES-0402-560",
+   "package": "R0402",
+   "at": [ 26.6, 8.9, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+3V3" ],
+    [ "P$2", "P$2", "N_17" ]
+   ]
+  },
+  {
+   "ref": "R21",
+   "block": "lights",
+   "does": "sets its current",
+   "value": "560",
+   "maker": null,
+   "number": "MF-RES-0402-560",
+   "package": "R0402",
+   "at": [ 28.9, 8.9, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+3V3" ],
+    [ "P$2", "P$2", "N_18" ]
+   ]
+  },
+  {
+   "ref": "R19",
+   "block": "sensing",
+   "does": "divider of the motor winding's sensor",
+   "value": "10k 1%",
+   "maker": "Yageo",
+   "number": "RC0402FR-0710KL",
+   "package": "R0402",
+   "at": [ 38.2, 38.5, 270.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "VTEMP_MOT" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "C33",
+   "block": "sensing",
+   "does": "calms that reading",
+   "value": "0.1uF",
+   "maker": null,
+   "number": "MF-CAP-0402-0.1uF",
+   "package": "C0402",
+   "at": [ 37.2, 38.5, 270.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "VTEMP_MOT" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "R4",
+   "block": "sensor lines",
+   "does": "in the lines of the motor's angle sensor",
+   "value": "100",
+   "maker": null,
+   "number": "MF-RES-0402-100",
+   "package": "R0402",
+   "at": [ 17.8, 42.9, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "AUX2P_A" ],
+    [ "P$2", "P$2", "AUX2_A" ]
+   ]
+  },
+  {
+   "ref": "R5",
+   "block": "sensor lines",
+   "does": "in the lines of the motor's angle sensor",
+   "value": "100",
+   "maker": null,
+   "number": "MF-RES-0402-100",
+   "package": "R0402",
+   "at": [ 16.5, 42.9, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "AUX2P_B" ],
+    [ "P$2", "P$2", "AUX2_B" ]
+   ]
+  },
+  {
+   "ref": "R9",
+   "block": "sensor lines",
+   "does": "in the lines of the motor's angle sensor",
+   "value": "100",
+   "maker": null,
+   "number": "MF-RES-0402-100",
+   "package": "R0402",
+   "at": [ 15.4, 42.9, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "AUX2P_C" ],
+    [ "P$2", "P$2", "AUX2_C" ]
+   ]
+  },
+  {
+   "ref": "R8",
+   "block": "sensor lines",
+   "does": "in the lines of the motor's angle sensor",
+   "value": "100",
+   "maker": null,
+   "number": "MF-RES-0402-100",
+   "package": "R0402",
+   "at": [ 13.3, 42.9, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "AUX2P_D" ],
+    [ "P$2", "P$2", "AUX2_D" ]
+   ]
+  },
+  {
+   "ref": "R6",
+   "block": "sensor lines",
+   "does": "in the lines of the motor's angle sensor",
+   "value": "2k",
+   "maker": null,
+   "number": "MF-RES-0402-2K",
+   "package": "R0402",
+   "at": [ 15.9, 45.4, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "N_28" ],
+    [ "P$2", "P$2", "AUX2_B" ]
+   ]
+  },
+  {
+   "ref": "R7",
+   "block": "sensor lines",
+   "does": "in the lines of the motor's angle sensor",
+   "value": "2k",
+   "maker": null,
+   "number": "MF-RES-0402-2K",
+   "package": "R0402",
+   "at": [ 14.61, 41.0, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "N_29" ],
+    [ "P$2", "P$2", "AUX2_C" ]
+   ]
+  },
+  {
+   "ref": "C17",
+   "block": "5 V",
+   "does": "holds 5 V",
+   "value": "1uF",
+   "maker": null,
+   "number": "MF-CAP-0603-1uF",
+   "package": "C0603",
+   "at": [ 20.71, 43.18, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+5V" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "C18",
+   "block": "3.3 V",
+   "does": "holds 3.3 V beside a chip",
+   "value": "1uF",
+   "maker": null,
+   "number": "MF-CAP-0603-1uF",
+   "package": "C0603",
+   "at": [ 19.3, 43.2, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+3V3" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "R10",
+   "block": "not used by us",
+   "does": "in the lines of a second sensor",
+   "value": "100",
+   "maker": null,
+   "number": "MF-RES-0402-100",
+   "package": "R0402",
+   "at": [ 32.7, 42.2, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "AUX1P_A" ],
+    [ "P$2", "P$2", "AUX1_A" ]
+   ]
+  },
+  {
+   "ref": "R11",
+   "block": "not used by us",
+   "does": "in the lines of a second sensor",
+   "value": "100",
+   "maker": null,
+   "number": "MF-RES-0402-100",
+   "package": "R0402",
+   "at": [ 31.37, 42.2, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "AUX1P_B" ],
+    [ "P$2", "P$2", "AUX1_B" ]
+   ]
+  },
+  {
+   "ref": "R12",
+   "block": "not used by us",
+   "does": "in the lines of a second sensor",
+   "value": "100",
+   "maker": null,
+   "number": "MF-RES-0402-100",
+   "package": "R0402",
+   "at": [ 30.11, 42.2, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "AUX1P_C" ],
+    [ "P$2", "P$2", "AUX1_C" ]
+   ]
+  },
+  {
+   "ref": "R13",
+   "block": "not used by us",
+   "does": "in the lines of a second sensor",
+   "value": "100",
+   "maker": null,
+   "number": "MF-RES-0402-100",
+   "package": "R0402",
+   "at": [ 28.8, 42.2, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "AUX1P_D" ],
+    [ "P$2", "P$2", "AUX1_D" ]
+   ]
+  },
+  {
+   "ref": "R14",
+   "block": "not used by us",
+   "does": "in the lines of a second sensor",
+   "value": "100",
+   "maker": null,
+   "number": "MF-RES-0402-100",
+   "package": "R0402",
+   "at": [ 27.5, 42.2, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "AUX1P_E" ],
+    [ "P$2", "P$2", "AUX1_E" ]
+   ]
+  },
+  {
+   "ref": "C23\\",
+   "block": "5 V",
+   "does": "holds 5 V",
+   "value": "1uF",
+   "maker": null,
+   "number": "MF-CAP-0603-1uF",
+   "package": "C0603",
+   "at": [ 36.0, 43.2, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+5V" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "C24",
+   "block": "3.3 V",
+   "does": "holds 3.3 V beside a chip",
+   "value": "1uF",
+   "maker": null,
+   "number": "MF-CAP-0603-1uF",
+   "package": "C0603",
+   "at": [ 34.2, 43.4, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+3V3" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "C47",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206",
+   "at": [ 14.1, 16.6, 45.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C48",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206",
+   "at": [ 13.8, 20.3, 0.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C49",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 13.96, 38.57, 0.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "DTX",
+   "block": "not used by us",
+   "does": "in the lines of a second sensor",
+   "value": "PAD24AWG_PAD",
+   "maker": null,
+   "number": null,
+   "package": "24AWG_PAD",
+   "at": [ 36.5, 23.6, 0.0, "front" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", "AUX1_E" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "DTR",
+   "block": "not used by us",
+   "does": "in the lines of a second sensor",
+   "value": "PAD24AWG_PAD",
+   "maker": null,
+   "number": null,
+   "package": "24AWG_PAD",
+   "at": [ 36.5, 21.6, 0.0, "front" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", "AUX1_D" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "DAC",
+   "block": "processor",
+   "does": "tells the software which board it is",
+   "value": "PAD24AWG_PAD",
+   "maker": null,
+   "number": null,
+   "package": "24AWG_PAD",
+   "at": [ 30.1, 18.14, 180.0, "front" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", "DAC" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "DG1",
+   "block": "board",
+   "does": "mounting hole or test point",
+   "value": "PAD24AWG_PAD",
+   "maker": null,
+   "number": null,
+   "package": "24AWG_PAD",
+   "at": [ 36.4, 17.0, 0.0, "front" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", "GND" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "D33",
+   "block": "board",
+   "does": "mounting hole or test point",
+   "value": "PAD24AWG_PAD",
+   "maker": null,
+   "number": null,
+   "package": "24AWG_PAD",
+   "at": [ 37.1, 18.3, 0.0, "front" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", "+3V3" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "D50",
+   "block": "board",
+   "does": "mounting hole or test point",
+   "value": "PAD24AWG_PAD",
+   "maker": null,
+   "number": null,
+   "package": "24AWG_PAD",
+   "at": [ 37.1, 15.7, 0.0, "front" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", "+5V" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "D12",
+   "block": "battery in",
+   "does": "takes the peak when a cable is pulled or the motor feeds back",
+   "value": null,
+   "maker": "VISHAY",
+   "number": "SMBJ51D-M3/I",
+   "package": "DO214AA",
+   "at": [ 26.4, 13.4, 90.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "C", "C", "V+" ],
+    [ "A", "A", "V-" ]
+   ],
+   "rated": {
+    "standoff": 51,
+    "clamp": 82.4,
+    "at": "memory"
+   }
+  },
+  {
+   "ref": "R2",
+   "block": "processor",
+   "does": "tells the software which board it is",
+   "value": "100k 1%",
+   "maker": "Yageo",
+   "number": "RC0402FR-07100KL",
+   "package": "R0402",
+   "at": [ 28.7, 16.3, 270.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "DAC" ],
+    [ "P$2", "P$2", "+3V3" ]
+   ]
+  },
+  {
+   "ref": "R3",
+   "block": "processor",
+   "does": "tells the software which board it is",
+   "value": "DNP",
+   "maker": null,
+   "number": null,
+   "package": "R0402",
+   "at": [ 29.87, 16.3, 90.0, "back" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", "GND" ],
+    [ "P$2", "P$2", "DAC" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "C25",
+   "block": "not used by us",
+   "does": "in the lines of a second sensor",
+   "value": "DNP",
+   "maker": null,
+   "number": null,
+   "package": "C0402",
+   "at": [ 27.51, 44.4, 90.0, "back" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", "AUX1_E" ],
+    [ "P$2", "P$2", "GND" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "C26",
+   "block": "not used by us",
+   "does": "in the lines of a second sensor",
+   "value": "DNP",
+   "maker": null,
+   "number": null,
+   "package": "C0402",
+   "at": [ 28.8, 44.41, 90.0, "back" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", "AUX1_D" ],
+    [ "P$2", "P$2", "GND" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "C27",
+   "block": "not used by us",
+   "does": "in the lines of a second sensor",
+   "value": "DNP",
+   "maker": null,
+   "number": null,
+   "package": "C0402",
+   "at": [ 30.1, 44.4, 90.0, "back" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", "AUX1_C" ],
+    [ "P$2", "P$2", "GND" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "C19",
+   "block": "sensor lines",
+   "does": "in the lines of the motor's angle sensor",
+   "value": "DNP",
+   "maker": null,
+   "number": null,
+   "package": "C0402",
+   "at": [ 12.7, 44.5, 0.0, "back" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", "AUX2_D" ],
+    [ "P$2", "P$2", "GND" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "C20",
+   "block": "sensor lines",
+   "does": "in the lines of the motor's angle sensor",
+   "value": "DNP",
+   "maker": null,
+   "number": null,
+   "package": "C0402",
+   "at": [ 14.8, 44.5, 0.0, "back" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", "AUX2_C" ],
+    [ "P$2", "P$2", "GND" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "C21",
+   "block": "sensor lines",
+   "does": "in the lines of the motor's angle sensor",
+   "value": "DNP",
+   "maker": null,
+   "number": null,
+   "package": "C0402",
+   "at": [ 16.8, 44.5, 180.0, "back" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", "AUX2_B" ],
+    [ "P$2", "P$2", "GND" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "C22",
+   "block": "sensor lines",
+   "does": "in the lines of the motor's angle sensor",
+   "value": "DNP",
+   "maker": null,
+   "number": null,
+   "package": "C0402",
+   "at": [ 19.1, 45.0, 180.0, "back" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", "AUX2_A" ],
+    [ "P$2", "P$2", "GND" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "VP",
+   "block": "our wires",
+   "does": "battery plus",
+   "value": "PAD16AWG_TERM",
+   "maker": null,
+   "number": null,
+   "package": "16AWG_TERM",
+   "at": [ 2.17, 17.92, 90.0, "back" ],
+   "fitted": false,
+   "pins": [
+    [ "1", "P$1", "V+" ],
+    [ "2", "P$1", "V+" ],
+    [ "3", "P$1", "V+" ],
+    [ "4", "P$1", "V+" ],
+    [ "5", "P$1", "V+" ],
+    [ "6", "P$1", "V+" ],
+    [ "7", "P$1", "V+" ],
+    [ "8", "P$1", "V+" ],
+    [ "9", "P$1", "V+" ],
+    [ "12", "P$1", "V+" ],
+    [ "13", "P$1", "V+" ],
+    [ "10", "P$1", "V+" ],
+    [ "11", "P$1", "V+" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "VN",
+   "block": "our wires",
+   "does": "battery minus",
+   "value": "PAD16AWG_TERM",
+   "maker": null,
+   "number": null,
+   "package": "16AWG_TERM",
+   "at": [ 2.17, 28.08, 90.0, "back" ],
+   "fitted": false,
+   "pins": [
+    [ "1", "P$1", "V-" ],
+    [ "2", "P$1", "V-" ],
+    [ "3", "P$1", "V-" ],
+    [ "4", "P$1", "V-" ],
+    [ "5", "P$1", "V-" ],
+    [ "6", "P$1", "V-" ],
+    [ "7", "P$1", "V-" ],
+    [ "8", "P$1", "V-" ],
+    [ "9", "P$1", "V-" ],
+    [ "12", "P$1", "V-" ],
+    [ "13", "P$1", "V-" ],
+    [ "10", "P$1", "V-" ],
+    [ "11", "P$1", "V-" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "C50",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 7.1, 39.0, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C51",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 7.1, 37.0, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C52",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 7.1, 35.0, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C53",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 7.1, 33.0, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C54",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 7.1, 31.0, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C55",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 7.1, 29.0, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C56",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 7.1, 27.0, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C57",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 7.1, 25.0, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C58",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 7.1, 23.0, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C59",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 7.1, 21.0, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C60",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 7.1, 19.0, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C61",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 7.1, 17.0, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C62",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 7.1, 15.0, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C28",
+   "block": "not used by us",
+   "does": "in the lines of a second sensor",
+   "value": "DNP",
+   "maker": null,
+   "number": null,
+   "package": "C0402",
+   "at": [ 31.37, 44.4, 90.0, "back" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", "AUX1_B" ],
+    [ "P$2", "P$2", "GND" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "C29",
+   "block": "not used by us",
+   "does": "in the lines of a second sensor",
+   "value": "DNP",
+   "maker": null,
+   "number": null,
+   "package": "C0402",
+   "at": [ 32.7, 44.4, 90.0, "back" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", "AUX1_A" ],
+    [ "P$2", "P$2", "GND" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "R33",
+   "block": "not used by us",
+   "does": "in the lines of a second sensor",
+   "value": "2k",
+   "maker": null,
+   "number": "MF-RES-0402-2K",
+   "package": "R0402",
+   "at": [ 26.9, 40.5, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "N_27" ],
+    [ "P$2", "P$2", "AUX1_E" ]
+   ]
+  },
+  {
+   "ref": "R34",
+   "block": "not used by us",
+   "does": "in the lines of a second sensor",
+   "value": "2k",
+   "maker": null,
+   "number": "MF-RES-0402-2K",
+   "package": "R0402",
+   "at": [ 27.4, 39.2, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "N_25" ],
+    [ "P$2", "P$2", "AUX1_D" ]
+   ]
+  },
+  {
+   "ref": "J3",
+   "block": "sockets, left out",
+   "does": "RS-422",
+   "value": "SM06B-GHS-TB(LF)(SN)",
+   "maker": "JST Sales",
+   "number": "SM06B-GHS-TB(LF)(SN)",
+   "package": "JST_SM06B-GHS-TB(LF)(SN)",
+   "at": [ 43.0, 12.2, 90.0, "front" ],
+   "fitted": false,
+   "pins": [
+    [ "1", "1", "+5V" ],
+    [ "2", "2", "RS422_A" ],
+    [ "3", "3", "RS422_B" ],
+    [ "4", "4", "RS422_Y" ],
+    [ "5", "5", "RS422_Z" ],
+    [ "S1", "S1", "N_22" ],
+    [ "6", "6", "GND" ],
+    [ "S2", "S2", "N_23" ]
+   ],
+   "left_out": "by us: wires are soldered from the rear instead"
+  },
+  {
+   "ref": "U8",
+   "block": "not used by us",
+   "does": "RS-422 for other sensors",
+   "value": "SN65HVD35DR",
+   "maker": null,
+   "number": null,
+   "package": "D14",
+   "at": [ 41.5, 22.5, 270.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "NC_2", null ],
+    [ "2", "R", "AUX1_D" ],
+    [ "3", "!RE", "RS422_RE" ],
+    [ "4", "DE", "RS422_DE" ],
+    [ "5", "D", "AUX1_E" ],
+    [ "6", "GND_2", "GND" ],
+    [ "7", "GND", "GND" ],
+    [ "8", "NC", null ],
+    [ "9", "Y", "RS422_Y" ],
+    [ "10", "Z", "RS422_Z" ],
+    [ "11", "B", "RS422_B" ],
+    [ "12", "A", "RS422_A" ],
+    [ "13", "VCC_2", "+3V3" ],
+    [ "14", "VCC", "+3V3" ]
+   ]
+  },
+  {
+   "ref": "R35",
+   "block": "not used by us",
+   "does": "belongs to a part we do not use",
+   "value": "120",
+   "maker": null,
+   "number": "RC0402FR-07120RL",
+   "package": "R0402",
+   "at": [ 38.9, 11.0, 270.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "RS422_B" ],
+    [ "P$2", "P$2", "RS422_A" ]
+   ]
+  },
+  {
+   "ref": "R36",
+   "block": "not used by us",
+   "does": "belongs to a part we do not use",
+   "value": "120",
+   "maker": null,
+   "number": "RC0402FR-07120RL",
+   "package": "R0402",
+   "at": [ 38.9, 13.5, 270.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "RS422_Z" ],
+    [ "P$2", "P$2", "RS422_Y" ]
+   ]
+  },
+  {
+   "ref": "C30",
+   "block": "3.3 V",
+   "does": "holds 3.3 V beside a chip",
+   "value": "0.1uF",
+   "maker": null,
+   "number": "MF-CAP-0402-0.1uF",
+   "package": "C0402",
+   "at": [ 44.7, 18.5, 180.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+3V3" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "C74",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 11.4, 13.0, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C75",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 11.4, 11.0, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C76",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 11.4, 9.0, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C77",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 11.4, 7.0, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C78",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 16.1, 35.7, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C79",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 16.6, 33.7, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C80",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 16.0, 31.7, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C81",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 15.7, 29.7, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C82",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 16.3, 26.3, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C83",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 16.4, 23.2, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C84",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 16.4, 20.5, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C85",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 16.4, 18.3, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C63",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 7.1, 13.0, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C64",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 7.1, 11.0, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C65",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 7.1, 9.0, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C66",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 7.1, 7.0, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C67",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 11.4, 33.7, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C68",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 11.4, 31.7, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C69",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 11.4, 29.7, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C70",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 11.4, 27.7, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C71",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 11.4, 25.7, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C72",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 11.4, 23.7, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C73",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 11.4, 18.3, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "C16",
+   "block": "3.3 V",
+   "does": "holds 3.3 V beside a chip",
+   "value": "0.1uF",
+   "maker": null,
+   "number": "MF-CAP-0402-0.1uF",
+   "package": "C0402",
+   "at": [ 30.1, 16.8, 180.0, "front" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+3V3" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "R37",
+   "block": "CAN",
+   "does": "closing resistor or test holes of the data line",
+   "value": "DNP",
+   "maker": null,
+   "number": null,
+   "package": "R0805",
+   "at": [ 33.4, 15.7, 0.0, "back" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "P$1", "CAN_P" ],
+    [ "P$2", "P$2", "CAN_N" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "C86",
+   "block": "battery in",
+   "does": "one of the ceramic capacitors that feed the switches",
+   "value": "4.7uF 100V",
+   "maker": "MURATA",
+   "number": "GRJ31CC72A475KE01K",
+   "package": "C1206_NOBORDER",
+   "at": [ 16.8, 16.1, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "V+" ],
+    [ "P$2", "P$2", "V-" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   }
+  },
+  {
+   "ref": "R38",
+   "block": "5 V",
+   "does": "ties the mode",
+   "value": "0",
+   "maker": null,
+   "number": "MF-RES-0402-0",
+   "package": "R0402",
+   "at": [ 39.0, 11.5, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "GND" ],
+    [ "P$2", "P$2", "N_24" ]
+   ]
+  },
+  {
+   "ref": "U2",
+   "block": "3.3 V",
+   "does": "converter, 5 V to 3.3 V",
+   "value": "ADP5301ACBZ-4-R7",
+   "maker": null,
+   "number": "ADP5301ACBZ-4-R7",
+   "package": "BGA9C50P3X3_165X187X66",
+   "at": [ 42.1, 19.8, 270.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "A1", "SW", "3V3_SWITCH" ],
+    [ "A2", "PVIN", "+5V" ],
+    [ "A3", "EN", "+5V" ],
+    [ "B1", "PGND", "GND" ],
+    [ "B2", "AGND", "GND" ],
+    [ "B3", "SYNC/_MODE", "N_26" ],
+    [ "C1", "VOUTOK", null ],
+    [ "C2", "FB", "+3V3" ],
+    [ "C3", "VID", null ]
+   ]
+  },
+  {
+   "ref": "R39",
+   "block": "3.3 V",
+   "does": "ties the mode",
+   "value": "0",
+   "maker": null,
+   "number": "MF-RES-0402-0",
+   "package": "R0402",
+   "at": [ 43.9, 18.2, 270.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "N_26" ],
+    [ "P$2", "P$2", "+5V" ]
+   ]
+  },
+  {
+   "ref": "L2",
+   "block": "3.3 V",
+   "does": "coil of that converter",
+   "value": "74479887222A",
+   "maker": "WURTH",
+   "number": "74479887222A",
+   "package": "IND_1008_WE-PMI_WRE",
+   "at": [ 39.4, 20.3, 270.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "3V3_SWITCH" ]
+   ]
+  },
+  {
+   "ref": "C23",
+   "block": "3.3 V",
+   "does": "holds 3.3 V beside a chip",
+   "value": "1uF",
+   "maker": null,
+   "number": "MF-CAP-0402-1uF",
+   "package": "C0402",
+   "at": [ 39.9, 23.2, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+3V3" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "C87",
+   "block": "3.3 V",
+   "does": "holds 3.3 V beside a chip",
+   "value": "0.1uF",
+   "maker": null,
+   "number": "MF-CAP-0402-0.1uF",
+   "package": "C0402",
+   "at": [ 26.08, 33.62, 90.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "+3V3" ],
+    [ "P$2", "P$2", "GND" ]
+   ]
+  },
+  {
+   "ref": "D13",
+   "block": "not used by us",
+   "does": "in the lines of a second sensor",
+   "value": "BAT41KFILM",
+   "maker": "ST",
+   "number": "BAT41KFILM",
+   "package": "SODFL1608X70N",
+   "at": [ 24.2, 41.7, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "K", "N_27" ],
+    [ "2", "A", "AUX1_I2C_PULLUP" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "memory"
+   }
+  },
+  {
+   "ref": "D14",
+   "block": "not used by us",
+   "does": "in the lines of a second sensor",
+   "value": "BAT41KFILM",
+   "maker": "ST",
+   "number": "BAT41KFILM",
+   "package": "SODFL1608X70N",
+   "at": [ 24.2, 40.4, 0.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "K", "N_25" ],
+    [ "2", "A", "AUX1_I2C_PULLUP" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "memory"
+   }
+  },
+  {
+   "ref": "D15",
+   "block": "sensor lines",
+   "does": "in the lines of the motor's angle sensor",
+   "value": "BAT41KFILM",
+   "maker": "ST",
+   "number": "BAT41KFILM",
+   "package": "SODFL1608X70N",
+   "at": [ 10.8, 44.6, 270.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "K", "N_28" ],
+    [ "2", "A", "AUX2_I2C_PULLUP" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "memory"
+   }
+  },
+  {
+   "ref": "D16",
+   "block": "sensor lines",
+   "does": "in the lines of the motor's angle sensor",
+   "value": "BAT41KFILM",
+   "maker": "ST",
+   "number": "BAT41KFILM",
+   "package": "SODFL1608X70N",
+   "at": [ 11.2, 41.4, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "1", "K", "N_29" ],
+    [ "2", "A", "AUX2_I2C_PULLUP" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "memory"
+   }
+  },
+  {
+   "ref": "CAN_DBG",
+   "block": "CAN",
+   "does": "closing resistor or test holes of the data line",
+   "value": "1X3",
+   "maker": null,
+   "number": null,
+   "package": "1X3",
+   "at": [ 9.0, 2.7, 0.0, "front" ],
+   "fitted": false,
+   "pins": [
+    [ "1", "1", "CAN_P" ],
+    [ "2", "2", "CAN_N" ],
+    [ "3", "3", "GND" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "AUX2H",
+   "block": "our wires",
+   "does": "the motor's own angle sensor",
+   "value": "PH2X4",
+   "maker": null,
+   "number": null,
+   "package": "PH2X4",
+   "at": [ 7.2, 45.2, 0.0, "front" ],
+   "fitted": false,
+   "pins": [
+    [ "P$1", "1", "AUX2P_D" ],
+    [ "P$2", "2", "+5V" ],
+    [ "P$3", "3", "AUX2P_C" ],
+    [ "P$4", "4", "+3V3" ],
+    [ "P$5", "5", "AUX2P_B" ],
+    [ "P$6", "6", "GND" ],
+    [ "P$7", "7", "AUX2P_A" ],
+    [ "P$8", "8", "AUX2P_A" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "TEMP",
+   "block": "our wires",
+   "does": "warmth of the motor's winding",
+   "value": "1X2",
+   "maker": null,
+   "number": null,
+   "package": "1X2",
+   "at": [ 39.2, 42.7, 90.0, "front" ],
+   "fitted": false,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "VTEMP_MOT" ]
+   ],
+   "left_out": "by the maker: an empty place, a hole or bare copper"
+  },
+  {
+   "ref": "R40",
+   "block": "not used by us",
+   "does": "belongs to a part we do not use",
+   "value": "0",
+   "maker": null,
+   "number": "MF-RES-0402-0",
+   "package": "R0402",
+   "at": [ 27.5, 23.2, 180.0, "back" ],
+   "fitted": true,
+   "pins": [
+    [ "P$1", "P$1", "N_3" ],
+    [ "P$2", "P$2", "+3V3" ]
+   ]
+  }
+ ],
+ "sockets": [
+  {
+   "ref": "A",
+   "pin": "1",
+   "pieces": [
+    "boards/big_solder[0]",
+    "boards/big_solder[5]"
+   ],
+   "rows": [ "ankle motor phase 1", "knee motor phase 1" ]
+  },
+  {
+   "ref": "VN",
+   "pin": "1",
+   "pieces": [
+    "boards/big_solder[1]",
+    "boards/big_solder[6]"
+   ],
+   "rows": [ "ankle drive power minus", "knee drive power minus" ]
+  },
+  {
+   "ref": "B",
+   "pin": "1",
+   "pieces": [
+    "boards/big_solder[2]",
+    "boards/big_solder[7]"
+   ],
+   "rows": [ "ankle motor phase 2", "knee motor phase 2" ]
+  },
+  {
+   "ref": "VP",
+   "pin": "1",
+   "pieces": [
+    "boards/big_solder[3]",
+    "boards/big_solder[8]"
+   ],
+   "rows": [ "ankle drive power plus", "knee drive power plus" ]
+  },
+  {
+   "ref": "C",
+   "pin": "1",
+   "pieces": [
+    "boards/big_solder[4]",
+    "boards/big_solder[9]"
+   ],
+   "rows": [ "ankle motor phase 3", "knee motor phase 3" ]
+  },
+  {
+   "ref": "CAN2",
+   "pin": "1",
+   "rows": [ null, null ],
+   "todo": "CAN high"
+  },
+  {
+   "ref": "CAN2",
+   "pin": "2",
+   "rows": [ null, null ],
+   "todo": "CAN low"
+  },
+  {
+   "ref": "CAN2",
+   "pin": "3",
+   "rows": [ null, null ],
+   "todo": "ground: our port asks for three wires, the loom draws two for each drive"
+  },
+  {
+   "ref": "AUX2H",
+   "pin": "P$4",
+   "rows": [ "ankle motor angle, 3.3 V", "knee motor angle, 3.3 V" ],
+   "todo": "the solder in this hole is not drawn"
+  },
+  {
+   "ref": "AUX2H",
+   "pin": "P$6",
+   "rows": [ "ankle motor angle, ground", "knee motor angle, ground" ],
+   "todo": "the solder in this hole is not drawn"
+  },
+  {
+   "ref": "AUX2H",
+   "pin": "P$7",
+   "rows": [ "ankle motor angle, clock", "knee motor angle, clock" ],
+   "todo": "the solder in this hole is not drawn"
+  },
+  {
+   "ref": "AUX2H",
+   "pin": "P$5",
+   "rows": [ "ankle motor angle, data out of the chip", "knee motor angle, data out of the chip" ],
+   "todo": "the solder in this hole is not drawn"
+  },
+  {
+   "ref": "AUX2H",
+   "pin": "P$3",
+   "rows": [ "ankle motor angle, data into the chip", "knee motor angle, data into the chip" ],
+   "todo": "the solder in this hole is not drawn"
+  },
+  {
+   "ref": "AUX2H",
+   "pin": "P$1",
+   "rows": [ "ankle motor angle, chip select", "knee motor angle, chip select" ],
+   "todo": "the solder in this hole is not drawn"
+  },
+  {
+   "ref": "TEMP",
+   "pin": "2",
+   "rows": [ "ankle winding warmth", "knee winding warmth" ],
+   "todo": "the solder in this hole is not drawn; the sensor's other end is fed with 3.3 V from the angle board, as this divider wants it"
+  }
+ ],
+ "open": [ "Data line: R37 is an empty place as delivered. Agreed: we solder 120 ohm there on both drives, the two ends of the line; the main board sits in the middle without one. The step for it is not in the order of building yet.", "Data line: three wires to each drive are agreed, two are drawn.", "Surge diode D12 stands at 51 V and holds at 82 V under its full pulse, the switches are made for 80 V (all from memory): it does not guard them by itself. What does is the two large capacitors and the software's stop at 54 V.", "The winding's sensor: 10 kohm (R19) stands below it. Agreed sensor: 47 kohm at 25 C, beta 4050 (from memory, not checked against its sheet); its table in the software is not written.", "R15, size 0402, sees up to 52 V at the software's stop; such sizes are commonly allowed 50 V (from memory). At a full pack of 42 V it is inside. The maker sells the board for 54 V.", "Nothing outside its own software stops this drive: no enable wire goes to the main board. If the main board falls silent only the drive's own time limit helps: 0.1 s as delivered, then up to 5 Nm against turning (mode 12). We ask for 10 ms and mode 15, leads joined: analysis/leg2/states.json, silence." ]
+}

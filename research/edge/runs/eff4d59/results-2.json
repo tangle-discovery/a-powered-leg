@@ -1,0 +1,26 @@
+{
+ "walker": "eff4d59",
+ "speeds": "downward m/s at first touch",
+ "people": "Choi, Wakeling, Robinovitch 2015: pelvis 2.14 (SD 0.63), head 2.91 (0.86), hand 2.87 (1.60); head struck 12 of 25",
+ "band": { "pelvis": [ 1.5, 3.1 ], "head": [ 2, 4.2 ], "hand": [ 1.3, 4.9 ] },
+ "gate": {
+  "forward": {
+   "falls": 0,
+   "pelvis": { "landed": 0, "n": 0, "passes": false },
+   "head": { "landed": 0, "n": 0, "passes": false },
+   "hand": { "landed": 0, "n": 0, "passes": false },
+   "pelvis_before_head": 0,
+   "bounced_over_10_cm": 0,
+   "first": {}
+  },
+  "backward": {
+   "falls": 42,
+   "pelvis": { "landed": 42, "n": 42, "mean": 2.4, "lo": 2.08, "hi": 2.71, "passes": true },
+   "head": { "landed": 42, "n": 42, "mean": 5.59, "lo": 5.35, "hi": 5.84, "passes": false },
+   "hand": { "landed": 8, "n": 8, "mean": 2.3, "lo": 1.89, "hi": 2.75, "passes": true },
+   "pelvis_before_head": 36,
+   "bounced_over_10_cm": 0,
+   "first": { "pelvis": 36, "head": 5, "elbow": 1 }
+  }
+ }
+}

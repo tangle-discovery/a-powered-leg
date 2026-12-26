@@ -1,0 +1,328 @@
+{
+ "0.8 l/s": {
+  "Pa": {
+   "filter_assumed": 7,
+   "inlet_4cm2": 4,
+   "ribs": 16,
+   "under_the_pack_4cm2": 3,
+   "past_the_cans": 1,
+   "collars": 1,
+   "inside_frame_to_rim": 11,
+   "guard_duct": 12,
+   "way_back_in": 3,
+   "exits": 1
+  },
+  "all": 58,
+  "with_30_pct": 76,
+  "ribs": {
+   "W_K": 0.54,
+   "Pa": 16.09,
+   "slots": 10,
+   "grams": 30.88,
+   "narrow_cm2": 2.55
+  },
+  "fan_full_speed_Pa": {
+   "15 deep, 9GA0412P7G001": [
+    179,
+    125
+   ],
+   "20 deep, 9GA0412P6G001, does not fit": [
+    300,
+    210
+   ]
+  },
+  "boards_35_C": {
+   "level": {
+    "field": 49,
+    "ankle": 63,
+    "knee": 59
+   },
+   "floors_3": {
+    "field": 50,
+    "ankle": 68,
+    "knee": 64
+   },
+   "floors_10": {
+    "field": 52,
+    "ankle": 71,
+    "knee": 67
+   }
+  }
+ },
+ "1.0 l/s": {
+  "Pa": {
+   "filter_assumed": 8,
+   "inlet_4cm2": 6,
+   "ribs": 23,
+   "under_the_pack_4cm2": 5,
+   "past_the_cans": 1,
+   "collars": 2,
+   "inside_frame_to_rim": 17,
+   "guard_duct": 15,
+   "way_back_in": 4,
+   "exits": 2
+  },
+  "all": 83,
+  "with_30_pct": 108,
+  "ribs": {
+   "W_K": 0.6,
+   "Pa": 22.74,
+   "slots": 10,
+   "grams": 30.88,
+   "narrow_cm2": 2.55
+  },
+  "fan_full_speed_Pa": {
+   "15 deep, 9GA0412P7G001": [
+    176,
+    123
+   ],
+   "20 deep, 9GA0412P6G001, does not fit": [
+    295,
+    207
+   ]
+  },
+  "boards_35_C": {
+   "level": {
+    "field": 48,
+    "ankle": 62,
+    "knee": 58
+   },
+   "floors_3": {
+    "field": 49,
+    "ankle": 67,
+    "knee": 63
+   },
+   "floors_10": {
+    "field": 51,
+    "ankle": 70,
+    "knee": 66
+   }
+  }
+ },
+ "1.15 l/s": {
+  "Pa": {
+   "filter_assumed": 10,
+   "inlet_4cm2": 8,
+   "ribs": 28,
+   "under_the_pack_4cm2": 7,
+   "past_the_cans": 1,
+   "collars": 2,
+   "inside_frame_to_rim": 22,
+   "guard_duct": 17,
+   "way_back_in": 6,
+   "exits": 2
+  },
+  "all": 104,
+  "with_30_pct": 135,
+  "ribs": {
+   "W_K": 0.64,
+   "Pa": 28.4,
+   "slots": 10,
+   "grams": 30.88,
+   "narrow_cm2": 2.55
+  },
+  "fan_full_speed_Pa": {
+   "15 deep, 9GA0412P7G001": [
+    174,
+    122
+   ],
+   "20 deep, 9GA0412P6G001, does not fit": [
+    292,
+    204
+   ]
+  },
+  "boards_35_C": {
+   "level": {
+    "field": 48,
+    "ankle": 62,
+    "knee": 57
+   },
+   "floors_3": {
+    "field": 49,
+    "ankle": 67,
+    "knee": 63
+   },
+   "floors_10": {
+    "field": 50,
+    "ankle": 69,
+    "knee": 66
+   }
+  }
+ },
+ "1.3 l/s": {
+  "Pa": {
+   "filter_assumed": 11,
+   "inlet_4cm2": 10,
+   "ribs": 35,
+   "under_the_pack_4cm2": 9,
+   "past_the_cans": 2,
+   "collars": 3,
+   "inside_frame_to_rim": 28,
+   "guard_duct": 20,
+   "way_back_in": 7,
+   "exits": 3
+  },
+  "all": 127,
+  "with_30_pct": 165,
+  "ribs": {
+   "W_K": 0.67,
+   "Pa": 34.66,
+   "slots": 10,
+   "grams": 30.88,
+   "narrow_cm2": 2.55
+  },
+  "fan_full_speed_Pa": {
+   "15 deep, 9GA0412P7G001": [
+    171,
+    120
+   ],
+   "20 deep, 9GA0412P6G001, does not fit": [
+    288,
+    202
+   ]
+  },
+  "boards_35_C": {
+   "level": {
+    "field": 47,
+    "ankle": 61,
+    "knee": 57
+   },
+   "floors_3": {
+    "field": 48,
+    "ankle": 66,
+    "knee": 62
+   },
+   "floors_10": {
+    "field": 50,
+    "ankle": 69,
+    "knee": 65
+   }
+  }
+ },
+ "shell 0 forward, 1.0 l/s": {
+  "all": 98,
+  "W_K": 0.53
+ },
+ "shell 2 forward, 1.0 l/s": {
+  "all": 88,
+  "W_K": 0.57
+ },
+ "shell 6 forward, 1.0 l/s": {
+  "all": 80,
+  "W_K": 0.61
+ },
+ "speed for 1.0 l/s": {
+  "part": 0.83,
+  "rpm": 10900.0,
+  "W_two": 2.3,
+  "dBA_two": 41
+ },
+ "floors to 68 C at 80 kg, 35 C, 1.0 l/s": 4.6,
+ "one dead, flap, speed 0.83": {
+  "l_s": 0.63,
+  "W_K": 0.48,
+  "level": {
+   "field": 51,
+   "ankle": 65,
+   "knee": 60
+  },
+  "floors_3": {
+   "field": 52,
+   "ankle": 69,
+   "knee": 66
+  },
+  "floors_to_68": 1.8
+ },
+ "one dead, flap, speed 1.00": {
+  "l_s": 0.78,
+  "W_K": 0.53,
+  "level": {
+   "field": 50,
+   "ankle": 63,
+   "knee": 59
+  },
+  "floors_3": {
+   "field": 50,
+   "ankle": 68,
+   "knee": 64
+  },
+  "floors_to_68": 2.8
+ },
+ "one dead, no flap, rotor 5 heads, speed 0.83": {
+  "l_s": 0.44,
+  "W_K": 0.39,
+  "level": {
+   "field": 54,
+   "ankle": 67,
+   "knee": 62
+  },
+  "floors_3": {
+   "field": 55,
+   "ankle": 72,
+   "knee": 68
+  },
+  "floors_to_68": 0.6
+ },
+ "one dead, no flap, rotor 5 heads, speed 1.00": {
+  "l_s": 0.55,
+  "W_K": 0.44,
+  "level": {
+   "field": 52,
+   "ankle": 65,
+   "knee": 61
+  },
+  "floors_3": {
+   "field": 53,
+   "ankle": 70,
+   "knee": 66
+  },
+  "floors_to_68": 1.3
+ },
+ "one dead, no flap, rotor 20 heads, speed 0.83": {
+  "l_s": 0.44,
+  "W_K": 0.39,
+  "level": {
+   "field": 54,
+   "ankle": 67,
+   "knee": 62
+  },
+  "floors_3": {
+   "field": 55,
+   "ankle": 72,
+   "knee": 68
+  },
+  "floors_to_68": 0.7
+ },
+ "one dead, no flap, rotor 20 heads, speed 1.00": {
+  "l_s": 0.55,
+  "W_K": 0.44,
+  "level": {
+   "field": 52,
+   "ankle": 65,
+   "knee": 61
+  },
+  "floors_3": {
+   "field": 53,
+   "ankle": 70,
+   "knee": 66
+  },
+  "floors_to_68": 1.3
+ },
+ "most air, filter 1 times its clean loss": {
+  "unlucky fans": 1.26,
+  "as printed": 1.53
+ },
+ "most air, filter 2 times its clean loss": {
+  "unlucky fans": 1.2,
+  "as printed": 1.47
+ },
+ "most air, filter 4 times its clean loss": {
+  "unlucky fans": 1.09,
+  "as printed": 1.36
+ },
+ "most air, filter 8 times its clean loss": {
+  "unlucky fans": 0.91,
+  "as printed": 1.16
+ },
+ "areas": "rear edge of the frame 1.59 cm2 a side, measured on the solid 24 Dec 14:06; guard duct 4 x 60 mm, way back in 2.2 cm2 a side, inlet 3.8 cm2: from the drawing only"
+}

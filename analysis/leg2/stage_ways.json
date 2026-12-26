@@ -1,0 +1,2755 @@
+{
+ "source": "https://github.com/mjbots/moteus/tree/5d9c6693123a68a71894b2b1acdaa12868313307",
+ "floor": {
+  "steps": 17,
+  "strides": 8.5
+ },
+ "frame_and_air_C": 60,
+ "limit_C": 140.0,
+ "wired_in_the_solids": "delta-parallel",
+ "top_W_K": {
+  "knee": 0.029117647058823533,
+  "ankle": 0.029117647058823533
+ },
+ "back_W_K_high_low": [
+  0.023290781804995747,
+  0.006419213973799125
+ ],
+ "x1_top_W_K": 0.1,
+ "check": {
+  "loss_W_9A": {
+   "model": 2.84,
+   "his_table": 3.64,
+   "miss_pct": -22
+  },
+  "loss_W_26A": {
+   "model": 10.15,
+   "his_table": 14.65,
+   "miss_pct": -31
+  },
+  "loss_W_40A": {
+   "model": 19.58,
+   "his_table": 30.67,
+   "miss_pct": -36
+  },
+  "bare_9A_25C": {
+   "his_board_C": 67.6,
+   "his_limit_C": 60.0,
+   "model_thermistor_C": 68.9,
+   "model_copper_C": [
+    68.6,
+    66.7,
+    69.0,
+    70.5,
+    67.0,
+    63.4
+   ],
+   "his_K_W": 11.7,
+   "model_K_W": 15.5,
+   "model_junction_C": 75.8
+  },
+  "best_cooled_26A_25C": {
+   "his_board_C": 69.0
+  },
+  "what_his_heat_sink_says": {
+   "sink_and_joint_K_W": 18.7,
+   "ours_top_to_frame_K_W": {
+    "ankle": 9.3,
+    "knee": 10.8
+   },
+   "note": "his number holds a still-air sink 40x40x30 as well, so his joint alone is better than that; it does not contradict ours"
+  }
+ },
+ "ankle_heat_share_in_swing": 0.58,
+ "ways": {
+  "as drawn: n1, delta, comb on top": {
+   "kg_without_end": null,
+   "kg_10_floors": null,
+   "kg_3_floors": null,
+   "by_kg": {
+    "60": {
+     "knee": {
+      "level_C": 83,
+      "climb_forever_C": 109,
+      "W": 4.9,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 73.0,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 90,
+      "climb_forever_C": 223,
+      "W": 17.3,
+      "floors_to_140C": 0.2,
+      "short_Nm": 4.1,
+      "of_Nm": 70.7,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "70": {
+     "knee": {
+      "level_C": 86,
+      "climb_forever_C": 122,
+      "W": 6.2,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 85.1,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 100,
+      "climb_forever_C": 219,
+      "W": 16.9,
+      "floors_to_140C": 0.1,
+      "short_Nm": 4.2,
+      "of_Nm": 82.5,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "80": {
+     "knee": {
+      "level_C": 90,
+      "climb_forever_C": 139,
+      "W": 7.7,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 97.3,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 114,
+      "climb_forever_C": 219,
+      "W": 16.8,
+      "floors_to_140C": 0.1,
+      "short_Nm": 4.2,
+      "of_Nm": 94.3,
+      "fast_walk_short_Nm": 3.6
+     }
+    },
+    "90": {
+     "knee": {
+      "level_C": 95,
+      "climb_forever_C": 161,
+      "W": 9.8,
+      "floors_to_140C": 1.7,
+      "short_Nm": 0.0,
+      "of_Nm": 109.5,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 137,
+      "climb_forever_C": 222,
+      "W": 17.1,
+      "floors_to_140C": 0.1,
+      "short_Nm": 4.3,
+      "of_Nm": 106.1,
+      "fast_walk_short_Nm": 15.4
+     }
+    },
+    "100": {
+     "knee": {
+      "level_C": 100,
+      "climb_forever_C": 180,
+      "W": 11.6,
+      "floors_to_140C": 0.6,
+      "short_Nm": 11.6,
+      "of_Nm": 121.6,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 162,
+      "climb_forever_C": 228,
+      "W": 18.0,
+      "floors_to_140C": 0.0,
+      "short_Nm": 4.3,
+      "of_Nm": 117.9,
+      "fast_walk_short_Nm": 27.2
+     }
+    },
+    "110": {
+     "knee": {
+      "level_C": 105,
+      "climb_forever_C": 194,
+      "W": 13.0,
+      "floors_to_140C": 0.1,
+      "short_Nm": 23.7,
+      "of_Nm": 133.8,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 174,
+      "climb_forever_C": 238,
+      "W": 19.3,
+      "floors_to_140C": 0.0,
+      "short_Nm": 8.9,
+      "of_Nm": 129.7,
+      "fast_walk_short_Nm": 41.5
+     }
+    },
+    "120": {
+     "knee": {
+      "level_C": 112,
+      "climb_forever_C": 207,
+      "W": 14.3,
+      "floors_to_140C": 0.0,
+      "short_Nm": 35.9,
+      "of_Nm": 145.9,
+      "fast_walk_short_Nm": 5.2
+     },
+     "ankle": {
+      "level_C": 183,
+      "climb_forever_C": 247,
+      "W": 20.5,
+      "floors_to_140C": 0.0,
+      "short_Nm": 18.2,
+      "of_Nm": 141.4,
+      "fast_walk_short_Nm": 57.4
+     }
+    }
+   }
+  },
+  "1 plate on the board's back as well": {
+   "kg_without_end": null,
+   "kg_10_floors": null,
+   "kg_3_floors": null,
+   "by_kg": {
+    "60": {
+     "knee": {
+      "level_C": 77,
+      "climb_forever_C": 97,
+      "W": 4.9,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 73.0,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 83,
+      "climb_forever_C": 183,
+      "W": 16.6,
+      "floors_to_140C": 0.4,
+      "short_Nm": 4.1,
+      "of_Nm": 70.7,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "70": {
+     "knee": {
+      "level_C": 80,
+      "climb_forever_C": 107,
+      "W": 6.1,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 85.1,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 91,
+      "climb_forever_C": 181,
+      "W": 16.2,
+      "floors_to_140C": 0.4,
+      "short_Nm": 4.2,
+      "of_Nm": 82.5,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "80": {
+     "knee": {
+      "level_C": 83,
+      "climb_forever_C": 120,
+      "W": 7.6,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 97.3,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 103,
+      "climb_forever_C": 180,
+      "W": 16.1,
+      "floors_to_140C": 0.2,
+      "short_Nm": 4.2,
+      "of_Nm": 94.3,
+      "fast_walk_short_Nm": 3.6
+     }
+    },
+    "90": {
+     "knee": {
+      "level_C": 86,
+      "climb_forever_C": 136,
+      "W": 9.5,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 109.5,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 121,
+      "climb_forever_C": 182,
+      "W": 16.4,
+      "floors_to_140C": 0.1,
+      "short_Nm": 4.3,
+      "of_Nm": 106.1,
+      "fast_walk_short_Nm": 15.4
+     }
+    },
+    "100": {
+     "knee": {
+      "level_C": 90,
+      "climb_forever_C": 150,
+      "W": 11.2,
+      "floors_to_140C": 1.7,
+      "short_Nm": 11.6,
+      "of_Nm": 121.6,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 140,
+      "climb_forever_C": 186,
+      "W": 17.2,
+      "floors_to_140C": 0.1,
+      "short_Nm": 4.3,
+      "of_Nm": 117.9,
+      "fast_walk_short_Nm": 27.2
+     }
+    },
+    "110": {
+     "knee": {
+      "level_C": 95,
+      "climb_forever_C": 160,
+      "W": 12.5,
+      "floors_to_140C": 0.7,
+      "short_Nm": 23.7,
+      "of_Nm": 133.8,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 149,
+      "climb_forever_C": 193,
+      "W": 18.4,
+      "floors_to_140C": 0.1,
+      "short_Nm": 8.9,
+      "of_Nm": 129.7,
+      "fast_walk_short_Nm": 41.5
+     }
+    },
+    "120": {
+     "knee": {
+      "level_C": 99,
+      "climb_forever_C": 169,
+      "W": 13.7,
+      "floors_to_140C": 0.4,
+      "short_Nm": 35.9,
+      "of_Nm": 145.9,
+      "fast_walk_short_Nm": 5.2
+     },
+     "ankle": {
+      "level_C": 156,
+      "climb_forever_C": 199,
+      "W": 19.4,
+      "floors_to_140C": 0.1,
+      "short_Nm": 18.2,
+      "of_Nm": 141.4,
+      "fast_walk_short_Nm": 57.4
+     }
+    }
+   }
+  },
+  "3 x1, delta, comb on top": {
+   "kg_without_end": 120,
+   "kg_10_floors": 120,
+   "kg_3_floors": 120,
+   "by_kg": {
+    "60": {
+     "knee": {
+      "level_C": 75,
+      "climb_forever_C": 87,
+      "W": 4.2,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 73.0,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 77,
+      "climb_forever_C": 125,
+      "W": 11.4,
+      "floors_to_140C": null,
+      "short_Nm": 4.1,
+      "of_Nm": 70.7,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "70": {
+     "knee": {
+      "level_C": 77,
+      "climb_forever_C": 93,
+      "W": 4.9,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 85.1,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 82,
+      "climb_forever_C": 124,
+      "W": 11.2,
+      "floors_to_140C": null,
+      "short_Nm": 4.2,
+      "of_Nm": 82.5,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "80": {
+     "knee": {
+      "level_C": 79,
+      "climb_forever_C": 100,
+      "W": 5.9,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 97.3,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 88,
+      "climb_forever_C": 123,
+      "W": 11.1,
+      "floors_to_140C": null,
+      "short_Nm": 4.2,
+      "of_Nm": 94.3,
+      "fast_walk_short_Nm": 3.6
+     }
+    },
+    "90": {
+     "knee": {
+      "level_C": 81,
+      "climb_forever_C": 108,
+      "W": 7.1,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 109.5,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 96,
+      "climb_forever_C": 124,
+      "W": 11.2,
+      "floors_to_140C": null,
+      "short_Nm": 4.3,
+      "of_Nm": 106.1,
+      "fast_walk_short_Nm": 15.4
+     }
+    },
+    "100": {
+     "knee": {
+      "level_C": 83,
+      "climb_forever_C": 115,
+      "W": 8.0,
+      "floors_to_140C": null,
+      "short_Nm": 11.6,
+      "of_Nm": 121.6,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 105,
+      "climb_forever_C": 125,
+      "W": 11.6,
+      "floors_to_140C": null,
+      "short_Nm": 4.3,
+      "of_Nm": 117.9,
+      "fast_walk_short_Nm": 27.2
+     }
+    },
+    "110": {
+     "knee": {
+      "level_C": 86,
+      "climb_forever_C": 120,
+      "W": 8.8,
+      "floors_to_140C": null,
+      "short_Nm": 23.7,
+      "of_Nm": 133.8,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 110,
+      "climb_forever_C": 127,
+      "W": 12.2,
+      "floors_to_140C": null,
+      "short_Nm": 8.9,
+      "of_Nm": 129.7,
+      "fast_walk_short_Nm": 41.5
+     }
+    },
+    "120": {
+     "knee": {
+      "level_C": 89,
+      "climb_forever_C": 124,
+      "W": 9.5,
+      "floors_to_140C": null,
+      "short_Nm": 35.9,
+      "of_Nm": 145.9,
+      "fast_walk_short_Nm": 5.2
+     },
+     "ankle": {
+      "level_C": 113,
+      "climb_forever_C": 129,
+      "W": 12.7,
+      "floors_to_140C": null,
+      "short_Nm": 18.2,
+      "of_Nm": 141.4,
+      "fast_walk_short_Nm": 57.4
+     }
+    }
+   }
+  },
+  "4a n1, 15 kHz": {
+   "kg_without_end": null,
+   "kg_10_floors": null,
+   "kg_3_floors": null,
+   "by_kg": {
+    "60": {
+     "knee": {
+      "level_C": 78,
+      "climb_forever_C": 102,
+      "W": 4.2,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 73.0,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 84,
+      "climb_forever_C": 205,
+      "W": 15.4,
+      "floors_to_140C": 0.5,
+      "short_Nm": 4.1,
+      "of_Nm": 70.7,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "70": {
+     "knee": {
+      "level_C": 81,
+      "climb_forever_C": 114,
+      "W": 5.3,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 85.1,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 93,
+      "climb_forever_C": 202,
+      "W": 15.0,
+      "floors_to_140C": 0.4,
+      "short_Nm": 4.2,
+      "of_Nm": 82.5,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "80": {
+     "knee": {
+      "level_C": 85,
+      "climb_forever_C": 129,
+      "W": 6.7,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 97.3,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 107,
+      "climb_forever_C": 202,
+      "W": 15.0,
+      "floors_to_140C": 0.2,
+      "short_Nm": 4.2,
+      "of_Nm": 94.3,
+      "fast_walk_short_Nm": 3.6
+     }
+    },
+    "90": {
+     "knee": {
+      "level_C": 89,
+      "climb_forever_C": 149,
+      "W": 8.6,
+      "floors_to_140C": 3.6,
+      "short_Nm": 0.0,
+      "of_Nm": 109.5,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 127,
+      "climb_forever_C": 205,
+      "W": 15.3,
+      "floors_to_140C": 0.1,
+      "short_Nm": 4.3,
+      "of_Nm": 106.1,
+      "fast_walk_short_Nm": 15.4
+     }
+    },
+    "100": {
+     "knee": {
+      "level_C": 93,
+      "climb_forever_C": 167,
+      "W": 10.2,
+      "floors_to_140C": 1.3,
+      "short_Nm": 11.6,
+      "of_Nm": 121.6,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 150,
+      "climb_forever_C": 211,
+      "W": 16.1,
+      "floors_to_140C": 0.1,
+      "short_Nm": 4.3,
+      "of_Nm": 117.9,
+      "fast_walk_short_Nm": 27.2
+     }
+    },
+    "110": {
+     "knee": {
+      "level_C": 98,
+      "climb_forever_C": 180,
+      "W": 11.5,
+      "floors_to_140C": 0.7,
+      "short_Nm": 23.7,
+      "of_Nm": 133.8,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 161,
+      "climb_forever_C": 220,
+      "W": 17.4,
+      "floors_to_140C": 0.0,
+      "short_Nm": 8.9,
+      "of_Nm": 129.7,
+      "fast_walk_short_Nm": 41.5
+     }
+    },
+    "120": {
+     "knee": {
+      "level_C": 104,
+      "climb_forever_C": 191,
+      "W": 12.7,
+      "floors_to_140C": 0.3,
+      "short_Nm": 35.9,
+      "of_Nm": 145.9,
+      "fast_walk_short_Nm": 5.2
+     },
+     "ankle": {
+      "level_C": 170,
+      "climb_forever_C": 228,
+      "W": 18.4,
+      "floors_to_140C": 0.0,
+      "short_Nm": 18.2,
+      "of_Nm": 141.4,
+      "fast_walk_short_Nm": 57.4
+     }
+    }
+   }
+  },
+  "4b n1, gates twice as strong": {
+   "kg_without_end": null,
+   "kg_10_floors": null,
+   "kg_3_floors": null,
+   "by_kg": {
+    "60": {
+     "knee": {
+      "level_C": 78,
+      "climb_forever_C": 100,
+      "W": 4.1,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 73.0,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 84,
+      "climb_forever_C": 201,
+      "W": 15.0,
+      "floors_to_140C": 0.6,
+      "short_Nm": 4.1,
+      "of_Nm": 70.7,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "70": {
+     "knee": {
+      "level_C": 81,
+      "climb_forever_C": 112,
+      "W": 5.2,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 85.1,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 93,
+      "climb_forever_C": 198,
+      "W": 14.6,
+      "floors_to_140C": 0.5,
+      "short_Nm": 4.2,
+      "of_Nm": 82.5,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "80": {
+     "knee": {
+      "level_C": 84,
+      "climb_forever_C": 127,
+      "W": 6.6,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 97.3,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 106,
+      "climb_forever_C": 198,
+      "W": 14.6,
+      "floors_to_140C": 0.2,
+      "short_Nm": 4.2,
+      "of_Nm": 94.3,
+      "fast_walk_short_Nm": 3.6
+     }
+    },
+    "90": {
+     "knee": {
+      "level_C": 88,
+      "climb_forever_C": 147,
+      "W": 8.4,
+      "floors_to_140C": 4.3,
+      "short_Nm": 0.0,
+      "of_Nm": 109.5,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 126,
+      "climb_forever_C": 201,
+      "W": 14.9,
+      "floors_to_140C": 0.1,
+      "short_Nm": 4.3,
+      "of_Nm": 106.1,
+      "fast_walk_short_Nm": 15.4
+     }
+    },
+    "100": {
+     "knee": {
+      "level_C": 92,
+      "climb_forever_C": 164,
+      "W": 10.0,
+      "floors_to_140C": 1.6,
+      "short_Nm": 11.6,
+      "of_Nm": 121.6,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 149,
+      "climb_forever_C": 207,
+      "W": 15.8,
+      "floors_to_140C": 0.1,
+      "short_Nm": 4.3,
+      "of_Nm": 117.9,
+      "fast_walk_short_Nm": 27.2
+     }
+    },
+    "110": {
+     "knee": {
+      "level_C": 97,
+      "climb_forever_C": 177,
+      "W": 11.3,
+      "floors_to_140C": 0.7,
+      "short_Nm": 23.7,
+      "of_Nm": 133.8,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 159,
+      "climb_forever_C": 217,
+      "W": 17.1,
+      "floors_to_140C": 0.1,
+      "short_Nm": 8.9,
+      "of_Nm": 129.7,
+      "fast_walk_short_Nm": 41.5
+     }
+    },
+    "120": {
+     "knee": {
+      "level_C": 103,
+      "climb_forever_C": 189,
+      "W": 12.4,
+      "floors_to_140C": 0.4,
+      "short_Nm": 35.9,
+      "of_Nm": 145.9,
+      "fast_walk_short_Nm": 5.2
+     },
+     "ankle": {
+      "level_C": 167,
+      "climb_forever_C": 225,
+      "W": 18.1,
+      "floors_to_140C": 0.0,
+      "short_Nm": 18.2,
+      "of_Nm": 141.4,
+      "fast_walk_short_Nm": 57.4
+     }
+    }
+   }
+  },
+  "4c n1, star": {
+   "kg_without_end": 120,
+   "kg_10_floors": 120,
+   "kg_3_floors": 120,
+   "by_kg": {
+    "60": {
+     "knee": {
+      "level_C": 75,
+      "climb_forever_C": 85,
+      "W": 2.6,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 73.0,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 77,
+      "climb_forever_C": 123,
+      "W": 6.9,
+      "floors_to_140C": null,
+      "short_Nm": 4.1,
+      "of_Nm": 70.7,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "70": {
+     "knee": {
+      "level_C": 76,
+      "climb_forever_C": 90,
+      "W": 3.1,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 85.1,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 81,
+      "climb_forever_C": 122,
+      "W": 6.7,
+      "floors_to_140C": null,
+      "short_Nm": 4.2,
+      "of_Nm": 82.5,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "80": {
+     "knee": {
+      "level_C": 78,
+      "climb_forever_C": 96,
+      "W": 3.6,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 97.3,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 86,
+      "climb_forever_C": 122,
+      "W": 6.7,
+      "floors_to_140C": null,
+      "short_Nm": 4.2,
+      "of_Nm": 94.3,
+      "fast_walk_short_Nm": 9.6
+     }
+    },
+    "90": {
+     "knee": {
+      "level_C": 80,
+      "climb_forever_C": 103,
+      "W": 4.3,
+      "floors_to_140C": null,
+      "short_Nm": 1.7,
+      "of_Nm": 109.5,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 94,
+      "climb_forever_C": 122,
+      "W": 6.7,
+      "floors_to_140C": null,
+      "short_Nm": 4.3,
+      "of_Nm": 106.1,
+      "fast_walk_short_Nm": 21.6
+     }
+    },
+    "100": {
+     "knee": {
+      "level_C": 81,
+      "climb_forever_C": 109,
+      "W": 4.8,
+      "floors_to_140C": null,
+      "short_Nm": 13.7,
+      "of_Nm": 121.6,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 103,
+      "climb_forever_C": 124,
+      "W": 7.0,
+      "floors_to_140C": null,
+      "short_Nm": 4.3,
+      "of_Nm": 117.9,
+      "fast_walk_short_Nm": 33.4
+     }
+    },
+    "110": {
+     "knee": {
+      "level_C": 84,
+      "climb_forever_C": 113,
+      "W": 5.3,
+      "floors_to_140C": null,
+      "short_Nm": 25.9,
+      "of_Nm": 133.8,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 106,
+      "climb_forever_C": 127,
+      "W": 7.3,
+      "floors_to_140C": null,
+      "short_Nm": 9.1,
+      "of_Nm": 129.7,
+      "fast_walk_short_Nm": 44.7
+     }
+    },
+    "120": {
+     "knee": {
+      "level_C": 86,
+      "climb_forever_C": 117,
+      "W": 5.7,
+      "floors_to_140C": null,
+      "short_Nm": 38.0,
+      "of_Nm": 145.9,
+      "fast_walk_short_Nm": 5.2
+     },
+     "ankle": {
+      "level_C": 109,
+      "climb_forever_C": 129,
+      "W": 7.6,
+      "floors_to_140C": null,
+      "short_Nm": 18.5,
+      "of_Nm": 141.4,
+      "fast_walk_short_Nm": 57.4
+     }
+    }
+   }
+  },
+  "4d n1, star, 15 kHz": {
+   "kg_without_end": 120,
+   "kg_10_floors": 120,
+   "kg_3_floors": 120,
+   "by_kg": {
+    "60": {
+     "knee": {
+      "level_C": 71,
+      "climb_forever_C": 80,
+      "W": 2.1,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 73.0,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 74,
+      "climb_forever_C": 114,
+      "W": 5.9,
+      "floors_to_140C": null,
+      "short_Nm": 4.1,
+      "of_Nm": 70.7,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "70": {
+     "knee": {
+      "level_C": 73,
+      "climb_forever_C": 85,
+      "W": 2.5,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 85.1,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 77,
+      "climb_forever_C": 113,
+      "W": 5.7,
+      "floors_to_140C": null,
+      "short_Nm": 4.2,
+      "of_Nm": 82.5,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "80": {
+     "knee": {
+      "level_C": 74,
+      "climb_forever_C": 90,
+      "W": 3.0,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 97.3,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 82,
+      "climb_forever_C": 113,
+      "W": 5.7,
+      "floors_to_140C": null,
+      "short_Nm": 4.2,
+      "of_Nm": 94.3,
+      "fast_walk_short_Nm": 9.6
+     }
+    },
+    "90": {
+     "knee": {
+      "level_C": 76,
+      "climb_forever_C": 97,
+      "W": 3.6,
+      "floors_to_140C": null,
+      "short_Nm": 1.7,
+      "of_Nm": 109.5,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 89,
+      "climb_forever_C": 114,
+      "W": 5.8,
+      "floors_to_140C": null,
+      "short_Nm": 4.3,
+      "of_Nm": 106.1,
+      "fast_walk_short_Nm": 21.6
+     }
+    },
+    "100": {
+     "knee": {
+      "level_C": 77,
+      "climb_forever_C": 102,
+      "W": 4.1,
+      "floors_to_140C": null,
+      "short_Nm": 13.7,
+      "of_Nm": 121.6,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 96,
+      "climb_forever_C": 115,
+      "W": 6.0,
+      "floors_to_140C": null,
+      "short_Nm": 4.3,
+      "of_Nm": 117.9,
+      "fast_walk_short_Nm": 33.4
+     }
+    },
+    "110": {
+     "knee": {
+      "level_C": 79,
+      "climb_forever_C": 105,
+      "W": 4.5,
+      "floors_to_140C": null,
+      "short_Nm": 25.9,
+      "of_Nm": 133.8,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 99,
+      "climb_forever_C": 118,
+      "W": 6.3,
+      "floors_to_140C": null,
+      "short_Nm": 9.1,
+      "of_Nm": 129.7,
+      "fast_walk_short_Nm": 44.7
+     }
+    },
+    "120": {
+     "knee": {
+      "level_C": 81,
+      "climb_forever_C": 109,
+      "W": 4.8,
+      "floors_to_140C": null,
+      "short_Nm": 38.0,
+      "of_Nm": 145.9,
+      "fast_walk_short_Nm": 5.2
+     },
+     "ankle": {
+      "level_C": 102,
+      "climb_forever_C": 120,
+      "W": 6.6,
+      "floors_to_140C": null,
+      "short_Nm": 18.5,
+      "of_Nm": 141.4,
+      "fast_walk_short_Nm": 57.4
+     }
+    }
+   }
+  },
+  "4c with losses x 1.45, the maker's older table": {
+   "kg_without_end": null,
+   "kg_10_floors": null,
+   "kg_3_floors": null,
+   "by_kg": {
+    "60": {
+     "knee": {
+      "level_C": 81,
+      "climb_forever_C": 96,
+      "W": 3.8,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 73.0,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 85,
+      "climb_forever_C": 154,
+      "W": 10.2,
+      "floors_to_140C": 2.7,
+      "short_Nm": 4.1,
+      "of_Nm": 70.7,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "70": {
+     "knee": {
+      "level_C": 83,
+      "climb_forever_C": 104,
+      "W": 4.5,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 85.1,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 91,
+      "climb_forever_C": 152,
+      "W": 9.9,
+      "floors_to_140C": 2.7,
+      "short_Nm": 4.2,
+      "of_Nm": 82.5,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "80": {
+     "knee": {
+      "level_C": 86,
+      "climb_forever_C": 112,
+      "W": 5.3,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 97.3,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 99,
+      "climb_forever_C": 152,
+      "W": 9.9,
+      "floors_to_140C": 2.5,
+      "short_Nm": 4.2,
+      "of_Nm": 94.3,
+      "fast_walk_short_Nm": 9.6
+     }
+    },
+    "90": {
+     "knee": {
+      "level_C": 88,
+      "climb_forever_C": 124,
+      "W": 6.3,
+      "floors_to_140C": null,
+      "short_Nm": 1.7,
+      "of_Nm": 109.5,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 110,
+      "climb_forever_C": 153,
+      "W": 10.0,
+      "floors_to_140C": 1.9,
+      "short_Nm": 4.3,
+      "of_Nm": 106.1,
+      "fast_walk_short_Nm": 21.6
+     }
+    },
+    "100": {
+     "knee": {
+      "level_C": 91,
+      "climb_forever_C": 132,
+      "W": 7.1,
+      "floors_to_140C": null,
+      "short_Nm": 13.7,
+      "of_Nm": 121.6,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 123,
+      "climb_forever_C": 155,
+      "W": 10.4,
+      "floors_to_140C": 1.1,
+      "short_Nm": 4.3,
+      "of_Nm": 117.9,
+      "fast_walk_short_Nm": 33.4
+     }
+    },
+    "110": {
+     "knee": {
+      "level_C": 95,
+      "climb_forever_C": 138,
+      "W": 7.8,
+      "floors_to_140C": null,
+      "short_Nm": 25.9,
+      "of_Nm": 133.8,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 128,
+      "climb_forever_C": 159,
+      "W": 10.9,
+      "floors_to_140C": 0.6,
+      "short_Nm": 9.1,
+      "of_Nm": 129.7,
+      "fast_walk_short_Nm": 44.7
+     }
+    },
+    "120": {
+     "knee": {
+      "level_C": 98,
+      "climb_forever_C": 144,
+      "W": 8.4,
+      "floors_to_140C": 5.1,
+      "short_Nm": 38.0,
+      "of_Nm": 145.9,
+      "fast_walk_short_Nm": 5.2
+     },
+     "ankle": {
+      "level_C": 132,
+      "climb_forever_C": 163,
+      "W": 11.4,
+      "floors_to_140C": 0.4,
+      "short_Nm": 18.5,
+      "of_Nm": 141.4,
+      "fast_walk_short_Nm": 57.4
+     }
+    }
+   }
+  },
+  "4d with losses x 1.45": {
+   "kg_without_end": null,
+   "kg_10_floors": 90,
+   "kg_3_floors": 110,
+   "by_kg": {
+    "60": {
+     "knee": {
+      "level_C": 76,
+      "climb_forever_C": 90,
+      "W": 3.1,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 73.0,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 80,
+      "climb_forever_C": 140,
+      "W": 8.7,
+      "floors_to_140C": 18.0,
+      "short_Nm": 4.1,
+      "of_Nm": 70.7,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "70": {
+     "knee": {
+      "level_C": 78,
+      "climb_forever_C": 96,
+      "W": 3.7,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 85.1,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 85,
+      "climb_forever_C": 139,
+      "W": 8.5,
+      "floors_to_140C": null,
+      "short_Nm": 4.2,
+      "of_Nm": 82.5,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "80": {
+     "knee": {
+      "level_C": 80,
+      "climb_forever_C": 104,
+      "W": 4.4,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 97.3,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 92,
+      "climb_forever_C": 139,
+      "W": 8.4,
+      "floors_to_140C": null,
+      "short_Nm": 4.2,
+      "of_Nm": 94.3,
+      "fast_walk_short_Nm": 9.6
+     }
+    },
+    "90": {
+     "knee": {
+      "level_C": 83,
+      "climb_forever_C": 114,
+      "W": 5.3,
+      "floors_to_140C": null,
+      "short_Nm": 1.7,
+      "of_Nm": 109.5,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 102,
+      "climb_forever_C": 140,
+      "W": 8.6,
+      "floors_to_140C": null,
+      "short_Nm": 4.3,
+      "of_Nm": 106.1,
+      "fast_walk_short_Nm": 21.6
+     }
+    },
+    "100": {
+     "knee": {
+      "level_C": 85,
+      "climb_forever_C": 121,
+      "W": 6.1,
+      "floors_to_140C": null,
+      "short_Nm": 13.7,
+      "of_Nm": 121.6,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 114,
+      "climb_forever_C": 142,
+      "W": 8.9,
+      "floors_to_140C": 5.7,
+      "short_Nm": 4.3,
+      "of_Nm": 117.9,
+      "fast_walk_short_Nm": 33.4
+     }
+    },
+    "110": {
+     "knee": {
+      "level_C": 88,
+      "climb_forever_C": 127,
+      "W": 6.6,
+      "floors_to_140C": null,
+      "short_Nm": 25.9,
+      "of_Nm": 133.8,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 118,
+      "climb_forever_C": 146,
+      "W": 9.4,
+      "floors_to_140C": 3.1,
+      "short_Nm": 9.1,
+      "of_Nm": 129.7,
+      "fast_walk_short_Nm": 44.7
+     }
+    },
+    "120": {
+     "knee": {
+      "level_C": 91,
+      "climb_forever_C": 132,
+      "W": 7.2,
+      "floors_to_140C": null,
+      "short_Nm": 38.0,
+      "of_Nm": 145.9,
+      "fast_walk_short_Nm": 5.2
+     },
+     "ankle": {
+      "level_C": 122,
+      "climb_forever_C": 149,
+      "W": 9.9,
+      "floors_to_140C": 2.0,
+      "short_Nm": 18.5,
+      "of_Nm": 141.4,
+      "fast_walk_short_Nm": 57.4
+     }
+    }
+   }
+  },
+  "6 n1, delta, toes up 12 deg at most": {
+   "kg_without_end": null,
+   "kg_10_floors": null,
+   "kg_3_floors": null,
+   "by_kg": {
+    "60": {
+     "knee": {
+      "level_C": 83,
+      "climb_forever_C": 109,
+      "W": 4.9,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 73.0,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 90,
+      "climb_forever_C": 161,
+      "W": 11.3,
+      "floors_to_140C": 1.9,
+      "short_Nm": 0.0,
+      "of_Nm": 70.7,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "70": {
+     "knee": {
+      "level_C": 86,
+      "climb_forever_C": 123,
+      "W": 6.2,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 85.1,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 100,
+      "climb_forever_C": 158,
+      "W": 11.0,
+      "floors_to_140C": 1.9,
+      "short_Nm": 0.0,
+      "of_Nm": 82.5,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "80": {
+     "knee": {
+      "level_C": 90,
+      "climb_forever_C": 139,
+      "W": 7.8,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 97.3,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 114,
+      "climb_forever_C": 158,
+      "W": 11.0,
+      "floors_to_140C": 1.3,
+      "short_Nm": 0.0,
+      "of_Nm": 94.3,
+      "fast_walk_short_Nm": 3.6
+     }
+    },
+    "90": {
+     "knee": {
+      "level_C": 95,
+      "climb_forever_C": 161,
+      "W": 9.8,
+      "floors_to_140C": 1.6,
+      "short_Nm": 0.0,
+      "of_Nm": 109.5,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 137,
+      "climb_forever_C": 161,
+      "W": 11.3,
+      "floors_to_140C": 0.4,
+      "short_Nm": 0.0,
+      "of_Nm": 106.1,
+      "fast_walk_short_Nm": 15.4
+     }
+    },
+    "100": {
+     "knee": {
+      "level_C": 100,
+      "climb_forever_C": 180,
+      "W": 11.6,
+      "floors_to_140C": 0.6,
+      "short_Nm": 11.6,
+      "of_Nm": 121.6,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 162,
+      "climb_forever_C": 168,
+      "W": 12.2,
+      "floors_to_140C": 0.1,
+      "short_Nm": 0.0,
+      "of_Nm": 117.9,
+      "fast_walk_short_Nm": 27.2
+     }
+    },
+    "110": {
+     "knee": {
+      "level_C": 105,
+      "climb_forever_C": 194,
+      "W": 13.0,
+      "floors_to_140C": 0.1,
+      "short_Nm": 23.7,
+      "of_Nm": 133.8,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 174,
+      "climb_forever_C": 179,
+      "W": 13.4,
+      "floors_to_140C": 0.0,
+      "short_Nm": 8.8,
+      "of_Nm": 129.7,
+      "fast_walk_short_Nm": 41.5
+     }
+    },
+    "120": {
+     "knee": {
+      "level_C": 112,
+      "climb_forever_C": 207,
+      "W": 14.3,
+      "floors_to_140C": 0.0,
+      "short_Nm": 35.9,
+      "of_Nm": 145.9,
+      "fast_walk_short_Nm": 5.2
+     },
+     "ankle": {
+      "level_C": 183,
+      "climb_forever_C": 191,
+      "W": 14.5,
+      "floors_to_140C": 0.0,
+      "short_Nm": 18.0,
+      "of_Nm": 141.4,
+      "fast_walk_short_Nm": 57.4
+     }
+    }
+   }
+  },
+  "6 n1, delta, toes up 6 deg at most": {
+   "kg_without_end": 80,
+   "kg_10_floors": 80,
+   "kg_3_floors": 80,
+   "by_kg": {
+    "60": {
+     "knee": {
+      "level_C": 83,
+      "climb_forever_C": 109,
+      "W": 5.0,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 73.0,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 90,
+      "climb_forever_C": 129,
+      "W": 8.0,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 70.7,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "70": {
+     "knee": {
+      "level_C": 86,
+      "climb_forever_C": 123,
+      "W": 6.2,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 85.1,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 100,
+      "climb_forever_C": 126,
+      "W": 7.8,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 82.5,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "80": {
+     "knee": {
+      "level_C": 90,
+      "climb_forever_C": 139,
+      "W": 7.8,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 97.3,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 114,
+      "climb_forever_C": 127,
+      "W": 7.8,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 94.3,
+      "fast_walk_short_Nm": 3.6
+     }
+    },
+    "90": {
+     "knee": {
+      "level_C": 95,
+      "climb_forever_C": 162,
+      "W": 9.8,
+      "floors_to_140C": 1.6,
+      "short_Nm": 0.0,
+      "of_Nm": 109.5,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 137,
+      "climb_forever_C": 132,
+      "W": 8.3,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 106.1,
+      "fast_walk_short_Nm": 15.4
+     }
+    },
+    "100": {
+     "knee": {
+      "level_C": 100,
+      "climb_forever_C": 180,
+      "W": 11.6,
+      "floors_to_140C": 0.6,
+      "short_Nm": 11.6,
+      "of_Nm": 121.6,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 162,
+      "climb_forever_C": 143,
+      "W": 9.1,
+      "floors_to_140C": 0.1,
+      "short_Nm": 0.0,
+      "of_Nm": 117.9,
+      "fast_walk_short_Nm": 27.2
+     }
+    },
+    "110": {
+     "knee": {
+      "level_C": 105,
+      "climb_forever_C": 195,
+      "W": 13.0,
+      "floors_to_140C": 0.1,
+      "short_Nm": 23.7,
+      "of_Nm": 133.8,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 174,
+      "climb_forever_C": 158,
+      "W": 10.3,
+      "floors_to_140C": 0.0,
+      "short_Nm": 9.1,
+      "of_Nm": 129.7,
+      "fast_walk_short_Nm": 41.5
+     }
+    },
+    "120": {
+     "knee": {
+      "level_C": 112,
+      "climb_forever_C": 207,
+      "W": 14.3,
+      "floors_to_140C": 0.0,
+      "short_Nm": 35.9,
+      "of_Nm": 145.9,
+      "fast_walk_short_Nm": 5.2
+     },
+     "ankle": {
+      "level_C": 183,
+      "climb_forever_C": 170,
+      "W": 11.4,
+      "floors_to_140C": 0.0,
+      "short_Nm": 18.3,
+      "of_Nm": 141.4,
+      "fast_walk_short_Nm": 57.4
+     }
+    }
+   }
+  },
+  "6 n1, star, toes up 12 deg at most": {
+   "kg_without_end": 120,
+   "kg_10_floors": 120,
+   "kg_3_floors": 120,
+   "by_kg": {
+    "60": {
+     "knee": {
+      "level_C": 75,
+      "climb_forever_C": 85,
+      "W": 2.6,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 73.0,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 77,
+      "climb_forever_C": 104,
+      "W": 5.0,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 70.7,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "70": {
+     "knee": {
+      "level_C": 76,
+      "climb_forever_C": 90,
+      "W": 3.1,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 85.1,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 81,
+      "climb_forever_C": 103,
+      "W": 4.9,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 82.5,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "80": {
+     "knee": {
+      "level_C": 78,
+      "climb_forever_C": 96,
+      "W": 3.6,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 97.3,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 86,
+      "climb_forever_C": 103,
+      "W": 4.9,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 94.3,
+      "fast_walk_short_Nm": 9.6
+     }
+    },
+    "90": {
+     "knee": {
+      "level_C": 80,
+      "climb_forever_C": 103,
+      "W": 4.3,
+      "floors_to_140C": null,
+      "short_Nm": 1.7,
+      "of_Nm": 109.5,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 94,
+      "climb_forever_C": 104,
+      "W": 5.0,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 106.1,
+      "fast_walk_short_Nm": 21.6
+     }
+    },
+    "100": {
+     "knee": {
+      "level_C": 81,
+      "climb_forever_C": 109,
+      "W": 4.9,
+      "floors_to_140C": null,
+      "short_Nm": 13.7,
+      "of_Nm": 121.6,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 103,
+      "climb_forever_C": 105,
+      "W": 5.2,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 117.9,
+      "fast_walk_short_Nm": 33.4
+     }
+    },
+    "110": {
+     "knee": {
+      "level_C": 84,
+      "climb_forever_C": 113,
+      "W": 5.3,
+      "floors_to_140C": null,
+      "short_Nm": 25.9,
+      "of_Nm": 133.8,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 106,
+      "climb_forever_C": 109,
+      "W": 5.6,
+      "floors_to_140C": null,
+      "short_Nm": 9.0,
+      "of_Nm": 129.7,
+      "fast_walk_short_Nm": 44.7
+     }
+    },
+    "120": {
+     "knee": {
+      "level_C": 86,
+      "climb_forever_C": 117,
+      "W": 5.7,
+      "floors_to_140C": null,
+      "short_Nm": 38.0,
+      "of_Nm": 145.9,
+      "fast_walk_short_Nm": 5.2
+     },
+     "ankle": {
+      "level_C": 109,
+      "climb_forever_C": 112,
+      "W": 5.9,
+      "floors_to_140C": null,
+      "short_Nm": 18.4,
+      "of_Nm": 141.4,
+      "fast_walk_short_Nm": 57.4
+     }
+    }
+   }
+  },
+  "6 n1, star, toes up 6 deg at most": {
+   "kg_without_end": 120,
+   "kg_10_floors": 120,
+   "kg_3_floors": 120,
+   "by_kg": {
+    "60": {
+     "knee": {
+      "level_C": 75,
+      "climb_forever_C": 85,
+      "W": 2.6,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 73.0,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 77,
+      "climb_forever_C": 93,
+      "W": 3.9,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 70.7,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "70": {
+     "knee": {
+      "level_C": 76,
+      "climb_forever_C": 90,
+      "W": 3.1,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 85.1,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 81,
+      "climb_forever_C": 92,
+      "W": 3.8,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 82.5,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "80": {
+     "knee": {
+      "level_C": 78,
+      "climb_forever_C": 96,
+      "W": 3.6,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 97.3,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 86,
+      "climb_forever_C": 92,
+      "W": 3.8,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 94.3,
+      "fast_walk_short_Nm": 9.6
+     }
+    },
+    "90": {
+     "knee": {
+      "level_C": 80,
+      "climb_forever_C": 104,
+      "W": 4.3,
+      "floors_to_140C": null,
+      "short_Nm": 1.8,
+      "of_Nm": 109.5,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 94,
+      "climb_forever_C": 93,
+      "W": 3.9,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 106.1,
+      "fast_walk_short_Nm": 21.6
+     }
+    },
+    "100": {
+     "knee": {
+      "level_C": 81,
+      "climb_forever_C": 109,
+      "W": 4.9,
+      "floors_to_140C": null,
+      "short_Nm": 13.7,
+      "of_Nm": 121.6,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 103,
+      "climb_forever_C": 97,
+      "W": 4.2,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 117.9,
+      "fast_walk_short_Nm": 33.4
+     }
+    },
+    "110": {
+     "knee": {
+      "level_C": 84,
+      "climb_forever_C": 113,
+      "W": 5.3,
+      "floors_to_140C": null,
+      "short_Nm": 26.0,
+      "of_Nm": 133.8,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 106,
+      "climb_forever_C": 102,
+      "W": 4.5,
+      "floors_to_140C": null,
+      "short_Nm": 9.3,
+      "of_Nm": 129.7,
+      "fast_walk_short_Nm": 44.7
+     }
+    },
+    "120": {
+     "knee": {
+      "level_C": 86,
+      "climb_forever_C": 117,
+      "W": 5.7,
+      "floors_to_140C": null,
+      "short_Nm": 38.0,
+      "of_Nm": 145.9,
+      "fast_walk_short_Nm": 5.2
+     },
+     "ankle": {
+      "level_C": 109,
+      "climb_forever_C": 106,
+      "W": 4.9,
+      "floors_to_140C": null,
+      "short_Nm": 18.8,
+      "of_Nm": 141.4,
+      "fast_walk_short_Nm": 57.4
+     }
+    }
+   }
+  },
+  "6 star, 6 deg, losses x 1.45": {
+   "kg_without_end": 110,
+   "kg_10_floors": 110,
+   "kg_3_floors": 120,
+   "by_kg": {
+    "60": {
+     "knee": {
+      "level_C": 81,
+      "climb_forever_C": 97,
+      "W": 3.8,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 73.0,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 85,
+      "climb_forever_C": 108,
+      "W": 5.7,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 70.7,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "70": {
+     "knee": {
+      "level_C": 83,
+      "climb_forever_C": 104,
+      "W": 4.5,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 85.1,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 91,
+      "climb_forever_C": 106,
+      "W": 5.5,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 82.5,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "80": {
+     "knee": {
+      "level_C": 86,
+      "climb_forever_C": 113,
+      "W": 5.3,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 97.3,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 99,
+      "climb_forever_C": 106,
+      "W": 5.5,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 94.3,
+      "fast_walk_short_Nm": 9.6
+     }
+    },
+    "90": {
+     "knee": {
+      "level_C": 88,
+      "climb_forever_C": 124,
+      "W": 6.4,
+      "floors_to_140C": null,
+      "short_Nm": 1.8,
+      "of_Nm": 109.5,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 110,
+      "climb_forever_C": 109,
+      "W": 5.7,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 106.1,
+      "fast_walk_short_Nm": 21.6
+     }
+    },
+    "100": {
+     "knee": {
+      "level_C": 91,
+      "climb_forever_C": 132,
+      "W": 7.2,
+      "floors_to_140C": null,
+      "short_Nm": 13.7,
+      "of_Nm": 121.6,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 123,
+      "climb_forever_C": 114,
+      "W": 6.1,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 117.9,
+      "fast_walk_short_Nm": 33.4
+     }
+    },
+    "110": {
+     "knee": {
+      "level_C": 95,
+      "climb_forever_C": 139,
+      "W": 7.8,
+      "floors_to_140C": null,
+      "short_Nm": 26.0,
+      "of_Nm": 133.8,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 128,
+      "climb_forever_C": 121,
+      "W": 6.7,
+      "floors_to_140C": null,
+      "short_Nm": 9.3,
+      "of_Nm": 129.7,
+      "fast_walk_short_Nm": 44.7
+     }
+    },
+    "120": {
+     "knee": {
+      "level_C": 98,
+      "climb_forever_C": 145,
+      "W": 8.4,
+      "floors_to_140C": 4.9,
+      "short_Nm": 38.0,
+      "of_Nm": 145.9,
+      "fast_walk_short_Nm": 5.2
+     },
+     "ankle": {
+      "level_C": 132,
+      "climb_forever_C": 127,
+      "W": 7.2,
+      "floors_to_140C": null,
+      "short_Nm": 18.8,
+      "of_Nm": 141.4,
+      "fast_walk_short_Nm": 57.4
+     }
+    }
+   }
+  },
+  "3+4 x1, star": {
+   "kg_without_end": 120,
+   "kg_10_floors": 120,
+   "kg_3_floors": 120,
+   "by_kg": {
+    "60": {
+     "knee": {
+      "level_C": 70,
+      "climb_forever_C": 76,
+      "W": 2.5,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 73.0,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 71,
+      "climb_forever_C": 91,
+      "W": 5.5,
+      "floors_to_140C": null,
+      "short_Nm": 4.1,
+      "of_Nm": 70.7,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "70": {
+     "knee": {
+      "level_C": 71,
+      "climb_forever_C": 78,
+      "W": 2.9,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 85.1,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 73,
+      "climb_forever_C": 90,
+      "W": 5.4,
+      "floors_to_140C": null,
+      "short_Nm": 4.2,
+      "of_Nm": 82.5,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "80": {
+     "knee": {
+      "level_C": 72,
+      "climb_forever_C": 81,
+      "W": 3.2,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 97.3,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 76,
+      "climb_forever_C": 90,
+      "W": 5.4,
+      "floors_to_140C": null,
+      "short_Nm": 4.2,
+      "of_Nm": 94.3,
+      "fast_walk_short_Nm": 9.6
+     }
+    },
+    "90": {
+     "knee": {
+      "level_C": 73,
+      "climb_forever_C": 84,
+      "W": 3.7,
+      "floors_to_140C": null,
+      "short_Nm": 1.7,
+      "of_Nm": 109.5,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 79,
+      "climb_forever_C": 90,
+      "W": 5.4,
+      "floors_to_140C": null,
+      "short_Nm": 4.3,
+      "of_Nm": 106.1,
+      "fast_walk_short_Nm": 21.6
+     }
+    },
+    "100": {
+     "knee": {
+      "level_C": 74,
+      "climb_forever_C": 87,
+      "W": 4.1,
+      "floors_to_140C": null,
+      "short_Nm": 13.7,
+      "of_Nm": 121.6,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 83,
+      "climb_forever_C": 91,
+      "W": 5.5,
+      "floors_to_140C": null,
+      "short_Nm": 4.3,
+      "of_Nm": 117.9,
+      "fast_walk_short_Nm": 33.4
+     }
+    },
+    "110": {
+     "knee": {
+      "level_C": 75,
+      "climb_forever_C": 89,
+      "W": 4.4,
+      "floors_to_140C": null,
+      "short_Nm": 25.9,
+      "of_Nm": 133.8,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 84,
+      "climb_forever_C": 91,
+      "W": 5.7,
+      "floors_to_140C": null,
+      "short_Nm": 9.1,
+      "of_Nm": 129.7,
+      "fast_walk_short_Nm": 44.7
+     }
+    },
+    "120": {
+     "knee": {
+      "level_C": 77,
+      "climb_forever_C": 90,
+      "W": 4.6,
+      "floors_to_140C": null,
+      "short_Nm": 38.0,
+      "of_Nm": 145.9,
+      "fast_walk_short_Nm": 5.2
+     },
+     "ankle": {
+      "level_C": 85,
+      "climb_forever_C": 92,
+      "W": 5.9,
+      "floors_to_140C": null,
+      "short_Nm": 18.5,
+      "of_Nm": 141.4,
+      "fast_walk_short_Nm": 57.4
+     }
+    }
+   }
+  },
+  "5 n1, delta, ankle 75 %": {
+   "kg_without_end": null,
+   "kg_10_floors": null,
+   "kg_3_floors": null,
+   "by_kg": {
+    "60": {
+     "knee": {
+      "level_C": 83,
+      "climb_forever_C": 109,
+      "W": 4.9,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 73.0,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 90,
+      "climb_forever_C": 156,
+      "W": 10.3,
+      "floors_to_140C": 2.2,
+      "short_Nm": 21.8,
+      "of_Nm": 70.7,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "70": {
+     "knee": {
+      "level_C": 86,
+      "climb_forever_C": 122,
+      "W": 6.2,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 85.1,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 100,
+      "climb_forever_C": 154,
+      "W": 10.1,
+      "floors_to_140C": 2.1,
+      "short_Nm": 24.8,
+      "of_Nm": 82.5,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "80": {
+     "knee": {
+      "level_C": 90,
+      "climb_forever_C": 139,
+      "W": 7.7,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 97.3,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 114,
+      "climb_forever_C": 154,
+      "W": 10.0,
+      "floors_to_140C": 1.5,
+      "short_Nm": 27.8,
+      "of_Nm": 94.3,
+      "fast_walk_short_Nm": 3.6
+     }
+    },
+    "90": {
+     "knee": {
+      "level_C": 95,
+      "climb_forever_C": 161,
+      "W": 9.8,
+      "floors_to_140C": 1.7,
+      "short_Nm": 0.0,
+      "of_Nm": 109.5,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 137,
+      "climb_forever_C": 155,
+      "W": 10.2,
+      "floors_to_140C": 0.4,
+      "short_Nm": 30.8,
+      "of_Nm": 106.1,
+      "fast_walk_short_Nm": 15.4
+     }
+    },
+    "100": {
+     "knee": {
+      "level_C": 100,
+      "climb_forever_C": 180,
+      "W": 11.6,
+      "floors_to_140C": 0.6,
+      "short_Nm": 11.6,
+      "of_Nm": 121.6,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 162,
+      "climb_forever_C": 158,
+      "W": 10.6,
+      "floors_to_140C": 0.1,
+      "short_Nm": 33.8,
+      "of_Nm": 117.9,
+      "fast_walk_short_Nm": 27.2
+     }
+    },
+    "110": {
+     "knee": {
+      "level_C": 105,
+      "climb_forever_C": 194,
+      "W": 13.0,
+      "floors_to_140C": 0.1,
+      "short_Nm": 23.7,
+      "of_Nm": 133.8,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 174,
+      "climb_forever_C": 163,
+      "W": 11.2,
+      "floors_to_140C": 0.0,
+      "short_Nm": 41.3,
+      "of_Nm": 129.7,
+      "fast_walk_short_Nm": 41.5
+     }
+    },
+    "120": {
+     "knee": {
+      "level_C": 112,
+      "climb_forever_C": 207,
+      "W": 14.3,
+      "floors_to_140C": 0.0,
+      "short_Nm": 35.9,
+      "of_Nm": 145.9,
+      "fast_walk_short_Nm": 5.2
+     },
+     "ankle": {
+      "level_C": 183,
+      "climb_forever_C": 167,
+      "W": 11.8,
+      "floors_to_140C": 0.0,
+      "short_Nm": 53.5,
+      "of_Nm": 141.4,
+      "fast_walk_short_Nm": 57.4
+     }
+    }
+   }
+  },
+  "5 n1, delta, ankle 50 %": {
+   "kg_without_end": 80,
+   "kg_10_floors": 80,
+   "kg_3_floors": 80,
+   "by_kg": {
+    "60": {
+     "knee": {
+      "level_C": 83,
+      "climb_forever_C": 109,
+      "W": 4.9,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 73.0,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 90,
+      "climb_forever_C": 111,
+      "W": 5.6,
+      "floors_to_140C": null,
+      "short_Nm": 39.5,
+      "of_Nm": 70.7,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "70": {
+     "knee": {
+      "level_C": 86,
+      "climb_forever_C": 122,
+      "W": 6.2,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 85.1,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 100,
+      "climb_forever_C": 110,
+      "W": 5.5,
+      "floors_to_140C": null,
+      "short_Nm": 45.4,
+      "of_Nm": 82.5,
+      "fast_walk_short_Nm": 0.0
+     }
+    },
+    "80": {
+     "knee": {
+      "level_C": 90,
+      "climb_forever_C": 139,
+      "W": 7.7,
+      "floors_to_140C": null,
+      "short_Nm": 0.0,
+      "of_Nm": 97.3,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 114,
+      "climb_forever_C": 110,
+      "W": 5.4,
+      "floors_to_140C": null,
+      "short_Nm": 51.3,
+      "of_Nm": 94.3,
+      "fast_walk_short_Nm": 3.6
+     }
+    },
+    "90": {
+     "knee": {
+      "level_C": 95,
+      "climb_forever_C": 161,
+      "W": 9.8,
+      "floors_to_140C": 1.7,
+      "short_Nm": 0.0,
+      "of_Nm": 109.5,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 137,
+      "climb_forever_C": 110,
+      "W": 5.5,
+      "floors_to_140C": null,
+      "short_Nm": 57.3,
+      "of_Nm": 106.1,
+      "fast_walk_short_Nm": 15.4
+     }
+    },
+    "100": {
+     "knee": {
+      "level_C": 100,
+      "climb_forever_C": 180,
+      "W": 11.6,
+      "floors_to_140C": 0.6,
+      "short_Nm": 11.6,
+      "of_Nm": 121.6,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 162,
+      "climb_forever_C": 111,
+      "W": 5.6,
+      "floors_to_140C": null,
+      "short_Nm": 63.2,
+      "of_Nm": 117.9,
+      "fast_walk_short_Nm": 27.2
+     }
+    },
+    "110": {
+     "knee": {
+      "level_C": 105,
+      "climb_forever_C": 194,
+      "W": 13.0,
+      "floors_to_140C": 0.1,
+      "short_Nm": 23.7,
+      "of_Nm": 133.8,
+      "fast_walk_short_Nm": 0.0
+     },
+     "ankle": {
+      "level_C": 174,
+      "climb_forever_C": 113,
+      "W": 5.9,
+      "floors_to_140C": 0.0,
+      "short_Nm": 73.7,
+      "of_Nm": 129.7,
+      "fast_walk_short_Nm": 41.5
+     }
+    },
+    "120": {
+     "knee": {
+      "level_C": 112,
+      "climb_forever_C": 207,
+      "W": 14.3,
+      "floors_to_140C": 0.0,
+      "short_Nm": 35.9,
+      "of_Nm": 145.9,
+      "fast_walk_short_Nm": 5.2
+     },
+     "ankle": {
+      "level_C": 183,
+      "climb_forever_C": 115,
+      "W": 6.1,
+      "floors_to_140C": 0.0,
+      "short_Nm": 88.9,
+      "of_Nm": 141.4,
+      "fast_walk_short_Nm": 57.4
+     }
+    }
+   }
+  }
+ },
+ "drive_believes": {
+  "delta, 80 kg, ankle, losses x 1.0": {
+   "real_junction_C": 219,
+   "thermistor_C": 159,
+   "drive_believes_C": 228,
+   "W": 16.8
+  },
+  "delta, 80 kg, ankle, losses x 1.45": {
+   "real_junction_C": 305,
+   "thermistor_C": 212,
+   "drive_believes_C": 282,
+   "W": 25.9
+  },
+  "delta, 80 kg, knee, losses x 1.0": {
+   "real_junction_C": 139,
+   "thermistor_C": 110,
+   "drive_believes_C": 144,
+   "W": 7.7
+  },
+  "delta, 80 kg, knee, losses x 1.45": {
+   "real_junction_C": 179,
+   "thermistor_C": 134,
+   "drive_believes_C": 169,
+   "W": 11.6
+  },
+  "delta, 100 kg, ankle, losses x 1.0": {
+   "real_junction_C": 228,
+   "thermistor_C": 166,
+   "drive_believes_C": 237,
+   "W": 18.0
+  },
+  "delta, 100 kg, ankle, losses x 1.45": {
+   "real_junction_C": 317,
+   "thermistor_C": 223,
+   "drive_believes_C": 294,
+   "W": 27.7
+  },
+  "delta, 100 kg, knee, losses x 1.0": {
+   "real_junction_C": 180,
+   "thermistor_C": 134,
+   "drive_believes_C": 188,
+   "W": 11.6
+  },
+  "delta, 100 kg, knee, losses x 1.45": {
+   "real_junction_C": 244,
+   "thermistor_C": 174,
+   "drive_believes_C": 228,
+   "W": 17.7
+  },
+  "star, 80 kg, ankle, losses x 1.0": {
+   "real_junction_C": 122,
+   "thermistor_C": 99,
+   "drive_believes_C": 126,
+   "W": 6.7
+  },
+  "star, 80 kg, ankle, losses x 1.45": {
+   "real_junction_C": 152,
+   "thermistor_C": 118,
+   "drive_believes_C": 145,
+   "W": 9.9
+  },
+  "star, 80 kg, knee, losses x 1.0": {
+   "real_junction_C": 96,
+   "thermistor_C": 83,
+   "drive_believes_C": 97,
+   "W": 3.6
+  },
+  "star, 80 kg, knee, losses x 1.45": {
+   "real_junction_C": 112,
+   "thermistor_C": 94,
+   "drive_believes_C": 108,
+   "W": 5.3
+  },
+  "star, 100 kg, ankle, losses x 1.0": {
+   "real_junction_C": 124,
+   "thermistor_C": 101,
+   "drive_believes_C": 128,
+   "W": 7.0
+  },
+  "star, 100 kg, ankle, losses x 1.45": {
+   "real_junction_C": 155,
+   "thermistor_C": 121,
+   "drive_believes_C": 148,
+   "W": 10.4
+  },
+  "star, 100 kg, knee, losses x 1.0": {
+   "real_junction_C": 109,
+   "thermistor_C": 91,
+   "drive_believes_C": 111,
+   "W": 4.8
+  },
+  "star, 100 kg, knee, losses x 1.45": {
+   "real_junction_C": 132,
+   "thermistor_C": 106,
+   "drive_believes_C": 126,
+   "W": 7.1
+  },
+  "star, toes 6 deg, 80 kg, ankle, losses x 1.0": {
+   "real_junction_C": 92,
+   "thermistor_C": 82,
+   "drive_believes_C": 93,
+   "W": 3.8
+  },
+  "star, toes 6 deg, 80 kg, ankle, losses x 1.45": {
+   "real_junction_C": 106,
+   "thermistor_C": 92,
+   "drive_believes_C": 104,
+   "W": 5.5
+  },
+  "star, toes 6 deg, 80 kg, knee, losses x 1.0": {
+   "real_junction_C": 96,
+   "thermistor_C": 83,
+   "drive_believes_C": 97,
+   "W": 3.6
+  },
+  "star, toes 6 deg, 80 kg, knee, losses x 1.45": {
+   "real_junction_C": 113,
+   "thermistor_C": 94,
+   "drive_believes_C": 108,
+   "W": 5.3
+  },
+  "star, toes 6 deg, 100 kg, ankle, losses x 1.0": {
+   "real_junction_C": 97,
+   "thermistor_C": 84,
+   "drive_believes_C": 99,
+   "W": 4.2
+  },
+  "star, toes 6 deg, 100 kg, ankle, losses x 1.45": {
+   "real_junction_C": 114,
+   "thermistor_C": 96,
+   "drive_believes_C": 110,
+   "W": 6.1
+  },
+  "star, toes 6 deg, 100 kg, knee, losses x 1.0": {
+   "real_junction_C": 109,
+   "thermistor_C": 91,
+   "drive_believes_C": 112,
+   "W": 4.9
+  },
+  "star, toes 6 deg, 100 kg, knee, losses x 1.45": {
+   "real_junction_C": 132,
+   "thermistor_C": 106,
+   "drive_believes_C": 126,
+   "W": 7.2
+  }
+ },
+ "star_losses_W": {
+  "level_1.25": {
+   "60": {
+    "ankle": 1.9,
+    "knee": 1.6
+   },
+   "80": {
+    "ankle": 2.8,
+    "knee": 1.9
+   },
+   "100": {
+    "ankle": 4.3,
+    "knee": 2.3
+   }
+  },
+  "level_1.6": {
+   "60": {
+    "ankle": 2.4,
+    "knee": 1.9
+   },
+   "80": {
+    "ankle": 3.6,
+    "knee": 2.4
+   },
+   "100": {
+    "ankle": 4.6,
+    "knee": 3.0
+   }
+  },
+  "stair_up": {
+   "60": {
+    "ankle": 6.9,
+    "knee": 2.6
+   },
+   "80": {
+    "ankle": 6.7,
+    "knee": 3.6
+   },
+   "100": {
+    "ankle": 7.0,
+    "knee": 4.8
+   }
+  }
+ }
+}

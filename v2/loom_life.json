@@ -1,0 +1,335 @@
+{
+ "source": "https://ntrs.nasa.gov/citations/19740008106",
+ "strides": 1500000.0,
+ "full_bends": 36500.0,
+ "thigh": [
+  {
+   "what": "strand 0.08",
+   "grip": 1,
+   "place": 58,
+   "walking_strain_range_percent": 0.464,
+   "walking_bends": 35000.0,
+   "full_strain_range_percent": 0.475,
+   "full_bends": 33000.0,
+   "years": 0.021,
+   "days": 7.8
+  },
+  {
+   "what": "strand 0.05",
+   "grip": 1,
+   "place": 58,
+   "walking_strain_range_percent": 0.29,
+   "walking_bends": 120000.0,
+   "full_strain_range_percent": 0.297,
+   "full_bends": 110000.0,
+   "years": 0.077,
+   "days": 28.0
+  },
+  {
+   "what": "strand 0.05",
+   "grip": 3,
+   "place": 58,
+   "walking_strain_range_percent": 0.87,
+   "walking_bends": 8700.0,
+   "full_strain_range_percent": 0.891,
+   "full_bends": 8300.0,
+   "years": 0.005,
+   "days": 1.8
+  },
+  {
+   "what": "foil 0.012, exactly in the middle",
+   "grip": 1,
+   "place": 0,
+   "walking_strain_range_percent": 0.021,
+   "walking_bends": 2200000000000.0,
+   "full_strain_range_percent": 0.127,
+   "full_bends": 2900000.0,
+   "years": 80.0,
+   "days": 29000.0
+  },
+  {
+   "what": "foil 0.012, 0.003 off",
+   "grip": 1,
+   "place": 58,
+   "walking_strain_range_percent": 0.104,
+   "walking_bends": 8500000.0,
+   "full_strain_range_percent": 0.107,
+   "full_bends": 7400000.0,
+   "years": 5.5,
+   "days": 2000.0
+  },
+  {
+   "what": "foil 0.012, 0.005 off",
+   "grip": 1,
+   "place": 58,
+   "walking_strain_range_percent": 0.128,
+   "walking_bends": 2800000.0,
+   "full_strain_range_percent": 0.131,
+   "full_bends": 2500000.0,
+   "years": 1.8,
+   "days": 660.0
+  },
+  {
+   "what": "foil 0.012, 0.010 off",
+   "grip": 1,
+   "place": 58,
+   "walking_strain_range_percent": 0.186,
+   "walking_bends": 540000.0,
+   "full_strain_range_percent": 0.19,
+   "full_bends": 490000.0,
+   "years": 0.35,
+   "days": 130.0
+  },
+  {
+   "what": "foil 0.009, 0.005 off",
+   "grip": 1,
+   "place": 58,
+   "walking_strain_range_percent": 0.11,
+   "walking_bends": 6200000.0,
+   "full_strain_range_percent": 0.113,
+   "full_bends": 5400000.0,
+   "years": 4.0,
+   "days": 1500.0
+  }
+ ],
+ "rods_strand_0.08": [
+  {
+   "cable": "brake_lead",
+   "move": "knee",
+   "travel": [
+    0.0,
+    120.0
+   ],
+   "change_as_radius": 9.5,
+   "place": 0.01,
+   "strain_range_percent": 0.42,
+   "bends": 45000.0,
+   "days_if_every_stride": 11.0,
+   "days_if_strands_grip": 1.0
+  },
+  {
+   "cable": "knee_enc",
+   "move": "knee",
+   "travel": [
+    0.0,
+    120.0
+   ],
+   "change_as_radius": 1.4,
+   "place": 0.0,
+   "strain_range_percent": 2.866,
+   "bends": 890.0,
+   "days_if_every_stride": 0.22,
+   "days_if_strands_grip": 0.031
+  },
+  {
+   "cable": "thigh",
+   "move": "knee",
+   "travel": [
+    0.0,
+    120.0
+   ],
+   "change_as_radius": 9.2,
+   "place": 0.67,
+   "strain_range_percent": 0.434,
+   "bends": 42000.0,
+   "days_if_every_stride": 10.0,
+   "days_if_strands_grip": 0.94
+  },
+  {
+   "cable": "knee_phase_1",
+   "move": "knee",
+   "travel": [
+    0.0,
+    120.0
+   ],
+   "change_as_radius": 6.9,
+   "place": 0.0,
+   "strain_range_percent": 0.576,
+   "bends": 21000.0,
+   "days_if_every_stride": 5.2,
+   "days_if_strands_grip": 0.55
+  },
+  {
+   "cable": "knee_phase_2",
+   "move": "knee",
+   "travel": [
+    0.0,
+    120.0
+   ],
+   "change_as_radius": 7.8,
+   "place": 0.0,
+   "strain_range_percent": 0.514,
+   "bends": 28000.0,
+   "days_if_every_stride": 6.7,
+   "days_if_strands_grip": 0.68
+  },
+  {
+   "cable": "knee_phase_3",
+   "move": "knee",
+   "travel": [
+    0.0,
+    120.0
+   ],
+   "change_as_radius": 15.1,
+   "place": 0.22,
+   "strain_range_percent": 0.264,
+   "bends": 160000.0,
+   "days_if_every_stride": 40.0,
+   "days_if_strands_grip": 2.6
+  },
+  {
+   "cable": "release_sheath",
+   "move": "knee",
+   "travel": [
+    0.0,
+    120.0
+   ],
+   "change_as_radius": 27.2,
+   "place": 0.37,
+   "strain_range_percent": 0.147,
+   "bends": 1400000.0,
+   "days_if_every_stride": 350.0,
+   "days_if_strands_grip": 9.7
+  },
+  {
+   "cable": "load_cell",
+   "move": "ankle_down",
+   "travel": [
+    -0.0,
+    -20.0
+   ],
+   "change_as_radius": 11.8,
+   "place": 0.88,
+   "strain_range_percent": 0.34,
+   "bends": 79000.0,
+   "days_if_every_stride": 19.0,
+   "days_if_strands_grip": 1.5
+  },
+  {
+   "cable": "ankle_phase_1",
+   "move": "ankle_down",
+   "travel": [
+    -0.0,
+    -20.0
+   ],
+   "change_as_radius": 26.0,
+   "place": 0.17,
+   "strain_range_percent": 0.154,
+   "bends": 1200000.0,
+   "days_if_every_stride": 280.0,
+   "days_if_strands_grip": 8.7
+  },
+  {
+   "cable": "ankle_phase_2",
+   "move": "ankle_down",
+   "travel": [
+    -0.0,
+    -20.0
+   ],
+   "change_as_radius": 6.9,
+   "place": 0.15,
+   "strain_range_percent": 0.581,
+   "bends": 21000.0,
+   "days_if_every_stride": 5.1,
+   "days_if_strands_grip": 0.54
+  },
+  {
+   "cable": "ankle_phase_3",
+   "move": "ankle_down",
+   "travel": [
+    -0.0,
+    -20.0
+   ],
+   "change_as_radius": 19.4,
+   "place": 0.31,
+   "strain_range_percent": 0.206,
+   "bends": 370000.0,
+   "days_if_every_stride": 89.0,
+   "days_if_strands_grip": 4.4
+  },
+  {
+   "cable": "ankle_enc",
+   "move": "ankle_down",
+   "travel": [
+    -0.0,
+    -20.0
+   ],
+   "change_as_radius": 5.7,
+   "place": 0.67,
+   "strain_range_percent": 0.699,
+   "bends": 14000.0,
+   "days_if_every_stride": 3.4,
+   "days_if_strands_grip": 0.38
+  },
+  {
+   "cable": "load_cell",
+   "move": "ankle_up",
+   "travel": [
+    0.0,
+    20.0
+   ],
+   "change_as_radius": 8.3,
+   "place": 0.99,
+   "strain_range_percent": 0.484,
+   "bends": 32000.0,
+   "days_if_every_stride": 7.8,
+   "days_if_strands_grip": 0.76
+  },
+  {
+   "cable": "ankle_phase_1",
+   "move": "ankle_up",
+   "travel": [
+    0.0,
+    20.0
+   ],
+   "change_as_radius": 14.4,
+   "place": 0.19,
+   "strain_range_percent": 0.278,
+   "bends": 140000.0,
+   "days_if_every_stride": 34.0,
+   "days_if_strands_grip": 2.3
+  },
+  {
+   "cable": "ankle_phase_2",
+   "move": "ankle_up",
+   "travel": [
+    0.0,
+    20.0
+   ],
+   "change_as_radius": 2.4,
+   "place": 0.15,
+   "strain_range_percent": 1.653,
+   "bends": 2400.0,
+   "days_if_every_stride": 0.6,
+   "days_if_strands_grip": 0.081
+  },
+  {
+   "cable": "ankle_phase_3",
+   "move": "ankle_up",
+   "travel": [
+    0.0,
+    20.0
+   ],
+   "change_as_radius": 12.5,
+   "place": 0.31,
+   "strain_range_percent": 0.319,
+   "bends": 94000.0,
+   "days_if_every_stride": 23.0,
+   "days_if_strands_grip": 1.7
+  },
+  {
+   "cable": "ankle_enc",
+   "move": "ankle_up",
+   "travel": [
+    0.0,
+    20.0
+   ],
+   "change_as_radius": 2.9,
+   "place": 0.67,
+   "strain_range_percent": 1.403,
+   "bends": 3400.0,
+   "days_if_every_stride": 0.82,
+   "days_if_strands_grip": 0.11
+  }
+ ]
+}

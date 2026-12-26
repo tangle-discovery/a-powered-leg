@@ -1,0 +1,375 @@
+{
+ "what": "The wall is held at its upper and lower rim, and both rims are turned together by TILT degrees (from the frame's own solve, all of it outwards at the top): the wall leans, the bar's end has to find its place. Friction left out. Writes bar_fe.json. Nothing has been built.",
+ "bar": [
+  -5.0,
+  10.0,
+  170.5,
+  179.0
+ ],
+ "corner": 3.0,
+ "crown": 60.0,
+ "crest_from_wall_middle": 0.0,
+ "play": 0.1,
+ "shoe": 1.5,
+ "mouth_edge": 0.6,
+ "window_corner": 3.1,
+ "tilt_deg": {
+  "toe_walking": 0.3,
+  "stumble": 0.7,
+  "toe_proof": 0.8,
+  "toe_ultimate": 1.6
+ },
+ "allowed_5_million": {
+  "bridge": 546,
+  "bar": 546,
+  "wall": 173
+ },
+ "plastic": false,
+ "cases": {
+  "toe_walking": [
+   {
+    "size": 3.0,
+    "nodes": 50432,
+    "put_on_half_N": 1567,
+    "wall_carries_N": 1561,
+    "bridge_mises": 222,
+    "bridge_mises_at": [
+     8.8,
+     0.4,
+     168.9
+    ],
+    "bridge_pull": 225,
+    "bridge_pull_at": [
+     8.8,
+     0.4,
+     168.9
+    ],
+    "bridge_seat_mises": 294,
+    "bridge_seat_mises_at": [
+     8.4,
+     -0.0,
+     170.5
+    ],
+    "bridge_seat_pull": 299,
+    "bridge_seat_pull_at": [
+     8.4,
+     -0.0,
+     170.5
+    ],
+    "bar_mid_mises": 136,
+    "bar_mid_mises_at": [
+     7.0,
+     4.4,
+     179.0
+    ],
+    "bar_mid_pull": 136,
+    "bar_mid_pull_at": [
+     -2.0,
+     8.1,
+     179.0
+    ],
+    "bar_end_mises": 271,
+    "bar_end_mises_at": [
+     -0.7,
+     30.0,
+     179.0
+    ],
+    "bar_end_pull": 125,
+    "bar_end_pull_at": [
+     3.3,
+     16.1,
+     179.0
+    ],
+    "bar_low_mises": 206,
+    "bar_low_mises_at": [
+     -1.7,
+     16.5,
+     170.5
+    ],
+    "bar_low_pull": 24,
+    "bar_low_pull_at": [
+     3.8,
+     16.6,
+     170.5
+    ],
+    "bar_flank_mises": 77,
+    "bar_flank_mises_at": [
+     4.4,
+     17.2,
+     172.1
+    ],
+    "bar_flank_pull": 76,
+    "bar_flank_pull_at": [
+     7.7,
+     16.5,
+     177.4
+    ],
+    "window_mises": 74,
+    "window_mises_at": [
+     3.6,
+     29.4,
+     180.5
+    ],
+    "window_pull": 39,
+    "window_pull_at": [
+     9.7,
+     30.8,
+     179.1
+    ],
+    "shoe_mises": 203,
+    "shoe_mises_at": [
+     -0.9,
+     29.8,
+     179.0
+    ],
+    "shoe_pull": 108,
+    "shoe_pull_at": [
+     -0.8,
+     29.5,
+     180.5
+    ],
+    "window_pressure": 94,
+    "pressure_at": [
+     3.6,
+     29.4,
+     180.5
+    ],
+    "pressure_centre_from_wall_middle": 0.08,
+    "slide_y_mm": 0.0142,
+    "bar_middle_moves": 0.066,
+    "seat_opens_mm": 0.0023,
+    "seat_slips_mm": 0.0011
+   }
+  ],
+  "stumble": [
+   {
+    "size": 3.0,
+    "nodes": 50432,
+    "put_on_half_N": 4219,
+    "wall_carries_N": 4204,
+    "bridge_mises": 598,
+    "bridge_mises_at": [
+     8.8,
+     0.4,
+     168.9
+    ],
+    "bridge_pull": 605,
+    "bridge_pull_at": [
+     8.8,
+     0.4,
+     168.9
+    ],
+    "bridge_seat_mises": 792,
+    "bridge_seat_mises_at": [
+     8.4,
+     -0.0,
+     170.5
+    ],
+    "bridge_seat_pull": 805,
+    "bridge_seat_pull_at": [
+     8.4,
+     -0.0,
+     170.5
+    ],
+    "bar_mid_mises": 364,
+    "bar_mid_mises_at": [
+     7.0,
+     4.4,
+     179.0
+    ],
+    "bar_mid_pull": 365,
+    "bar_mid_pull_at": [
+     7.0,
+     4.4,
+     179.0
+    ],
+    "bar_end_mises": 512,
+    "bar_end_mises_at": [
+     7.0,
+     28.2,
+     179.0
+    ],
+    "bar_end_pull": 338,
+    "bar_end_pull_at": [
+     3.3,
+     16.1,
+     179.0
+    ],
+    "bar_low_mises": 486,
+    "bar_low_mises_at": [
+     3.1,
+     16.7,
+     170.5
+    ],
+    "bar_low_pull": 48,
+    "bar_low_pull_at": [
+     7.8,
+     16.8,
+     170.6
+    ],
+    "bar_flank_mises": 205,
+    "bar_flank_mises_at": [
+     7.7,
+     16.5,
+     177.4
+    ],
+    "bar_flank_pull": 204,
+    "bar_flank_pull_at": [
+     7.7,
+     16.5,
+     177.4
+    ],
+    "window_mises": 183,
+    "window_mises_at": [
+     3.6,
+     29.4,
+     180.5
+    ],
+    "window_pull": 119,
+    "window_pull_at": [
+     9.7,
+     30.8,
+     179.1
+    ],
+    "shoe_mises": 401,
+    "shoe_mises_at": [
+     -1.9,
+     29.2,
+     179.0
+    ],
+    "shoe_pull": 229,
+    "shoe_pull_at": [
+     -1.2,
+     29.6,
+     180.5
+    ],
+    "window_pressure": 234,
+    "pressure_at": [
+     3.6,
+     29.4,
+     180.5
+    ],
+    "pressure_centre_from_wall_middle": 0.17,
+    "slide_y_mm": 0.0374,
+    "bar_middle_moves": 0.176,
+    "seat_opens_mm": 0.0054,
+    "seat_slips_mm": 0.0025
+   }
+  ],
+  "toe_proof": [
+   {
+    "size": 3.0,
+    "nodes": 50432,
+    "put_on_half_N": 6547,
+    "wall_carries_N": 6524,
+    "bridge_mises": 933,
+    "bridge_mises_at": [
+     8.8,
+     0.4,
+     168.9
+    ],
+    "bridge_pull": 944,
+    "bridge_pull_at": [
+     8.8,
+     0.4,
+     168.9
+    ],
+    "bridge_seat_mises": 1235,
+    "bridge_seat_mises_at": [
+     8.4,
+     -0.0,
+     170.5
+    ],
+    "bridge_seat_pull": 1256,
+    "bridge_seat_pull_at": [
+     8.4,
+     -0.0,
+     170.5
+    ],
+    "bar_mid_mises": 550,
+    "bar_mid_mises_at": [
+     7.0,
+     4.4,
+     179.0
+    ],
+    "bar_mid_pull": 552,
+    "bar_mid_pull_at": [
+     7.0,
+     4.4,
+     179.0
+    ],
+    "bar_end_mises": 796,
+    "bar_end_mises_at": [
+     7.1,
+     27.8,
+     179.0
+    ],
+    "bar_end_pull": 513,
+    "bar_end_pull_at": [
+     7.0,
+     16.4,
+     179.0
+    ],
+    "bar_low_mises": 656,
+    "bar_low_mises_at": [
+     3.1,
+     16.7,
+     170.5
+    ],
+    "bar_low_pull": 107,
+    "bar_low_pull_at": [
+     7.8,
+     16.8,
+     170.6
+    ],
+    "bar_flank_mises": 312,
+    "bar_flank_mises_at": [
+     7.0,
+     28.0,
+     177.3
+    ],
+    "bar_flank_pull": 312,
+    "bar_flank_pull_at": [
+     9.7,
+     16.0,
+     177.3
+    ],
+    "window_mises": 260,
+    "window_mises_at": [
+     3.6,
+     29.4,
+     180.5
+    ],
+    "window_pull": 173,
+    "window_pull_at": [
+     9.8,
+     29.1,
+     178.7
+    ],
+    "shoe_mises": 567,
+    "shoe_mises_at": [
+     6.7,
+     27.7,
+     179.4
+    ],
+    "shoe_pull": 353,
+    "shoe_pull_at": [
+     5.3,
+     28.3,
+     180.5
+    ],
+    "window_pressure": 331,
+    "pressure_at": [
+     3.6,
+     29.4,
+     180.5
+    ],
+    "pressure_centre_from_wall_middle": 0.03,
+    "slide_y_mm": 0.0573,
+    "bar_middle_moves": 0.266,
+    "seat_opens_mm": 0.0064,
+    "seat_slips_mm": 0.0029
+   }
+  ]
+ }
+}

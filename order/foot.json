@@ -1,0 +1,1513 @@
+{
+ "kinds": {
+  "top_ply_long": {
+   "does": "Main spring of the foot: bends as the wearer rolls over the toe and gives the push back.",
+   "without": "No spring under the shin; the foot is dead or breaks off.",
+   "made": [
+    "carbon cloth with epoxy, bought on a roll",
+    "layers cut, stacked by the lay-up sheet, pressed in a two-part mould",
+    "cured in an oven under pressure",
+    "edges milled, bolt holes drilled with a backing plate, edges sealed",
+    "ultrasound or tap test; bent once to proof load"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "computed",
+    "note": "hand sum and finite elements in analysis/leg2/foot.py; ply strength assumed",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "top_ply_cross": {
+   "does": "Layers at 45 degrees between the long ones hold them together when the foot twists.",
+   "without": "The blade splits along its fibres at the bolts.",
+   "made": [
+    "the same cloth cut at 45 degrees",
+    "stacked between the long layers",
+    "cured with them",
+    "cut edge shows as fine lines",
+    "as the long layers"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "foot_ply_long": {
+   "does": "Runs from heel to toe; bends at heel strike and at the toe.",
+   "without": "No heel and no toe: the shin blade ends 113 mm in front of the ankle.",
+   "made": [
+    "carbon cloth with epoxy, bought on a roll",
+    "layers cut, stacked, pressed in a mould",
+    "cured in an oven under pressure",
+    "outline and the slit between the toes milled, edges sealed",
+    "tap test; bent once to proof load"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "computed",
+    "note": "analysis/leg2/foot.py; ply strength assumed",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "foot_ply_cross": {
+   "does": "Holds the long layers together when the ground is uneven.",
+   "without": "The blade splits from the end of the toe slit.",
+   "made": [
+    "the same cloth cut at 45 degrees",
+    "stacked between the long layers",
+    "cured with them",
+    "cut edge shows as fine lines",
+    "as the long layers"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "clamp_plate": {
+   "does": "Clamps the blade against the block and carries the threads.",
+   "without": "Screws would pull through the carbon.",
+   "made": [
+    "titanium plate 8 mm, grade 5 (Ti-6Al-4V, annealed)",
+    "milled",
+    "tapped M6, M4, M3 and M8",
+    "bead blast",
+    "thread gauges"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "computed",
+    "note": "6.5 mm of M6 thread, 1.1 diameters, strips at 47 kN where the screw breaks at 25 (yield 880 MPa assumed): analysis/leg2/foot.py. Titanium beside carbon does not corrode when sweat gets in, aluminium does",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "spring_bush": {
+   "does": "Keeps the screw's pull off the carbon.",
+   "without": "Carbon creeps under pressure; the screws slacken.",
+   "made": [
+    "steel tube",
+    "turned to the blade's thickness",
+    "none",
+    "ground on both ends",
+    "micrometer: 8.00 to 8.02"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "hold_screw": {
+   "does": "Holds blade and plate together before the foot is on the leg.",
+   "without": "The plate falls off whenever the foot is taken off.",
+   "made": [
+    "bought",
+    "cold headed from alloy steel wire, thread rolled",
+    "hardened and tempered; head turned down to 7.0 across, the hole is sunk for that (the standard head has at least 7.53)",
+    "black oxide, oiled",
+    "thread gauge; caliper on the head; torque wrench at assembly"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "heel_plate_top": {
+   "does": "Joins the rubber of the heel to the clamp plate.",
+   "without": "The rubber has nothing to hang on.",
+   "made": [
+    "steel bar",
+    "turned with its M8 stud, hexagon socket pressed",
+    "none",
+    "grit blasted and primed for the rubber, zinc plated elsewhere",
+    "thread gauge"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "heel_plate_low": {
+   "does": "Joins the rubber of the heel to the foot blade. Its boss stands 6.5 deep in the rubber and keeps it in place when a bond lets go.",
+   "without": "The heel blade flaps.",
+   "made": [
+    "steel bar",
+    "turned, tapped M6",
+    "none",
+    "grit blasted and primed, zinc plated elsewhere",
+    "thread gauge"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "heel_spring": {
+   "does": "Softens heel strike.",
+   "without": "Each step lands hard and jars the stump.",
+   "made": [
+    "cast polyurethane, polyether type (bears damp warmth; no polyester), 80 Shore A",
+    "cast into the closed mould onto both primed steel ends",
+    "cured in the oven, in the mould",
+    "flash trimmed",
+    "force at 5 mm; pull test on a sample"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "computed",
+    "note": "a spool, waist 24 and 32 wide at the steel, 29.9 high; chosen from 20 shapes solved with large strain and contact, analysis/leg2/heel_fe.py. Shear modulus 3.2 N/mm2 stands in a maker's table seen in a search, not opened; life of the bond assumed",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "grade_ring": {
+   "does": "Its colour tells the hardness of the rubber.",
+   "without": "The fitter has to unscrew it to know which one is in.",
+   "made": [
+    "bought: rubber cord ring",
+    "moulded",
+    "none",
+    "none",
+    "by eye"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "heel_screw": {
+   "does": "Holds the foot blade to the heel rubber.",
+   "without": "The heel blade hangs from the ball bolts alone and slaps.",
+   "made": [
+    "bought",
+    "cold headed from alloy steel wire, thread rolled",
+    "hardened and tempered; head turned down to 10.0 across, the hole is sunk for that (the standard head has at least 11.34)",
+    "black oxide, oiled",
+    "thread gauge; caliper on the head; torque wrench at assembly"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "ball_bolt": {
+   "does": "Two bolts join the blades at the ball of the foot.",
+   "without": "The blades part and the toe drops.",
+   "made": [
+    "alloy steel bar",
+    "turned, low flat head, thread cut, hexagon pressed",
+    "hardened and tempered",
+    "black oxide",
+    "thread gauge"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "bolts in this place are seen on photographs of a real foot; size is ours",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "ball_ring": {
+   "does": "Spreads the bolt's pull over the carbon and lies flush, so that a boot does not catch on it.",
+   "without": "The head crushes the outer layers and the bolt slackens.",
+   "made": [
+    "steel bar",
+    "turned",
+    "hardened",
+    "black oxide",
+    "caliper; a fingertip feels only a 0.2 step"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "ball_nut": {
+   "does": "Thread for those bolts, let into the foot blade.",
+   "without": "The bolt would need a nut that sticks into the sole.",
+   "made": [
+    "steel bar",
+    "turned with a flange",
+    "tapped M8",
+    "zinc plated",
+    "thread gauge; glue joint by torque"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "ball_liner": {
+   "does": "Slippery sheet between the blades.",
+   "without": "The blades rub each other to dust and creak.",
+   "made": [
+    "PTFE sheet 0.5 mm",
+    "cut with a knife plotter",
+    "one side etched so that glue holds",
+    "none",
+    "by eye"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "cowl": {
+   "does": "Carries the leg's line down to the foot, covers the screws and holds the edge of the ankle boot.",
+   "without": "One looks at bolts and a gap; stones get into the joint.",
+   "made": [
+    "carbon cloth with epoxy, outside one light twill ply with tows 1 mm wide (1K, about 120 g per m2, assumed)",
+    "laid into a split mould, vacuum bag",
+    "cured in an oven",
+    "trimmed, groove for the boot milled, clear coat",
+    "fits the boot's bead all round, by hand"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "heel_skirt": {
+   "does": "Lets the leg's cooling air out below the trousers and gives way on a stair edge.",
+   "without": "Trousers lie over the outlet and the motors run hotter; how much is not computed yet.",
+   "made": [
+    "silicone rubber, 60 Shore A, black",
+    "pressed in a two-part mould",
+    "cured in the mould",
+    "none",
+    "looked over for tears and a loose edge; lower blade clear of it with the heel pressed in"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "cowl_pane_left": {
+   "does": "Shows from the left how the spring is clamped: plate, blade, block and one of the four screws.",
+   "without": "A closed shell: nobody sees the clamp, or a screw that has worked loose.",
+   "made": [
+    "clear polycarbonate sheet 1 mm, smoked",
+    "cut by router, warmed and bent over a form",
+    "none",
+    "hard coat outside",
+    "by eye for scratches; flush within 0.1"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "carries nothing",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "cowl_pane_right": {
+   "does": "The same from the right.",
+   "without": "A closed shell on the right.",
+   "made": [
+    "clear polycarbonate sheet 1 mm, smoked",
+    "cut by router, warmed and bent over a form",
+    "none",
+    "hard coat outside",
+    "by eye for scratches; flush within 0.1"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "carries nothing",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "cowl_pane_bond_left": {
+   "does": "Holds the left pane and keeps dust and water out.",
+   "without": "The pane falls out.",
+   "made": [
+    "silane adhesive, black",
+    "bead of 0.1 between pane and seat",
+    "cured a day",
+    "none",
+    "push at one edge with a thumb"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "no data sheet opened",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "cowl_pane_bond_right": {
+   "does": "Holds the right pane and keeps dust and water out.",
+   "without": "The pane falls out.",
+   "made": [
+    "silane adhesive, black",
+    "bead of 0.1 between pane and seat",
+    "cured a day",
+    "none",
+    "push at one edge with a thumb"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "no data sheet opened",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "cowl_front": {
+   "does": "Closes the front of the cowl; off, it gives a key a free way to the front foot screws.",
+   "without": "The screws show and stones get in; the front of the boot has no edge to hold.",
+   "made": [
+    "carbon cloth with epoxy, outside one light twill ply with tows 1 mm wide (1K, about 120 g per m2, assumed)",
+    "laid into the same split mould, vacuum bag",
+    "cured in an oven",
+    "trimmed, groove for the boot milled, clear coat",
+    "joint of 0.16 to the rear half with a feeler gauge"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "cowl_screw": {
+   "does": "Holds the cowl on the clamp plate.",
+   "without": "The cowl rattles.",
+   "made": [
+    "bought",
+    "cold headed from alloy steel wire, thread rolled",
+    "hardened and tempered",
+    "black oxide, oiled",
+    "thread gauge; torque wrench at assembly"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "midsole": {
+   "does": "Body of the sole: makes the foot as high as a foot in a work boot (32 mm under heel and ball).",
+   "without": "The leg is 23 mm too short beside a sound foot in a work boot; the rubber tears.",
+   "made": [
+    "polyurethane mixed and poured into the closed mould round the steel plate",
+    "foamed, firm polyurethane, 0.40 g per cubic centimetre and about 6 N/mm2 (assumed)",
+    "cured in the mould",
+    "skin roughened where the rubber is glued",
+    "weight; hardness"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "outsole": {
+   "does": "Grips the ground, guards the edge and holds the toes under its hook.",
+   "without": "The soft foam meets the ground instead, and with the rubber goes the hook that holds the toes in the sole. Oil-proof nitrile rubber with open grooves is meant; its grip is not tested. No toe cap, no safety rating. The foot has its own sole. Whether it goes into a shoe has not been checked.",
+   "made": [
+    "rubber mix",
+    "pressed in a mould with its tread",
+    "cured in the mould",
+    "flash trimmed, inside roughened",
+    "hardness; tread depth"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "flex": {
+    "how": "springs",
+    "mm": 15.5
+   }
+  },
+  "sole_plate": {
+   "does": "Gives the two screws of the bar steel to hold in and spreads their pull over the foam.",
+   "without": "The screws tear out of the foam and the sole hangs from the toe.",
+   "made": [
+    "steel sheet 1.5 and round bar",
+    "cut by laser; posts turned, tapped M4, pressed in and welded",
+    "none",
+    "zinc plated, primed for the foam",
+    "thread gauge; pull test on a sample"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "heel_bar": {
+   "does": "Lies across the heel blade and holds the sole's heel up when the wearer lifts a stuck foot.",
+   "without": "The heel falls out of the sole at the first mud.",
+   "made": [
+    "steel bar 12 x 4",
+    "sawn, two holes drilled and countersunk, edges rounded",
+    "none",
+    "black zinc-nickel",
+    "screws lie flush"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "heel_bar_screw": {
+   "does": "Two screws, the only ones to undo when the sole comes off; the blades' own screws stay.",
+   "without": "The bar is loose.",
+   "made": [
+    "bought",
+    "cold headed from alloy steel wire, thread rolled",
+    "hardened and tempered; head turned down to 7.0 across, the hole is sunk for that (the standard head has at least 7.53)",
+    "black oxide, oiled",
+    "thread gauge; caliper on the head; torque wrench at assembly"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "label": {
+   "does": "Says side, size and the spring's grade, and when to look at the heel spring and change it: every 3 months; new after 6, up to 80 kg after 12.",
+   "without": "The wrong foot can be fitted, and a worn heel spring stays in.",
+   "made": [
+    "ink",
+    "pad printed",
+    "dried",
+    "clear coat over it",
+    "by eye"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  }
+ },
+ "steps": [
+  {
+   "id": "foot.010",
+   "bench": "foot blade",
+   "add": [
+    "foot/foot_ply_long",
+    "foot/foot_ply_cross"
+   ],
+   "way": "laid",
+   "because": "real layers of cloth laid one on another in the mould, long and cross in turn, then cured as one piece; they never come apart",
+   "hand": "gloves, roller, lay-up sheet",
+   "torque_Nm": null,
+   "why": "the blade is made before anything is fixed to it",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10575928/"
+  },
+  {
+   "id": "foot.011",
+   "bench": "foot blade",
+   "add": [
+    "foot/ball_nut"
+   ],
+   "along": [
+    0,
+    0,
+    1
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "glued in from below",
+   "torque_Nm": null,
+   "why": "the blade above hides the bolts' ends",
+   "source": "a workshop could"
+  },
+  {
+   "id": "foot.012",
+   "bench": "foot blade",
+   "add": [
+    "foot/ball_liner"
+   ],
+   "along": [
+    0,
+    0,
+    -1
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "glued on the blade",
+   "torque_Nm": null,
+   "why": "lies between the blades",
+   "source": "a workshop could"
+  },
+  {
+   "id": "foot.020",
+   "bench": "heel spring",
+   "add": [
+    "foot/heel_plate_low"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "set in the mould",
+   "torque_Nm": null,
+   "why": "the rubber grips it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "foot.021",
+   "bench": "heel spring",
+   "add": [
+    "foot/heel_spring"
+   ],
+   "way": "poured",
+   "because": "liquid polyurethane poured into the closed mould between both steel ends and cured there",
+   "hand": "poured slowly from below, mould warm",
+   "torque_Nm": null,
+   "why": "bonds to both ends in one pour",
+   "source": "a workshop could"
+  },
+  {
+   "id": "foot.022",
+   "bench": "heel spring",
+   "add": [
+    "foot/heel_plate_top"
+   ],
+   "along": [
+    0,
+    0,
+    -1
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "upper half of the mould brings it down",
+   "torque_Nm": null,
+   "why": "closes the mould",
+   "source": "a workshop could"
+  },
+  {
+   "id": "foot.023",
+   "bench": "heel spring",
+   "add": [
+    "foot/grade_ring"
+   ],
+   "way": "bent",
+   "because": "rubber ring stretched over the buffer into its groove",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "after the mould",
+   "source": "a workshop could"
+  },
+  {
+   "id": "foot.025",
+   "bench": "front cowl",
+   "add": [
+    "foot/cowl_front"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "lying on a soft block",
+   "torque_Nm": null,
+   "why": "its panes go in while it is loose",
+   "source": "a workshop could"
+  },
+  {
+   "id": "foot.026",
+   "bench": "front cowl",
+   "add": [
+    "foot/cowl_pane_bond_left",
+    "foot/cowl_pane_bond_right"
+   ],
+   "way": "poured",
+   "because": "a thin bead of liquid adhesive, pressed out between pane and seat, cures there",
+   "hand": "gun with a fine nozzle, seat roughened and primed",
+   "torque_Nm": null,
+   "why": "under the panes",
+   "source": "a workshop could",
+   "tool": {
+    "name": "glue gun with a fine nozzle",
+    "d": 16,
+    "l": 120,
+    "at": "part",
+    "tip": {
+     "d": 2,
+     "l": 40
+    }
+   }
+  },
+  {
+   "id": "foot.027",
+   "bench": "front cowl",
+   "add": [
+    "foot/cowl_pane_left"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingertips, tape until it has set",
+   "torque_Nm": null,
+   "why": "flush with the shell",
+   "source": "a workshop could"
+  },
+  {
+   "id": "foot.028",
+   "bench": "front cowl",
+   "add": [
+    "foot/cowl_pane_right"
+   ],
+   "along": [
+    0,
+    1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingertips, tape until it has set",
+   "torque_Nm": null,
+   "why": "flush with the shell",
+   "source": "a workshop could"
+  },
+  {
+   "id": "foot.030",
+   "bench": "foot",
+   "add": [
+    "foot/top_ply_long",
+    "foot/top_ply_cross"
+   ],
+   "way": "laid",
+   "because": "real layers of cloth laid one on another in the mould, long and cross in turn, then cured as one piece; they never come apart",
+   "hand": "gloves, roller, lay-up sheet",
+   "torque_Nm": null,
+   "why": "everything is fixed to this blade",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10575928/"
+  },
+  {
+   "id": "foot.031",
+   "bench": "foot",
+   "add": [
+    "foot/spring_bush"
+   ],
+   "along": [
+    0,
+    0,
+    -1
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "glued into the drilled holes",
+   "torque_Nm": null,
+   "why": "flush with both faces before the plate",
+   "source": "a workshop could"
+  },
+  {
+   "id": "foot.032",
+   "bench": "foot",
+   "add": [
+    "foot/clamp_plate"
+   ],
+   "along": [
+    0,
+    0,
+    1
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "from below",
+   "torque_Nm": null,
+   "why": "threads for the screws",
+   "source": "a workshop could"
+  },
+  {
+   "id": "foot.033",
+   "bench": "foot",
+   "add": [
+    "foot/hold_screw"
+   ],
+   "along": [
+    0,
+    0,
+    -1
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from above",
+   "torque_Nm": 2,
+   "why": "blade and plate stay together when the foot is off",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex key 2.5",
+    "d": 3.0,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "foot.034",
+   "bench": "foot",
+   "add": [
+    "foot/cowl"
+   ],
+   "along": [
+    1,
+    0,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "slid on from behind",
+   "torque_Nm": null,
+   "why": "before the heel spring, which would be in its way",
+   "source": "a workshop could"
+  },
+  {
+   "id": "foot.035",
+   "bench": "foot",
+   "add": [
+    "foot/cowl_screw[0:2]"
+   ],
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from the side",
+   "torque_Nm": 0.8,
+   "why": "holds the cowl",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex key 2",
+    "d": 2.4,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "foot.036",
+   "bench": "foot",
+   "add": [
+    "foot/heel_skirt"
+   ],
+   "along": [
+    0,
+    0,
+    1
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "cowl roughened and primed, bead of silicone glue, skirt slid up over the rim; tape until it has set",
+   "torque_Nm": null,
+   "why": "while the heel is open: the spring and the lower blade come next",
+   "source": "a workshop could"
+  },
+  {
+   "id": "foot.038",
+   "bench": "foot",
+   "add": [
+    "foot/ball_ring"
+   ],
+   "along": [
+    0,
+    0,
+    -1
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "glued into its pocket",
+   "torque_Nm": null,
+   "why": "under the bolt's head",
+   "source": "a workshop could"
+  },
+  {
+   "id": "foot.040",
+   "bench": "foot",
+   "add": [
+    "bench:heel spring"
+   ],
+   "along": [
+    0,
+    0,
+    1
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "turned in by hand at the lower plate, no more than 2 Nm because the turn goes through the rubber; medium thread lock holds it",
+   "torque_Nm": 2,
+   "why": "before the foot blade",
+   "source": "a workshop could"
+  },
+  {
+   "id": "foot.041",
+   "bench": "foot",
+   "add": [
+    "bench:foot blade"
+   ],
+   "along": [
+    0,
+    0,
+    1
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "from below",
+   "torque_Nm": null,
+   "why": "both blades meet at the ball",
+   "source": "a workshop could"
+  },
+  {
+   "id": "foot.042",
+   "bench": "foot",
+   "add": [
+    "foot/heel_screw"
+   ],
+   "along": [
+    0,
+    0,
+    1
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from below",
+   "torque_Nm": 6,
+   "why": "the sole covers it",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex key 4",
+    "d": 4.6,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "foot.043",
+   "bench": "foot",
+   "add": [
+    "foot/ball_bolt"
+   ],
+   "along": [
+    0,
+    0,
+    -1
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from above",
+   "torque_Nm": 15,
+   "why": "joins the blades",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex key 5",
+    "d": 5.8,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "foot.044",
+   "bench": "foot",
+   "add": [
+    "foot/label"
+   ],
+   "way": "laid",
+   "because": "ink printed on the finished blade",
+   "hand": "pad printer",
+   "torque_Nm": null,
+   "why": "before the clear coat",
+   "source": "a workshop could"
+  },
+  {
+   "id": "foot.050",
+   "bench": "sole",
+   "add": [
+    "foot/sole_plate"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "set on pins in the mould",
+   "torque_Nm": null,
+   "why": "the foam grips it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "foot.051",
+   "bench": "sole",
+   "add": [
+    "foot/midsole"
+   ],
+   "way": "poured",
+   "because": "foam poured into the closed mould round the plate and its posts",
+   "hand": "gloves, mould clamped",
+   "torque_Nm": null,
+   "why": "one piece from heel to toes",
+   "source": "a workshop could"
+  },
+  {
+   "id": "foot.052",
+   "bench": "sole",
+   "add": [
+    "foot/outsole"
+   ],
+   "along": [
+    0,
+    0,
+    1
+   ],
+   "way": "bent",
+   "because": "the rubber hook over the toes, 2.4 thick, is folded back while the foam goes in, then let go",
+   "hand": "contact glue on both faces, press",
+   "torque_Nm": null,
+   "why": "worn out, the whole sole is changed, not the rubber alone",
+   "source": "a workshop could"
+  },
+  {
+   "id": "foot.060",
+   "bench": "leg",
+   "add": [
+    "bench:front cowl"
+   ],
+   "along": [
+    -1,
+    0,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "from the front, over the flange",
+   "torque_Nm": null,
+   "why": "after the foot's four screws, which it covers; before the ankle boot",
+   "source": "a workshop could"
+  },
+  {
+   "id": "foot.061",
+   "bench": "leg",
+   "add": [
+    "foot/cowl_screw[2:4]"
+   ],
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from the side",
+   "torque_Nm": 0.8,
+   "why": "holds the front half",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex key 2",
+    "d": 2.4,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "foot.070",
+   "bench": "leg",
+   "add": [
+    "bench:sole"
+   ],
+   "along": [
+    -0.8988,
+    0,
+    0.4384
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "foot 20 degrees toes down; sole held in front of it, toes higher than the heel, and pushed back",
+   "torque_Nm": null,
+   "why": "after everything else; two screws hold it, no other is touched when it comes off",
+   "source": "a workshop could",
+   "turned": {
+    "pivot": [
+     129.896,
+     0,
+     167.792
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "deg": -10
+   },
+   "held": {
+    "until": "foot.071",
+    "by": "a hand"
+   }
+  },
+  {
+   "id": "foot.071",
+   "bench": "leg",
+   "way": "straight",
+   "because": "",
+   "hand": "sole pushed to the rear and up at the heel: the toes slide under its hook",
+   "torque_Nm": null,
+   "why": "the hook holds the toes",
+   "source": "a workshop could",
+   "move": "bench:sole",
+   "pivot": [
+    124,
+    0,
+    184
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "deg": 9,
+   "tails": {
+    "pieces": [
+     "foot/midsole"
+    ],
+    "because": "the foam rim behind the heel gives way by up to 3 while the blade passes, foam 0.2 N/mm2 (assumed)"
+   }
+  },
+  {
+   "id": "foot.071a",
+   "bench": "leg",
+   "way": "straight",
+   "because": "",
+   "hand": "last degree: heel pressed up, the sole turns about the toes",
+   "torque_Nm": null,
+   "why": "the blade's heel drops behind the foam rim",
+   "source": "a workshop could",
+   "move": "bench:sole",
+   "pivot": [
+    170,
+    0,
+    18
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "deg": 1,
+   "tails": {
+    "pieces": [
+     "foot/midsole"
+    ],
+    "because": "the foam rim behind the heel gives way by up to 3 while the blade passes, foam 0.2 N/mm2 (assumed)"
+   }
+  },
+  {
+   "id": "foot.072",
+   "bench": "leg",
+   "add": [
+    "foot/heel_bar"
+   ],
+   "along": [
+    1,
+    0,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "held level 10 above its place, from behind, between the heel's rim and the cowl",
+   "torque_Nm": null,
+   "why": "holds the heel in the sole",
+   "source": "a workshop could",
+   "offset": [
+    1.3895,
+    0.0,
+    9.903
+   ],
+   "held": {
+    "until": "foot.072a",
+    "by": "a hand"
+   }
+  },
+  {
+   "id": "foot.072a",
+   "bench": "leg",
+   "way": "straight",
+   "because": "",
+   "hand": "let down between the two posts",
+   "torque_Nm": null,
+   "why": "its edges sit in the foam",
+   "source": "a workshop could",
+   "move": "foot/heel_bar",
+   "by": [
+    -1.3895,
+    0.0,
+    -9.903
+   ]
+  },
+  {
+   "id": "foot.073",
+   "bench": "leg",
+   "add": [
+    "foot/heel_bar_screw"
+   ],
+   "along": [
+    1,
+    0,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "set on their holes with two fingers from behind",
+   "torque_Nm": null,
+   "why": "two screws, no other is touched when the sole comes off",
+   "source": "a workshop could",
+   "offset": [
+    2.3621,
+    0.0,
+    16.8351
+   ],
+   "held": {
+    "until": "foot.073b",
+    "by": "a hand"
+   }
+  },
+  {
+   "id": "foot.073a",
+   "bench": "leg",
+   "way": "turns",
+   "because": "",
+   "hand": "key from above, past the cowl's side, leaning out 14 degrees, ball end; the soft skirt gives way",
+   "torque_Nm": 2,
+   "why": "pulls the bar down on the posts",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex key 2.5 with ball end",
+    "d": 3.0,
+    "l": 60,
+    "at": "head",
+    "along": [
+     0,
+     -0.2419,
+     -0.9703
+    ]
+   },
+   "move": [
+    "foot/heel_bar_screw[0]"
+   ],
+   "by": [
+    -2.3621,
+    0.0,
+    -16.8351
+   ]
+  },
+  {
+   "id": "foot.073b",
+   "bench": "leg",
+   "way": "turns",
+   "because": "",
+   "hand": "key from above, past the cowl's side, leaning out 14 degrees, ball end; the soft skirt gives way",
+   "torque_Nm": 2,
+   "why": "pulls the bar down on the posts",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex key 2.5 with ball end",
+    "d": 3.0,
+    "l": 60,
+    "at": "head",
+    "along": [
+     0,
+     0.2419,
+     -0.9703
+    ]
+   },
+   "move": [
+    "foot/heel_bar_screw[1]"
+   ],
+   "by": [
+    -2.3621,
+    0.0,
+    -16.8351
+   ]
+  }
+ ],
+ "fits": [
+  {
+   "a": "foot/heel_plate_low",
+   "b": "foot/heel_screw",
+   "kind": "thread",
+   "max_mm3": 11,
+   "why": "M6 thread in the steel end of the heel spring"
+  },
+  {
+   "a": "foot/foot_ply_long",
+   "b": "foot/foot_ply_cross",
+   "kind": "moulded",
+   "max_mm3": 11,
+   "why": "layers cured into one piece; the drawing cuts the curve into 1.5 mm steps and neighbours differ by a few thousandths"
+  },
+  {
+   "a": "foot/top_ply_long",
+   "b": "foot/top_ply_cross",
+   "kind": "moulded",
+   "max_mm3": 3,
+   "why": "as in the foot blade"
+  },
+  {
+   "a": "foot/cowl_front",
+   "b": "covers/boot_front",
+   "kind": "soft",
+   "max_mm3": 2,
+   "why": "rubber bead of the ankle boot clips into the groove of the cowl and presses on its edge"
+  },
+  {
+   "a": "foot/cowl",
+   "b": "covers/boot_back",
+   "kind": "soft",
+   "max_mm3": 2,
+   "why": "rubber bead of the ankle boot clips into the groove of the cowl and presses on its edge"
+  },
+  {
+   "a": "foot/outsole",
+   "b": "foot/midsole",
+   "kind": "glue",
+   "max_mm3": 8,
+   "why": "foam glued to rubber over the whole face; faces drawn on each other"
+  },
+  {
+   "a": "foot/heel_bar_screw",
+   "b": "foot/sole_plate",
+   "kind": "thread",
+   "max_mm3": 17,
+   "why": "M4 thread in the posts of the sole plate"
+  },
+  {
+   "a": "foot/midsole",
+   "b": "foot/sole_plate",
+   "kind": "moulded",
+   "max_mm3": 8,
+   "why": "foam poured round the plate and its posts; faces drawn on each other"
+  },
+  {
+   "a": "foot/ball_bolt",
+   "b": "foot/ball_nut",
+   "kind": "thread",
+   "max_mm3": 0.5,
+   "why": "M8 thread, 15 Nm, thread lock"
+  },
+  {
+   "a": "foot/cowl_screw",
+   "b": "foot/clamp_plate",
+   "kind": "thread",
+   "max_mm3": 0.5,
+   "why": "M3 thread in the titanium plate, thread lock"
+  },
+  {
+   "a": "foot/hold_screw",
+   "b": "foot/clamp_plate",
+   "kind": "thread",
+   "max_mm3": 0.5,
+   "why": "M4 thread in the titanium plate; the block lies over its head"
+  },
+  {
+   "a": "foot/ball_liner",
+   "b": "foot/top_ply_long",
+   "kind": "glue",
+   "max_mm3": 0.5,
+   "why": "glued to the upper blade"
+  },
+  {
+   "a": "foot/midsole",
+   "b": "foot/foot_ply_long",
+   "kind": "soft",
+   "max_mm3": 25,
+   "why": "foam rim behind the heel: pressed by the blade for a moment between foot.071 and 071a, free again when the sole is home"
+  },
+  {
+   "a": "foot/midsole",
+   "b": "foot/foot_ply_cross",
+   "kind": "soft",
+   "max_mm3": 25,
+   "why": "foam rim behind the heel: pressed by the blade for a moment between foot.071 and 071a, free again when the sole is home"
+  }
+ ],
+ "beside": [
+  {
+   "name": "Spacer 5 mm between ankle block and foot",
+   "count": 1,
+   "what": "aluminium plate 7075, 5 thick, outline of the block's flange, four holes 6.6, two holes for the dowels, faces parallel within 0.02",
+   "with_it": [
+    "four cap screws M6 x 30, class 12.9, threads greased, 8 Nm",
+    "two dowels 5 x 24",
+    "cowl halves made that much taller, so that the rim still ends 1.2 under the frame's ears and the rubber boot is not stretched"
+   ],
+   "mass_g": 43,
+   "on_the_leg": false,
+   "why": "knee axis 528 above the floor instead of 523",
+   "note": "one spacer only, never stacked. The bending moment at the joint grows by less than 2 %. The steel sizes are standard lengths by memory"
+  },
+  {
+   "name": "Spacer 10 mm between ankle block and foot",
+   "count": 1,
+   "what": "aluminium plate 7075, 10 thick, outline of the block's flange, four holes 6.6, two holes for the dowels, faces parallel within 0.02",
+   "with_it": [
+    "four cap screws M6 x 35, class 12.9, threads greased, 8 Nm",
+    "two dowels 5 x 30",
+    "cowl halves made that much taller, so that the rim still ends 1.2 under the frame's ears and the rubber boot is not stretched"
+   ],
+   "mass_g": 85,
+   "on_the_leg": false,
+   "why": "knee axis 533 above the floor instead of 523",
+   "note": "one spacer only, never stacked. The bending moment at the joint grows by less than 2 %. The steel sizes are standard lengths by memory"
+  },
+  {
+   "name": "Spacer 20 mm between ankle block and foot",
+   "count": 1,
+   "what": "aluminium plate 7075, 20 thick, outline of the block's flange, four holes 6.6, two holes for the dowels, faces parallel within 0.02",
+   "with_it": [
+    "four cap screws M6 x 45, class 12.9, threads greased, 8 Nm",
+    "two dowels 5 x 40",
+    "cowl halves made that much taller, so that the rim still ends 1.2 under the frame's ears and the rubber boot is not stretched"
+   ],
+   "mass_g": 171,
+   "on_the_leg": false,
+   "why": "knee axis 543 above the floor instead of 523",
+   "note": "one spacer only, never stacked. The bending moment at the joint grows by less than 2 %. The steel sizes are standard lengths by memory"
+  },
+  {
+   "name": "Foot with 5 degrees of toe-out",
+   "count": 1,
+   "what": "the same blades, holes for screws, dowels and heel spring drilled 5 degrees round the middle of the clamp",
+   "on_the_leg": false,
+   "why": "the foot turns out, knee axis and leg stay",
+   "note": "LOSS: once drilled the angle cannot be changed; a pyramid adapter can be turned and tilted at any visit. Chosen at the fitting with a loan foot, not by moving dowels: at 5 degrees each hole moves by 1.7 mm (dowels) and 3 mm (M6), so old and new holes would run into each other, and slots for 10 degrees would cut the block's arm and hub. Tried on the solids: at 5 degrees nothing but the blades' own holes is in the way; at 10 the corners meet the cowl"
+  },
+  {
+   "name": "Foot with 10 degrees of toe-out",
+   "count": 1,
+   "what": "the same blades, holes for screws, dowels and heel spring drilled 10 degrees round the middle of the clamp; the end under the block cut to the clamp's outline, which stays straight",
+   "on_the_leg": false,
+   "why": "the foot turns out, knee axis and leg stay",
+   "note": "LOSS: once drilled the angle cannot be changed; a pyramid adapter can be turned and tilted at any visit. Chosen at the fitting with a loan foot, not by moving dowels: at 5 degrees each hole moves by 1.7 mm (dowels) and 3 mm (M6), so old and new holes would run into each other, and slots for 10 degrees would cut the block's arm and hub. Tried on the solids: at 5 degrees nothing but the blades' own holes is in the way; at 10 the corners meet the cowl"
+  }
+ ],
+ "fits_whom": "Knee height, not body height, decides: as drawn the knee axis stands 523 mm above the floor, on the leg's own sole; with a spacer 528, 533 or 543. Measure the sound side in the shoe it will wear. A lower knee needs a shorter shin: there is no spacer for that.",
+ "height_in_mm": {
+  "own_sole": {
+   "heel": 32,
+   "ball": 32,
+   "ankle": 115,
+   "knee": 523
+  }
+ }
+}

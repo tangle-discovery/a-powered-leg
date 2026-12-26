@@ -1,0 +1,11 @@
+"""python v2/loom_trapped.py     how far a brake sheath caught between knee drive and left frame can pull the hand release, at every knee angle.
+The caught spot is taken as fixed to the frame. The sheath's end sits in the drive and swings with it. If the way between both gets longer than the sheath, the end is drawn out of its seat and pulls the wire by the same amount. Nothing here has been built."""
+import sys,os,json; sys.path.append(os.path.dirname(os.path.abspath(__file__))); import loom_route as W, numpy as np
+C={c["id"]:c for c in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"loom_ways.json")))["cables"]}; P=np.array(C["release_sheath"]["path"]); s=np.r_[0,np.cumsum(np.linalg.norm(np.diff(P,axis=0),axis=1))]; K=np.arange(0,121,2.)
+E0=np.array([W.moved("kbody",(k,0.),P[0]) for k in K]); print("the seat moves by at most",np.linalg.norm(E0-P[0],axis=1).max().round(2),"mm, at knee",K[np.linalg.norm(E0-P[0],axis=1).argmax()])
+for l in(8,12,16,20,30,45,60):
+    i=int(np.searchsorted(s,l)); q=P[i]; pull=np.linalg.norm(E0-q,axis=1)-s[i]; print(f"caught {s[i]:.0f} mm from the seat (at {q.round(0)}): longest pull {max(0,pull.max()):.2f} mm at knee {K[pull.argmax()]:.0f}; over 0 at knee",[int(k) for k in K[pull>0]][:1],"to",[int(k) for k in K[pull>0]][-1:])
+# the release as drawn in kdrive.py: two ramps, each 0.2 mm in 6 degrees; the wire pulls at 28.75 mm from the axis; ball 2.5 between grooves 2.53 apart at rest
+R,LIFT,DEG,PLAY=28.75,.4,12.,.03; per=LIFT/(np.radians(DEG)*R); need=PLAY/per; print(f"lift per mm of wire {per:.3f} mm; the balls touch after {need:.2f} mm of wire, then they carry the springs instead of the disc")
+i=int(np.searchsorted(s,8)); pull=np.linalg.norm(E0-P[i],axis=1)-s[i]; k=K[pull>need]; far=max([x for x in np.arange(4,40,.5) if (np.linalg.norm(E0-P[int(np.searchsorted(s,x))],axis=1)-s[int(np.searchsorted(s,x))]).max()>need],default=0)
+o=dict(caught_mm=round(float(s[i]),1),pull_mm=round(float(pull.max()),2),need_mm=round(float(need),2),knee_from=int(k.min()) if len(k) else None,knee_to=int(k.max()) if len(k) else None,only_if_caught_within_mm=float(far),seat_moves_mm=round(float(np.linalg.norm(E0-P[0],axis=1).max()),1)); print(o); json.dump(o,open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"loom_trapped.json"),"w"))

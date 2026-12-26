@@ -1,0 +1,23 @@
+{
+ "what": "knee shroud: a leaf stands still until the knee is bent by its number of degrees, from there it turns with the thigh about the knee axis: angle = max(0, bend - number). slide_stud_1 sits in the cap and turns with the thigh",
+ "turns_from_deg": {
+  "covers/knee_leaf_1": 28.8,
+  "covers/wiper_1": 28.8,
+  "covers/knee_leaf_2": 68.2,
+  "covers/wiper_2": 68.2,
+  "covers/knee_leaf_3": 107.6,
+  "covers/wiper_3": 107.6,
+  "covers/slide_stud_2": 28.8,
+  "covers/slide_stud_3": 68.2
+ },
+ "taken_by": {
+  "covers/knee_leaf_1": "covers/slide_stud_1",
+  "covers/knee_leaf_2": "covers/slide_stud_2",
+  "covers/knee_leaf_3": "covers/slide_stud_3",
+  "covers/wiper_1": "covers/knee_leaf_1",
+  "covers/wiper_2": "covers/knee_leaf_2",
+  "covers/wiper_3": "covers/knee_leaf_3",
+  "covers/slide_stud_2": "covers/knee_leaf_1",
+  "covers/slide_stud_3": "covers/knee_leaf_2"
+ }
+}

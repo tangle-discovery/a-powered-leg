@@ -1,0 +1,520 @@
+{
+ "walker": "f655af9",
+ "watch_s": 10,
+ "interval": "Wilson 95%",
+ "gate": {
+  "able": {
+   "survived": {
+    "k": 0,
+    "n": 40,
+    "pct": 0,
+    "lo": 0,
+    "hi": 8.8
+   },
+   "fell": {
+    "k": 40,
+    "n": 40,
+    "pct": 100,
+    "lo": 91.2,
+    "hi": 100
+   },
+   "sound_side_survived": {
+    "k": 0,
+    "n": 20,
+    "pct": 0,
+    "lo": 0,
+    "hi": 16.1
+   },
+   "other_side_survived": {
+    "k": 0,
+    "n": 20,
+    "pct": 0,
+    "lo": 0,
+    "hi": 16.1
+   },
+   "skipped": 0
+  },
+  "able_with_clairvoyant_body": {
+   "k": 18,
+   "n": 40,
+   "pct": 45,
+   "lo": 30.7,
+   "hi": 60.2
+  },
+  "passive": {
+   "survived": {
+    "k": 4,
+    "n": 40,
+    "pct": 10,
+    "lo": 4,
+    "hi": 23.1
+   },
+   "fell": {
+    "k": 36,
+    "n": 40,
+    "pct": 90,
+    "lo": 76.9,
+    "hi": 96
+   },
+   "sound_side_survived": {
+    "k": 0,
+    "n": 20,
+    "pct": 0,
+    "lo": 0,
+    "hi": 16.1
+   },
+   "other_side_survived": {
+    "k": 4,
+    "n": 20,
+    "pct": 20,
+    "lo": 8.1,
+    "hi": 41.6
+   },
+   "skipped": 0
+  },
+  "powered": {
+   "survived": {
+    "k": 0,
+    "n": 40,
+    "pct": 0,
+    "lo": 0,
+    "hi": 8.8
+   },
+   "fell": {
+    "k": 40,
+    "n": 40,
+    "pct": 100,
+    "lo": 91.2,
+    "hi": 100
+   },
+   "sound_side_survived": {
+    "k": 0,
+    "n": 20,
+    "pct": 0,
+    "lo": 0,
+    "hi": 16.1
+   },
+   "other_side_survived": {
+    "k": 0,
+    "n": 20,
+    "pct": 0,
+    "lo": 0,
+    "hi": 16.1
+   },
+   "skipped": 0
+  }
+ },
+ "cases": {
+  "drawn": 0
+ },
+ "ceiling": {
+  "falls": 0,
+  "replay_exact": true,
+  "luck": {
+   "all": {
+    "k": 0,
+    "n": 0
+   },
+   "trip prosthetic": {
+    "k": 0,
+    "n": 0
+   },
+   "trip sound": {
+    "k": 0,
+    "n": 0
+   },
+   "shove forward": {
+    "k": 0,
+    "n": 0
+   },
+   "shove back": {
+    "k": 0,
+    "n": 0
+   }
+  },
+  "leg_first_try": {
+   "all": {
+    "k": 0,
+    "n": 0
+   },
+   "trip prosthetic": {
+    "k": 0,
+    "n": 0
+   },
+   "trip sound": {
+    "k": 0,
+    "n": 0
+   },
+   "shove forward": {
+    "k": 0,
+    "n": 0
+   },
+   "shove back": {
+    "k": 0,
+    "n": 0
+   }
+  },
+  "leg": {
+   "all": {
+    "k": 0,
+    "n": 0
+   },
+   "trip prosthetic": {
+    "k": 0,
+    "n": 0
+   },
+   "trip sound": {
+    "k": 0,
+    "n": 0
+   },
+   "shove forward": {
+    "k": 0,
+    "n": 0
+   },
+   "shove back": {
+    "k": 0,
+    "n": 0
+   }
+  },
+  "body_first_try": {
+   "all": {
+    "k": 0,
+    "n": 0
+   },
+   "trip prosthetic": {
+    "k": 0,
+    "n": 0
+   },
+   "trip sound": {
+    "k": 0,
+    "n": 0
+   },
+   "shove forward": {
+    "k": 0,
+    "n": 0
+   },
+   "shove back": {
+    "k": 0,
+    "n": 0
+   }
+  },
+  "body": {
+   "all": {
+    "k": 0,
+    "n": 0
+   },
+   "trip prosthetic": {
+    "k": 0,
+    "n": 0
+   },
+   "trip sound": {
+    "k": 0,
+    "n": 0
+   },
+   "shove forward": {
+    "k": 0,
+    "n": 0
+   },
+   "shove back": {
+    "k": 0,
+    "n": 0
+   }
+  },
+  "verdict": {
+   "leg": {
+    "all": {
+     "k": 0,
+     "n": 0
+    },
+    "trip prosthetic": {
+     "k": 0,
+     "n": 0
+    },
+    "trip sound": {
+     "k": 0,
+     "n": 0
+    },
+    "shove forward": {
+     "k": 0,
+     "n": 0
+    },
+    "shove back": {
+     "k": 0,
+     "n": 0
+    }
+   },
+   "body": {
+    "all": {
+     "k": 0,
+     "n": 0
+    },
+    "trip prosthetic": {
+     "k": 0,
+     "n": 0
+    },
+    "trip sound": {
+     "k": 0,
+     "n": 0
+    },
+    "shove forward": {
+     "k": 0,
+     "n": 0
+    },
+    "shove back": {
+     "k": 0,
+     "n": 0
+    }
+   },
+   "either": {
+    "all": {
+     "k": 0,
+     "n": 0
+    },
+    "trip prosthetic": {
+     "k": 0,
+     "n": 0
+    },
+    "trip sound": {
+     "k": 0,
+     "n": 0
+    },
+    "shove forward": {
+     "k": 0,
+     "n": 0
+    },
+    "shove back": {
+     "k": 0,
+     "n": 0
+    }
+   },
+   "together": {
+    "all": {
+     "k": 0,
+     "n": 0
+    },
+    "trip prosthetic": {
+     "k": 0,
+     "n": 0
+    },
+    "trip sound": {
+     "k": 0,
+     "n": 0
+    },
+    "shove forward": {
+     "k": 0,
+     "n": 0
+    },
+    "shove back": {
+     "k": 0,
+     "n": 0
+    }
+   },
+   "none found": {
+    "all": {
+     "k": 0,
+     "n": 0
+    },
+    "trip prosthetic": {
+     "k": 0,
+     "n": 0
+    },
+    "trip sound": {
+     "k": 0,
+     "n": 0
+    },
+    "shove forward": {
+     "k": 0,
+     "n": 0
+    },
+    "shove back": {
+     "k": 0,
+     "n": 0
+    }
+   }
+  },
+  "leg_vs_body_p": 1
+ },
+ "lead": {
+  "all": {
+   "second_try": {
+    "k": 0,
+    "n": 0
+   },
+   "lead25": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   },
+   "lead50": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   },
+   "lead100": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   },
+   "lead200": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   },
+   "limits": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   }
+  },
+  "own_trip": {
+   "second_try": {
+    "k": 0,
+    "n": 0
+   },
+   "lead25": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   },
+   "lead50": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   },
+   "lead100": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   },
+   "lead200": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   },
+   "limits": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   }
+  },
+  "others": {
+   "second_try": {
+    "k": 0,
+    "n": 0
+   },
+   "lead25": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   },
+   "lead50": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   },
+   "lead100": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   },
+   "lead200": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   },
+   "limits": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   }
+  },
+  "sound_trip": {
+   "second_try": {
+    "k": 0,
+    "n": 0
+   },
+   "lead25": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   },
+   "lead50": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   },
+   "lead100": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   },
+   "lead200": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   },
+   "limits": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   }
+  },
+  "shoves": {
+   "second_try": {
+    "k": 0,
+    "n": 0
+   },
+   "lead25": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   },
+   "lead50": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   },
+   "lead100": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   },
+   "lead200": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   },
+   "limits": {
+    "k": 0,
+    "n": 0,
+    "avoided": 0,
+    "p_vs_second": 1
+   }
+  }
+ },
+ "causal": {}
+}

@@ -1,0 +1,56 @@
+{
+ "can 90 C, inside air 45 C, gap 2 mm, air stands": {
+  "heat_W": 1.73,
+  "pack_mean_C": 54.0,
+  "nearest_cell_C": 58.5,
+  "without_can_C": 49.2
+ },
+ "can 90 C, inside air 45 C, gap 5 mm, air stands": {
+  "heat_W": 1.12,
+  "pack_mean_C": 52.3,
+  "nearest_cell_C": 55.2,
+  "without_can_C": 49.2
+ },
+ "can 90 C, inside air 45 C, gap 5 mm, air drawn through": {
+  "heat_W": 0.63,
+  "pack_mean_C": 50.9,
+  "nearest_cell_C": 52.5,
+  "without_can_C": 49.2
+ },
+ "can 90 C, inside air 40 C, gap 2 mm, air stands": {
+  "heat_W": 1.94,
+  "pack_mean_C": 49.5,
+  "nearest_cell_C": 54.6,
+  "without_can_C": 44.2
+ },
+ "can 90 C, inside air 40 C, gap 5 mm, air stands": {
+  "heat_W": 1.24,
+  "pack_mean_C": 47.6,
+  "nearest_cell_C": 50.8,
+  "without_can_C": 44.2
+ },
+ "can 90 C, inside air 40 C, gap 5 mm, air drawn through": {
+  "heat_W": 0.69,
+  "pack_mean_C": 46.1,
+  "nearest_cell_C": 47.9,
+  "without_can_C": 44.2
+ },
+ "can 75 C, inside air 40 C, gap 2 mm, air stands": {
+  "heat_W": 1.28,
+  "pack_mean_C": 47.7,
+  "nearest_cell_C": 51.0,
+  "without_can_C": 44.2
+ },
+ "can 75 C, inside air 40 C, gap 5 mm, air stands": {
+  "heat_W": 0.81,
+  "pack_mean_C": 46.4,
+  "nearest_cell_C": 48.5,
+  "without_can_C": 44.2
+ },
+ "can 75 C, inside air 40 C, gap 5 mm, air drawn through": {
+  "heat_W": 0.43,
+  "pack_mean_C": 45.4,
+  "nearest_cell_C": 46.5,
+  "without_can_C": 44.2
+ }
+}

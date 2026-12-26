@@ -1,0 +1,2304 @@
+{
+ "solids_of_commit": "6a0df59",
+ "made_from": "f74634b0b088",
+ "kind": "computed",
+ "owners_say": {
+  "ankle spring: same discs, 2 degrees earlier": "ankle's owner: possible, not drawn; 0 g; sleeve and seat +0.6 mm; life 3.2 to 6.6 years, 1.2 for the busiest user; toe tip 6 mm lower or the motor holds in swing",
+  "ankle spring: 15 % stronger": "ankle's owner: possible, not drawn; discs 2.1 mm thick, a special size; +11 g, stack +1.9 mm; life 4.7 to 9.5 years, 1.7 busiest; more heat on stairs",
+  "ankle spring: 12 Nm + 7 Nm a degree from -4": "ankle's owner: ruled out, no disc tried lasts; shown for scale",
+  "ankle winding: 10 % less resistance": "drives' owner: no such winding known; for scale",
+  "ankle: thrust disc out to 13 mm": "drives' owner yes, frame's owner possible, strength open, about 0.7 g a side; gains nothing",
+  "both drives: casting resin 2 W/mK": "drives' owner: a wish, no sheet known",
+  "lead 3 or 3.6 mm, crank 48 or 50 mm": "not counted: lead 3 ruled out, no 3.6 known, crank not drawn (drives' owner)"
+ },
+ "rows": {
+  "base": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 86.7,
+     "each": {
+      "winding": 90.5,
+      "board": 86.8,
+      "pack": 88.2,
+      "front shells": 89.9,
+      "cover": 92.8,
+      "guard": 86.7
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 83.4,
+     "each": {
+      "winding": 89.7,
+      "board": 84.4,
+      "pack": 85.3,
+      "front shells": 86.9,
+      "cover": 89.4,
+      "guard": 83.4
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": 0.0
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 70.9,
+     "each": {
+      "winding": 72.7,
+      "board": 71.3,
+      "pack": 72.4,
+      "front shells": 73.7,
+      "cover": 76.3,
+      "guard": 70.9
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 69.4,
+     "each": {
+      "winding": 72.2,
+      "board": 69.8,
+      "pack": 70.7,
+      "front shells": 72.1,
+      "cover": 74.3,
+      "guard": 69.4
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": 0.0
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 14.6,
+     "battery_W": 52.1,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 33.6,
+     "battery_W": 78.0,
+     "at_10_pct_short_Nm": 7.6,
+     "short_ms": 11
+    },
+    "stairs": {
+     "ankle_copper_W": 58.0,
+     "battery_W": 213.5,
+     "at_10_pct_short_Nm": 11.4,
+     "short_ms": 83
+    }
+   }
+  },
+  "ankle spring: same discs, 2 degrees earlier": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 88.8,
+     "each": {
+      "winding": 94.2,
+      "board": 88.8,
+      "pack": 92.4,
+      "front shells": 93.6,
+      "cover": 96.0,
+      "guard": 89.6
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 85.3,
+     "each": {
+      "winding": 92.2,
+      "board": 86.1,
+      "pack": 89.1,
+      "front shells": 90.3,
+      "cover": 92.1,
+      "guard": 85.3
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": 2.0
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 73.3,
+     "each": {
+      "winding": 75.8,
+      "board": 73.3,
+      "pack": 76.2,
+      "front shells": 77.2,
+      "cover": 79.3,
+      "guard": 73.6
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 71.6,
+     "each": {
+      "winding": 75.2,
+      "board": 71.6,
+      "pack": 74.3,
+      "front shells": 75.5,
+      "cover": 77.0,
+      "guard": 72.0
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": 2.3
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 12.8,
+     "battery_W": 50.0,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 28.3,
+     "battery_W": 72.2,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "stairs": {
+     "ankle_copper_W": 58.0,
+     "battery_W": 213.4,
+     "at_10_pct_short_Nm": 11.4,
+     "short_ms": 71
+    }
+   }
+  },
+  "ankle spring: 15 % stronger": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 90.2,
+     "each": {
+      "winding": 94.8,
+      "board": 90.2,
+      "pack": 91.2,
+      "front shells": 93.0,
+      "cover": 96.0,
+      "guard": 90.3
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 86.0,
+     "each": {
+      "winding": 92.5,
+      "board": 87.6,
+      "pack": 88.0,
+      "front shells": 89.7,
+      "cover": 92.6,
+      "guard": 86.0
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": 3.0
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 74.1,
+     "each": {
+      "winding": 76.2,
+      "board": 74.3,
+      "pack": 75.1,
+      "front shells": 76.6,
+      "cover": 79.5,
+      "guard": 74.1
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 72.6,
+     "each": {
+      "winding": 75.7,
+      "board": 72.7,
+      "pack": 73.2,
+      "front shells": 74.7,
+      "cover": 77.3,
+      "guard": 72.6
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": 3.2
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 12.1,
+     "battery_W": 49.2,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 27.8,
+     "battery_W": 71.6,
+     "at_10_pct_short_Nm": 7.6,
+     "short_ms": 11
+    },
+    "stairs": {
+     "ankle_copper_W": 76.7,
+     "battery_W": 233.9,
+     "at_10_pct_short_Nm": 22.5,
+     "short_ms": 95
+    }
+   }
+  },
+  "ankle spring: 12 Nm + 7 Nm a degree from -4": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 96.0,
+     "each": {
+      "winding": 96.0,
+      "board": 96.0,
+      "pack": 96.0,
+      "front shells": 96.0,
+      "cover": 96.0,
+      "guard": 96.0
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 92.7,
+     "each": {
+      "winding": 96.0,
+      "board": 95.9,
+      "pack": 96.0,
+      "front shells": 96.0,
+      "cover": 96.0,
+      "guard": 92.7
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": 9.3
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 85.0,
+     "each": {
+      "winding": 85.0,
+      "board": 85.0,
+      "pack": 85.0,
+      "front shells": 85.0,
+      "cover": 85.0,
+      "guard": 85.0
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 84.5,
+     "each": {
+      "winding": 85.0,
+      "board": 84.5,
+      "pack": 85.0,
+      "front shells": 85.0,
+      "cover": 85.0,
+      "guard": 84.9
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": 14.6
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 11.5,
+     "battery_W": 48.5,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 13.1,
+     "battery_W": 55.4,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "stairs": {
+     "ankle_copper_W": 171.2,
+     "battery_W": 326.6,
+     "at_10_pct_short_Nm": 117.6,
+     "short_ms": 511
+    }
+   }
+  },
+  "ankle winding: 10 % less resistance": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 87.6,
+     "each": {
+      "winding": 92.7,
+      "board": 87.6,
+      "pack": 89.8,
+      "front shells": 91.5,
+      "cover": 94.5,
+      "guard": 88.5
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 84.6,
+     "each": {
+      "winding": 91.6,
+      "board": 85.2,
+      "pack": 86.7,
+      "front shells": 88.3,
+      "cover": 91.0,
+      "guard": 84.6
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": 1.0
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 72.1,
+     "each": {
+      "winding": 74.5,
+      "board": 72.1,
+      "pack": 73.8,
+      "front shells": 75.3,
+      "cover": 77.8,
+      "guard": 72.5
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 70.5,
+     "each": {
+      "winding": 74.0,
+      "board": 70.5,
+      "pack": 72.0,
+      "front shells": 73.5,
+      "cover": 75.9,
+      "guard": 71.0
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": 1.1
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 13.1,
+     "battery_W": 50.7,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 30.2,
+     "battery_W": 74.6,
+     "at_10_pct_short_Nm": 5.3,
+     "short_ms": 11
+    },
+    "stairs": {
+     "ankle_copper_W": 52.2,
+     "battery_W": 207.7,
+     "at_10_pct_short_Nm": 11.4,
+     "short_ms": 83
+    }
+   }
+  },
+  "push a tenth smaller (wearer's setting)": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 94.3,
+     "each": {
+      "winding": 96.0,
+      "board": 94.3,
+      "pack": 95.8,
+      "front shells": 96.0,
+      "cover": 96.0,
+      "guard": 94.3
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 88.8,
+     "each": {
+      "winding": 94.3,
+      "board": 91.3,
+      "pack": 92.0,
+      "front shells": 93.5,
+      "cover": 96.0,
+      "guard": 88.8
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": 6.5
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 77.7,
+     "each": {
+      "winding": 80.4,
+      "board": 78.1,
+      "pack": 79.4,
+      "front shells": 80.8,
+      "cover": 83.5,
+      "guard": 77.7
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 76.1,
+     "each": {
+      "winding": 79.9,
+      "board": 76.3,
+      "pack": 77.2,
+      "front shells": 78.7,
+      "cover": 81.0,
+      "guard": 76.1
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": 6.7
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 10.2,
+     "battery_W": 45.2,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 22.6,
+     "battery_W": 63.6,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "stairs": {
+     "ankle_copper_W": 58.0,
+     "battery_W": 213.5,
+     "at_10_pct_short_Nm": 11.4,
+     "short_ms": 83
+    }
+   }
+  },
+  "ankle: thrust disc out to 13 mm": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 86.2,
+     "each": {
+      "winding": 91.9,
+      "board": 86.6,
+      "pack": 88.3,
+      "front shells": 90.0,
+      "cover": 92.5,
+      "guard": 86.2
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 83.3,
+     "each": {
+      "winding": 90.4,
+      "board": 84.1,
+      "pack": 85.3,
+      "front shells": 87.0,
+      "cover": 89.1,
+      "guard": 83.3
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": -0.3
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 70.6,
+     "each": {
+      "winding": 73.8,
+      "board": 71.1,
+      "pack": 72.5,
+      "front shells": 73.9,
+      "cover": 76.2,
+      "guard": 70.6
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 69.1,
+     "each": {
+      "winding": 73.3,
+      "board": 69.6,
+      "pack": 70.7,
+      "front shells": 72.2,
+      "cover": 74.1,
+      "guard": 69.1
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": -0.3
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 14.6,
+     "battery_W": 52.1,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 33.6,
+     "battery_W": 78.0,
+     "at_10_pct_short_Nm": 7.6,
+     "short_ms": 11
+    },
+    "stairs": {
+     "ankle_copper_W": 58.0,
+     "battery_W": 213.5,
+     "at_10_pct_short_Nm": 11.4,
+     "short_ms": 83
+    }
+   }
+  },
+  "both drives: heat grease 1 W/mK": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 85.2,
+     "each": {
+      "winding": 93.8,
+      "board": 85.9,
+      "pack": 89.4,
+      "front shells": 91.1,
+      "cover": 91.6,
+      "guard": 85.2
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 82.5,
+     "each": {
+      "winding": 93.0,
+      "board": 83.8,
+      "pack": 87.4,
+      "front shells": 88.9,
+      "cover": 88.4,
+      "guard": 82.5
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": -1.2
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 69.8,
+     "each": {
+      "winding": 75.5,
+      "board": 70.6,
+      "pack": 73.2,
+      "front shells": 74.6,
+      "cover": 75.6,
+      "guard": 69.8
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 68.5,
+     "each": {
+      "winding": 74.9,
+      "board": 69.3,
+      "pack": 71.9,
+      "front shells": 73.3,
+      "cover": 73.6,
+      "guard": 68.5
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": -1.0
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 14.6,
+     "battery_W": 52.1,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 33.6,
+     "battery_W": 78.0,
+     "at_10_pct_short_Nm": 7.6,
+     "short_ms": 11
+    },
+    "stairs": {
+     "ankle_copper_W": 58.0,
+     "battery_W": 213.5,
+     "at_10_pct_short_Nm": 11.4,
+     "short_ms": 83
+    }
+   }
+  },
+  "both drives: casting resin 2 W/mK": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 87.0,
+     "each": {
+      "winding": 92.5,
+      "board": 87.0,
+      "pack": 88.6,
+      "front shells": 90.3,
+      "cover": 93.3,
+      "guard": 87.1
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 83.7,
+     "each": {
+      "winding": 91.6,
+      "board": 84.6,
+      "pack": 85.6,
+      "front shells": 87.2,
+      "cover": 89.9,
+      "guard": 83.7
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": 0.3
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 71.3,
+     "each": {
+      "winding": 74.2,
+      "board": 71.5,
+      "pack": 72.7,
+      "front shells": 74.1,
+      "cover": 76.8,
+      "guard": 71.3
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 69.8,
+     "each": {
+      "winding": 73.7,
+      "board": 70.0,
+      "pack": 70.9,
+      "front shells": 72.4,
+      "cover": 74.8,
+      "guard": 69.8
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": 0.4
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 14.6,
+     "battery_W": 52.1,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 33.6,
+     "battery_W": 78.0,
+     "at_10_pct_short_Nm": 7.6,
+     "short_ms": 11
+    },
+    "stairs": {
+     "ankle_copper_W": 58.0,
+     "battery_W": 213.5,
+     "at_10_pct_short_Nm": 11.4,
+     "short_ms": 83
+    }
+   }
+  },
+  "ankle can: 30 % more from the air": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 88.0,
+     "each": {
+      "winding": 92.9,
+      "board": 88.0,
+      "pack": 89.0,
+      "front shells": 91.0,
+      "cover": 95.0,
+      "guard": 89.3
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 85.3,
+     "each": {
+      "winding": 91.9,
+      "board": 85.5,
+      "pack": 86.0,
+      "front shells": 87.9,
+      "cover": 91.6,
+      "guard": 85.3
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": 1.6
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 72.4,
+     "each": {
+      "winding": 74.6,
+      "board": 72.4,
+      "pack": 73.1,
+      "front shells": 74.7,
+      "cover": 78.0,
+      "guard": 73.1
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 70.8,
+     "each": {
+      "winding": 74.1,
+      "board": 70.8,
+      "pack": 71.3,
+      "front shells": 73.0,
+      "cover": 76.2,
+      "guard": 71.7
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": 1.4
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 14.6,
+     "battery_W": 52.1,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 33.6,
+     "battery_W": 78.0,
+     "at_10_pct_short_Nm": 7.6,
+     "short_ms": 11
+    },
+    "stairs": {
+     "ankle_copper_W": 58.0,
+     "battery_W": 213.5,
+     "at_10_pct_short_Nm": 11.4,
+     "short_ms": 83
+    }
+   }
+  },
+  "ankle and knee: speed drag at 0.6 of what we count": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 87.4,
+     "each": {
+      "winding": 91.0,
+      "board": 87.4,
+      "pack": 89.0,
+      "front shells": 90.6,
+      "cover": 93.5,
+      "guard": 87.4
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 84.6,
+     "each": {
+      "winding": 90.2,
+      "board": 85.1,
+      "pack": 86.2,
+      "front shells": 87.8,
+      "cover": 90.3,
+      "guard": 84.6
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": 0.9
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 71.4,
+     "each": {
+      "winding": 73.1,
+      "board": 71.8,
+      "pack": 73.0,
+      "front shells": 74.3,
+      "cover": 76.7,
+      "guard": 71.4
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 70.1,
+     "each": {
+      "winding": 72.6,
+      "board": 70.3,
+      "pack": 71.3,
+      "front shells": 72.8,
+      "cover": 75.0,
+      "guard": 70.1
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": 0.6
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 14.5,
+     "battery_W": 50.9,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 33.4,
+     "battery_W": 76.7,
+     "at_10_pct_short_Nm": 7.2,
+     "short_ms": 11
+    },
+    "stairs": {
+     "ankle_copper_W": 57.8,
+     "battery_W": 211.4,
+     "at_10_pct_short_Nm": 12.4,
+     "short_ms": 83
+    }
+   }
+  },
+  "guards: 20 % of the air led past the plate": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 84.3,
+     "each": {
+      "winding": 90.2,
+      "board": 84.3,
+      "pack": 87.8,
+      "front shells": 89.3,
+      "cover": 92.0,
+      "guard": 86.9
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 82.1,
+     "each": {
+      "winding": 89.5,
+      "board": 82.1,
+      "pack": 85.1,
+      "front shells": 86.6,
+      "cover": 89.0,
+      "guard": 84.7
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": -1.9
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 69.5,
+     "each": {
+      "winding": 72.4,
+      "board": 69.5,
+      "pack": 72.0,
+      "front shells": 73.4,
+      "cover": 75.8,
+      "guard": 71.1
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 68.1,
+     "each": {
+      "winding": 72.0,
+      "board": 68.1,
+      "pack": 70.5,
+      "front shells": 71.9,
+      "cover": 74.0,
+      "guard": 69.9
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": -1.4
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 14.6,
+     "battery_W": 52.1,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 33.6,
+     "battery_W": 78.0,
+     "at_10_pct_short_Nm": 7.6,
+     "short_ms": 11
+    },
+    "stairs": {
+     "ankle_copper_W": 58.0,
+     "battery_W": 213.5,
+     "at_10_pct_short_Nm": 11.4,
+     "short_ms": 83
+    }
+   }
+  },
+  "inlet 3 K over the room, not 5": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 88.2,
+     "each": {
+      "winding": 91.0,
+      "board": 89.0,
+      "pack": 88.9,
+      "front shells": 90.6,
+      "cover": 93.8,
+      "guard": 88.2
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 85.4,
+     "each": {
+      "winding": 90.2,
+      "board": 86.6,
+      "pack": 85.8,
+      "front shells": 87.6,
+      "cover": 90.5,
+      "guard": 85.4
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": 1.8
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 72.0,
+     "each": {
+      "winding": 73.1,
+      "board": 73.0,
+      "pack": 72.8,
+      "front shells": 74.3,
+      "cover": 76.9,
+      "guard": 72.0
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 70.7,
+     "each": {
+      "winding": 72.6,
+      "board": 71.5,
+      "pack": 71.1,
+      "front shells": 72.6,
+      "cover": 75.1,
+      "guard": 70.7
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": 1.2
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 14.6,
+     "battery_W": 52.1,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 33.6,
+     "battery_W": 78.0,
+     "at_10_pct_short_Nm": 7.6,
+     "short_ms": 11
+    },
+    "stairs": {
+     "ankle_copper_W": 58.0,
+     "battery_W": 213.5,
+     "at_10_pct_short_Nm": 11.4,
+     "short_ms": 83
+    }
+   }
+  },
+  "fans: 20 % more air": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 88.4,
+     "each": {
+      "winding": 91.0,
+      "board": 89.1,
+      "pack": 88.8,
+      "front shells": 90.6,
+      "cover": 94.1,
+      "guard": 88.4
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 85.4,
+     "each": {
+      "winding": 90.1,
+      "board": 86.7,
+      "pack": 85.7,
+      "front shells": 87.4,
+      "cover": 90.6,
+      "guard": 85.5
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": 1.9
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 72.1,
+     "each": {
+      "winding": 73.1,
+      "board": 73.0,
+      "pack": 72.8,
+      "front shells": 74.2,
+      "cover": 77.1,
+      "guard": 72.1
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 70.6,
+     "each": {
+      "winding": 72.5,
+      "board": 71.5,
+      "pack": 71.0,
+      "front shells": 72.5,
+      "cover": 75.2,
+      "guard": 70.6
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": 1.2
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 14.6,
+     "battery_W": 52.1,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 33.6,
+     "battery_W": 78.0,
+     "at_10_pct_short_Nm": 7.6,
+     "short_ms": 11
+    },
+    "stairs": {
+     "ankle_copper_W": 58.0,
+     "battery_W": 213.5,
+     "at_10_pct_short_Nm": 11.4,
+     "short_ms": 83
+    }
+   }
+  },
+  "frame bright outside (0.2)": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 86.0,
+     "each": {
+      "winding": 90.1,
+      "board": 86.0,
+      "pack": 87.9,
+      "front shells": 89.4,
+      "cover": 91.6,
+      "guard": 91.5
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 83.5,
+     "each": {
+      "winding": 89.3,
+      "board": 83.5,
+      "pack": 84.9,
+      "front shells": 86.4,
+      "cover": 88.0,
+      "guard": 89.4
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": -0.3
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 70.7,
+     "each": {
+      "winding": 72.4,
+      "board": 70.7,
+      "pack": 72.1,
+      "front shells": 73.5,
+      "cover": 75.5,
+      "guard": 74.4
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 69.2,
+     "each": {
+      "winding": 71.9,
+      "board": 69.2,
+      "pack": 70.4,
+      "front shells": 71.7,
+      "cover": 73.4,
+      "guard": 73.3
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": -0.2
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 14.6,
+     "battery_W": 52.1,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 33.6,
+     "battery_W": 78.0,
+     "at_10_pct_short_Nm": 7.6,
+     "short_ms": 11
+    },
+    "stairs": {
+     "ankle_copper_W": 58.0,
+     "battery_W": 213.5,
+     "at_10_pct_short_Nm": 11.4,
+     "short_ms": 83
+    }
+   }
+  },
+  "boards: 20 % less loss than counted": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 88.0,
+     "each": {
+      "winding": 90.9,
+      "board": 92.7,
+      "pack": 88.8,
+      "front shells": 90.5,
+      "cover": 93.7,
+      "guard": 88.0
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 85.1,
+     "each": {
+      "winding": 90.1,
+      "board": 90.4,
+      "pack": 85.8,
+      "front shells": 87.6,
+      "cover": 90.4,
+      "guard": 85.1
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": 1.5
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 71.8,
+     "each": {
+      "winding": 73.0,
+      "board": 75.9,
+      "pack": 72.8,
+      "front shells": 74.2,
+      "cover": 76.9,
+      "guard": 71.8
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 70.4,
+     "each": {
+      "winding": 72.5,
+      "board": 74.4,
+      "pack": 71.1,
+      "front shells": 72.6,
+      "cover": 75.1,
+      "guard": 70.4
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": 0.9
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 14.6,
+     "battery_W": 52.1,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 33.6,
+     "battery_W": 78.0,
+     "at_10_pct_short_Nm": 7.6,
+     "short_ms": 11
+    },
+    "stairs": {
+     "ankle_copper_W": 58.0,
+     "battery_W": 213.5,
+     "at_10_pct_short_Nm": 11.4,
+     "short_ms": 83
+    }
+   }
+  },
+  "boards: maker's published fit": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 88.7,
+     "each": {
+      "winding": 91.2,
+      "board": 95.8,
+      "pack": 89.1,
+      "front shells": 90.9,
+      "cover": 94.3,
+      "guard": 88.7
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 85.9,
+     "each": {
+      "winding": 90.4,
+      "board": 93.5,
+      "pack": 86.1,
+      "front shells": 87.9,
+      "cover": 91.0,
+      "guard": 86.0
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": 2.2
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 72.4,
+     "each": {
+      "winding": 73.2,
+      "board": 77.9,
+      "pack": 73.0,
+      "front shells": 74.5,
+      "cover": 77.2,
+      "guard": 72.4
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 71.0,
+     "each": {
+      "winding": 72.7,
+      "board": 76.7,
+      "pack": 71.2,
+      "front shells": 72.9,
+      "cover": 75.5,
+      "guard": 71.0
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": 1.5
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 14.6,
+     "battery_W": 52.1,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 33.6,
+     "battery_W": 78.0,
+     "at_10_pct_short_Nm": 7.6,
+     "short_ms": 11
+    },
+    "stairs": {
+     "ankle_copper_W": 58.0,
+     "battery_W": 213.5,
+     "at_10_pct_short_Nm": 11.4,
+     "short_ms": 83
+    }
+   }
+  },
+  "boards: 25 % better way to the plate": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 86.7,
+     "each": {
+      "winding": 90.5,
+      "board": 91.1,
+      "pack": 88.2,
+      "front shells": 89.9,
+      "cover": 92.8,
+      "guard": 86.7
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 83.4,
+     "each": {
+      "winding": 89.7,
+      "board": 88.7,
+      "pack": 85.3,
+      "front shells": 86.9,
+      "cover": 89.4,
+      "guard": 83.4
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": 0.0
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 70.9,
+     "each": {
+      "winding": 72.7,
+      "board": 74.6,
+      "pack": 72.4,
+      "front shells": 73.7,
+      "cover": 76.3,
+      "guard": 70.9
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 69.4,
+     "each": {
+      "winding": 72.2,
+      "board": 73.3,
+      "pack": 70.7,
+      "front shells": 72.1,
+      "cover": 74.3,
+      "guard": 69.4
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": 0.0
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 14.6,
+     "battery_W": 52.1,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 33.6,
+     "battery_W": 78.0,
+     "at_10_pct_short_Nm": 7.6,
+     "short_ms": 11
+    },
+    "stairs": {
+     "ankle_copper_W": 58.0,
+     "battery_W": 213.5,
+     "at_10_pct_short_Nm": 11.4,
+     "short_ms": 83
+    }
+   }
+  },
+  "boards: margin 4 K, not 7": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 86.7,
+     "each": {
+      "winding": 90.5,
+      "board": 88.4,
+      "pack": 88.2,
+      "front shells": 89.9,
+      "cover": 92.8,
+      "guard": 86.7
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 83.4,
+     "each": {
+      "winding": 89.7,
+      "board": 86.1,
+      "pack": 85.3,
+      "front shells": 86.9,
+      "cover": 89.4,
+      "guard": 83.4
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": 0.0
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 70.9,
+     "each": {
+      "winding": 72.7,
+      "board": 72.6,
+      "pack": 72.4,
+      "front shells": 73.7,
+      "cover": 76.3,
+      "guard": 70.9
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 69.4,
+     "each": {
+      "winding": 72.2,
+      "board": 71.1,
+      "pack": 70.7,
+      "front shells": 72.1,
+      "cover": 74.3,
+      "guard": 69.4
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": 0.0
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 14.6,
+     "battery_W": 52.1,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 33.6,
+     "battery_W": 78.0,
+     "at_10_pct_short_Nm": 7.6,
+     "short_ms": 11
+    },
+    "stairs": {
+     "ankle_copper_W": 58.0,
+     "battery_W": 213.5,
+     "at_10_pct_short_Nm": 11.4,
+     "short_ms": 83
+    }
+   }
+  },
+  "20 % air past the plate + 25 % better way": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 86.9,
+     "each": {
+      "winding": 90.2,
+      "board": 88.8,
+      "pack": 87.8,
+      "front shells": 89.3,
+      "cover": 92.0,
+      "guard": 86.9
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 84.7,
+     "each": {
+      "winding": 89.5,
+      "board": 86.6,
+      "pack": 85.1,
+      "front shells": 86.6,
+      "cover": 89.0,
+      "guard": 84.7
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": 0.8
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 71.1,
+     "each": {
+      "winding": 72.4,
+      "board": 73.0,
+      "pack": 72.0,
+      "front shells": 73.4,
+      "cover": 75.8,
+      "guard": 71.1
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 69.9,
+     "each": {
+      "winding": 72.0,
+      "board": 71.7,
+      "pack": 70.5,
+      "front shells": 71.9,
+      "cover": 74.0,
+      "guard": 69.9
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": 0.3
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 14.6,
+     "battery_W": 52.1,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 33.6,
+     "battery_W": 78.0,
+     "at_10_pct_short_Nm": 7.6,
+     "short_ms": 11
+    },
+    "stairs": {
+     "ankle_copper_W": 58.0,
+     "battery_W": 213.5,
+     "at_10_pct_short_Nm": 11.4,
+     "short_ms": 83
+    }
+   }
+  },
+  "brakes: 1 W less": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 87.1,
+     "each": {
+      "winding": 90.6,
+      "board": 87.2,
+      "pack": 88.7,
+      "front shells": 90.3,
+      "cover": 93.2,
+      "guard": 87.1
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 84.4,
+     "each": {
+      "winding": 89.9,
+      "board": 84.9,
+      "pack": 85.9,
+      "front shells": 87.5,
+      "cover": 90.1,
+      "guard": 84.4
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": 0.7
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 71.2,
+     "each": {
+      "winding": 72.8,
+      "board": 71.6,
+      "pack": 72.7,
+      "front shells": 74.1,
+      "cover": 76.6,
+      "guard": 71.2
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 69.8,
+     "each": {
+      "winding": 72.3,
+      "board": 70.1,
+      "pack": 71.1,
+      "front shells": 72.5,
+      "cover": 74.8,
+      "guard": 69.8
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": 0.3
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 14.6,
+     "battery_W": 52.1,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 33.6,
+     "battery_W": 78.0,
+     "at_10_pct_short_Nm": 7.6,
+     "short_ms": 11
+    },
+    "stairs": {
+     "ankle_copper_W": 58.0,
+     "battery_W": 213.5,
+     "at_10_pct_short_Nm": 11.4,
+     "short_ms": 83
+    }
+   }
+  },
+  "spring 2 degrees earlier + 20 % more air": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 91.4,
+     "each": {
+      "winding": 94.7,
+      "board": 91.4,
+      "pack": 92.9,
+      "front shells": 94.4,
+      "cover": 96.0,
+      "guard": 91.5
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 87.6,
+     "each": {
+      "winding": 92.8,
+      "board": 88.6,
+      "pack": 89.5,
+      "front shells": 90.9,
+      "cover": 93.4,
+      "guard": 87.6
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": 4.4
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 74.9,
+     "each": {
+      "winding": 76.2,
+      "board": 75.1,
+      "pack": 76.6,
+      "front shells": 77.8,
+      "cover": 80.3,
+      "guard": 74.9
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 73.3,
+     "each": {
+      "winding": 75.6,
+      "board": 73.4,
+      "pack": 74.6,
+      "front shells": 75.9,
+      "cover": 77.9,
+      "guard": 73.3
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": 3.9
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 12.8,
+     "battery_W": 50.0,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 28.3,
+     "battery_W": 72.2,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "stairs": {
+     "ankle_copper_W": 58.0,
+     "battery_W": 213.4,
+     "at_10_pct_short_Nm": 11.4,
+     "short_ms": 71
+    }
+   }
+  },
+  "spring 2 degrees earlier + inlet 3 K + maker's fit": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 93.4,
+     "each": {
+      "winding": 95.6,
+      "board": 96.0,
+      "pack": 93.8,
+      "front shells": 95.7,
+      "cover": 96.0,
+      "guard": 93.4
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 90.2,
+     "each": {
+      "winding": 93.8,
+      "board": 96.0,
+      "pack": 90.5,
+      "front shells": 92.3,
+      "cover": 95.1,
+      "guard": 90.3
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": 6.8
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 76.1,
+     "each": {
+      "winding": 76.7,
+      "board": 82.0,
+      "pack": 77.1,
+      "front shells": 78.6,
+      "cover": 81.1,
+      "guard": 76.4
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 74.9,
+     "each": {
+      "winding": 76.2,
+      "board": 80.7,
+      "pack": 75.4,
+      "front shells": 76.8,
+      "cover": 79.2,
+      "guard": 74.9
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": 5.3
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 12.8,
+     "battery_W": 50.0,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 28.3,
+     "battery_W": 72.2,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "stairs": {
+     "ankle_copper_W": 58.0,
+     "battery_W": 213.4,
+     "at_10_pct_short_Nm": 11.4,
+     "short_ms": 71
+    }
+   }
+  },
+  "frame bright outside + maker's fit": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 88.7,
+     "each": {
+      "winding": 90.8,
+      "board": 95.0,
+      "pack": 88.7,
+      "front shells": 90.5,
+      "cover": 93.2,
+      "guard": 93.2
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 85.7,
+     "each": {
+      "winding": 90.0,
+      "board": 92.7,
+      "pack": 85.7,
+      "front shells": 87.5,
+      "cover": 89.7,
+      "guard": 91.3
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": 2.1
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 72.8,
+     "each": {
+      "winding": 73.0,
+      "board": 77.4,
+      "pack": 72.8,
+      "front shells": 74.2,
+      "cover": 76.5,
+      "guard": 75.9
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 71.0,
+     "each": {
+      "winding": 72.4,
+      "board": 76.2,
+      "pack": 71.0,
+      "front shells": 72.5,
+      "cover": 74.5,
+      "guard": 74.6
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": 1.7
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 14.6,
+     "battery_W": 52.1,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 33.6,
+     "battery_W": 78.0,
+     "at_10_pct_short_Nm": 7.6,
+     "short_ms": 11
+    },
+    "stairs": {
+     "ankle_copper_W": 58.0,
+     "battery_W": 213.5,
+     "at_10_pct_short_Nm": 11.4,
+     "short_ms": 83
+    }
+   }
+  },
+  "spring 2 degrees earlier + frame bright outside + maker's fit": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 92.6,
+     "each": {
+      "winding": 94.6,
+      "board": 96.0,
+      "pack": 92.9,
+      "front shells": 94.4,
+      "cover": 96.0,
+      "guard": 96.0
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 89.5,
+     "each": {
+      "winding": 92.5,
+      "board": 95.5,
+      "pack": 89.5,
+      "front shells": 91.0,
+      "cover": 92.4,
+      "guard": 94.5
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": 6.0
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 76.1,
+     "each": {
+      "winding": 76.1,
+      "board": 80.3,
+      "pack": 76.5,
+      "front shells": 77.7,
+      "cover": 79.7,
+      "guard": 78.8
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 74.5,
+     "each": {
+      "winding": 75.5,
+      "board": 78.8,
+      "pack": 74.6,
+      "front shells": 76.0,
+      "cover": 77.3,
+      "guard": 77.5
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": 5.1
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 12.8,
+     "battery_W": 50.0,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 28.3,
+     "battery_W": 72.2,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "stairs": {
+     "ankle_copper_W": 58.0,
+     "battery_W": 213.4,
+     "at_10_pct_short_Nm": 11.4,
+     "short_ms": 71
+    }
+   }
+  },
+  "spring 15 % stronger + inlet 3 K + maker's fit": {
+   "1.2": {
+    "knee can as today": {
+     "kg": 92.6,
+     "each": {
+      "winding": 96.0,
+      "board": 96.0,
+      "pack": 92.6,
+      "front shells": 94.8,
+      "cover": 96.0,
+      "guard": 94.0
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "knee can without air": {
+     "kg": 89.4,
+     "each": {
+      "winding": 94.3,
+      "board": 96.0,
+      "pack": 89.4,
+      "front shells": 91.6,
+      "cover": 95.5,
+      "guard": 90.9
+     },
+     "range_tried": [
+      72,
+      96
+     ]
+    },
+    "gain_kg": 5.9
+   },
+   "1.51": {
+    "knee can as today": {
+     "kg": 76.1,
+     "each": {
+      "winding": 77.0,
+      "board": 82.5,
+      "pack": 76.2,
+      "front shells": 77.8,
+      "cover": 81.3,
+      "guard": 76.7
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "knee can without air": {
+     "kg": 74.2,
+     "each": {
+      "winding": 76.6,
+      "board": 81.2,
+      "pack": 74.2,
+      "front shells": 76.1,
+      "cover": 79.4,
+      "guard": 75.3
+     },
+     "range_tried": [
+      56,
+      85
+     ]
+    },
+    "gain_kg": 5.0
+   },
+   "power_80_kg": {
+    "1.2": {
+     "ankle_copper_W": 12.1,
+     "battery_W": 49.2,
+     "at_10_pct_short_Nm": 0.0,
+     "short_ms": 0
+    },
+    "1.51": {
+     "ankle_copper_W": 27.8,
+     "battery_W": 71.6,
+     "at_10_pct_short_Nm": 7.6,
+     "short_ms": 11
+    },
+    "stairs": {
+     "ankle_copper_W": 76.7,
+     "battery_W": 233.9,
+     "at_10_pct_short_Nm": 22.5,
+     "short_ms": 95
+    }
+   }
+  }
+ }
+}

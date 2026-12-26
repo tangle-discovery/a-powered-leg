@@ -1,0 +1,63 @@
+{
+ "about": "python analysis/leg2/bearing_edge.py : the small ball bearing that takes the pull in the knee drive (and the push in the ankle's), against its maker's own words; writes bearing_edge.json. A second.\nPUBLISHED, SKF, \"Super-precision bearings\", PUB BU/P1 13383/2 EN, March 2016 (SP): 71900 ACD/P4A, 10 x 22 x 6, C0 1.06 kN, inner shoulders d1 = 14 (product table); load along the shaft counts with Y0 = .38 at 25 degrees (page 191); at C0 the dent is about 1/10,000 of the ball's diameter, a safety of at least 2 \"to protect the bearing from permanent deformation\", and under very heavy load the contact's edge \"should be checked\" (page 36). 7000 ACD/P4A, 10 x 26 x 8: C0 1.6 kN.\nPUBLISHED, SKF, \"Rolling bearings\", PUB BU/P1 17000/1 EN, 2018 (RB), page 106: 1.5 for peak loads where some lasting deformation is accepted, 2 where none is; low safety shows as friction peaks, vibration and shorter life.\nASSUMED: ball size, number of balls and groove (the sheet gives none of them, so a range); that a dent grows with the square of the load (textbook law, not opened). Nothing built, nobody asked the maker.",
+ "links": {
+  "SP": "https://cdn.skfmediahub.skf.com/api/public/0901d19680495562/pdf_preview_medium/0901d19680495562_pdf_preview_medium.pdf",
+  "RB": "https://cdn.skfmediahub.skf.com/api/public/0901d196802809de/pdf_preview_medium/0901d196802809de_pdf_preview_medium.pdf"
+ },
+ "rated_along_the_shaft_N": 2789,
+ "maker_asks_for": 2,
+ "cases": {
+  "level_walking_100kg": {
+   "N": 910,
+   "safety": 3.07,
+   "dent_mm": 3e-05
+  },
+  "stairs_100kg": {
+   "N": 1151,
+   "safety": 2.42,
+   "dent_mm": 5e-05
+  },
+  "own_stumble_100kg_mean_of_the_published_trips": {
+   "N": 1703,
+   "safety": 1.64,
+   "dent_mm": 0.00012
+  },
+  "limit_the_program_must_hold": {
+   "N": 1850,
+   "safety": 1.51,
+   "dent_mm": 0.00014
+  },
+  "hardest_computed_trip": {
+   "N": 3984,
+   "safety": 0.7,
+   "dent_mm": 0.00065
+  },
+  "most_the_motor_can_pull": {
+   "N": 3204,
+   "safety": 0.87,
+   "dent_mm": 0.00042
+  },
+  "motor_turning_the_wrong_way": {
+   "N": 5406,
+   "safety": 0.52,
+   "dent_mm": 0.00119
+  }
+ },
+ "contact_reaches_the_shoulders_edge_at_N": {
+  "ball 3.175 x 11, groove 0.515": 633,
+  "ball 3.175 x 11, groove 0.52": 895,
+  "ball 3.175 x 11, groove 0.53": 1456,
+  "ball 2.778 x 11, groove 0.515": 203,
+  "ball 2.778 x 11, groove 0.52": 287,
+  "ball 2.778 x 11, groove 0.53": 468,
+  "ball 2.778 x 12, groove 0.515": 222,
+  "ball 2.778 x 12, groove 0.52": 314,
+  "ball 2.778 x 12, groove 0.53": 511
+ },
+ "larger_one": {
+  "size": "7000 ACD/P4A, 10 x 26 x 8",
+  "along_the_shaft_N": 4211,
+  "drawn": false,
+  "needs": "4 mm more in the neck's bore and 2 mm in length"
+ }
+}

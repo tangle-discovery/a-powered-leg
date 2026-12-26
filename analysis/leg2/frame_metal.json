@@ -1,0 +1,2221 @@
+{
+ "solids_of_commit": "6a0df59",
+ "condition": "with the space behind the knee closed; that part is drawn, its leak not yet measured; limits count the air behind the guards as in the leg with its knee top shut, which is decided but not drawn; the leg as drawn today (open there) carries less, 4 to 13 kg by a quick sum",
+ "made_from": "f74634b0b088",
+ "kind": "computed",
+ "sheet": {
+  "cm2": 214,
+  "cm3": 124,
+  "mm_mean": 5.8,
+  "trunnions_x_z": {
+   "knee": [
+    -30.0,
+    308.0
+   ],
+   "ankle": [
+    -20.0,
+    198.0
+   ]
+  },
+  "plus_mm": 1.68
+ },
+ "spreading_K_per_W_a_side": {
+  "al": [
+   [
+    1.5,
+    -0.33
+   ],
+   [
+    -0.33,
+    1.65
+   ]
+  ],
+  "al thicker": [
+   [
+    1.12,
+    -0.26
+   ],
+   [
+    -0.26,
+    1.3
+   ]
+  ],
+  "ti": [
+   [
+    14.16,
+    -2.19
+   ],
+   [
+    -2.19,
+    10.98
+   ]
+  ],
+  "mixed": [
+   [
+    4.04,
+    -2.72
+   ],
+   [
+    -2.72,
+    10.91
+   ]
+  ]
+ },
+ "joint_W_K_a_side": {
+  "middle": {
+   "knee": 0.7457798848748212,
+   "ankle": 0.5701704053344029
+  },
+  "poor": {
+   "knee": 0.22471606593820895,
+   "ankle": 0.3214514510541901
+  },
+  "today_both_sides": {
+   "knee": 2.9830732603767247,
+   "ankle": 2.180313160433728
+  }
+ },
+ "wall_W_K": {
+  "7075 as now": 3.81,
+  "7075, 36 cm3 more a side": 3.81,
+  "titanium all, rear wall too": 0.23,
+  "titanium below z 300, wall titanium": 0.27,
+  "titanium below z 300, wall aluminium": 3.26,
+  "titanium, rear wall aluminium": 0.99,
+  "titanium, wall aluminium, foil 1 W/K a drive to it": 0.99,
+  "7075, foil 1 W/K a drive to the wall": 3.81
+ },
+ "rows": {
+  "7075 as now": {
+   "trunnions new, middle, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 78.6,
+       "ankle_copper": 79.2
+      },
+      "plate": 51.0,
+      "frame_mean": 59,
+      "frame_round_the_trunnions": [
+       65.4,
+       64.9
+      ],
+      "guard_mean": 50,
+      "guard_over_the_hot_spot": 54.4,
+      "cover": 48.6,
+      "W_into_the_frame": [
+       10.7,
+       9.4
+      ],
+      "broken": {}
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 87.9,
+       "ankle_copper": 97.3
+      },
+      "plate": 54.5,
+      "frame_mean": 66,
+      "frame_round_the_trunnions": [
+       72.1,
+       74.6
+      ],
+      "guard_mean": 54,
+      "guard_over_the_hot_spot": 59.7,
+      "cover": 52.6,
+      "W_into_the_frame": [
+       12.2,
+       14.1
+      ],
+      "broken": {}
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 120.4,
+       "ankle_copper": 192.1
+      },
+      "plate": 68.9,
+      "frame_mean": 93,
+      "frame_round_the_trunnions": [
+       97.6,
+       121.2
+      ],
+      "guard_mean": 70,
+      "guard_over_the_hot_spot": 87.9,
+      "cover": 69.6,
+      "W_into_the_frame": [
+       15.4,
+       39.5
+      ],
+      "broken": {
+       "winding": 72.1,
+       "board": 13.3,
+       "pack": 21.9,
+       "guard": 10.3,
+       "front shells": 13.0,
+       "cover": 9.6,
+       "guard over the hot spot": 27.9
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 80,
+     "bites": "guard over the hot spot"
+    }
+   },
+   "trunnions new, middle, 1.51 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 85.0,
+       "ankle_copper": 111.3
+      },
+      "plate": 55.6,
+      "frame_mean": 68,
+      "frame_round_the_trunnions": [
+       72.0,
+       80.5
+      ],
+      "guard_mean": 55,
+      "guard_over_the_hot_spot": 63.3,
+      "cover": 53.9,
+      "W_into_the_frame": [
+       10.2,
+       18.6
+      ],
+      "broken": {
+       "guard over the hot spot": 3.3
+      }
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 105.1,
+       "ankle_copper": 188.9
+      },
+      "plate": 66.3,
+      "frame_mean": 89,
+      "frame_round_the_trunnions": [
+       89.8,
+       117.7
+      ],
+      "guard_mean": 67,
+      "guard_over_the_hot_spot": 85.0,
+      "cover": 66.8,
+      "W_into_the_frame": [
+       10.8,
+       39.7
+      ],
+      "broken": {
+       "winding": 68.9,
+       "board": 11.0,
+       "pack": 18.2,
+       "guard": 7.2,
+       "front shells": 10.8,
+       "cover": 6.8,
+       "guard over the hot spot": 25.0
+      }
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 131.8,
+       "ankle_copper": 226.8
+      },
+      "plate": 75.3,
+      "frame_mean": 105,
+      "frame_round_the_trunnions": [
+       108.1,
+       139.7
+      ],
+      "guard_mean": 78,
+      "guard_over_the_hot_spot": 100.2,
+      "cover": 76.9,
+      "W_into_the_frame": [
+       15.6,
+       48.2
+      ],
+      "broken": {
+       "winding": 106.8,
+       "board": 24.6,
+       "pack": 43.8,
+       "guard": 17.8,
+       "front shells": 26.9,
+       "cover": 16.9,
+       "guard over the hot spot": 40.2
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 65,
+     "bites": "guard over the hot spot"
+    }
+   },
+   "trunnions new, poor, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 86.3,
+       "ankle_copper": 82.9
+      },
+      "plate": 50.6,
+      "frame_mean": 58,
+      "frame_round_the_trunnions": [
+       62.2,
+       63.3
+      ],
+      "guard_mean": 49,
+      "guard_over_the_hot_spot": 52.6,
+      "cover": 47.8,
+      "W_into_the_frame": [
+       8.1,
+       8.6
+      ],
+      "broken": {}
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 96.8,
+       "ankle_copper": 103.4
+      },
+      "plate": 54.1,
+      "frame_mean": 64,
+      "frame_round_the_trunnions": [
+       68.6,
+       72.7
+      ],
+      "guard_mean": 53,
+      "guard_over_the_hot_spot": 58.9,
+      "cover": 51.7,
+      "W_into_the_frame": [
+       9.2,
+       13.0
+      ],
+      "broken": {}
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 134.0,
+       "ankle_copper": 212.6
+      },
+      "plate": 69.1,
+      "frame_mean": 92,
+      "frame_round_the_trunnions": [
+       94.8,
+       118.6
+      ],
+      "guard_mean": 71,
+      "guard_over_the_hot_spot": 88.6,
+      "cover": 69.4,
+      "W_into_the_frame": [
+       11.7,
+       36.3
+      ],
+      "broken": {
+       "winding": 92.6,
+       "board": 13.5,
+       "pack": 27.8,
+       "guard": 10.5,
+       "front shells": 17.2,
+       "cover": 9.4,
+       "guard over the hot spot": 28.6
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 80,
+     "bites": "winding"
+    }
+   },
+   "trunnions as in today's weights, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 76.3,
+       "ankle_copper": 76.5
+      },
+      "plate": 51.2,
+      "frame_mean": 60,
+      "frame_round_the_trunnions": [
+       66.4,
+       65.8
+      ],
+      "guard_mean": 50,
+      "guard_over_the_hot_spot": 54.3,
+      "cover": 49.0,
+      "W_into_the_frame": [
+       11.5,
+       10.1
+      ],
+      "broken": {}
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 85.2,
+       "ankle_copper": 92.8
+      },
+      "plate": 54.7,
+      "frame_mean": 66,
+      "frame_round_the_trunnions": [
+       73.2,
+       75.8
+      ],
+      "guard_mean": 54,
+      "guard_over_the_hot_spot": 60.5,
+      "cover": 53.0,
+      "W_into_the_frame": [
+       13.0,
+       15.0
+      ],
+      "broken": {
+       "guard over the hot spot": 0.5
+      }
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 115.7,
+       "ankle_copper": 173.1
+      },
+      "plate": 68.4,
+      "frame_mean": 93,
+      "frame_round_the_trunnions": [
+       97.9,
+       121.1
+      ],
+      "guard_mean": 70,
+      "guard_over_the_hot_spot": 87.9,
+      "cover": 69.2,
+      "W_into_the_frame": [
+       16.4,
+       40.1
+      ],
+      "broken": {
+       "winding": 53.1,
+       "board": 12.8,
+       "pack": 18.6,
+       "guard": 9.8,
+       "front shells": 10.6,
+       "cover": 9.2,
+       "guard over the hot spot": 27.9
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 79,
+     "bites": "guard over the hot spot"
+    }
+   },
+   "trunnions as in today's weights, 1.51 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 82.7,
+       "ankle_copper": 104.7
+      },
+      "plate": 55.7,
+      "frame_mean": 68,
+      "frame_round_the_trunnions": [
+       73.0,
+       81.7
+      ],
+      "guard_mean": 55,
+      "guard_over_the_hot_spot": 64.0,
+      "cover": 54.2,
+      "W_into_the_frame": [
+       10.9,
+       19.5
+      ],
+      "broken": {
+       "guard over the hot spot": 4.0
+      }
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 101.7,
+       "ankle_copper": 170.1
+      },
+      "plate": 65.9,
+      "frame_mean": 88,
+      "frame_round_the_trunnions": [
+       89.9,
+       117.8
+      ],
+      "guard_mean": 67,
+      "guard_over_the_hot_spot": 86.0,
+      "cover": 66.5,
+      "W_into_the_frame": [
+       11.6,
+       40.5
+      ],
+      "broken": {
+       "winding": 50.1,
+       "board": 10.6,
+       "pack": 15.3,
+       "guard": 6.8,
+       "front shells": 8.5,
+       "cover": 6.5,
+       "guard over the hot spot": 26.0
+      }
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 128.5,
+       "ankle_copper": 214.2
+      },
+      "plate": 75.9,
+      "frame_mean": 107,
+      "frame_round_the_trunnions": [
+       110.0,
+       145.0
+      ],
+      "guard_mean": 79,
+      "guard_over_the_hot_spot": 103.2,
+      "cover": 78.0,
+      "W_into_the_frame": [
+       16.5,
+       52.7
+      ],
+      "broken": {
+       "winding": 94.2,
+       "board": 25.2,
+       "pack": 42.0,
+       "guard": 18.8,
+       "front shells": 25.1,
+       "cover": 18.0,
+       "guard over the hot spot": 43.2
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 64,
+     "bites": "guard over the hot spot"
+    }
+   }
+  },
+  "7075, 36 cm3 more a side": {
+   "trunnions new, middle, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 76.9,
+       "ankle_copper": 77.7
+      },
+      "plate": 50.8,
+      "frame_mean": 59,
+      "frame_round_the_trunnions": [
+       63.6,
+       63.4
+      ],
+      "guard_mean": 49,
+      "guard_over_the_hot_spot": 52.0,
+      "cover": 48.4,
+      "W_into_the_frame": [
+       11.0,
+       9.6
+      ],
+      "broken": {}
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 85.9,
+       "ankle_copper": 94.9
+      },
+      "plate": 54.2,
+      "frame_mean": 65,
+      "frame_round_the_trunnions": [
+       70.0,
+       72.3
+      ],
+      "guard_mean": 53,
+      "guard_over_the_hot_spot": 57.8,
+      "cover": 52.2,
+      "W_into_the_frame": [
+       12.5,
+       14.3
+      ],
+      "broken": {}
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 116.9,
+       "ankle_copper": 181.7
+      },
+      "plate": 67.8,
+      "frame_mean": 91,
+      "frame_round_the_trunnions": [
+       94.3,
+       113.0
+      ],
+      "guard_mean": 69,
+      "guard_over_the_hot_spot": 83.1,
+      "cover": 68.2,
+      "W_into_the_frame": [
+       15.7,
+       39.3
+      ],
+      "broken": {
+       "winding": 61.7,
+       "board": 12.2,
+       "pack": 19.2,
+       "guard": 8.9,
+       "front shells": 11.0,
+       "cover": 8.2,
+       "guard over the hot spot": 23.1
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 82,
+     "bites": "guard over the hot spot"
+    }
+   },
+   "trunnions new, middle, 1.51 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 83.3,
+       "ankle_copper": 107.8
+      },
+      "plate": 55.2,
+      "frame_mean": 67,
+      "frame_round_the_trunnions": [
+       70.3,
+       77.3
+      ],
+      "guard_mean": 54,
+      "guard_over_the_hot_spot": 60.7,
+      "cover": 53.5,
+      "W_into_the_frame": [
+       10.4,
+       18.8
+      ],
+      "broken": {
+       "guard over the hot spot": 0.7
+      }
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 102.6,
+       "ankle_copper": 178.8
+      },
+      "plate": 65.3,
+      "frame_mean": 87,
+      "frame_round_the_trunnions": [
+       87.4,
+       109.6
+      ],
+      "guard_mean": 66,
+      "guard_over_the_hot_spot": 80.3,
+      "cover": 65.6,
+      "W_into_the_frame": [
+       10.9,
+       39.6
+      ],
+      "broken": {
+       "winding": 58.8,
+       "board": 10.0,
+       "pack": 15.9,
+       "guard": 5.9,
+       "front shells": 9.0,
+       "cover": 5.6,
+       "guard over the hot spot": 20.3
+      }
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 129.4,
+       "ankle_copper": 220.6
+      },
+      "plate": 74.8,
+      "frame_mean": 104,
+      "frame_round_the_trunnions": [
+       106.0,
+       132.6
+      ],
+      "guard_mean": 77,
+      "guard_over_the_hot_spot": 95.2,
+      "cover": 76.3,
+      "W_into_the_frame": [
+       15.7,
+       49.9
+      ],
+      "broken": {
+       "winding": 100.6,
+       "board": 24.1,
+       "pack": 42.1,
+       "guard": 17.1,
+       "front shells": 25.3,
+       "cover": 16.3,
+       "guard over the hot spot": 35.2
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 68,
+     "bites": "guard over the hot spot"
+    }
+   },
+   "trunnions new, poor, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 85.1,
+       "ankle_copper": 81.4
+      },
+      "plate": 50.3,
+      "frame_mean": 57,
+      "frame_round_the_trunnions": [
+       60.7,
+       61.8
+      ],
+      "guard_mean": 49,
+      "guard_over_the_hot_spot": 52.4,
+      "cover": 47.5,
+      "W_into_the_frame": [
+       8.3,
+       8.8
+      ],
+      "broken": {}
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 95.4,
+       "ankle_copper": 101.1
+      },
+      "plate": 53.8,
+      "frame_mean": 64,
+      "frame_round_the_trunnions": [
+       66.8,
+       70.4
+      ],
+      "guard_mean": 53,
+      "guard_over_the_hot_spot": 57.3,
+      "cover": 51.3,
+      "W_into_the_frame": [
+       9.4,
+       13.2
+      ],
+      "broken": {}
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 131.3,
+       "ankle_copper": 207.3
+      },
+      "plate": 68.2,
+      "frame_mean": 91,
+      "frame_round_the_trunnions": [
+       92.2,
+       112.1
+      ],
+      "guard_mean": 69,
+      "guard_over_the_hot_spot": 82.5,
+      "cover": 68.3,
+      "W_into_the_frame": [
+       11.8,
+       37.3
+      ],
+      "broken": {
+       "winding": 87.3,
+       "board": 12.6,
+       "pack": 25.8,
+       "guard": 9.4,
+       "front shells": 15.5,
+       "cover": 8.3,
+       "guard over the hot spot": 22.5
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 81,
+     "bites": "winding"
+    }
+   }
+  },
+  "titanium all, rear wall too": {
+   "trunnions new, middle, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 94.6,
+       "ankle_copper": 94.5
+      },
+      "plate": 50.0,
+      "frame_mean": 56,
+      "frame_round_the_trunnions": [
+       82.4,
+       77.9
+      ],
+      "guard_mean": 49,
+      "guard_over_the_hot_spot": 68.3,
+      "cover": 45.2,
+      "W_into_the_frame": [
+       5.0,
+       5.9
+      ],
+      "broken": {
+       "guard over the hot spot": 8.3
+      }
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 106.3,
+       "ankle_copper": 123.9
+      },
+      "plate": 53.6,
+      "frame_mean": 62,
+      "frame_round_the_trunnions": [
+       91.1,
+       96.9
+      ],
+      "guard_mean": 53,
+      "guard_over_the_hot_spot": 78.1,
+      "cover": 49.0,
+      "W_into_the_frame": [
+       5.9,
+       9.0
+      ],
+      "broken": {
+       "winding": 3.9,
+       "guard over the hot spot": 18.1
+      }
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 144.5,
+       "ankle_copper": 251.9
+      },
+      "plate": 67.8,
+      "frame_mean": 88,
+      "frame_round_the_trunnions": [
+       120.5,
+       177.5
+      ],
+      "guard_mean": 68,
+      "guard_over_the_hot_spot": 126.6,
+      "cover": 66.2,
+      "W_into_the_frame": [
+       8.6,
+       21.6
+      ],
+      "broken": {
+       "winding": 131.9,
+       "board": 12.2,
+       "pack": 34.2,
+       "guard": 8.4,
+       "front shells": 23.0,
+       "cover": 6.2,
+       "guard over the hot spot": 66.6
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 45,
+     "bites": "guard over the hot spot"
+    }
+   },
+   "trunnions new, middle, 1.51 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 99.3,
+       "ankle_copper": 153.2
+      },
+      "plate": 55.0,
+      "frame_mean": 65,
+      "frame_round_the_trunnions": [
+       86.6,
+       114.6
+      ],
+      "guard_mean": 54,
+      "guard_over_the_hot_spot": 88.0,
+      "cover": 50.8,
+      "W_into_the_frame": [
+       5.4,
+       12.1
+      ],
+      "broken": {
+       "winding": 33.2,
+       "guard over the hot spot": 28.0
+      }
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 119.3,
+       "ankle_copper": 250.7
+      },
+      "plate": 65.2,
+      "frame_mean": 83,
+      "frame_round_the_trunnions": [
+       103.0,
+       175.6
+      ],
+      "guard_mean": 65,
+      "guard_over_the_hot_spot": 126.2,
+      "cover": 63.4,
+      "W_into_the_frame": [
+       6.6,
+       21.7
+      ],
+      "broken": {
+       "winding": 130.7,
+       "board": 9.8,
+       "pack": 28.0,
+       "guard": 5.0,
+       "front shells": 19.7,
+       "cover": 3.4,
+       "guard over the hot spot": 66.2
+      }
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 151.4,
+       "ankle_copper": 284.8
+      },
+      "plate": 72.1,
+      "frame_mean": 95,
+      "frame_round_the_trunnions": [
+       126.5,
+       198.4
+      ],
+      "guard_mean": 73,
+      "guard_over_the_hot_spot": 141.4,
+      "cover": 71.6,
+      "W_into_the_frame": [
+       8.9,
+       24.7
+      ],
+      "broken": {
+       "winding": 164.8,
+       "board": 21.4,
+       "pack": 51.7,
+       "guard": 13.1,
+       "front shells": 34.4,
+       "cover": 11.6,
+       "guard over the hot spot": 81.4
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 45,
+     "bites": "guard over the hot spot"
+    }
+   },
+   "trunnions new, poor, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 96.4,
+       "ankle_copper": 96.1
+      },
+      "plate": 49.9,
+      "frame_mean": 56,
+      "frame_round_the_trunnions": [
+       78.1,
+       76.3
+      ],
+      "guard_mean": 49,
+      "guard_over_the_hot_spot": 65.1,
+      "cover": 45.1,
+      "W_into_the_frame": [
+       4.4,
+       5.6
+      ],
+      "broken": {
+       "guard over the hot spot": 5.1
+      }
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 108.4,
+       "ankle_copper": 126.6
+      },
+      "plate": 53.4,
+      "frame_mean": 62,
+      "frame_round_the_trunnions": [
+       86.1,
+       94.7
+      ],
+      "guard_mean": 52,
+      "guard_over_the_hot_spot": 74.4,
+      "cover": 49.0,
+      "W_into_the_frame": [
+       5.2,
+       8.4
+      ],
+      "broken": {
+       "winding": 6.6,
+       "guard over the hot spot": 14.4
+      }
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 148.1,
+       "ankle_copper": 255.8
+      },
+      "plate": 67.5,
+      "frame_mean": 87,
+      "frame_round_the_trunnions": [
+       113.7,
+       170.5
+      ],
+      "guard_mean": 68,
+      "guard_over_the_hot_spot": 123.7,
+      "cover": 66.3,
+      "W_into_the_frame": [
+       7.5,
+       20.0
+      ],
+      "broken": {
+       "winding": 135.8,
+       "board": 11.9,
+       "pack": 35.3,
+       "guard": 8.1,
+       "front shells": 23.8,
+       "cover": 6.3,
+       "guard over the hot spot": 63.7
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 52,
+     "bites": "guard over the hot spot"
+    }
+   }
+  },
+  "titanium below z 300, wall titanium": {
+   "trunnions new, middle, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 81.3,
+       "ankle_copper": 92.0
+      },
+      "plate": 50.7,
+      "frame_mean": 58,
+      "frame_round_the_trunnions": [
+       68.5,
+       74.4
+      ],
+      "guard_mean": 49,
+      "guard_over_the_hot_spot": 60.2,
+      "cover": 45.4,
+      "W_into_the_frame": [
+       9.7,
+       6.5
+      ],
+      "broken": {
+       "guard over the hot spot": 0.2
+      }
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 89.8,
+       "ankle_copper": 120.4
+      },
+      "plate": 54.2,
+      "frame_mean": 64,
+      "frame_round_the_trunnions": [
+       74.1,
+       92.4
+      ],
+      "guard_mean": 53,
+      "guard_over_the_hot_spot": 72.2,
+      "cover": 49.0,
+      "W_into_the_frame": [
+       11.6,
+       9.6
+      ],
+      "broken": {
+       "winding": 0.4,
+       "guard over the hot spot": 12.2
+      }
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 116.7,
+       "ankle_copper": 248.1
+      },
+      "plate": 68.4,
+      "frame_mean": 90,
+      "frame_round_the_trunnions": [
+       92.6,
+       171.4
+      ],
+      "guard_mean": 69,
+      "guard_over_the_hot_spot": 121.9,
+      "cover": 65.5,
+      "W_into_the_frame": [
+       17.0,
+       22.9
+      ],
+      "broken": {
+       "winding": 128.1,
+       "board": 12.8,
+       "pack": 27.8,
+       "guard": 8.6,
+       "front shells": 19.9,
+       "cover": 5.5,
+       "guard over the hot spot": 61.9
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 68,
+     "bites": "guard over the hot spot"
+    }
+   },
+   "trunnions new, middle, 1.51 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 84.2,
+       "ankle_copper": 149.1
+      },
+      "plate": 55.6,
+      "frame_mean": 67,
+      "frame_round_the_trunnions": [
+       70.7,
+       109.9
+      ],
+      "guard_mean": 54,
+      "guard_over_the_hot_spot": 81.8,
+      "cover": 50.8,
+      "W_into_the_frame": [
+       10.7,
+       12.7
+      ],
+      "broken": {
+       "winding": 29.1,
+       "guard over the hot spot": 21.8
+      }
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 98.1,
+       "ankle_copper": 247.9
+      },
+      "plate": 65.8,
+      "frame_mean": 86,
+      "frame_round_the_trunnions": [
+       81.1,
+       171.1
+      ],
+      "guard_mean": 65,
+      "guard_over_the_hot_spot": 118.2,
+      "cover": 63.2,
+      "W_into_the_frame": [
+       13.3,
+       22.7
+      ],
+      "broken": {
+       "winding": 127.9,
+       "board": 10.5,
+       "pack": 23.8,
+       "guard": 5.3,
+       "front shells": 17.7,
+       "cover": 3.2,
+       "guard over the hot spot": 58.2
+      }
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 121.7,
+       "ankle_copper": 281.2
+      },
+      "plate": 72.8,
+      "frame_mean": 98,
+      "frame_round_the_trunnions": [
+       97.0,
+       192.3
+      ],
+      "guard_mean": 73,
+      "guard_over_the_hot_spot": 132.6,
+      "cover": 70.8,
+      "W_into_the_frame": [
+       17.6,
+       26.0
+      ],
+      "broken": {
+       "winding": 161.2,
+       "board": 22.1,
+       "pack": 45.9,
+       "guard": 13.2,
+       "front shells": 31.6,
+       "cover": 10.8,
+       "guard over the hot spot": 72.6
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 53,
+     "bites": "guard over the hot spot"
+    }
+   },
+   "trunnions new, poor, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 87.3,
+       "ankle_copper": 94.3
+      },
+      "plate": 50.3,
+      "frame_mean": 57,
+      "frame_round_the_trunnions": [
+       64.0,
+       73.7
+      ],
+      "guard_mean": 49,
+      "guard_over_the_hot_spot": 60.7,
+      "cover": 45.3,
+      "W_into_the_frame": [
+       7.7,
+       5.9
+      ],
+      "broken": {
+       "guard over the hot spot": 0.7
+      }
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 97.2,
+       "ankle_copper": 124.1
+      },
+      "plate": 53.8,
+      "frame_mean": 63,
+      "frame_round_the_trunnions": [
+       68.9,
+       91.2
+      ],
+      "guard_mean": 53,
+      "guard_over_the_hot_spot": 72.6,
+      "cover": 49.0,
+      "W_into_the_frame": [
+       9.1,
+       8.9
+      ],
+      "broken": {
+       "winding": 4.1,
+       "guard over the hot spot": 12.6
+      }
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 129.2,
+       "ankle_copper": 253.1
+      },
+      "plate": 67.9,
+      "frame_mean": 88,
+      "frame_round_the_trunnions": [
+       86.4,
+       165.6
+      ],
+      "guard_mean": 68,
+      "guard_over_the_hot_spot": 118.9,
+      "cover": 65.8,
+      "W_into_the_frame": [
+       13.4,
+       21.0
+      ],
+      "broken": {
+       "winding": 133.1,
+       "board": 12.3,
+       "pack": 30.8,
+       "guard": 8.1,
+       "front shells": 21.6,
+       "cover": 5.8,
+       "guard over the hot spot": 58.9
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 67,
+     "bites": "guard over the hot spot"
+    }
+   }
+  },
+  "titanium below z 300, wall aluminium": {
+   "trunnions new, middle, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 81.2,
+       "ankle_copper": 91.8
+      },
+      "plate": 50.5,
+      "frame_mean": 58,
+      "frame_round_the_trunnions": [
+       68.2,
+       74.1
+      ],
+      "guard_mean": 49,
+      "guard_over_the_hot_spot": 60.0,
+      "cover": 47.6,
+      "W_into_the_frame": [
+       9.9,
+       6.6
+      ],
+      "broken": {}
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 89.6,
+       "ankle_copper": 120.1
+      },
+      "plate": 54.1,
+      "frame_mean": 64,
+      "frame_round_the_trunnions": [
+       73.7,
+       92.0
+      ],
+      "guard_mean": 53,
+      "guard_over_the_hot_spot": 72.0,
+      "cover": 51.5,
+      "W_into_the_frame": [
+       11.7,
+       9.7
+      ],
+      "broken": {
+       "winding": 0.1,
+       "guard over the hot spot": 12.0
+      }
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 116.4,
+       "ankle_copper": 248.0
+      },
+      "plate": 68.2,
+      "frame_mean": 90,
+      "frame_round_the_trunnions": [
+       92.2,
+       171.1
+      ],
+      "guard_mean": 68,
+      "guard_over_the_hot_spot": 119.4,
+      "cover": 67.8,
+      "W_into_the_frame": [
+       17.1,
+       23.0
+      ],
+      "broken": {
+       "winding": 128.0,
+       "board": 12.6,
+       "pack": 28.0,
+       "guard": 8.2,
+       "front shells": 20.1,
+       "cover": 7.8,
+       "guard over the hot spot": 59.4
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 69,
+     "bites": "guard over the hot spot"
+    }
+   },
+   "trunnions new, middle, 1.51 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 83.9,
+       "ankle_copper": 148.8
+      },
+      "plate": 55.4,
+      "frame_mean": 66,
+      "frame_round_the_trunnions": [
+       70.3,
+       109.6
+      ],
+      "guard_mean": 54,
+      "guard_over_the_hot_spot": 83.0,
+      "cover": 53.1,
+      "W_into_the_frame": [
+       10.8,
+       12.7
+      ],
+      "broken": {
+       "winding": 28.8,
+       "guard over the hot spot": 23.0
+      }
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 97.9,
+       "ankle_copper": 247.9
+      },
+      "plate": 65.7,
+      "frame_mean": 85,
+      "frame_round_the_trunnions": [
+       80.8,
+       170.9
+      ],
+      "guard_mean": 65,
+      "guard_over_the_hot_spot": 119.6,
+      "cover": 65.1,
+      "W_into_the_frame": [
+       13.4,
+       22.8
+      ],
+      "broken": {
+       "winding": 127.9,
+       "board": 10.3,
+       "pack": 23.9,
+       "guard": 5.1,
+       "front shells": 17.9,
+       "cover": 5.1,
+       "guard over the hot spot": 59.6
+      }
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 121.4,
+       "ankle_copper": 281.2
+      },
+      "plate": 72.7,
+      "frame_mean": 97,
+      "frame_round_the_trunnions": [
+       96.7,
+       192.1
+      ],
+      "guard_mean": 73,
+      "guard_over_the_hot_spot": 134.0,
+      "cover": 72.7,
+      "W_into_the_frame": [
+       17.7,
+       26.1
+      ],
+      "broken": {
+       "winding": 161.2,
+       "board": 22.0,
+       "pack": 46.0,
+       "guard": 13.0,
+       "front shells": 31.8,
+       "cover": 12.7,
+       "guard over the hot spot": 74.0
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 54,
+     "bites": "guard over the hot spot"
+    }
+   },
+   "trunnions new, poor, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 87.3,
+       "ankle_copper": 94.2
+      },
+      "plate": 50.2,
+      "frame_mean": 57,
+      "frame_round_the_trunnions": [
+       63.7,
+       73.4
+      ],
+      "guard_mean": 49,
+      "guard_over_the_hot_spot": 60.6,
+      "cover": 47.1,
+      "W_into_the_frame": [
+       7.7,
+       6.0
+      ],
+      "broken": {
+       "guard over the hot spot": 0.6
+      }
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 97.1,
+       "ankle_copper": 123.9
+      },
+      "plate": 53.7,
+      "frame_mean": 63,
+      "frame_round_the_trunnions": [
+       68.6,
+       90.9
+      ],
+      "guard_mean": 52,
+      "guard_over_the_hot_spot": 70.6,
+      "cover": 50.9,
+      "W_into_the_frame": [
+       9.2,
+       8.9
+      ],
+      "broken": {
+       "winding": 3.9,
+       "guard over the hot spot": 10.6
+      }
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 129.1,
+       "ankle_copper": 253.0
+      },
+      "plate": 67.8,
+      "frame_mean": 88,
+      "frame_round_the_trunnions": [
+       86.1,
+       165.5
+      ],
+      "guard_mean": 68,
+      "guard_over_the_hot_spot": 118.8,
+      "cover": 67.1,
+      "W_into_the_frame": [
+       13.4,
+       21.0
+      ],
+      "broken": {
+       "winding": 133.0,
+       "board": 12.2,
+       "pack": 31.0,
+       "guard": 8.0,
+       "front shells": 21.7,
+       "cover": 7.1,
+       "guard over the hot spot": 58.8
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 67,
+     "bites": "guard over the hot spot"
+    }
+   }
+  },
+  "titanium, rear wall aluminium": {
+   "trunnions new, middle, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 94.6,
+       "ankle_copper": 94.4
+      },
+      "plate": 50.0,
+      "frame_mean": 56,
+      "frame_round_the_trunnions": [
+       82.3,
+       77.8
+      ],
+      "guard_mean": 49,
+      "guard_over_the_hot_spot": 68.2,
+      "cover": 46.2,
+      "W_into_the_frame": [
+       5.1,
+       6.0
+      ],
+      "broken": {
+       "guard over the hot spot": 8.2
+      }
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 106.3,
+       "ankle_copper": 123.9
+      },
+      "plate": 53.5,
+      "frame_mean": 62,
+      "frame_round_the_trunnions": [
+       91.1,
+       96.8
+      ],
+      "guard_mean": 52,
+      "guard_over_the_hot_spot": 75.9,
+      "cover": 50.0,
+      "W_into_the_frame": [
+       6.0,
+       9.0
+      ],
+      "broken": {
+       "winding": 3.9,
+       "guard over the hot spot": 15.9
+      }
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 144.5,
+       "ankle_copper": 251.9
+      },
+      "plate": 67.8,
+      "frame_mean": 88,
+      "frame_round_the_trunnions": [
+       120.5,
+       177.4
+      ],
+      "guard_mean": 68,
+      "guard_over_the_hot_spot": 126.6,
+      "cover": 66.7,
+      "W_into_the_frame": [
+       8.7,
+       21.7
+      ],
+      "broken": {
+       "winding": 131.9,
+       "board": 12.2,
+       "pack": 34.3,
+       "guard": 8.4,
+       "front shells": 23.1,
+       "cover": 6.7,
+       "guard over the hot spot": 66.6
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 45,
+     "bites": "guard over the hot spot"
+    }
+   },
+   "trunnions new, middle, 1.51 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 99.3,
+       "ankle_copper": 153.1
+      },
+      "plate": 54.9,
+      "frame_mean": 65,
+      "frame_round_the_trunnions": [
+       86.6,
+       114.5
+      ],
+      "guard_mean": 54,
+      "guard_over_the_hot_spot": 87.9,
+      "cover": 51.8,
+      "W_into_the_frame": [
+       5.4,
+       12.2
+      ],
+      "broken": {
+       "winding": 33.1,
+       "guard over the hot spot": 27.9
+      }
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 119.3,
+       "ankle_copper": 250.6
+      },
+      "plate": 65.1,
+      "frame_mean": 83,
+      "frame_round_the_trunnions": [
+       102.9,
+       175.6
+      ],
+      "guard_mean": 65,
+      "guard_over_the_hot_spot": 126.1,
+      "cover": 63.9,
+      "W_into_the_frame": [
+       6.7,
+       21.7
+      ],
+      "broken": {
+       "winding": 130.6,
+       "board": 9.8,
+       "pack": 28.0,
+       "guard": 4.9,
+       "front shells": 19.8,
+       "cover": 3.9,
+       "guard over the hot spot": 66.1
+      }
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 151.4,
+       "ankle_copper": 284.8
+      },
+      "plate": 72.1,
+      "frame_mean": 95,
+      "frame_round_the_trunnions": [
+       126.5,
+       198.4
+      ],
+      "guard_mean": 73,
+      "guard_over_the_hot_spot": 141.4,
+      "cover": 71.7,
+      "W_into_the_frame": [
+       8.9,
+       24.7
+      ],
+      "broken": {
+       "winding": 164.8,
+       "board": 21.4,
+       "pack": 51.7,
+       "guard": 13.1,
+       "front shells": 34.5,
+       "cover": 11.7,
+       "guard over the hot spot": 81.4
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 46,
+     "bites": "guard over the hot spot"
+    }
+   },
+   "trunnions new, poor, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 96.4,
+       "ankle_copper": 96.0
+      },
+      "plate": 49.8,
+      "frame_mean": 55,
+      "frame_round_the_trunnions": [
+       78.0,
+       76.2
+      ],
+      "guard_mean": 49,
+      "guard_over_the_hot_spot": 66.5,
+      "cover": 46.0,
+      "W_into_the_frame": [
+       4.4,
+       5.6
+      ],
+      "broken": {
+       "guard over the hot spot": 6.5
+      }
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 108.5,
+       "ankle_copper": 126.5
+      },
+      "plate": 53.4,
+      "frame_mean": 61,
+      "frame_round_the_trunnions": [
+       86.1,
+       94.5
+      ],
+      "guard_mean": 52,
+      "guard_over_the_hot_spot": 75.8,
+      "cover": 49.9,
+      "W_into_the_frame": [
+       5.2,
+       8.5
+      ],
+      "broken": {
+       "winding": 6.5,
+       "guard over the hot spot": 15.8
+      }
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 148.2,
+       "ankle_copper": 255.8
+      },
+      "plate": 67.5,
+      "frame_mean": 87,
+      "frame_round_the_trunnions": [
+       113.7,
+       170.5
+      ],
+      "guard_mean": 68,
+      "guard_over_the_hot_spot": 123.7,
+      "cover": 66.5,
+      "W_into_the_frame": [
+       7.5,
+       20.1
+      ],
+      "broken": {
+       "winding": 135.8,
+       "board": 11.9,
+       "pack": 35.4,
+       "guard": 8.0,
+       "front shells": 23.8,
+       "cover": 6.5,
+       "guard over the hot spot": 63.7
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 52,
+     "bites": "guard over the hot spot"
+    }
+   }
+  },
+  "titanium, wall aluminium, foil 1 W/K a drive to it": {
+   "trunnions new, middle, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 80.9,
+       "ankle_copper": 79.7
+      },
+      "plate": 50.6,
+      "frame_mean": 58,
+      "frame_round_the_trunnions": [
+       71.9,
+       68.8
+      ],
+      "guard_mean": 49,
+      "guard_over_the_hot_spot": 58.4,
+      "cover": 54.3,
+      "W_into_the_frame": [
+       2.6,
+       3.0
+      ],
+      "broken": {}
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 91.9,
+       "ankle_copper": 96.5
+      },
+      "plate": 54.1,
+      "frame_mean": 64,
+      "frame_round_the_trunnions": [
+       80.5,
+       79.5
+      ],
+      "guard_mean": 53,
+      "guard_over_the_hot_spot": 64.2,
+      "cover": 60.0,
+      "W_into_the_frame": [
+       3.2,
+       4.1
+      ],
+      "broken": {
+       "cover": 0.0,
+       "guard over the hot spot": 4.2
+      }
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 133.8,
+       "ankle_copper": 177.8
+      },
+      "plate": 67.5,
+      "frame_mean": 89,
+      "frame_round_the_trunnions": [
+       114.2,
+       128.0
+      ],
+      "guard_mean": 69,
+      "guard_over_the_hot_spot": 94.8,
+      "cover": 84.2,
+      "W_into_the_frame": [
+       5.5,
+       9.8
+      ],
+      "broken": {
+       "winding": 57.8,
+       "board": 12.0,
+       "pack": 24.6,
+       "guard": 8.6,
+       "front shells": 14.5,
+       "cover": 24.2,
+       "guard over the hot spot": 34.8
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 72,
+     "bites": "guard over the hot spot"
+    }
+   },
+   "trunnions new, middle, 1.51 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 90.9,
+       "ankle_copper": 107.3
+      },
+      "plate": 55.0,
+      "frame_mean": 66,
+      "frame_round_the_trunnions": [
+       81.0,
+       85.2
+      ],
+      "guard_mean": 54,
+      "guard_over_the_hot_spot": 66.8,
+      "cover": 61.9,
+      "W_into_the_frame": [
+       3.1,
+       5.0
+      ],
+      "broken": {
+       "cover": 1.9,
+       "guard over the hot spot": 6.8
+      }
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 118.1,
+       "ankle_copper": 171.2
+      },
+      "plate": 64.9,
+      "frame_mean": 84,
+      "frame_round_the_trunnions": [
+       104.2,
+       122.5
+      ],
+      "guard_mean": 65,
+      "guard_over_the_hot_spot": 90.0,
+      "cover": 79.7,
+      "W_into_the_frame": [
+       4.6,
+       9.4
+      ],
+      "broken": {
+       "winding": 51.2,
+       "board": 9.5,
+       "pack": 20.0,
+       "guard": 5.3,
+       "front shells": 11.6,
+       "cover": 19.7,
+       "guard over the hot spot": 30.0
+      }
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 151.8,
+       "ankle_copper": 216.1
+      },
+      "plate": 74.6,
+      "frame_mean": 102,
+      "frame_round_the_trunnions": [
+       129.9,
+       151.6
+      ],
+      "guard_mean": 77,
+      "guard_over_the_hot_spot": 109.4,
+      "cover": 96.0,
+      "W_into_the_frame": [
+       6.4,
+       12.4
+      ],
+      "broken": {
+       "winding": 96.1,
+       "board": 23.8,
+       "pack": 48.6,
+       "guard": 16.9,
+       "front shells": 29.3,
+       "cover": 36.0,
+       "guard over the hot spot": 49.4
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 61,
+     "bites": "guard over the hot spot"
+    }
+   },
+   "trunnions new, poor, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 81.4,
+       "ankle_copper": 80.1
+      },
+      "plate": 50.6,
+      "frame_mean": 58,
+      "frame_round_the_trunnions": [
+       69.4,
+       67.8
+      ],
+      "guard_mean": 49,
+      "guard_over_the_hot_spot": 56.7,
+      "cover": 54.5,
+      "W_into_the_frame": [
+       2.2,
+       2.7
+      ],
+      "broken": {}
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 92.6,
+       "ankle_copper": 97.1
+      },
+      "plate": 54.0,
+      "frame_mean": 64,
+      "frame_round_the_trunnions": [
+       77.5,
+       78.2
+      ],
+      "guard_mean": 53,
+      "guard_over_the_hot_spot": 62.6,
+      "cover": 60.2,
+      "W_into_the_frame": [
+       2.7,
+       3.8
+      ],
+      "broken": {
+       "cover": 0.2,
+       "guard over the hot spot": 2.6
+      }
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 135.2,
+       "ankle_copper": 179.8
+      },
+      "plate": 67.5,
+      "frame_mean": 89,
+      "frame_round_the_trunnions": [
+       109.4,
+       125.1
+      ],
+      "guard_mean": 69,
+      "guard_over_the_hot_spot": 92.8,
+      "cover": 84.8,
+      "W_into_the_frame": [
+       4.7,
+       9.0
+      ],
+      "broken": {
+       "winding": 59.8,
+       "board": 11.9,
+       "pack": 25.2,
+       "guard": 8.5,
+       "front shells": 14.9,
+       "cover": 24.8,
+       "guard over the hot spot": 32.8
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 75,
+     "bites": "guard over the hot spot"
+    }
+   }
+  },
+  "7075, foil 1 W/K a drive to the wall": {
+   "trunnions new, middle, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 73.9,
+       "ankle_copper": 73.3
+      },
+      "plate": 51.3,
+      "frame_mean": 60,
+      "frame_round_the_trunnions": [
+       63.8,
+       63.1
+      ],
+      "guard_mean": 50,
+      "guard_over_the_hot_spot": 52.5,
+      "cover": 50.9,
+      "W_into_the_frame": [
+       6.3,
+       5.1
+      ],
+      "broken": {}
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 82.9,
+       "ankle_copper": 87.1
+      },
+      "plate": 54.8,
+      "frame_mean": 67,
+      "frame_round_the_trunnions": [
+       70.6,
+       71.1
+      ],
+      "guard_mean": 54,
+      "guard_over_the_hot_spot": 56.7,
+      "cover": 55.4,
+      "W_into_the_frame": [
+       7.4,
+       7.4
+      ],
+      "broken": {}
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 114.1,
+       "ankle_copper": 146.9
+      },
+      "plate": 67.3,
+      "frame_mean": 91,
+      "frame_round_the_trunnions": [
+       95.2,
+       102.7
+      ],
+      "guard_mean": 69,
+      "guard_over_the_hot_spot": 76.5,
+      "cover": 72.4,
+      "W_into_the_frame": [
+       10.4,
+       17.7
+      ],
+      "broken": {
+       "winding": 26.9,
+       "board": 11.7,
+       "pack": 15.5,
+       "guard": 8.5,
+       "front shells": 8.2,
+       "cover": 12.4,
+       "guard over the hot spot": 16.5
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 84,
+     "bites": "guard over the hot spot"
+    }
+   },
+   "trunnions new, middle, 1.51 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 82.0,
+       "ankle_copper": 95.6
+      },
+      "plate": 55.7,
+      "frame_mean": 68,
+      "frame_round_the_trunnions": [
+       71.6,
+       74.6
+      ],
+      "guard_mean": 55,
+      "guard_over_the_hot_spot": 59.3,
+      "cover": 56.8,
+      "W_into_the_frame": [
+       6.5,
+       9.2
+      ],
+      "broken": {}
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 102.1,
+       "ankle_copper": 142.6
+      },
+      "plate": 64.8,
+      "frame_mean": 86,
+      "frame_round_the_trunnions": [
+       88.9,
+       98.5
+      ],
+      "guard_mean": 66,
+      "guard_over_the_hot_spot": 74.0,
+      "cover": 69.3,
+      "W_into_the_frame": [
+       7.9,
+       17.6
+      ],
+      "broken": {
+       "winding": 22.6,
+       "board": 9.5,
+       "pack": 12.3,
+       "guard": 5.5,
+       "front shells": 6.1,
+       "cover": 9.3,
+       "guard over the hot spot": 14.0
+      }
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 131.1,
+       "ankle_copper": 188.5
+      },
+      "plate": 75.7,
+      "frame_mean": 107,
+      "frame_round_the_trunnions": [
+       110.6,
+       124.3
+      ],
+      "guard_mean": 79,
+      "guard_over_the_hot_spot": 90.0,
+      "cover": 83.7,
+      "W_into_the_frame": [
+       11.2,
+       25.0
+      ],
+      "broken": {
+       "winding": 68.5,
+       "board": 25.0,
+       "pack": 40.2,
+       "guard": 18.8,
+       "front shells": 22.9,
+       "cover": 23.7,
+       "guard over the hot spot": 30.0
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 69,
+     "bites": "winding"
+    }
+   },
+   "trunnions new, poor, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "Tw": {
+       "knee_copper": 76.0,
+       "ankle_copper": 74.4
+      },
+      "plate": 51.1,
+      "frame_mean": 60,
+      "frame_round_the_trunnions": [
+       61.8,
+       62.3
+      ],
+      "guard_mean": 50,
+      "guard_over_the_hot_spot": 51.5,
+      "cover": 51.1,
+      "W_into_the_frame": [
+       3.8,
+       4.1
+      ],
+      "broken": {}
+     },
+     "80": {
+      "Tw": {
+       "knee_copper": 85.5,
+       "ankle_copper": 88.7
+      },
+      "plate": 54.6,
+      "frame_mean": 66,
+      "frame_round_the_trunnions": [
+       68.3,
+       70.0
+      ],
+      "guard_mean": 54,
+      "guard_over_the_hot_spot": 56.7,
+      "cover": 55.7,
+      "W_into_the_frame": [
+       4.4,
+       5.9
+      ],
+      "broken": {}
+     },
+     "100": {
+      "Tw": {
+       "knee_copper": 118.6,
+       "ankle_copper": 152.3
+      },
+      "plate": 67.4,
+      "frame_mean": 90,
+      "frame_round_the_trunnions": [
+       92.6,
+       100.6
+      ],
+      "guard_mean": 69,
+      "guard_over_the_hot_spot": 75.9,
+      "cover": 73.3,
+      "W_into_the_frame": [
+       6.3,
+       14.4
+      ],
+      "broken": {
+       "winding": 32.3,
+       "board": 11.8,
+       "pack": 17.1,
+       "guard": 8.6,
+       "front shells": 9.2,
+       "cover": 13.3,
+       "guard over the hot spot": 15.9
+      }
+     }
+    },
+    "heaviest": {
+     "kg": 85,
+     "bites": "guard over the hot spot"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,292 @@
+{
+ "what": "Threads that making/thread_wall.py flags and that are meant so. One row for each pair, written by the owner of the part; 'flags' are the only flags it excuses.",
+ "rows": [
+  {
+   "a": "knee/shaft",
+   "b": "knee/shaft_nut",
+   "flags": [
+    "thin",
+    "short"
+   ],
+   "by": "knee",
+   "why": "a slotted ring nut on a fine thread M16 x 1: two turns are its normal height, and it only sets the play of the bearings (0.6 kN), it carries no weight"
+  },
+  {
+   "a": "knee/hard_stop_screw",
+   "b": "knee/hard_stop_nut",
+   "flags": [
+    "short"
+   ],
+   "by": "knee",
+   "why": "a thin lock nut, 2 high: it only keeps the screw from turning; the push goes through the 2 diameters of thread in the arch"
+  },
+  {
+   "a": "knee/shaft",
+   "b": "knee/endcap_left",
+   "flags": [
+    "short"
+   ],
+   "by": "knee",
+   "why": "a cover: it keeps dirt out and carries nothing"
+  },
+  {
+   "a": "knee/shaft",
+   "b": "knee/endcap_right",
+   "flags": [
+    "short"
+   ],
+   "by": "knee",
+   "why": "a cover: it keeps dirt out and carries nothing"
+  },
+  {
+   "a": "socket/collar",
+   "b": "socket/set_screw",
+   "flags": [
+    "thin"
+   ],
+   "by": "socket",
+   "why": "M8 in a collar 1.7 thick under the thread: the screw is only pushed outwards along itself, 11 mm of thread bite, and the collar's ring takes the reaction. Its strength has not been solved"
+  },
+  {
+   "a": "adrive/housing",
+   "b": "adrive/bearing_nut",
+   "flags": [
+    "thin",
+    "short"
+   ],
+   "by": "drives",
+   "why": "fine thread M27 x 0.75, less than two turns round a wide ring: it strips at 14.8 kN and is asked 2.8 by its own tightening, 1.7 by the pull of a stumble (sum in analysis/leg2/threads.py; nothing has been built)"
+  },
+  {
+   "a": "spring/push_tube",
+   "b": "spring/cell_body",
+   "flags": [
+    "thin",
+    "short"
+   ],
+   "by": "drives",
+   "why": "wide fine thread in a hardened tube, 10.3 mm long: strips at 143 kN, asked 4.3. The wall of 2.1 mm goes all the way round (sum in analysis/leg2/threads.py; nothing has been built)"
+  },
+  {
+   "a": "spring/push_tube",
+   "b": "spring/nut_ring",
+   "flags": [
+    "thin",
+    "short"
+   ],
+   "by": "drives",
+   "why": "wide fine thread in a hardened tube, 4 mm long: strips at 55 kN, asked 4.3 by its own tightening (sum in analysis/leg2/threads.py; nothing has been built)"
+  },
+  {
+   "a": "adrive/end_cap",
+   "b": "adrive/cap_screw",
+   "flags": [
+    "thin"
+   ],
+   "by": "drives",
+   "why": "0.4 mm of whole wall round an M1.6 in aluminium: strips at 1.3 kN, asked 0.47 by tightening and 0.1 by a knock on the cap; more wall would touch the winding's resin (sum in analysis/leg2/threads.py; nothing has been built)"
+  },
+  {
+   "a": "boards/bat_screw",
+   "b": "frame/ring_mid",
+   "flags": [
+    "thin"
+   ],
+   "by": "boards",
+   "why": "the wall towards -x is only about 0.3 mm; a pad there would touch the bare blades of the battery socket. The screw only keeps the socket down when the pack is pulled off: half the thread alone holds some 360 N at 100 MPa (by hand), the pull of the plug is assumed at 50 N at most. Drill and tap with the wall supported from outside; if it breaks through, the screw still holds by the rest"
+  },
+  {
+   "a": "boards/board_screw",
+   "b": "boards/insert",
+   "flags": [
+    "thin"
+   ],
+   "by": "boards",
+   "why": "a bought knurled brass insert: its own wall is thin, the plastic boss round it carries it"
+  },
+  {
+   "a": "boards/node_screw",
+   "b": "boards/node_insert",
+   "flags": [
+    "thin"
+   ],
+   "by": "boards",
+   "why": "a bought knurled brass insert: its own wall is thin, the plastic boss round it carries it"
+  },
+  {
+   "a": "boards/node_screw2",
+   "b": "boards/node_insert",
+   "flags": [
+    "thin"
+   ],
+   "by": "boards",
+   "why": "a bought knurled brass insert: its own wall is thin, the plastic boss round it carries it"
+  },
+  {
+   "a": "battery/case_screw",
+   "b": "battery/case_insert",
+   "flags": [
+    "thin"
+   ],
+   "by": "battery",
+   "why": "a bought knurled brass insert: its own wall is thin, the plastic boss round it carries it"
+  },
+  {
+   "a": "battery/board_screw",
+   "b": "battery/board_nut",
+   "flags": [
+    "thin"
+   ],
+   "by": "battery",
+   "why": "a bought nut pressed into the board: thin collar by design, the board stands round it; tightened to 0.2 Nm"
+  },
+  {
+   "a": "battery/tie_rod",
+   "b": "battery/holder_4",
+   "flags": [
+    "thin"
+   ],
+   "by": "battery",
+   "why": "the rod stands in the valley between three cells: 0.2 mm of nylon at the thinnest, and behind it the steel cans; 6 mm deep, with glue. The rods only keep the storeys together, the case carries the pack"
+  },
+  {
+   "a": "adrive/end_cap",
+   "b": "adrive/enc_board_screw",
+   "flags": [
+    "BROKEN OUT"
+   ],
+   "by": "drives",
+   "why": "one of three M1.6 that hold the angle chip's little board: the slot for the leads opens its boss on one side over the last turns, 0.75 mm of thread is whole. It is tightened to 0.1 Nm and carries a board of a few grams; not computed further"
+  },
+  {
+   "a": "frame/clip_insert",
+   "b": "loom/screw_m2_5x7",
+   "flags": [
+    "thin"
+   ],
+   "by": "loom",
+   "why": "M2.5 in the frame's bought threaded insert: the insert's wall is thin because the frame's metal stands round it; it holds a cable clip. How the insert sits in the frame is the frame's"
+  },
+  {
+   "a": "frame/clip_insert",
+   "b": "loom/bracket_screw_m2_5",
+   "flags": [
+    "thin"
+   ],
+   "by": "loom",
+   "why": "M2.5 in the frame's bought threaded insert: the insert's wall is thin because the frame's metal stands round it; it holds the bracket of the brake cable's adjuster. How the insert sits in the frame is the frame's"
+  },
+  {
+   "a": "foot/heel_bar_screw",
+   "b": "foot/sole_plate",
+   "flags": [
+    "thin"
+   ],
+   "by": "foot",
+   "why": "a steel post 6 across with M4 in it: 1.0 of wall, a quarter of the diameter; the count says 0.24 because the round post is drawn with 32 sides. The ring round the thread has 15.7 mm2, the screw's own core 8.8, and two diameters of thread bite. It only holds the sole's heel on the blade"
+  },
+  {
+   "a": "spring/cell_body",
+   "b": "spring/sleeve_screw",
+   "flags": [
+    "thin"
+   ],
+   "by": "drives",
+   "why": "M1.6 in a steel rim 1.9 mm high: 0.05 mm of wall below the thread, 0.25 above. The three screws only hold the sleeve over the gauges; no load of the leg passes them. Tightened to 0.1 Nm; not computed"
+  },
+  {
+   "a": "kdrive/release_ring",
+   "b": "kdrive/release_pin",
+   "flags": [
+    "thin"
+   ],
+   "by": "drives",
+   "why": "M2.5 through a hardened ring 3.2 mm thick: 0.35 mm of steel on each side, 3 mm of thread. It carries only the pull of the release cable"
+  },
+  {
+   "a": "frame/lock_screw_m3",
+   "b": "frame/frame_left",
+   "flags": [
+    "BROKEN OUT",
+    "thin"
+   ],
+   "by": "frame",
+   "why": "the screw stands on the ring nut's rim by design: its head lies half over the frame and half in a notch of the nut, so the hole opens into the nut's thread. It only stops the nut from turning, 114 N across it by a hand sum, and carries nothing along its axis"
+  },
+  {
+   "a": "frame/lock_screw_m3",
+   "b": "frame/frame_right",
+   "flags": [
+    "BROKEN OUT",
+    "thin"
+   ],
+   "by": "frame",
+   "why": "as on the left"
+  },
+  {
+   "a": "frame/wall_screw",
+   "b": "frame/frame_right",
+   "flags": [
+    "BROKEN OUT"
+   ],
+   "by": "frame",
+   "why": "one of 24 screws of the rear wall ends beside a cut in the ledge: 95 of 100 parts of its thread have metal, 0.75 diameters long, 0.58 of it whole. The push of the wall goes into the dowels beside it"
+  },
+  {
+   "a": "boards/clip_screw_in",
+   "b": "frame/frame_right",
+   "flags": [
+    "BROKEN OUT"
+   ],
+   "by": "frame",
+   "why": "a blind hole square to the leg's plane in a slanting face: its mouth is cut on one side, 0.7 diameters are whole. It holds the clip of one capacitor"
+  },
+  {
+   "a": "boards/heat_screw",
+   "b": "frame/frame_left",
+   "flags": [
+    "BROKEN OUT"
+   ],
+   "by": "frame",
+   "why": "the first turn runs out in a slanting face; 0.7 diameters are whole. It holds a temperature sensor"
+  },
+  {
+   "a": "boards/heat_screw",
+   "b": "frame/frame_right",
+   "flags": [
+    "BROKEN OUT"
+   ],
+   "by": "frame",
+   "why": "as on the left"
+  },
+  {
+   "a": "boards/edge_screw",
+   "b": "frame/frame_left",
+   "flags": [
+    "BROKEN OUT",
+    "thin"
+   ],
+   "by": "frame",
+   "why": "one of the M2 along the front edge, at z 192, comes out on the inside where the frame is cut back for the ankle drive's lug cover; 0.66 diameters of 1.45 are whole. It holds the edge of the cooling plate with its neighbours"
+  },
+  {
+   "a": "boards/edge_screw",
+   "b": "frame/frame_right",
+   "flags": [
+    "BROKEN OUT",
+    "thin"
+   ],
+   "by": "frame",
+   "why": "as on the left"
+  },
+  {
+   "a": "frame/arch_screw_m4",
+   "b": "knee/stop_arch",
+   "flags": [
+    "thin"
+   ],
+   "by": "knee",
+   "why": "the foot gives way there to the boss of the frame's knee bearing, 0.4 clear of it: over the first 2 mm the thread is open on that side, further in the wall grows to 1.3. Over 4.5 mm the metal stands all round, 1.1 diameters in titanium, which holds more than the screw's own core (by hand). The screw only draws the foot against the pocket's floor; ledge, walls and dowels carry"
+  }
+ ]
+}

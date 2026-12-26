@@ -1,0 +1,438 @@
+{
+ "about": "trunnions of both drives that tilt with the frame: hand comparison of four ways, and the heat bridge they need. A second; writes trunnions.json",
+ "source": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf",
+ "ways": {
+  "1 bought ball ring, PTFE on sintered bronze": {
+   "knee": {
+    "ring": "GE 12 C",
+    "size": "12 x 22 x 10, outer ring 7 wide",
+    "tilt_deg": 10,
+    "MPa_once": 18.6,
+    "may_once": 250,
+    "MPa_each_step": 9.9,
+    "may_each_step": 40,
+    "static_safety": 13.4,
+    "life_million_swings": 26.8,
+    "play_mm_at_most": 0.028,
+    "joint_moves_free_deg": [
+     0.03,
+     0.047
+    ],
+    "before_deg": [
+     0.11,
+     0.17
+    ],
+    "friction_Nm_each_at_step": [
+     0.51,
+     2.53
+    ],
+    "grams": 17
+   },
+   "ankle": {
+    "ring": "GE 8 C",
+    "size": "8 x 16 x 8, outer ring 5 wide",
+    "tilt_deg": 15,
+    "MPa_once": 33.3,
+    "may_once": 250,
+    "MPa_each_step": 19.7,
+    "may_each_step": 40,
+    "static_safety": 7.5,
+    "life_million_swings": 24.3,
+    "play_mm_at_most": 0.028,
+    "joint_moves_free_deg": [
+     0.035,
+     0.04
+    ],
+    "before_deg": [
+     0.14,
+     0.16
+    ],
+    "friction_Nm_each_at_step": [
+     0.37,
+     1.87
+    ],
+    "grams": 8
+   }
+  },
+  "2 barrel-shaped sleeve in today's bush": {
+   "knee": {
+    "barrel_mm": 150.0,
+    "contact_wanders_mm_at_1_5_deg": 3.9,
+    "of_length": 11,
+    "MPa_peak_once": 275,
+    "MPa_peak_each_step": 223,
+    "bronze_may": [
+     300,
+     100
+    ],
+    "play_mm": 0.1
+   },
+   "ankle": {
+    "barrel_mm": 150.0,
+    "contact_wanders_mm_at_1_5_deg": 3.9,
+    "of_length": 5,
+    "MPa_peak_once": 318,
+    "MPa_peak_each_step": 267,
+    "bronze_may": [
+     300,
+     100
+    ],
+    "play_mm": 0.1
+   }
+  },
+  "3 our own ball on the pin in a split bronze seat": {
+   "knee": {
+    "ball_mm": 18.0,
+    "seat_mm": 7.0,
+    "MPa_once": 16.9,
+    "MPa_each_step": 8.9,
+    "wear": "grease only; steel on bronze may have 50 again and again, 80 once (same catalogue, specific load factors); no life without a grease plan",
+    "play": "as good as it is lapped, .02 to .04: assumed"
+   },
+   "ankle": {
+    "ball_mm": 13.0,
+    "seat_mm": 5.0,
+    "MPa_once": 30.0,
+    "MPa_each_step": 17.7,
+    "wear": "grease only; steel on bronze may have 50 again and again, 80 once (same catalogue, specific load factors); no life without a grease plan",
+    "play": "as good as it is lapped, .02 to .04: assumed"
+   }
+  },
+  "4 crowned needle ring": {
+   "knee": {
+    "needles": 16,
+    "N_on_the_worst_once": 664,
+    "swing_moves_each_needle_mm": 0.32,
+    "spacing_mm": 2.75,
+    "verdict": "each needle rolls less than one spacing: it works its own dent into the race and no fresh grease comes in; a crown gives only part of a degree: textbook, not opened"
+   },
+   "ankle": {
+    "needles": 12,
+    "N_on_the_worst_once": 812,
+    "swing_moves_each_needle_mm": 0.13,
+    "spacing_mm": 2.62,
+    "verdict": "each needle rolls less than one spacing: it works its own dent into the race and no fresh grease comes in; a crown gives only part of a degree: textbook, not opened"
+   }
+  }
+ },
+ "rod_eye_at_the_knee": {
+  "tilts_now_deg": 0.37,
+  "as_ball_ring": {
+   "MPa_each_step": 26.0,
+   "life_million_strides": 0.65
+  },
+  "verdict": "a GE 10 C in the eye would turn 80 degrees at every stair step: by the same rule its life is far too short. The eye must stay a plain bush for turning; if it has to tilt more than now, the bush gets a barrel-shaped back"
+ },
+ "stub": {
+  "knee": "aluminium d 12 in the ring: 69 MPa in the stumble before its corner, which is solved in drivenotch.py; the d 11.2 stub before it 93",
+  "ankle": "steel pin 8, bored 3.2: 167 MPa in the trip, 99 at each step"
+ },
+ "chosen": "bought ball rings in the plates, GE 12 C at the knee and GE 8 C at the ankle, with greased discs outside the rings' shoulders; pins plain, no barrels. Foil bridge only if the sums' owner finds the ankle's winding too warm",
+ "heat_bridge": {
+  "source": "https://industrial.panasonic.com/cdbs/www-data/pdf/AYA0000/AYA0000C28.pdf",
+  "asked": "1 W/K a drive, half a side: heat.py's owner",
+  "assumed": "contact of a lug 4000 to 20000 W/m2K, pressed by two M2.5 screws on bare metal; copper 390 W/mK; plates move 0.2 each step and 0.6 at most in y; annealed copper foil bears about 0.1 per cent five million times; graphite: the maker tests 10000 folds, nothing beyond is known",
+  "knee": {
+   "graphite sheet": {
+    "material": "graphite sheet",
+    "foils": 12,
+    "foil_mm": 0.07,
+    "pack_mm": 1.08,
+    "wide_mm": 24.0,
+    "free_length_mm": 28.1,
+    "bend_radius_mm": 4.5,
+    "lug_mm": [
+     24.0,
+     12.0
+    ],
+    "W_K_foils_alone": 0.72,
+    "W_K_a_side_low_high": [
+     0.32,
+     0.57
+    ],
+    "grams_a_side": 1.3,
+    "moves_x_mm_each_step": 1.6,
+    "moves_x_mm_whole_travel": 2.46,
+    "strain_each_step_pct": 0.072,
+    "strain_whole_travel_pct": 0.129
+   },
+   "copper foil": {
+    "material": "copper foil",
+    "foils": 64,
+    "foil_mm": 0.025,
+    "pack_mm": 1.6,
+    "wide_mm": 24.0,
+    "free_length_mm": 28.1,
+    "bend_radius_mm": 4.5,
+    "lug_mm": [
+     24.0,
+     12.0
+    ],
+    "W_K_foils_alone": 0.53,
+    "W_K_a_side_low_high": [
+     0.28,
+     0.45
+    ],
+    "grams_a_side": 17.9,
+    "moves_x_mm_each_step": 1.6,
+    "moves_x_mm_whole_travel": 2.46,
+    "strain_each_step_pct": 0.026,
+    "strain_whole_travel_pct": 0.046
+   }
+  },
+  "ankle": {
+   "graphite sheet": {
+    "material": "graphite sheet",
+    "foils": 12,
+    "foil_mm": 0.07,
+    "pack_mm": 1.08,
+    "wide_mm": 24.0,
+    "free_length_mm": 23.1,
+    "bend_radius_mm": 2.9,
+    "lug_mm": [
+     24.0,
+     12.0
+    ],
+    "W_K_foils_alone": 0.87,
+    "W_K_a_side_low_high": [
+     0.35,
+     0.67
+    ],
+    "grams_a_side": 1.1,
+    "moves_x_mm_each_step": 1.13,
+    "moves_x_mm_whole_travel": 1.13,
+    "strain_each_step_pct": 0.091,
+    "strain_whole_travel_pct": 0.126
+   },
+   "copper foil": {
+    "material": "copper foil",
+    "foils": 64,
+    "foil_mm": 0.025,
+    "pack_mm": 1.6,
+    "wide_mm": 24.0,
+    "free_length_mm": 23.1,
+    "bend_radius_mm": 2.9,
+    "lug_mm": [
+     24.0,
+     12.0
+    ],
+    "W_K_foils_alone": 0.65,
+    "W_K_a_side_low_high": [
+     0.3,
+     0.53
+    ],
+    "grams_a_side": 16.2,
+    "moves_x_mm_each_step": 1.13,
+    "moves_x_mm_whole_travel": 1.13,
+    "strain_each_step_pct": 0.032,
+    "strain_whole_travel_pct": 0.045
+   }
+  },
+  "fold_test_strain_pct": "at a bend of radius 5, if that is the maker's test, .07/10 = 0.7 per cent",
+  "electric": "ties the can to the frame, a few milliohm: wanted as the earth way"
+ },
+ "if_the_stiffer_frame_holds": {
+  "assumed": "grease .15 to .3 W/mK filling the air beside the disc; bronze bears 100 MPa again and again",
+  "knee": {
+   "tilt_each_step": 0.21,
+   "tilt_once": 0.54,
+   "off_over_the_bush_mm": [
+    0.04,
+    0.104
+   ],
+   "barrel_mm": 640.0,
+   "MPa_peak_each_step": 109,
+   "MPa_peak_once": 135,
+   "play_mm": 0.05,
+   "disc_air_mm_a_side": 0.1,
+   "disc_W_K_a_side": [
+    0.5,
+    1.01
+   ]
+  },
+  "ankle": {
+   "tilt_each_step": 0.05,
+   "tilt_once": 0.18,
+   "off_over_the_bush_mm": [
+    0.004,
+    0.016
+   ],
+   "barrel_mm": 890.0,
+   "MPa_peak_each_step": 117,
+   "MPa_peak_once": 140,
+   "play_mm": 0.05,
+   "disc_air_mm_a_side": 0.1,
+   "disc_W_K_a_side": [
+    0.36,
+    0.72
+   ]
+  }
+ },
+ "tilt_by_the_makers_word": {
+  "frame_tilt_deg": {
+   "knee": {
+    "each_step": 0.203,
+    "once": 0.513
+   },
+   "ankle": {
+    "each_step": 0.053,
+    "once": 0.171
+   },
+   "source": "the frame's owner, run F5; up to 18 per cent more from coarse to fine mesh, screws and joints glued: the real frame is softer"
+  },
+  "today_disc_W_K_a_side": {
+   "knee": [
+    0.5,
+    1.01
+   ],
+   "ankle": [
+    0.36,
+    0.72
+   ]
+  },
+  "ways": {
+   "PTFE composite bush on a barrel": {
+    "maker": "'Insensitive to misalignment': 'not suitable' (SKF bushings, thrust washers and strips, page 19, column PTFE composite)",
+    "source": "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+    "limit_MPa": [
+     80,
+     250
+    ],
+    "MPa_strip_each_step": [
+     25.1,
+     33.8
+    ],
+    "MPa_peak_each_step": [
+     126,
+     153
+    ],
+    "note": "the sheet gives force over bore times width and does not say whether a strip or a peak may be held against it",
+    "heat_W_K_a_side": {
+     "knee": [
+      0.36,
+      0.72
+     ],
+     "ankle": [
+      0.36,
+      0.72
+     ]
+    },
+    "verdict": "falls: only our own sum speaks for it"
+   },
+   "wound fibre bush": {
+    "maker": "'Insensitive to misalignment': 'good' (same page, column Filament wound); 'Insensitivity to edge loading and misalignment' (its own leaflet, page 3)",
+    "source": [
+     "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+     "https://cdn.skfmediahub.skf.com/api/public/0901d19680154acc/pdf_preview_medium/0901d19680154acc_pdf_preview_medium.pdf"
+    ],
+    "limit_MPa": [
+     140,
+     200
+    ],
+    "small_play": "'Small operating clearance': 'not suitable'",
+    "smallest_bore_in_stock": 20,
+    "verdict": "falls: our pins are 13 and 10; a bore of 20 would need a new stub and a hole near 24 in the plate, with play the crank feels at each step"
+   },
+   "ball ring, PTFE on sintered bronze": {
+    "maker": "permissible angle of tilt 10 degrees (GE 12 C) and 15 (GE 8 C), product table",
+    "source": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf",
+    "limit_MPa": [
+     100,
+     250
+    ],
+    "MPa_each_step": [
+     9.9,
+     19.7
+    ],
+    "MPa_once": [
+     18.6,
+     33.3
+    ],
+    "factor_each_step": [
+     10.1,
+     5.1
+    ],
+    "factor_once": [
+     13.4,
+     7.5
+    ],
+    "life_million_swings": [
+     26.8,
+     24.3
+    ],
+    "play_mm_at_most": 0.028,
+    "tilt_in_hand": [
+     18,
+     80
+    ],
+    "room": "agreed with the frame's owner earlier on 24 December for both sizes: bores 22 and 16, bosses 14 and 11; not drawn",
+    "heat_W_K_a_side": {
+     "through_the_ring": {
+      "knee": [
+       0.17,
+       0.37
+      ],
+      "ankle": [
+       0.08,
+       0.14
+      ]
+     },
+     "greased_disc_beside_it": {
+      "knee": [
+       0.35,
+       0.7
+      ],
+      "ankle": [
+       0.34,
+       0.68
+      ]
+     },
+     "together": {
+      "knee": [
+       0.52,
+       1.07
+      ],
+      "ankle": [
+       0.42,
+       0.82
+      ]
+     }
+    },
+    "care": "rings run dry: 'SKF does not recommend the use of lubricants' for this pair (page 18), and open ones 'have to be protected against contaminants'. OPEN: a dry lip between the disc's grease and the ring, to be drawn. The disc's grease stays outside the plate's shoulder; the outside is closed by the frame's caps",
+    "verdict": "CHOSEN"
+   }
+  }
+ },
+ "wall_round_the_rings": {
+  "solved": "analysis/leg2/drivenotch.py, boss(): the side frame's wall, 3 mm at its thinnest, with the ring pressed in at the largest oversize of the fit we chose (N7), the load of a stumble at 100 kg across it, and the ring's own friction when it tilts",
+  "places": [
+   {
+    "place": "knee, right frame: the ribbon's room leaves a ring 3 thick, free over 7 mm",
+    "stumble_MPa": 116,
+    "stumble_safety": 4.15,
+    "press_fit_MPa": 68,
+    "five_million_steps_safety": 3.98,
+    "settles_pct": -0.1
+   },
+   {
+    "place": "knee, left frame: the wall grows outwards",
+    "stumble_MPa": 93,
+    "stumble_safety": 5.16,
+    "press_fit_MPa": 57,
+    "five_million_steps_safety": 4.96,
+    "settles_pct": 0.4
+   },
+   {
+    "place": "ankle, both frames",
+    "stumble_MPa": 130,
+    "stumble_safety": 3.7,
+    "press_fit_MPa": 63,
+    "five_million_steps_safety": 3.21,
+    "settles_pct": -0.6
+   }
+  ],
+  "tilt": "the frame's solves tilt the bores by .35 degrees in a stumble and .71 at most, with a dead motor on its stop; the rings may tilt 10 (knee) and 15 (ankle)",
+  "not_in_it": "what the plate itself carries beside the bore: a round piece held at 40 mm was solved, the rest is in the frame's own solves",
+  "loosest_pair": "a ring at the loose end of the fit may lose its hold by about .01 mm on a frame 50 degrees warmer; the frame's cap, .05 beside it, keeps it in its bore. Not tried"
+ }
+}

@@ -1,0 +1,379 @@
+{
+ "what": "Heat given to the room's air by the OUTER faces, W/m2K, convection only: add rays yourself. To be used with wall minus room temperature. Nothing here has been built or measured on this leg",
+ "made_from": "50b89601ff1b",
+ "commit": "9a142a5",
+ "script": "python analysis/air/skin.py film <geometry folder>",
+ "width_across_the_wind_m": 0.0882,
+ "air": "film temperature 50 C: 0.02803 W/mK, 1.94e-5 m2/s",
+ "source": {
+  "link": "https://ntrs.nasa.gov/citations/20000043165",
+  "what": "NACA TM 1050: mean Nu 51.4 at Re 8,290 and 76 at Re 15,550 (Table IV, read as numbers); curve round the angle read off Fig. 4 by eye, +-1.5 in Nu, then brought to the table's mean"
+ },
+ "assumed": [
+  "Re below their lowest run: their slope between the two lowest runs carried on (exponent 0.622)",
+  "wind = 0.916 x walking speed: the steady wind with the same mean film as the middle of the shin swinging, from our gait data at 1.25 m/s, the same ratio at the other speeds; room without wind",
+  "wind from the front, square to the shin; no trousers"
+ ],
+ "band": "20 % either way, chosen, not measured",
+ "shape": "They measured a smooth round cylinder. The leg is a bundle: covers in front, flat frame faces with edges at the sides, seams. No source opened for this shape. The frame's faces lie mostly at the side and behind, where a round cylinder has its poorest film; if the flow stays on them as on a plate the film is flat_side_if_flow_stays_on_it. Expect the frame between the two, and trust its film less than the 20 % band",
+ "walking": {
+  "1.00": {
+   "walking_m_s": 1.0,
+   "wind_used_m_s": 0.916,
+   "Re": 4167,
+   "label": "measured by Schmidt and Wenner, carried down from Re 8,290 to ours by their slope (assumed)",
+   "mean_round_the_ring": {
+    "film": 10.6,
+    "low": 8.5,
+    "high": 12.8
+   },
+   "angle_deg": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100,
+    110,
+    120,
+    130,
+    140,
+    150,
+    160,
+    170,
+    180
+   ],
+   "film_at_angle": [
+    18.7,
+    18.6,
+    18.2,
+    17.8,
+    17.2,
+    16.0,
+    14.4,
+    11.4,
+    7.5,
+    4.1,
+    4.6,
+    5.3,
+    6.0,
+    6.2,
+    6.4,
+    7.2,
+    8.1,
+    8.7,
+    9.3
+   ],
+   "by_surface": {
+    "frame": {
+     "film": 8.5,
+     "less": 6.8,
+     "more": 10.2,
+     "front_share": 0.39,
+     "area_cm2": 464.0
+    },
+    "shin_lower": {
+     "film": 18.9,
+     "less": 15.1,
+     "more": 22.6,
+     "front_share": 1.0,
+     "area_cm2": 120.0
+    },
+    "shin_upper": {
+     "film": 16.9,
+     "less": 13.5,
+     "more": 20.3,
+     "front_share": 1.0,
+     "area_cm2": 160.0
+    },
+    "brow": {
+     "film": 16.8,
+     "less": 13.5,
+     "more": 20.2,
+     "front_share": 1.0,
+     "area_cm2": 47.0
+    },
+    "calf_lower": {
+     "film": 8.0,
+     "less": 6.4,
+     "more": 9.6,
+     "front_share": 0.0,
+     "area_cm2": 134.0
+    },
+    "calf_upper": {
+     "film": 7.2,
+     "less": 5.7,
+     "more": 8.6,
+     "front_share": 0.0,
+     "area_cm2": 154.0
+    }
+   },
+   "flat_side_if_flow_stays_on_it": {
+    "film": 12.1,
+    "label": "theory (laminar layer on a sharp-edged plate as long as the shin is wide), not measured, no source opened"
+   }
+  },
+  "1.25": {
+   "walking_m_s": 1.25,
+   "wind_used_m_s": 1.145,
+   "Re": 5208,
+   "label": "measured by Schmidt and Wenner, carried down from Re 8,290 to ours by their slope (assumed)",
+   "mean_round_the_ring": {
+    "film": 12.2,
+    "low": 9.8,
+    "high": 14.7
+   },
+   "angle_deg": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100,
+    110,
+    120,
+    130,
+    140,
+    150,
+    160,
+    170,
+    180
+   ],
+   "film_at_angle": [
+    21.4,
+    21.3,
+    21.0,
+    20.5,
+    19.8,
+    18.4,
+    16.5,
+    13.0,
+    8.6,
+    4.7,
+    5.2,
+    6.1,
+    6.9,
+    7.1,
+    7.3,
+    8.3,
+    9.3,
+    10.0,
+    10.7
+   ],
+   "by_surface": {
+    "frame": {
+     "film": 9.7,
+     "less": 7.8,
+     "more": 11.7,
+     "front_share": 0.39,
+     "area_cm2": 464.0
+    },
+    "shin_lower": {
+     "film": 21.7,
+     "less": 17.3,
+     "more": 26.0,
+     "front_share": 1.0,
+     "area_cm2": 120.0
+    },
+    "shin_upper": {
+     "film": 19.4,
+     "less": 15.5,
+     "more": 23.3,
+     "front_share": 1.0,
+     "area_cm2": 160.0
+    },
+    "brow": {
+     "film": 19.4,
+     "less": 15.5,
+     "more": 23.2,
+     "front_share": 1.0,
+     "area_cm2": 47.0
+    },
+    "calf_lower": {
+     "film": 9.2,
+     "less": 7.4,
+     "more": 11.1,
+     "front_share": 0.0,
+     "area_cm2": 134.0
+    },
+    "calf_upper": {
+     "film": 8.2,
+     "less": 6.6,
+     "more": 9.9,
+     "front_share": 0.0,
+     "area_cm2": 154.0
+    }
+   },
+   "flat_side_if_flow_stays_on_it": {
+    "film": 13.6,
+    "label": "theory (laminar layer on a sharp-edged plate as long as the shin is wide), not measured, no source opened"
+   }
+  },
+  "1.50": {
+   "walking_m_s": 1.5,
+   "wind_used_m_s": 1.374,
+   "Re": 6250,
+   "label": "measured by Schmidt and Wenner, carried down from Re 8,290 to ours by their slope (assumed)",
+   "mean_round_the_ring": {
+    "film": 13.7,
+    "low": 11.0,
+    "high": 16.4
+   },
+   "angle_deg": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100,
+    110,
+    120,
+    130,
+    140,
+    150,
+    160,
+    170,
+    180
+   ],
+   "film_at_angle": [
+    24.0,
+    23.9,
+    23.5,
+    23.0,
+    22.2,
+    20.6,
+    18.5,
+    14.6,
+    9.7,
+    5.2,
+    5.9,
+    6.8,
+    7.7,
+    8.0,
+    8.2,
+    9.3,
+    10.4,
+    11.2,
+    12.0
+   ],
+   "by_surface": {
+    "frame": {
+     "film": 10.9,
+     "less": 8.7,
+     "more": 13.1,
+     "front_share": 0.39,
+     "area_cm2": 464.0
+    },
+    "shin_lower": {
+     "film": 24.3,
+     "less": 19.4,
+     "more": 29.1,
+     "front_share": 1.0,
+     "area_cm2": 120.0
+    },
+    "shin_upper": {
+     "film": 21.8,
+     "less": 17.4,
+     "more": 26.1,
+     "front_share": 1.0,
+     "area_cm2": 160.0
+    },
+    "brow": {
+     "film": 21.7,
+     "less": 17.3,
+     "more": 26.0,
+     "front_share": 1.0,
+     "area_cm2": 47.0
+    },
+    "calf_lower": {
+     "film": 10.3,
+     "less": 8.3,
+     "more": 12.4,
+     "front_share": 0.0,
+     "area_cm2": 134.0
+    },
+    "calf_upper": {
+     "film": 9.2,
+     "less": 7.4,
+     "more": 11.1,
+     "front_share": 0.0,
+     "area_cm2": 154.0
+    }
+   },
+   "flat_side_if_flow_stays_on_it": {
+    "film": 14.9,
+    "label": "theory (laminar layer on a sharp-edged plate as long as the shin is wide), not measured, no source opened"
+   }
+  }
+ },
+ "standing_still": {
+  "label": "theory, NOT Schmidt and Wenner: laminar layer on an upright plate, Ostrach, NACA Report 1111; its author finds it in very good agreement with measurements in air",
+  "link": "https://ntrs.nasa.gov/citations/19930092147",
+  "assumed": "undisturbed room air of 30 C at the foot of each face; faces upright and flat",
+  "by_wall_temperature": {
+   "40 C": {
+    "frame_0p40_m_high": {
+     "film": 3.0,
+     "low": 2.4,
+     "high": 3.6
+    },
+    "shell_0p18_m_high": {
+     "film": 3.6,
+     "low": 2.9,
+     "high": 4.3
+    }
+   },
+   "50 C": {
+    "frame_0p40_m_high": {
+     "film": 3.5,
+     "low": 2.8,
+     "high": 4.2
+    },
+    "shell_0p18_m_high": {
+     "film": 4.3,
+     "low": 3.4,
+     "high": 5.2
+    }
+   },
+   "60 C": {
+    "frame_0p40_m_high": {
+     "film": 3.9,
+     "low": 3.1,
+     "high": 4.7
+    },
+    "shell_0p18_m_high": {
+     "film": 4.8,
+     "low": 3.8,
+     "high": 5.7
+    }
+   },
+   "70 C": {
+    "frame_0p40_m_high": {
+     "film": 4.2,
+     "low": 3.3,
+     "high": 5.0
+    },
+    "shell_0p18_m_high": {
+     "film": 5.1,
+     "low": 4.1,
+     "high": 6.1
+    }
+   }
+  }
+ }
+}

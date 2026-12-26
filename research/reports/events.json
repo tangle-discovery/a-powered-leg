@@ -1,0 +1,39 @@
+{
+ "microprocessor_knees": {
+  "reports": 296,
+  "injury_or_death": 234,
+  "with_fall": 211,
+  "wearer_says_gave_way": 94,
+  "wearer_says_locked": 30,
+  "closed_no_relevant_error": 102,
+  "closed_no_error_yet_gave_way": 43,
+  "some_fault_named": 12,
+  "no_finding_published": 120
+ },
+ "one_polycentric_knee": {
+  "reports": 194,
+  "bolt_axle_or_screw_loose": 189,
+  "fell": 41
+ },
+ "us_recalls": {
+  "total": 32,
+  "sorted": {
+   "joint, bolt, pin, thread, clamp or adapter": 17,
+   "brake, valve, hydraulics or lock function": 5,
+   "battery, wiring, software or electronics": 6,
+   "carbon spring or foot blade": 1,
+   "alloy, balance unit, assembly records": 3
+  },
+  "unsorted": []
+ },
+ "bone_anchor_fuse_Axor_II": {
+  "all_system_reports": 293,
+  "mention_fuse": 131,
+  "fuse_came_off_or_released": 110,
+  "of_those_wearer_fell": 45,
+  "says_released_in_bending": 7,
+  "femur_fracture_after": [
+   "3011386779-2024-00202"
+  ]
+ }
+}

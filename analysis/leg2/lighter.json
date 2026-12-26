@@ -1,0 +1,359 @@
+{
+ "solids_of_commit": "3ef1d33",
+ "made_from": "2b21ac149a3b",
+ "kind": "computed",
+ "now_g": 6625,
+ "rows": [
+  {
+   "kind": "side frames, two",
+   "kinds": [
+    "frame/frame_left",
+    "frame/frame_right"
+   ],
+   "g": 849,
+   "could_be_g": 722,
+   "off_g": 127,
+   "why": "carry the wearer from knee to ankle and are the leg's radiator. Hand sum: 41 MPa in a stumble, 70 at the 4,000 N toe load once, 6 sideways, against 435 the plate yields at; holes and screws not in it. A sixth of the inner ribs and webs, the cooled outer face untouched",
+   "costs": "the solve in frame.py first: it has not run on this shape. Thinner webs lead heat a little worse",
+   "counted_in_the_goal_g": 64
+  },
+  {
+   "kind": "battery cells, ten",
+   "kinds": [
+    "battery/cell_can",
+    "battery/cell_button",
+    "battery/cell_seal",
+    "battery/cell_vent_disc",
+    "battery/cell_ring",
+    "battery/cell_copper",
+    "battery/cell_separator",
+    "battery/cell_oxide",
+    "battery/cell_disc_low",
+    "battery/cell_disc_top",
+    "battery/cell_tab",
+    "battery/cell_wrapper",
+    "battery/cell_sleeve_lip",
+    "battery/cell_band",
+    "battery/cell_print"
+   ],
+   "g": 500,
+   "could_be_g": 500,
+   "off_g": 0,
+   "why": "every gram walks: about 6.9 g for each minute at 80 kg",
+   "costs": "nothing off without minutes",
+   "counted_in_the_goal_g": 0
+  },
+  {
+   "kind": "knee head",
+   "kinds": [
+    "knee/head"
+   ],
+   "g": 377,
+   "could_be_g": 327,
+   "off_g": 50,
+   "why": "carries thigh, shaft and crank pin; walls about 6 mm already. Deeper pockets beside the crank pin",
+   "costs": "no strength shown for it at all; solve first",
+   "counted_in_the_goal_g": 25
+  },
+  {
+   "kind": "disc springs, twenty",
+   "kinds": [
+    "ankle/disc_up",
+    "ankle/disc_down"
+   ],
+   "g": 219,
+   "could_be_g": 219,
+   "off_g": 0,
+   "why": "carry most of the standing moment; without them the ankle motor overheats in minutes",
+   "costs": "nothing off",
+   "counted_in_the_goal_g": 0
+  },
+  {
+   "kind": "foot blades, carbon",
+   "kinds": [
+    "foot/foot_ply_long",
+    "foot/foot_ply_cross",
+    "foot/top_ply_long",
+    "foot/top_ply_cross"
+   ],
+   "g": 215,
+   "could_be_g": 215,
+   "off_g": 0,
+   "why": "bend at each step; 2.6 in hand against fatigue on the top blade, 3.7 at the heel (foot.json)",
+   "costs": "nothing off: a blade that tires throws the wearer",
+   "counted_in_the_goal_g": 0
+  },
+  {
+   "kind": "motor iron, both",
+   "kinds": [
+    "kdrive/lamination",
+    "adrive/lamination",
+    "kdrive/back_iron",
+    "adrive/back_iron"
+   ],
+   "g": 200,
+   "could_be_g": 200,
+   "off_g": 0,
+   "why": "makes the torque",
+   "costs": "nothing off",
+   "counted_in_the_goal_g": 0
+  },
+  {
+   "kind": "ankle block",
+   "kinds": [
+    "ankle/block"
+   ],
+   "g": 198,
+   "could_be_g": 168,
+   "off_g": 30,
+   "why": "joins foot, shaft, drive and spring",
+   "costs": "solve not done on this shape",
+   "counted_in_the_goal_g": 15
+  },
+  {
+   "kind": "brake: body, plate, armature",
+   "kinds": [
+    "kdrive/brake_body",
+    "kdrive/brake_plate",
+    "kdrive/armature"
+   ],
+   "g": 184,
+   "could_be_g": 184,
+   "off_g": 0,
+   "why": "iron path and friction; holds 286 Nm at the knee where a stumble asks 210",
+   "costs": "nothing off: this is what holds a falling wearer with a dead battery",
+   "counted_in_the_goal_g": 0
+  },
+  {
+   "kind": "knee shaft",
+   "kinds": [
+    "knee/shaft"
+   ],
+   "g": 180,
+   "could_be_g": 153,
+   "off_g": 28,
+   "why": "bends little: head and bearing stand 6.5 mm apart. 14 MPa at the seats in a stumble with the bore of 11; the middle, 22 thick, bored 14, stays under that",
+   "costs": "only between the seats; the keyway must end short of it; helps the thigh cable",
+   "counted_in_the_goal_g": 28
+  },
+  {
+   "kind": "shells: calf and two at the shin",
+   "kinds": [
+    "covers/shell_ca",
+    "covers/shell_fu",
+    "covers/shell_fl"
+   ],
+   "g": 152,
+   "could_be_g": 120,
+   "off_g": 32,
+   "why": "carry nothing but knocks and keep the air on its way. Three plies, 1.1, for four, 1.4",
+   "costs": "dents and rattles sooner; the way the screws hold needs a local fourth ply",
+   "counted_in_the_goal_g": 32
+  },
+  {
+   "kind": "knee arch with the stops",
+   "kinds": [
+    "knee/stop_arch"
+   ],
+   "g": 146,
+   "could_be_g": 146,
+   "off_g": 0,
+   "why": "ends the knee's travel with up to 7.7 kN; titanium already",
+   "costs": "nothing off before it is solved",
+   "counted_in_the_goal_g": 0
+  },
+  {
+   "kind": "guards over the frames, two",
+   "kinds": [
+    "covers/guard_left",
+    "covers/guard_right"
+   ],
+   "g": 143,
+   "could_be_g": 93,
+   "off_g": 50,
+   "why": "keep the hand off 77 C and make the duct. At 1.2 for 1.85 a push of 100 N in the middle of a plate 90 wide sinks 1.0 of the 4 mm gap (flat plate, hand sum, 60 GPa assumed)",
+   "costs": "softer to the grip; colder nowhere: the guard's warmth is set by air and rays, not by its thickness",
+   "counted_in_the_goal_g": 50
+  },
+  {
+   "kind": "push tube, ankle",
+   "kinds": [
+    "spring/push_tube"
+   ],
+   "g": 118,
+   "could_be_g": 77,
+   "off_g": 41,
+   "why": "titanium for steel: thread has 33 in hand, the rear shoulder of 1.8 has 2.96 in steel and 2.8 in Ti-6Al-4V",
+   "costs": "titanium galls: coated threads; dearer",
+   "counted_in_the_goal_g": 41
+  },
+  {
+   "kind": "clamp plate under the blade",
+   "kinds": [
+    "foot/clamp_plate"
+   ],
+   "g": 116,
+   "could_be_g": 99,
+   "off_g": 17,
+   "why": "carries the threads; between the screws 3 mm are enough even with one screw loose (foot.json), pockets to 5",
+   "costs": "one more milling",
+   "counted_in_the_goal_g": 17
+  },
+  {
+   "kind": "upper housing, knee drive",
+   "kinds": [
+    "kdrive/upper"
+   ],
+   "g": 113,
+   "could_be_g": 93,
+   "off_g": 20,
+   "why": "lip takes the whole push; the neck sees 16 of 130 MPa. Off the neck only",
+   "costs": "bearing seat must stay round",
+   "counted_in_the_goal_g": 20
+  },
+  {
+   "kind": "ball screw, knee",
+   "kinds": [
+    "kdrive/screw"
+   ],
+   "g": 107,
+   "could_be_g": 90,
+   "off_g": 17,
+   "why": "buckles only at 25 times its load; a bore of 5 leaves 2.8 mm under the balls",
+   "costs": "long drilling before hardening, more scrap; the balls' own safety (1.67, 1.1 with a poor track) must not change",
+   "counted_in_the_goal_g": 17
+  },
+  {
+   "kind": "push tube, knee",
+   "kinds": [
+    "kdrive/push_tube"
+   ],
+   "g": 93,
+   "could_be_g": 61,
+   "off_g": 32,
+   "why": "carries 4252 N: 25 MPa now, 38 with 2 mm of wall beyond the nut",
+   "costs": "deeper boring; room for the screw's tail stays",
+   "counted_in_the_goal_g": 32
+  },
+  {
+   "kind": "motor housing, ankle",
+   "kinds": [
+    "adrive/housing"
+   ],
+   "g": 86,
+   "could_be_g": 86,
+   "off_g": 0,
+   "why": "holds the stator round and gives its heat to the air",
+   "costs": "nothing off without weight carried",
+   "counted_in_the_goal_g": 0
+  },
+  {
+   "kind": "pyramid",
+   "kinds": [
+    "knee/pyramid"
+   ],
+   "g": 81,
+   "could_be_g": 81,
+   "off_g": 0,
+   "why": "the standard coupling, titanium already",
+   "costs": "nothing off",
+   "counted_in_the_goal_g": 0
+  },
+  {
+   "kind": "ankle shaft",
+   "kinds": [
+    "ankle/shaft"
+   ],
+   "g": 76,
+   "could_be_g": 76,
+   "off_g": 0,
+   "why": "344 MPa at the 4,000 N toe load, needles run on it",
+   "costs": "nothing off",
+   "counted_in_the_goal_g": 0
+  },
+  {
+   "kind": "panes: two in the guards, two in the frames' windows",
+   "kinds": [
+    "covers/guard_pane_left",
+    "covers/guard_pane_right",
+    "covers/window_pane_left",
+    "covers/window_pane_right"
+   ],
+   "g": 68,
+   "could_be_g": 59,
+   "off_g": 8,
+   "why": "the outer ones stop a knee or a bench edge (pane.json); the inner ones only close the duct: 1.0 for 1.5",
+   "costs": "nothing seen; all four in black laminate would win about 10 g more and lose the view",
+   "counted_in_the_goal_g": 8
+  },
+  {
+   "kind": "stages' ribbed plate",
+   "kinds": [
+    "boards/plate"
+   ],
+   "g": 58,
+   "could_be_g": 58,
+   "off_g": 0,
+   "why": "without it the boards end the walk in minutes (open_back.json)",
+   "costs": "nothing off",
+   "counted_in_the_goal_g": 0
+  }
+ ],
+ "these_rows_g": 4279,
+ "off_if_all_solves_agree_g": 452,
+ "goal_g": 6300,
+ "least_g": 6150,
+ "frame_MPa": {
+  "stumble": 41,
+  "ultimate": 70,
+  "sideways": 6
+ },
+ "ours_without_pack_boards_and_covers_g": 5278,
+ "published": [
+  {
+   "name": "Utah powered knee and ankle",
+   "g": [
+    2725,
+    2725
+   ],
+   "includes": "ankle without battery or electronics",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7581510/ table 1"
+  },
+  {
+   "name": "Open Source Leg, knee and ankle",
+   "g": [
+    3900,
+    4070
+   ],
+   "includes": "motors, boards; batteries on board",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7581510/ table 1"
+  },
+  {
+   "name": "MIT powered knee and ankle",
+   "g": [
+    4700,
+    4700
+   ],
+   "includes": "as listed there",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7581510/ table 1"
+  },
+  {
+   "name": "Vanderbilt powered knee and ankle",
+   "g": [
+    5000,
+    5000
+   ],
+   "includes": "knee is an estimate by its authors",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7581510/ table 1"
+  },
+  {
+   "name": "UT Dallas powered knee and ankle",
+   "g": [
+    6090,
+    6090
+   ],
+   "includes": "batteries; read by the parent, research/benchmarks",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7720653/"
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "solids_of_commit": "6a0df59",
+ "condition": "with the space behind the knee closed; that part is drawn, its leak not yet measured; limits count the air behind the guards as in the leg with its knee top shut, which is decided but not drawn; the leg as drawn today (open there) carries less, 4 to 13 kg by a quick sum",
+ "made_from": "f74634b0b088",
+ "kind": "computed",
+ "share_behind_the_guards": {
+  "1.0, 1.2 Nm/kg": {
+   "heaviest": {
+    "kg": 82,
+    "bites": "guard"
+   },
+   "at_80_kg": {
+    "winding": 93,
+    "frame": 77,
+    "guard": 58,
+    "field": 48,
+    "cans_W": 10.0,
+    "frame_W": 19.2
+   }
+  },
+  "1.0, 1.51 Nm/kg": {
+   "heaviest": {
+    "kg": 68,
+    "bites": "guard"
+   },
+   "at_80_kg": {
+    "winding": 152,
+    "frame": 104,
+    "guard": 76,
+    "field": 52,
+    "cans_W": 17.7,
+    "frame_W": 34.9
+   }
+  },
+  "0.5, 1.2 Nm/kg": {
+   "heaviest": {
+    "kg": 78,
+    "bites": "guard"
+   },
+   "at_80_kg": {
+    "winding": 95,
+    "frame": 78,
+    "guard": 61,
+    "field": 48,
+    "cans_W": 9.8,
+    "frame_W": 17.5
+   }
+  },
+  "0.5, 1.51 Nm/kg": {
+   "heaviest": {
+    "kg": 65,
+    "bites": "guard"
+   },
+   "at_80_kg": {
+    "winding": 156,
+    "frame": 107,
+    "guard": 80,
+    "field": 53,
+    "cans_W": 17.2,
+    "frame_W": 32.1
+   }
+  },
+  "0.19, 1.2 Nm/kg": {
+   "heaviest": {
+    "kg": 71,
+    "bites": "guard"
+   },
+   "at_80_kg": {
+    "winding": 97,
+    "frame": 80,
+    "guard": 66,
+    "field": 48,
+    "cans_W": 9.2,
+    "frame_W": 15.2
+   }
+  },
+  "0.19, 1.51 Nm/kg": {
+   "heaviest": {
+    "kg": 60,
+    "bites": "guard"
+   },
+   "at_80_kg": {
+    "winding": 163,
+    "frame": 112,
+    "guard": 90,
+    "field": 53,
+    "cans_W": 16.3,
+    "frame_W": 28.0
+   }
+  }
+ },
+ "run_on": {
+  "69 kg, trousers, full": {
+   "minutes": 21.5,
+   "at_half": 0.0,
+   "Wh": 1.46,
+   "frame": 50.2
+  },
+  "69 kg, trousers, half": {
+   "minutes": 39.5,
+   "at_half": 39.5,
+   "Wh": 0.34,
+   "frame": 46.9
+  },
+  "69 kg, trousers, half under 56": {
+   "minutes": 35.5,
+   "at_half": 22.5,
+   "Wh": 1.08,
+   "frame": 46.9
+  },
+  "69 kg, shorts, full": {
+   "minutes": 7.5,
+   "at_half": 0.0,
+   "Wh": 0.51,
+   "frame": 56.2
+  },
+  "69 kg, shorts, half": {
+   "minutes": 15.0,
+   "at_half": 15.0,
+   "Wh": 0.13,
+   "frame": 52.2
+  },
+  "69 kg, shorts, half under 56": {
+   "minutes": 7.5,
+   "at_half": 0.0,
+   "Wh": 0.51,
+   "frame": 56.2
+  },
+  "80 kg, trousers, full": {
+   "minutes": 28.0,
+   "at_half": 0.0,
+   "Wh": 1.9,
+   "frame": 50.1
+  },
+  "80 kg, trousers, half": {
+   "minutes": 49.0,
+   "at_half": 49.0,
+   "Wh": 0.42,
+   "frame": 46.8
+  },
+  "80 kg, trousers, half under 56": {
+   "minutes": 43.0,
+   "at_half": 24.0,
+   "Wh": 1.5,
+   "frame": 46.9
+  },
+  "80 kg, shorts, full": {
+   "minutes": 13.0,
+   "at_half": 0.0,
+   "Wh": 0.88,
+   "frame": 56.3
+  },
+  "80 kg, shorts, half": {
+   "minutes": 22.0,
+   "at_half": 22.0,
+   "Wh": 0.19,
+   "frame": 52.2
+  },
+  "80 kg, shorts, half under 56": {
+   "minutes": 13.0,
+   "at_half": 0.0,
+   "Wh": 0.88,
+   "frame": 56.3
+  }
+ },
+ "run_on_as_decided": {
+  "69 kg, trousers, share 1.0": {
+   "minutes": 40.0,
+   "at_half": 27.0,
+   "Wh": 1.11,
+   "bead_at_the_stop_C": 45.9,
+   "guard_at_the_stop_C": 42.5,
+   "guard_under_43_after_min": 35.5
+  },
+  "69 kg, trousers, share 0.19": {
+   "minutes": 44.5,
+   "at_half": 28.0,
+   "Wh": 1.36,
+   "bead_at_the_stop_C": 45.9,
+   "guard_at_the_stop_C": 42.3,
+   "guard_under_43_after_min": 38.0
+  },
+  "69 kg, shorts, share 1.0": {
+   "minutes": 26.0,
+   "at_half": 18.0,
+   "Wh": 0.7,
+   "bead_at_the_stop_C": 45.9,
+   "guard_at_the_stop_C": 39.5,
+   "guard_under_43_after_min": 7.5
+  },
+  "69 kg, shorts, share 0.19": {
+   "minutes": 29.5,
+   "at_half": 19.0,
+   "Wh": 0.88,
+   "bead_at_the_stop_C": 45.9,
+   "guard_at_the_stop_C": 39.2,
+   "guard_under_43_after_min": 16.0
+  },
+  "80 kg, trousers, share 1.0": {
+   "minutes": 47.5,
+   "at_half": 28.5,
+   "Wh": 1.53,
+   "bead_at_the_stop_C": 46.0,
+   "guard_at_the_stop_C": 42.5,
+   "guard_under_43_after_min": 43.0
+  },
+  "80 kg, trousers, share 0.19": {
+   "minutes": 53.0,
+   "at_half": 29.0,
+   "Wh": 1.88,
+   "bead_at_the_stop_C": 46.0,
+   "guard_at_the_stop_C": 42.3,
+   "guard_under_43_after_min": 47.0
+  },
+  "80 kg, shorts, share 1.0": {
+   "minutes": 32.0,
+   "at_half": 18.5,
+   "Wh": 1.08,
+   "bead_at_the_stop_C": 46.0,
+   "guard_at_the_stop_C": 39.5,
+   "guard_under_43_after_min": 13.0
+  },
+  "80 kg, shorts, share 0.19": {
+   "minutes": 36.5,
+   "at_half": 19.5,
+   "Wh": 1.32,
+   "bead_at_the_stop_C": 46.0,
+   "guard_at_the_stop_C": 39.2,
+   "guard_under_43_after_min": 22.5
+  }
+ }
+}

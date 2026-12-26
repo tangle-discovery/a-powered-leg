@@ -1,0 +1,128 @@
+{
+ "about": "python analysis/leg2/pack_wire.py      the thin wire between pack, power key and main board: what each of its faults does, how long the pack warns before it switches off, whether the watch chip alone keeps the cells level. Instant; writes pack_wire.json. Circuits: v2/circuits/pack.json, main.json, node.json. Computed; nothing built or measured.",
+ "levels": {
+  "high_V": 2.88,
+  "main_board_reads_V": 2.58,
+  "needed_V": 2.31,
+  "wet": [
+   {
+    "leak_kohm": 100,
+    "high_V": 2.55
+   },
+   {
+    "leak_kohm": 10,
+    "high_V": 2.33
+   },
+   {
+    "leak_kohm": 5,
+    "high_V": 2.11
+   },
+   {
+    "leak_kohm": 3,
+    "high_V": 1.88
+   }
+  ],
+  "speed": "9600 bits a second, one end at a time; the pack speaks first, every 100 ms, the main board answers in the pause"
+ },
+ "words": [
+  "highest cell warmth",
+  "charge left",
+  "lowest cell",
+  "current",
+  "why it last switched off",
+  "counter",
+  "check sum"
+ ],
+ "waking": {
+  "key_V": 3.79,
+  "at_30V": 2.7,
+  "chip_wakes_at_V": [
+   0.3,
+   1.0
+  ],
+  "unpressed_at_most_V": 0.085,
+  "so": "between: a pressed key wakes it surely, a hot day's leakage does not"
+ },
+ "faults": [
+  {
+   "fault": "broken anywhere",
+   "seen": "no words arrive for 0.5 s",
+   "wearer": "'pack unknown': two buzzes, orange light, push at the toe and lift on stairs fade to half within 30 s, as for a warm cell; holding and brake stay",
+   "can_it_switch_the_pack_off": "no: the pack never waits for an answer"
+  },
+  {
+   "fault": "chafed to the leg's minus, or the key held down",
+   "seen": "both ends speak and read nothing: 3 mA flow, no harm. Main board tells it from a break: it pulls up and still reads low",
+   "wearer": "as above; if it ends within 2 s it was the key",
+   "can_it_switch_the_pack_off": "no. Off needs a word of 32 bits from the main board, sent three times; a short cannot spell it. The main board sends it only after a press of the key, foot unloaded or standing still, brake shut"
+  },
+  {
+   "fault": "chafed to battery plus, 42 V",
+   "seen": "both diodes block, the listening pins see 0.4 mA into their 3.3 V zener",
+   "wearer": "as above",
+   "can_it_switch_the_pack_off": "no, and nothing is damaged: every part on the wire is chosen for 100 V or limited by 47 kohm and more"
+  },
+  {
+   "fault": "wet",
+   "seen": "down to about 10 kohm of water the words still arrive",
+   "wearer": "nothing, below that as 'broken'",
+   "can_it_switch_the_pack_off": "no"
+  },
+  {
+   "fault": "wrong words from noise",
+   "seen": "each word carries a check sum; three wrong in a row count as silence",
+   "wearer": "as 'broken'",
+   "can_it_switch_the_pack_off": "no"
+  },
+  {
+   "fault": "pack off, wire chafed to minus",
+   "seen": "looks like a pressed key",
+   "wearer": "the pack wakes, finds the wire low for 10 s and goes back to sleep; the leg cannot be switched off for long: it empties on the hook in days. Buzz at the next switch-on",
+   "can_it_switch_the_pack_off": "not walking"
+  }
+ ],
+ "warning_before_off": {
+  "rule": "the pack says 'I stop in 30 s' and only then stops; a short, or a cell at its last limit, is the only exception",
+  "warm": {
+   "warns_at_C": 50,
+   "fades_from_C": 55,
+   "stops_at_C": 62,
+   "rise_K_per_min": {
+    "stairs": 2.4,
+    "hardest_strides": 6.6
+   },
+   "seconds_from_55_to_62": {
+    "stairs": 179,
+    "hardest_strides": 64
+   },
+   "how": "all heat stays in the cells, 0.29 ohm at a tenth of charge, 480 J/K; so the true time is longer"
+  },
+  "empty": {
+   "warns_at_pct": 10,
+   "stops_at_pct": 2,
+   "minutes_on_stairs": 1.6,
+   "how": "at 8 A without pause, computed stairs figure; the drives fade from 5 % on"
+  },
+  "at_once": [
+   "short circuit, within 0.1 ms: brake shuts by its springs",
+   "a cell below 2.5 V for 1 s although the current was already faded",
+   "fuse"
+  ],
+  "he_can": "stop and stand in two steps, about 2 s; sit down in 30"
+ },
+ "order_of_contacts": {
+  "rule": "the thin contact is 1.5 mm shorter: it meets last and parts first",
+  "in_": "plus and minus stand before the wire: the pack is off then in any case, both ends block",
+  "out": "the wire parts first, plus and minus a moment later; the brake shuts because the current is gone",
+  "other_way_round": "harmless too: the wire alone carries at most 0.4 mA from pack to leg through 100 kohm"
+ },
+ "level_cells": {
+  "who": "the watch chip itself, cell by cell through two of its input resistors of 510 ohm",
+  "mA": 4.1,
+  "in_use": "70 % of the time, every second cell at once: a third of that as a mean",
+  "mAh_per_charge_of_3_h": 4.3,
+  "drift_mAh_a_day": "0.3, assumed: a tenth of a self-discharge of 3 % a month",
+  "enough": "yes, by a factor of ten and more; a cell that drifts faster is ill, and the pack says so",
+  "drift_covered_x": 14
+ }
+}

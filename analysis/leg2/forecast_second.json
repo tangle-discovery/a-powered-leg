@@ -1,0 +1,46 @@
+{
+ "what": "Second forecast, 24 December 2026, still before the full run. forecast.json stays as it was; both are set beside the result.",
+ "why": [
+  "The guard right over a trunnion has been solved (spot.py): about 5 C cooler than the scaled figure the first forecast rests on, and no warmer than the rest of the guard.",
+  "The first forecast took its step to the weight on the leg from the wrong middle: its middle is the sum with every assumed number at its middle value (82 and 68 in the last full run), but it subtracted the distance from the middle of the draws (78 and 65). The right step is 13 and 10 kg, not 9 and 7. With it the first forecast would have said 62 and 54."
+ ],
+ "expected_kg": {
+  "all_numbers_at_their_middle": {
+   "1.2 Nm/kg": [
+    83,
+    87
+   ],
+   "1.51 Nm/kg": [
+    69,
+    70
+   ]
+  },
+  "weight_to_write_on_the_leg_95_of_100_draws": {
+   "1.2 Nm/kg": {
+    "best_guess": 72,
+    "between": [
+     68,
+     74
+    ]
+   },
+   "1.51 Nm/kg": {
+    "best_guess": 59,
+    "between": [
+     57,
+     60
+    ]
+   }
+  }
+ },
+ "from_": "spot.json, block top, shut, corrected, less 13 and 10 kg; the lower ends 2 kg further down, because the extra heat of the boards and the unequal sides are not in the old distance",
+ "limits_expected_to_bite": {
+  "1.2 Nm/kg": "the guard's 60 C (anywhere on it, not one spot) and the first drive board, within 3 kg of each other",
+  "1.51 Nm/kg": "the ankle's winding, 120 C"
+ },
+ "wrong_if": [
+  "a weight falls outside its range",
+  "at 1.51 Nm/kg another limit than the ankle's winding bites first",
+  "the guard over a trunnion is more than 3 C warmer than the rest of the guard"
+ ],
+ "kind": "computed forecast, nothing built"
+}

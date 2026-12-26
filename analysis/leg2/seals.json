@@ -1,0 +1,53 @@
+{
+ "about": "python analysis/leg2/seals.py     how hard the drives' lips press on their tubes, and what they cost: line force, friction along the tube, knee torque. Writes seals.json\nA lip is a short tube with one free edge, bent out by its squeeze: line force from the shell formula for an edge load, plus the ring's own tension. ASSUMED: E of nitrile 70 Shore 6 MPa, polyurethane 90 Shore 40 MPa, friction .2 greased to .8 dry. No maker's sheet for lips of this size could be opened; nothing is measured.",
+ "rows": [
+  {
+   "lip": "knee, rod seal",
+   "squeeze_mm": 0.25,
+   "N_per_mm": 0.017,
+   "pressure_MPa": 0.08,
+   "drag_N": [
+    0.1,
+    1.0
+   ]
+  },
+  {
+   "lip": "knee, wiper",
+   "squeeze_mm": 0.25,
+   "N_per_mm": 0.122,
+   "pressure_MPa": 0.61,
+   "drag_N": [
+    1.4,
+    9.8
+   ]
+  },
+  {
+   "lip": "ankle, wiper",
+   "squeeze_mm": 0.25,
+   "N_per_mm": 0.105,
+   "pressure_MPa": 0.52,
+   "drag_N": [
+    1.6,
+    11.7
+   ]
+  }
+ ],
+ "knee_along_tube_N": [
+  1.5,
+  10.8
+ ],
+ "knee_joint_Nm": [
+  0.04,
+  0.58
+ ],
+ "ankle_along_tube_N": [
+  1.6,
+  11.7
+ ],
+ "ankle_joint_Nm": [
+  0.07,
+  0.52
+ ],
+ "speed": "taken as the same at every speed; dry rubber may rise by half from creep to walking speed",
+ "low_high": "friction as stated, line force times .6 and 1.6 for what the formula leaves out"
+}

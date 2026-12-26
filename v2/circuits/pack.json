@@ -1,0 +1,1776 @@
+{
+ "board": "protection board in the pack",
+ "state": "Our own circuit, on paper: nothing built, simulated or measured. The watch chip is a proposal. Every part is drawn at the place v2/place.py gave it. Tracks: v2/track.py, not checked by a board maker's program.",
+ "source": "data sheet linked in the netlist, v2/circuits/pack.json",
+ "partial": true,
+ "copies": [
+  {
+   "name": "pack",
+   "board": "battery/board[0]"
+  }
+ ],
+ "ground": [ "CELLS-", "MID" ],
+ "order": [ "heavy path", "slow filling", "cell watch", "switching", "wire to leg and key", "3.3 V", "processor" ],
+ "nets": {
+  "CELLS-": {
+   "V": [ 0, 0 ],
+   "A": 35
+  },
+  "FET_IN": {
+   "V": [ 0, 0.1 ],
+   "A": 35
+  },
+  "BAR": {
+   "V": [ -1, 54 ],
+   "A": 35,
+   "why": "42 V, 54 V when the motors feed back"
+  },
+  "PACK-": {
+   "V": [ -1, 54 ],
+   "A": 35,
+   "why": "the leg pulls it up when the pack is off"
+  },
+  "CELLS+": {
+   "V": [ 0, 42 ]
+  },
+  "CELLS+_F": {
+   "V": [ 0, 42 ]
+  },
+  "MID": {
+   "V": [ 0, 21 ]
+  },
+  "MID_G": {
+   "V": [ 0, 21 ]
+  },
+  "REGSRC": {
+   "V": [ 0, 21 ]
+  },
+  "+3V3": {
+   "V": [ 3.3, 3.3 ]
+  },
+  "LINE": {
+   "V": [ 0, 54 ],
+   "usual": 3
+  },
+  "TALK_IN": {
+   "V": [ 0, 54 ]
+  },
+  "TALK_OUT": {
+   "V": [ 0, 54 ]
+  },
+  "WAKE": {
+   "V": [ 0, 5 ]
+  },
+  "ORDER_OUT": {
+   "V": [ 0, 12 ]
+  },
+  "GATE_OUT": {
+   "V": [ 0, 12 ]
+  },
+  "GATE_IN": {
+   "V": [ -1, 54 ]
+  },
+  "CAP1": {
+   "V": [ 0, 3.6 ]
+  },
+  "CAP2": {
+   "V": [ 0, 25 ]
+  },
+  "WARM_2": {
+   "V": [ 0, 25 ]
+  },
+  "FILL_A": {
+   "V": [ 0, 54 ]
+  },
+  "FILL_B": {
+   "V": [ 0, 54 ]
+  },
+  "JOINT_1": {
+   "V": [ 0, 4.2 ]
+  },
+  "JOINT_2": {
+   "V": [ 0, 8.4 ]
+  },
+  "JOINT_3": {
+   "V": [ 0, 12.6 ]
+  },
+  "JOINT_4": {
+   "V": [ 0, 16.8 ]
+  },
+  "JOINT_5": {
+   "V": [ 0, 21.0 ]
+  },
+  "JOINT_6": {
+   "V": [ 0, 25.2 ]
+  },
+  "JOINT_7": {
+   "V": [ 0, 29.4 ]
+  },
+  "JOINT_8": {
+   "V": [ 0, 33.6 ]
+  },
+  "JOINT_9": {
+   "V": [ 0, 37.8 ]
+  },
+  "VC_0": {
+   "V": [ 0, 0.0 ]
+  },
+  "VC_1": {
+   "V": [ 0, 4.2 ]
+  },
+  "VC_2": {
+   "V": [ 0, 8.4 ]
+  },
+  "VC_3": {
+   "V": [ 0, 12.6 ]
+  },
+  "VC_4": {
+   "V": [ 0, 16.8 ]
+  },
+  "VC_5": {
+   "V": [ 0, 21.0 ]
+  },
+  "VC_6": {
+   "V": [ 0, 25.2 ]
+  },
+  "VC_7": {
+   "V": [ 0, 29.4 ]
+  },
+  "VC_8": {
+   "V": [ 0, 33.6 ]
+  },
+  "VC_9": {
+   "V": [ 0, 37.8 ]
+  },
+  "VC_10": {
+   "V": [ 0, 42.0 ]
+  }
+ },
+ "signal_V": [ 0, 3.3 ],
+ "parts": [
+  {
+   "ref": "J1",
+   "block": "heavy path",
+   "does": "black lead from the first cell, soldered",
+   "value": null,
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "CELLS-" ]
+   ],
+   "drawn": [
+    "battery/lead_pad[0]"
+   ]
+  },
+  {
+   "ref": "J2",
+   "block": "heavy path",
+   "does": "black lead to the power plug, soldered",
+   "value": null,
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "PACK-" ]
+   ],
+   "drawn": [
+    "battery/lead_pad[1]"
+   ]
+  },
+  {
+   "ref": "R1",
+   "block": "heavy path",
+   "does": "measures the pack's current; two side by side",
+   "value": "0.5 mohm, proposed",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "CELLS-" ],
+    [ "2", "2", "FET_IN" ]
+   ],
+   "sees": {
+    "W": 0.16,
+    "why": "half of 35 A in each"
+   },
+   "drawn": [
+    "battery/shunt[0]"
+   ]
+  },
+  {
+   "ref": "R2",
+   "block": "heavy path",
+   "does": "measures the pack's current; two side by side",
+   "value": "0.5 mohm, proposed",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "CELLS-" ],
+    [ "2", "2", "FET_IN" ]
+   ],
+   "sees": {
+    "W": 0.16,
+    "why": "half of 35 A in each"
+   },
+   "drawn": [
+    "battery/shunt[1]"
+   ]
+  },
+  {
+   "ref": "Q1",
+   "block": "heavy path",
+   "does": "lets current out of the pack; four side by side",
+   "value": "60 V or more, 1.5 mohm hot",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "S", "FET_IN" ],
+    [ "2", "S", "FET_IN" ],
+    [ "3", "S", "FET_IN" ],
+    [ "4", "G", "GATE_OUT" ],
+    [ "5", "D", "BAR" ]
+   ],
+   "drawn": [
+    "battery/fet[0]"
+   ]
+  },
+  {
+   "ref": "Q2",
+   "block": "heavy path",
+   "does": "lets current out of the pack; four side by side",
+   "value": "60 V or more, 1.5 mohm hot",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "S", "FET_IN" ],
+    [ "2", "S", "FET_IN" ],
+    [ "3", "S", "FET_IN" ],
+    [ "4", "G", "GATE_OUT" ],
+    [ "5", "D", "BAR" ]
+   ],
+   "drawn": [
+    "battery/fet[2]"
+   ]
+  },
+  {
+   "ref": "Q3",
+   "block": "heavy path",
+   "does": "lets current out of the pack; four side by side",
+   "value": "60 V or more, 1.5 mohm hot",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "S", "FET_IN" ],
+    [ "2", "S", "FET_IN" ],
+    [ "3", "S", "FET_IN" ],
+    [ "4", "G", "GATE_OUT" ],
+    [ "5", "D", "BAR" ]
+   ],
+   "drawn": [
+    "battery/fet[4]"
+   ]
+  },
+  {
+   "ref": "Q4",
+   "block": "heavy path",
+   "does": "lets current out of the pack; four side by side",
+   "value": "60 V or more, 1.5 mohm hot",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "S", "FET_IN" ],
+    [ "2", "S", "FET_IN" ],
+    [ "3", "S", "FET_IN" ],
+    [ "4", "G", "GATE_OUT" ],
+    [ "5", "D", "BAR" ]
+   ],
+   "drawn": [
+    "battery/fet[6]"
+   ]
+  },
+  {
+   "ref": "Q5",
+   "block": "heavy path",
+   "does": "lets current into the pack; four side by side, back to back with the others over the bar",
+   "value": "60 V or more, 1.5 mohm hot",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "S", "PACK-" ],
+    [ "2", "S", "PACK-" ],
+    [ "3", "S", "PACK-" ],
+    [ "4", "G", "GATE_IN" ],
+    [ "5", "D", "BAR" ]
+   ],
+   "drawn": [
+    "battery/fet[1]"
+   ]
+  },
+  {
+   "ref": "Q6",
+   "block": "heavy path",
+   "does": "lets current into the pack; four side by side, back to back with the others over the bar",
+   "value": "60 V or more, 1.5 mohm hot",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "S", "PACK-" ],
+    [ "2", "S", "PACK-" ],
+    [ "3", "S", "PACK-" ],
+    [ "4", "G", "GATE_IN" ],
+    [ "5", "D", "BAR" ]
+   ],
+   "drawn": [
+    "battery/fet[3]"
+   ]
+  },
+  {
+   "ref": "Q7",
+   "block": "heavy path",
+   "does": "lets current into the pack; four side by side, back to back with the others over the bar",
+   "value": "60 V or more, 1.5 mohm hot",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "S", "PACK-" ],
+    [ "2", "S", "PACK-" ],
+    [ "3", "S", "PACK-" ],
+    [ "4", "G", "GATE_IN" ],
+    [ "5", "D", "BAR" ]
+   ],
+   "drawn": [
+    "battery/fet[5]"
+   ]
+  },
+  {
+   "ref": "Q8",
+   "block": "heavy path",
+   "does": "lets current into the pack; four side by side, back to back with the others over the bar",
+   "value": "60 V or more, 1.5 mohm hot",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "S", "PACK-" ],
+    [ "2", "S", "PACK-" ],
+    [ "3", "S", "PACK-" ],
+    [ "4", "G", "GATE_IN" ],
+    [ "5", "D", "BAR" ]
+   ],
+   "drawn": [
+    "battery/fet[7]"
+   ]
+  },
+  {
+   "ref": "W1",
+   "block": "heavy path",
+   "does": "tinned bar between the two rows of transistors",
+   "value": null,
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "BAR" ],
+    [ "2", "2", "BAR" ]
+   ],
+   "drawn": [
+    "battery/bus_bar[0]"
+   ]
+  },
+  {
+   "ref": "Q9",
+   "block": "slow filling",
+   "does": "opens the small path before the big transistors",
+   "value": "60 V or more",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "G", "G", "FILL" ],
+    [ "S", "S", "FET_IN" ],
+    [ "D", "D", "FILL_A" ]
+   ],
+   "drawn": [
+    "battery/precharge_fet[0]"
+   ]
+  },
+  {
+   "ref": "R3",
+   "block": "slow filling",
+   "does": "keeps the first current small",
+   "value": "24",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "FILL_A" ],
+    [ "2", "2", "FILL_B" ]
+   ],
+   "drawn": [
+    "battery/precharge_res[0]"
+   ]
+  },
+  {
+   "ref": "RT1",
+   "block": "slow filling",
+   "does": "heats up and shuts the path if a short lies behind it",
+   "value": "50 ohm cold, 60 V",
+   "maker": "Vishay",
+   "number": "PTCCL05H940",
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "FILL_B" ],
+    [ "2", "2", "PACK-" ]
+   ],
+   "rated": {
+    "across": 60,
+    "at": "memory"
+   },
+   "sees": {
+    "V": 42,
+    "why": "short in the leg"
+   },
+   "drawn": [
+    "battery/precharge_ptc[0]"
+   ]
+  },
+  {
+   "ref": "R4",
+   "block": "slow filling",
+   "does": "off while the processor starts",
+   "value": "100k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "FILL" ],
+    [ "2", "2", "FET_IN" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "J3",
+   "block": "cell watch",
+   "does": "ten thin wires from the joints between the cells. The order at the plug follows the way of the wires, not the count of the cells: the tracks must sort them",
+   "value": "10-way",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "joint 4", "JOINT_4" ],
+    [ "2", "joint 6", "JOINT_6" ],
+    [ "3", "joint 5", "JOINT_5" ],
+    [ "4", "joint 7", "JOINT_7" ],
+    [ "5", "joint 3", "JOINT_3" ],
+    [ "6", "joint 2", "JOINT_2" ],
+    [ "7", "joint 8", "JOINT_8" ],
+    [ "8", "joint 9", "JOINT_9" ],
+    [ "9", "joint 1", "JOINT_1" ],
+    [ "10", "joint 10", "CELLS+" ]
+   ],
+   "drawn": [
+    "battery/jst_header[0]"
+   ]
+  },
+  {
+   "ref": "U1",
+   "block": "cell watch",
+   "does": "measures ten cells, two beads and the current; shuts the big transistors by itself on short, over-current, over- and under-voltage",
+   "value": "10 cells",
+   "maker": "TI",
+   "number": "BQ76930",
+   "fitted": true,
+   "pins": [
+    [ "1", "DSG", "ORDER_OUT" ],
+    [ "2", "CHG", "GATE_IN" ],
+    [ "3", "VSS", "CELLS-" ],
+    [ "4", "SDA", "SDA" ],
+    [ "5", "SCL", "SCL" ],
+    [ "6", "TS1", "WARM_1" ],
+    [ "7", "CAP1", "CAP1" ],
+    [ "8", "REGOUT", "+3V3" ],
+    [ "9", "REGSRC", "REGSRC" ],
+    [ "10", "VC5X", "MID" ],
+    [ "11", "NC", "CAP2" ],
+    [ "12", "NC", "CAP2" ],
+    [ "13", "TS2", "WARM_2" ],
+    [ "14", "CAP2", "CAP2" ],
+    [ "15", "BAT", "CELLS+_F" ],
+    [ "27", "VC0", "VC_0" ],
+    [ "26", "VC1", "VC_1" ],
+    [ "25", "VC2", "VC_2" ],
+    [ "24", "VC3", "VC_3" ],
+    [ "23", "VC4", "VC_4" ],
+    [ "20", "VC6", "VC_6" ],
+    [ "19", "VC7", "VC_7" ],
+    [ "18", "VC8", "VC_8" ],
+    [ "17", "VC9", "VC_9" ],
+    [ "16", "VC10", "VC_10" ],
+    [ "21", "VC5B", "VC_5" ],
+    [ "22", "VC5", "VC_5" ],
+    [ "28", "SRP", "CELLS-_F" ],
+    [ "29", "SRN", "FET_IN_F" ],
+    [ "30", "ALERT", "ALERT" ]
+   ],
+   "rated": {
+    "V": {
+     "REGSRC": 36
+    },
+    "at": "sheet",
+    "link": "https://www.ti.com/lit/ds/symlink/bq76930.pdf"
+   },
+   "drawn": [
+    "battery/monitor_chip[0]"
+   ]
+  },
+  {
+   "ref": "R10",
+   "block": "cell watch",
+   "does": "calms joint 0; the watch chip burns off a full cell through two of these: 4 mA",
+   "value": "510",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "CELLS-" ],
+    [ "2", "2", "VC_0" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R11",
+   "block": "cell watch",
+   "does": "calms joint 1; the watch chip burns off a full cell through two of these: 4 mA",
+   "value": "510",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "JOINT_1" ],
+    [ "2", "2", "VC_1" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R12",
+   "block": "cell watch",
+   "does": "calms joint 2; the watch chip burns off a full cell through two of these: 4 mA",
+   "value": "510",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "JOINT_2" ],
+    [ "2", "2", "VC_2" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R13",
+   "block": "cell watch",
+   "does": "calms joint 3; the watch chip burns off a full cell through two of these: 4 mA",
+   "value": "510",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "JOINT_3" ],
+    [ "2", "2", "VC_3" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R14",
+   "block": "cell watch",
+   "does": "calms joint 4; the watch chip burns off a full cell through two of these: 4 mA",
+   "value": "510",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "JOINT_4" ],
+    [ "2", "2", "VC_4" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R15",
+   "block": "cell watch",
+   "does": "calms joint 5; the watch chip burns off a full cell through two of these: 4 mA",
+   "value": "510",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "JOINT_5" ],
+    [ "2", "2", "VC_5" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R16",
+   "block": "cell watch",
+   "does": "calms joint 6; the watch chip burns off a full cell through two of these: 4 mA",
+   "value": "510",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "JOINT_6" ],
+    [ "2", "2", "VC_6" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R17",
+   "block": "cell watch",
+   "does": "calms joint 7; the watch chip burns off a full cell through two of these: 4 mA",
+   "value": "510",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "JOINT_7" ],
+    [ "2", "2", "VC_7" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R18",
+   "block": "cell watch",
+   "does": "calms joint 8; the watch chip burns off a full cell through two of these: 4 mA",
+   "value": "510",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "JOINT_8" ],
+    [ "2", "2", "VC_8" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R19",
+   "block": "cell watch",
+   "does": "calms joint 9; the watch chip burns off a full cell through two of these: 4 mA",
+   "value": "510",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "JOINT_9" ],
+    [ "2", "2", "VC_9" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R20",
+   "block": "cell watch",
+   "does": "calms joint 10; the watch chip burns off a full cell through two of these: 4 mA",
+   "value": "510",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "CELLS+" ],
+    [ "2", "2", "VC_10" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "C11",
+   "block": "cell watch",
+   "does": "calms cell 1",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "VC_1" ],
+    [ "2", "2", "VC_0" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "sees": {
+    "V": 4.2,
+    "why": "one cell"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C12",
+   "block": "cell watch",
+   "does": "calms cell 2",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "VC_2" ],
+    [ "2", "2", "VC_1" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "sees": {
+    "V": 4.2,
+    "why": "one cell"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C13",
+   "block": "cell watch",
+   "does": "calms cell 3",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "VC_3" ],
+    [ "2", "2", "VC_2" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "sees": {
+    "V": 4.2,
+    "why": "one cell"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C14",
+   "block": "cell watch",
+   "does": "calms cell 4",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "VC_4" ],
+    [ "2", "2", "VC_3" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "sees": {
+    "V": 4.2,
+    "why": "one cell"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C15",
+   "block": "cell watch",
+   "does": "calms cell 5",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "VC_5" ],
+    [ "2", "2", "VC_4" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "sees": {
+    "V": 4.2,
+    "why": "one cell"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C16",
+   "block": "cell watch",
+   "does": "calms cell 6",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "VC_6" ],
+    [ "2", "2", "VC_5" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "sees": {
+    "V": 4.2,
+    "why": "one cell"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C17",
+   "block": "cell watch",
+   "does": "calms cell 7",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "VC_7" ],
+    [ "2", "2", "VC_6" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "sees": {
+    "V": 4.2,
+    "why": "one cell"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C18",
+   "block": "cell watch",
+   "does": "calms cell 8",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "VC_8" ],
+    [ "2", "2", "VC_7" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "sees": {
+    "V": 4.2,
+    "why": "one cell"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C19",
+   "block": "cell watch",
+   "does": "calms cell 9",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "VC_9" ],
+    [ "2", "2", "VC_8" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "sees": {
+    "V": 4.2,
+    "why": "one cell"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C20",
+   "block": "cell watch",
+   "does": "calms cell 10",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "VC_10" ],
+    [ "2", "2", "VC_9" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "sees": {
+    "V": 4.2,
+    "why": "one cell"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R21",
+   "block": "cell watch",
+   "does": "filter of the chip's own supply",
+   "value": "100",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "CELLS+" ],
+    [ "2", "2", "CELLS+_F" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "C21",
+   "block": "cell watch",
+   "does": "filter of the chip's own supply",
+   "value": "10uF 50V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "CELLS+_F" ],
+    [ "2", "2", "CELLS-" ]
+   ],
+   "rated": {
+    "across": 50,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R22",
+   "block": "cell watch",
+   "does": "upper half's foot, filtered",
+   "value": "100",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "JOINT_5" ],
+    [ "2", "2", "MID" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "C22",
+   "block": "cell watch",
+   "does": "upper half's foot, filtered",
+   "value": "10uF 50V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "MID" ],
+    [ "2", "2", "CELLS-" ]
+   ],
+   "rated": {
+    "across": 50,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C23",
+   "block": "cell watch",
+   "does": "the chip's inner supply",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "CAP1" ],
+    [ "2", "2", "CELLS-" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "sees": {
+    "V": 3.6,
+    "why": "inner supply"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C24",
+   "block": "cell watch",
+   "does": "the chip's inner supply, upper half",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "CAP2" ],
+    [ "2", "2", "MID" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "sees": {
+    "V": 3.6,
+    "why": "against MID"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R23",
+   "block": "cell watch",
+   "does": "calms the current reading",
+   "value": "100",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "CELLS-" ],
+    [ "2", "2", "CELLS-_F" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R24",
+   "block": "cell watch",
+   "does": "calms the current reading",
+   "value": "100",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "FET_IN" ],
+    [ "2", "2", "FET_IN_F" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "C25",
+   "block": "cell watch",
+   "does": "calms the current reading",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "CELLS-_F" ],
+    [ "2", "2", "FET_IN_F" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "sees": {
+    "V": 0.2,
+    "why": "shunt"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "J4",
+   "block": "cell watch",
+   "does": "bead 1 on a cell; its second wire goes to minus",
+   "value": "2-way",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "WARM_1" ],
+    [ "2", "2", "CELLS-" ]
+   ],
+   "drawn": [
+    "battery/ntc_header[0]"
+   ]
+  },
+  {
+   "ref": "J5",
+   "block": "cell watch",
+   "does": "bead 2 on a cell; its second wire goes to the middle of the pack, 21 V up",
+   "value": "2-way",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "WARM_2" ],
+    [ "2", "2", "MID" ]
+   ],
+   "drawn": [
+    "battery/ntc_header[1]"
+   ]
+  },
+  {
+   "ref": "D1",
+   "block": "switching",
+   "does": "leads the opening order to the four gates",
+   "value": "fast, 30 V or more",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "A", "A", "ORDER_OUT" ],
+    [ "K", "K", "GATE_OUT" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "Q11",
+   "block": "switching",
+   "does": "empties the four gates at once when the order falls; the watch chip alone needs 60 to 90 us for 10 nF, and here are four transistors",
+   "value": "PNP, 40 V, 1 A peak",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "E", "E", "GATE_OUT" ],
+    [ "B", "B", "ORDER_OUT" ],
+    [ "C", "C", "FET_IN" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R25",
+   "block": "switching",
+   "does": "off when nothing drives",
+   "value": "100k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "GATE_OUT" ],
+    [ "2", "2", "FET_IN" ]
+   ],
+   "sees": {
+    "V": 12,
+    "why": "gate"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R26",
+   "block": "switching",
+   "does": "off when nothing drives",
+   "value": "1M",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "GATE_IN" ],
+    [ "2", "2", "PACK-" ]
+   ],
+   "sees": {
+    "V": 42,
+    "why": "charger or leg pulls PACK- away"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "J7",
+   "block": "wire to leg and key",
+   "does": "third contact of the power plug",
+   "value": "1-way",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "wire", "LINE" ]
+   ],
+   "drawn": [
+    "battery/key_pad[0]"
+   ]
+  },
+  {
+   "ref": "Q12",
+   "block": "wire to leg and key",
+   "does": "speaks: pulls the wire up",
+   "value": "small P-channel, 20 V or more",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "G", "G", "TALK_TX" ],
+    [ "S", "S", "+3V3" ],
+    [ "D", "D", "TALK_UP" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R40",
+   "block": "wire to leg and key",
+   "does": "silent while the processor starts",
+   "value": "100k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "TALK_TX" ],
+    [ "2", "2", "+3V3" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "D10",
+   "block": "wire to leg and key",
+   "does": "keeps 42 V on the wire away from the supply",
+   "value": "100 V",
+   "maker": "ST",
+   "number": "BAT41KFILM",
+   "fitted": true,
+   "pins": [
+    [ "A", "A", "TALK_UP" ],
+    [ "K", "K", "TALK_OUT" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "memory"
+   },
+   "sees": {
+    "V": 54,
+    "why": "wire touching battery plus"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R41",
+   "block": "wire to leg and key",
+   "does": "limits a short to 3 mA",
+   "value": "1k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "TALK_OUT" ],
+    [ "2", "2", "LINE" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "D11",
+   "block": "wire to leg and key",
+   "does": "listens; blocks when this side's ground floats up to 42 V because the pack is off",
+   "value": "100 V",
+   "maker": "ST",
+   "number": "BAT41KFILM",
+   "fitted": true,
+   "pins": [
+    [ "A", "A", "LINE" ],
+    [ "K", "K", "TALK_IN" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "memory"
+   },
+   "sees": {
+    "V": 54,
+    "why": "pack off"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R42",
+   "block": "wire to leg and key",
+   "does": "pulls the wire down between words",
+   "value": "47k 0805",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "TALK_IN" ],
+    [ "2", "2", "CELLS-" ]
+   ],
+   "sees": {
+    "V": 54,
+    "why": "wire touching battery plus"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R43",
+   "block": "wire to leg and key",
+   "does": "into the processor",
+   "value": "100k 0805",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "TALK_IN" ],
+    [ "2", "2", "TALK_RX" ]
+   ],
+   "sees": {
+    "V": 54,
+    "why": "wire touching battery plus"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "D12",
+   "block": "wire to leg and key",
+   "does": "holds that pin under 3.6 V",
+   "value": "3.3 V zener",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "K", "K", "TALK_RX" ],
+    [ "A", "A", "CELLS-" ]
+   ],
+   "rated": {
+    "across": 54,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R44",
+   "block": "wire to leg and key",
+   "does": "key pressed with the pack off: 42 V on the wire become 3.8 V here",
+   "value": "100k 0805",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "TALK_IN" ],
+    [ "2", "2", "WAKE" ]
+   ],
+   "sees": {
+    "V": 54,
+    "why": "key pressed"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R45",
+   "block": "wire to leg and key",
+   "does": "lower half of that divider",
+   "value": "10k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "WAKE" ],
+    [ "2", "2", "CELLS-" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "D13",
+   "block": "wire to leg and key",
+   "does": "gives that push to the watch chip and wakes it; blocks while the pack is on",
+   "value": "small Schottky, 30 V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "A", "A", "WAKE" ],
+    [ "K", "K", "WARM_1" ]
+   ],
+   "rated": {
+    "across": 30,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "Q10",
+   "block": "3.3 V",
+   "does": "gives the watch chip's regulator half the pack's voltage, as its sheet asks",
+   "value": "60 V small N-channel",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "G", "G", "MID_G" ],
+    [ "S", "S", "REGSRC" ],
+    [ "D", "D", "CELLS+_F" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R27",
+   "block": "3.3 V",
+   "does": "its gate",
+   "value": "1k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "MID" ],
+    [ "2", "2", "MID_G" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "C26",
+   "block": "3.3 V",
+   "does": "regulator's input",
+   "value": "1uF 50V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "REGSRC" ],
+    [ "2", "2", "CELLS-" ]
+   ],
+   "rated": {
+    "across": 50,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C27",
+   "block": "3.3 V",
+   "does": "regulator's output",
+   "value": "4.7uF 10V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "CELLS-" ]
+   ],
+   "rated": {
+    "across": 10,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "U4",
+   "block": "processor",
+   "does": "counts charge, sets the watch chip, lights, slow filling, speaks on the thin wire. The same type as at the knee node: one kind fewer to buy and to write for",
+   "value": "48 MHz, 3.3 V, 5 x 5 mm; runs slower here, the watch chip's regulator gives 10 to 20 mA",
+   "maker": "ST",
+   "number": "STM32C092KCU6",
+   "fitted": true,
+   "pins": [
+    [ "1", "PB9", null ],
+    [ "2", "PC14", null ],
+    [ "3", "PC15", null ],
+    [ "4", "VDD", "+3V3" ],
+    [ "5", "VSS", "CELLS-" ],
+    [ "6", "NRST", "RESET" ],
+    [ "7", "PA0", "ALERT" ],
+    [ "8", "PA1", "FILL" ],
+    [ "9", "PA2", "TALK_TX" ],
+    [ "10", "PA3", "TALK_RX" ],
+    [ "11", "PA4", "BUTTON" ],
+    [ "12", "PA5", null ],
+    [ "13", "PA6", "LIGHTS" ],
+    [ "14", "PA7", null ],
+    [ "15", "PB0", null ],
+    [ "16", "PB1", null ],
+    [ "17", "PB2", null ],
+    [ "18", "PA8", null ],
+    [ "19", "PA9", null ],
+    [ "20", "PC6", null ],
+    [ "21", "PA10", null ],
+    [ "22", "PA11", null ],
+    [ "23", "PA12", null ],
+    [ "24", "PA13", "SWDIO" ],
+    [ "25", "PA14-BOOT0", "SWCLK" ],
+    [ "26", "PA15", null ],
+    [ "27", "PB3", null ],
+    [ "28", "PB4", null ],
+    [ "29", "PB5", null ],
+    [ "30", "PB6", "SCL" ],
+    [ "31", "PB7", "SDA" ],
+    [ "32", "PB8", null ],
+    [ "EP", "pad", "CELLS-" ]
+   ],
+   "rated": {
+    "V": {
+     "VDD": 3.6
+    },
+    "at": "sheet",
+    "link": "https://www.st.com/resource/en/datasheet/stm32c092kc.pdf"
+   },
+   "nc": {
+    "PB9": "spare",
+    "PC14": "spare",
+    "PC15": "spare",
+    "PA5": "spare",
+    "PA6": "spare",
+    "PA7": "spare",
+    "PB0": "spare",
+    "PB1": "spare",
+    "PB2": "spare",
+    "PA8": "spare",
+    "PA9": "spare",
+    "PC6": "spare",
+    "PA10": "spare",
+    "PA11": "spare",
+    "PA12": "spare",
+    "PA15": "spare",
+    "PB3": "spare",
+    "PB4": "spare",
+    "PB5": "spare",
+    "PB8": "spare"
+   },
+   "drawn": [
+    "battery/micro[0]"
+   ]
+  },
+  {
+   "ref": "C29",
+   "block": "processor",
+   "does": "calms the reset",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "RESET" ],
+    [ "2", "2", "CELLS-" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C30",
+   "block": "processor",
+   "does": "beside the processor",
+   "value": "4.7uF 10V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "CELLS-" ]
+   ],
+   "rated": {
+    "across": 10
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "TP1",
+   "block": "processor",
+   "does": "gold pads for loading the program, reached with the case open",
+   "value": "5 pads",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "3.3 V", "+3V3" ],
+    [ "2", "data", "SWDIO" ],
+    [ "3", "clock", "SWCLK" ],
+    [ "4", "reset", "RESET" ],
+    [ "5", "minus", "CELLS-" ]
+   ],
+   "drawn": [
+    "battery/test_point[0]"
+   ]
+  },
+  {
+   "ref": "C28",
+   "block": "processor",
+   "does": "beside the processor",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "CELLS-" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R28",
+   "block": "processor",
+   "does": "pulls the chip-to-chip line up",
+   "value": "10k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "SDA" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R29",
+   "block": "processor",
+   "does": "pulls the chip-to-chip line up",
+   "value": "10k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "SCL" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R30",
+   "block": "processor",
+   "does": "quiets the alarm line",
+   "value": "1M",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "ALERT" ],
+    [ "2", "2", "CELLS-" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "J6",
+   "block": "processor",
+   "does": "film to the light board: four lights and the button",
+   "value": "contacts to be counted",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "3.3 V", "+3V3" ],
+    [ "2", "minus", "CELLS-" ],
+    [ "3", "lights", "LIGHTS" ],
+    [ "4", "button", "BUTTON" ]
+   ],
+   "drawn": [
+    "battery/flex_socket[0]"
+   ]
+  }
+ ],
+ "sockets": [
+  {
+   "ref": "J3",
+   "pin": "1",
+   "pieces": [
+    "battery/jst_pin[0]"
+   ],
+   "rows": [ "sensing wire 1" ]
+  },
+  {
+   "ref": "J3",
+   "pin": "2",
+   "pieces": [
+    "battery/jst_pin[1]"
+   ],
+   "rows": [ "sensing wire 2" ]
+  },
+  {
+   "ref": "J3",
+   "pin": "3",
+   "pieces": [
+    "battery/jst_pin[2]"
+   ],
+   "rows": [ "sensing wire 3" ]
+  },
+  {
+   "ref": "J3",
+   "pin": "4",
+   "pieces": [
+    "battery/jst_pin[3]"
+   ],
+   "rows": [ "sensing wire 4" ]
+  },
+  {
+   "ref": "J3",
+   "pin": "5",
+   "pieces": [
+    "battery/jst_pin[4]"
+   ],
+   "rows": [ "sensing wire 5" ]
+  },
+  {
+   "ref": "J3",
+   "pin": "6",
+   "pieces": [
+    "battery/jst_pin[5]"
+   ],
+   "rows": [ "sensing wire 6" ]
+  },
+  {
+   "ref": "J3",
+   "pin": "7",
+   "pieces": [
+    "battery/jst_pin[6]"
+   ],
+   "rows": [ "sensing wire 7" ]
+  },
+  {
+   "ref": "J3",
+   "pin": "8",
+   "pieces": [
+    "battery/jst_pin[7]"
+   ],
+   "rows": [ "sensing wire 8" ]
+  },
+  {
+   "ref": "J3",
+   "pin": "9",
+   "pieces": [
+    "battery/jst_pin[8]"
+   ],
+   "rows": [ "sensing wire 9" ]
+  },
+  {
+   "ref": "J3",
+   "pin": "10",
+   "pieces": [
+    "battery/jst_pin[9]"
+   ],
+   "rows": [ "sensing wire 10" ]
+  },
+  {
+   "ref": "J1",
+   "pin": "1",
+   "pieces": [
+    "battery/lead_pad[0]"
+   ],
+   "rows": [ "pack minus" ]
+  },
+  {
+   "ref": "J2",
+   "pin": "1",
+   "rows": [ null ],
+   "todo": "the row 'pack minus' is the whole way from the cells through shunts and transistors to this pad"
+  },
+  {
+   "ref": "J4",
+   "pin": "1",
+   "pieces": [
+    "battery/ntc_pin[0]"
+   ],
+   "rows": [ "cell warmth sensor 1, both wires" ]
+  },
+  {
+   "ref": "J5",
+   "pin": "1",
+   "pieces": [
+    "battery/ntc_pin[2]"
+   ],
+   "rows": [ "cell warmth sensor 2, both wires" ]
+  },
+  {
+   "ref": "J7",
+   "pin": "1",
+   "pieces": [ "battery/key_pad" ],
+   "rows": [ "pack's thin wire at the socket" ]
+  },
+  {
+   "ref": "J4",
+   "pin": "2",
+   "rows": [ null ],
+   "todo": "second wire of the same bead: one row holds both"
+  },
+  {
+   "ref": "J5",
+   "pin": "2",
+   "rows": [ null ],
+   "todo": "second wire of the same bead: one row holds both"
+  }
+ ],
+ "open": [ "The thin wire is drawn from this board through plug and socket; from there on it is the loom's and the key film's. What each fault of the wire does: analysis/leg2/pack_wire.json.", "Balancing: done by the watch chip itself, a cell at a time, 4 mA through its input resistors. Its maker recommends outer transistors for this type, for larger currents. That 4 mA keep up with the drift of these cells is computed with an assumed drift, not measured.", "The ten thin wires have no fuse at the cell end: chafed against one another they glow. The resistors on this board come after the wire.", "Shunts, limits and delays are proposals: short cut-off about 180 A after 0.1 ms; the motors' largest pull is 35 A. When 250 A are cut, some 16 mJ stored in half a microhenry of wire (assumed) go into the four transistors: they must be rated for it.", "Processor of the pack: pins read from its sheet, its program not written. 3.3 V come from the watch chip's regulator, made for 10 to 20 mA: lights and processor must stay under that.", "Main fuse: not chosen. It must break what ten cells give into a short, at 42 V direct current." ],
+ "missing": []
+}

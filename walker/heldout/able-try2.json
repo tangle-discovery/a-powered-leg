@@ -1,0 +1,82 @@
+{
+ "id": "ee104b1cf1f9",
+ "try": 2,
+ "gate": {
+  "limb": "able",
+  "seed": 8401,
+  "speed_mps": 1.1,
+  "n": 40,
+  "survived": 40,
+  "by_sixth_of_swing": [
+   [
+    7,
+    7
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    10,
+    10
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    7,
+    7
+   ]
+  ],
+  "worst_sixth": {
+   "which": 1,
+   "share": 1
+  },
+  "thrown_out": {},
+  "lost": []
+ },
+ "more": {
+  "limb": "able",
+  "seed": 8411,
+  "speed_mps": 1.1,
+  "n": 190,
+  "survived": 190,
+  "by_sixth_of_swing": [
+   [
+    31,
+    31
+   ],
+   [
+    23,
+    23
+   ],
+   [
+    41,
+    41
+   ],
+   [
+    33,
+    33
+   ],
+   [
+    27,
+    27
+   ],
+   [
+    35,
+    35
+   ]
+  ],
+  "worst_sixth": {
+   "which": 1,
+   "share": 1
+  },
+  "thrown_out": {},
+  "lost": []
+ }
+}

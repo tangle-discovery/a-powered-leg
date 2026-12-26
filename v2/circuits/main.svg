@@ -1,0 +1,1702 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 4312" width="1560" height="4312"><style>text{font:11px Helvetica,Arial,sans-serif;fill:#1c2430}path,rect{fill:none;stroke:#1c2430;stroke-width:1.2}.rule{stroke:#b9c0c9;stroke-width:1}.block{font-size:15px;font-weight:700}.ref{font-weight:700}.does,.pin{font-size:9.5px;fill:#55606e}.net{font-size:10.5px;fill:#0b4f8a}.open{fill:#a33}.out path,.out rect,rect.out{stroke-dasharray:3 3;stroke:#98a1ad}.note{font-size:12px}.title{font-size:20px;font-weight:700}</style><rect width="100%" height="100%" style="fill:#fff;stroke:none"/><text x="30" y="36" class="title">main board of the leg</text><text x="30" y="56">Our own circuit, on paper: nothing built, simulated or measured. Every part is drawn at the place v2/place.py gave it. Tracks: v2/track.py, not checked by a board maker&#x27;s program.</text><text x="30" y="72" class="does">data sheets linked in the netlist, v2/circuits/main.json  Lines with the same name are joined. Dashed: not fitted. Drawn by v2/circuit.py from the netlist it checks.</text><path class="rule" d="M30 92 H1530"/>
+<text x="30" y="112" text-anchor="start" class="block">battery in</text>
+<rect x="150" y="128" width="190" height="86" class=""/>
+<text x="245" y="142" text-anchor="middle" class="ref">J10  3-way</text>
+<text x="245" y="154" text-anchor="middle" class="does">feed of this board, behind its own fuse</text>
+<text x="245" y="165" text-anchor="middle" class="does">at the pack socket, and the pack&#x27;s thin</text>
+<text x="245" y="176" text-anchor="middle" class="does">wire</text>
+<path d="M150.0 187.0 L136.0 187.0"/>
+<text x="133" y="190" text-anchor="end" class="net">VBAT</text>
+<text x="155" y="190" text-anchor="start" class="pin">plus</text>
+<path d="M150.0 202.0 L136.0 202.0"/>
+<text x="133" y="205" text-anchor="end" class="net">GND</text>
+<text x="155" y="205" text-anchor="start" class="pin">minus</text>
+<path d="M340.0 187.0 L354.0 187.0"/>
+<text x="357" y="190" text-anchor="start" class="net">LINE</text>
+<text x="335" y="190" text-anchor="end" class="pin">pack&#x27;s wire</text>
+<g class="">
+<path d="M124.0 244.0 L141.0 244.0"/>
+<path d="M141.0 236.0 L141.0 252.0 L155.0 244.0 L141.0 236.0"/>
+<path d="M155.0 236.0 L155.0 252.0"/>
+<path d="M155.0 244.0 L172.0 244.0"/>
+<text x="121" y="248" text-anchor="end" class="net">GND</text>
+<text x="175" y="248" text-anchor="start" class="net">VBAT</text>
+<text x="148" y="231" text-anchor="middle" class="ref">D1</text>
+<text x="148" y="264" text-anchor="middle" class="does">SMBJ45A</text>
+</g>
+<path class="rule" d="M30 290 H1530"/>
+<text x="30" y="310" text-anchor="start" class="block">pack&#x27;s wire</text>
+<rect x="150" y="326" width="190" height="64" class=""/>
+<text x="245" y="340" text-anchor="middle" class="ref">Q8  small P-channel, 20 V or more</text>
+<text x="245" y="352" text-anchor="middle" class="does">speaks: pulls the wire up</text>
+<path d="M150.0 363.0 L136.0 363.0"/>
+<text x="133" y="366" text-anchor="end" class="net">LINE_TX</text>
+<text x="155" y="366" text-anchor="start" class="pin">G</text>
+<path d="M150.0 378.0 L136.0 378.0"/>
+<text x="133" y="381" text-anchor="end" class="net">+3V3</text>
+<text x="155" y="381" text-anchor="start" class="pin">S</text>
+<path d="M340.0 363.0 L354.0 363.0"/>
+<text x="357" y="366" text-anchor="start" class="net">LINE_UP</text>
+<text x="335" y="366" text-anchor="end" class="pin">D</text>
+<g class="">
+<path d="M124.0 420.0 L135.0 420.0"/>
+<rect x="135" y="414" width="26" height="12"/>
+<path d="M161.0 420.0 L172.0 420.0"/>
+<text x="121" y="424" text-anchor="end" class="net">LINE_TX</text>
+<text x="175" y="424" text-anchor="start" class="net">+3V3</text>
+<text x="148" y="407" text-anchor="middle" class="ref">R100</text>
+<text x="148" y="440" text-anchor="middle" class="does">100k</text>
+</g>
+<g class="">
+<path d="M374.0 420.0 L391.0 420.0"/>
+<path d="M391.0 412.0 L391.0 428.0 L405.0 420.0 L391.0 412.0"/>
+<path d="M405.0 412.0 L405.0 428.0"/>
+<path d="M405.0 420.0 L422.0 420.0"/>
+<text x="371" y="424" text-anchor="end" class="net">LINE_UP</text>
+<text x="425" y="424" text-anchor="start" class="net">LINE_OUT</text>
+<text x="398" y="407" text-anchor="middle" class="ref">D30</text>
+<text x="398" y="440" text-anchor="middle" class="does">BAT41KFILM</text>
+</g>
+<g class="">
+<path d="M624.0 420.0 L635.0 420.0"/>
+<rect x="635" y="414" width="26" height="12"/>
+<path d="M661.0 420.0 L672.0 420.0"/>
+<text x="621" y="424" text-anchor="end" class="net">LINE_OUT</text>
+<text x="675" y="424" text-anchor="start" class="net">LINE</text>
+<text x="648" y="407" text-anchor="middle" class="ref">R101</text>
+<text x="648" y="440" text-anchor="middle" class="does">1k</text>
+</g>
+<g class="">
+<path d="M874.0 420.0 L891.0 420.0"/>
+<path d="M891.0 412.0 L891.0 428.0 L905.0 420.0 L891.0 412.0"/>
+<path d="M905.0 412.0 L905.0 428.0"/>
+<path d="M905.0 420.0 L922.0 420.0"/>
+<text x="871" y="424" text-anchor="end" class="net">LINE</text>
+<text x="925" y="424" text-anchor="start" class="net">LINE_IN</text>
+<text x="898" y="407" text-anchor="middle" class="ref">D31</text>
+<text x="898" y="440" text-anchor="middle" class="does">BAT41KFILM</text>
+</g>
+<g class="">
+<path d="M1124.0 420.0 L1135.0 420.0"/>
+<rect x="1135" y="414" width="26" height="12"/>
+<path d="M1161.0 420.0 L1172.0 420.0"/>
+<text x="1121" y="424" text-anchor="end" class="net">LINE_IN</text>
+<text x="1175" y="424" text-anchor="start" class="net">GND</text>
+<text x="1148" y="407" text-anchor="middle" class="ref">R102</text>
+<text x="1148" y="440" text-anchor="middle" class="does">47k 0805</text>
+</g>
+<g class="">
+<path d="M1374.0 420.0 L1385.0 420.0"/>
+<rect x="1385" y="414" width="26" height="12"/>
+<path d="M1411.0 420.0 L1422.0 420.0"/>
+<text x="1371" y="424" text-anchor="end" class="net">LINE_IN</text>
+<text x="1425" y="424" text-anchor="start" class="net">LINE_RX</text>
+<text x="1398" y="407" text-anchor="middle" class="ref">R103</text>
+<text x="1398" y="440" text-anchor="middle" class="does">100k 0805</text>
+</g>
+<g class="">
+<path d="M124.0 468.0 L141.0 468.0"/>
+<path d="M141.0 460.0 L141.0 476.0 L155.0 468.0 L141.0 460.0"/>
+<path d="M155.0 460.0 L155.0 476.0"/>
+<path d="M155.0 468.0 L172.0 468.0"/>
+<text x="121" y="472" text-anchor="end" class="net">GND</text>
+<text x="175" y="472" text-anchor="start" class="net">LINE_RX</text>
+<text x="148" y="455" text-anchor="middle" class="ref">D32</text>
+<text x="148" y="488" text-anchor="middle" class="does">3.3 V zener</text>
+</g>
+<path class="rule" d="M30 514 H1530"/>
+<text x="30" y="534" text-anchor="start" class="block">brake</text>
+<rect x="150" y="550" width="190" height="86" class=""/>
+<text x="245" y="564" text-anchor="middle" class="ref">Q1  SI7489DP</text>
+<text x="245" y="576" text-anchor="middle" class="does">upper switch: joins the coil&#x27;s one end</text>
+<text x="245" y="587" text-anchor="middle" class="does">to plus as long as the watchdog agrees.</text>
+<text x="245" y="598" text-anchor="middle" class="does">It does not chop</text>
+<path d="M150.0 609.0 L136.0 609.0"/>
+<text x="133" y="612" text-anchor="end" class="net">VBAT</text>
+<text x="155" y="612" text-anchor="start" class="pin">S ×3</text>
+<path d="M150.0 624.0 L136.0 624.0"/>
+<text x="133" y="627" text-anchor="end" class="net">GATE_A</text>
+<text x="155" y="627" text-anchor="start" class="pin">G</text>
+<path d="M340.0 609.0 L354.0 609.0"/>
+<text x="357" y="612" text-anchor="start" class="net">COIL_A</text>
+<text x="335" y="612" text-anchor="end" class="pin">D</text>
+<rect x="580" y="550" width="190" height="75" class=""/>
+<text x="675" y="564" text-anchor="middle" class="ref">Q7  small N-channel, 100 V</text>
+<text x="675" y="576" text-anchor="middle" class="does">opens Q1: driven by the watchdog&#x27;s</text>
+<text x="675" y="587" text-anchor="middle" class="does">output alone</text>
+<path d="M580.0 598.0 L566.0 598.0"/>
+<text x="563" y="601" text-anchor="end" class="net">BRAKE_OK</text>
+<text x="585" y="601" text-anchor="start" class="pin">G</text>
+<path d="M580.0 613.0 L566.0 613.0"/>
+<text x="563" y="616" text-anchor="end" class="net">GND</text>
+<text x="585" y="616" text-anchor="start" class="pin">S</text>
+<path d="M770.0 598.0 L784.0 598.0"/>
+<text x="787" y="601" text-anchor="start" class="net">PULL_A</text>
+<text x="765" y="601" text-anchor="end" class="pin">D</text>
+<rect x="1010" y="550" width="190" height="75" class=""/>
+<text x="1105" y="564" text-anchor="middle" class="ref">Q2  CSD19537Q3</text>
+<text x="1105" y="576" text-anchor="middle" class="does">lower switch: joins the coil&#x27;s other end</text>
+<text x="1105" y="587" text-anchor="middle" class="does">to minus and chops the current</text>
+<path d="M1010.0 598.0 L996.0 598.0"/>
+<text x="993" y="601" text-anchor="end" class="net">GND</text>
+<text x="1015" y="601" text-anchor="start" class="pin">S ×3</text>
+<path d="M1010.0 613.0 L996.0 613.0"/>
+<text x="993" y="616" text-anchor="end" class="net">GATE_B</text>
+<text x="1015" y="616" text-anchor="start" class="pin">G</text>
+<path d="M1200.0 598.0 L1214.0 598.0"/>
+<text x="1217" y="601" text-anchor="start" class="net">COIL_B</text>
+<text x="1195" y="601" text-anchor="end" class="pin">D</text>
+<rect x="150" y="650" width="190" height="108" class=""/>
+<text x="245" y="664" text-anchor="middle" class="ref">Q3  CSD19537Q3</text>
+<text x="245" y="676" text-anchor="middle" class="does">lets the current run on through Q1 while</text>
+<text x="245" y="687" text-anchor="middle" class="does">Q2 is off: 0.1 W instead of 1.4 W in a</text>
+<text x="245" y="698" text-anchor="middle" class="does">diode. When all is off its own body</text>
+<text x="245" y="709" text-anchor="middle" class="does">diode leads the coil&#x27;s energy back into</text>
+<text x="245" y="720" text-anchor="middle" class="does">the supply</text>
+<path d="M150.0 731.0 L136.0 731.0"/>
+<text x="133" y="734" text-anchor="end" class="net">COIL_B</text>
+<text x="155" y="734" text-anchor="start" class="pin">S ×3</text>
+<path d="M150.0 746.0 L136.0 746.0"/>
+<text x="133" y="749" text-anchor="end" class="net">GATE_F</text>
+<text x="155" y="749" text-anchor="start" class="pin">G</text>
+<path d="M340.0 731.0 L354.0 731.0"/>
+<text x="357" y="734" text-anchor="start" class="net">VBAT</text>
+<text x="335" y="734" text-anchor="end" class="pin">D</text>
+<rect x="580" y="650" width="190" height="94" class=""/>
+<text x="675" y="664" text-anchor="middle" class="ref">U23  LM5109B</text>
+<text x="675" y="676" text-anchor="middle" class="does">drives Q2 and Q3</text>
+<path d="M580.0 687.0 L566.0 687.0"/>
+<text x="563" y="690" text-anchor="end" class="net">+12V</text>
+<text x="585" y="690" text-anchor="start" class="pin">VDD</text>
+<path d="M580.0 702.0 L566.0 702.0"/>
+<text x="563" y="705" text-anchor="end" class="net">Q3_ON</text>
+<text x="585" y="705" text-anchor="start" class="pin">HI</text>
+<path d="M580.0 717.0 L566.0 717.0"/>
+<text x="563" y="720" text-anchor="end" class="net">Q2_ON</text>
+<text x="585" y="720" text-anchor="start" class="pin">LI</text>
+<path d="M580.0 732.0 L566.0 732.0"/>
+<text x="563" y="735" text-anchor="end" class="net">GND</text>
+<text x="585" y="735" text-anchor="start" class="pin">VSS</text>
+<path d="M770.0 687.0 L784.0 687.0"/>
+<text x="787" y="690" text-anchor="start" class="net">U23_LO</text>
+<text x="765" y="690" text-anchor="end" class="pin">LO</text>
+<path d="M770.0 702.0 L784.0 702.0"/>
+<text x="787" y="705" text-anchor="start" class="net">COIL_B</text>
+<text x="765" y="705" text-anchor="end" class="pin">HS</text>
+<path d="M770.0 717.0 L784.0 717.0"/>
+<text x="787" y="720" text-anchor="start" class="net">U23_HO</text>
+<text x="765" y="720" text-anchor="end" class="pin">HO</text>
+<path d="M770.0 732.0 L784.0 732.0"/>
+<text x="787" y="735" text-anchor="start" class="net">BOOT_B</text>
+<text x="765" y="735" text-anchor="end" class="pin">HB</text>
+<rect x="1010" y="650" width="190" height="116" class=""/>
+<text x="1105" y="664" text-anchor="middle" class="ref">U24  INA240A1</text>
+<text x="1105" y="676" text-anchor="middle" class="does">makes the shunt&#x27;s voltage readable: 0.2</text>
+<text x="1105" y="687" text-anchor="middle" class="does">V for each ampere, unmoved by the coil&#x27;s</text>
+<text x="1105" y="698" text-anchor="middle" class="does">42 V</text>
+<path d="M1010.0 709.0 L996.0 709.0"/>
+<text x="993" y="712" text-anchor="end" class="open">open</text>
+<text x="1015" y="712" text-anchor="start" class="pin">NC</text>
+<path d="M1010.0 724.0 L996.0 724.0"/>
+<text x="993" y="727" text-anchor="end" class="net">COIL_A</text>
+<text x="1015" y="727" text-anchor="start" class="pin">IN+</text>
+<path d="M1010.0 739.0 L996.0 739.0"/>
+<text x="993" y="742" text-anchor="end" class="net">COIL_P</text>
+<text x="1015" y="742" text-anchor="start" class="pin">IN-</text>
+<path d="M1010.0 754.0 L996.0 754.0"/>
+<text x="993" y="757" text-anchor="end" class="net">GND</text>
+<text x="1015" y="757" text-anchor="start" class="pin">GND</text>
+<path d="M1200.0 709.0 L1214.0 709.0"/>
+<text x="1217" y="712" text-anchor="start" class="net">+3V3</text>
+<text x="1195" y="712" text-anchor="end" class="pin">VS</text>
+<path d="M1200.0 724.0 L1214.0 724.0"/>
+<text x="1217" y="727" text-anchor="start" class="net">GND</text>
+<text x="1195" y="727" text-anchor="end" class="pin">REF2</text>
+<path d="M1200.0 739.0 L1214.0 739.0"/>
+<text x="1217" y="742" text-anchor="start" class="net">GND</text>
+<text x="1195" y="742" text-anchor="end" class="pin">REF1</text>
+<path d="M1200.0 754.0 L1214.0 754.0"/>
+<text x="1217" y="757" text-anchor="start" class="net">COIL_I_RAW</text>
+<text x="1195" y="757" text-anchor="end" class="pin">OUT</text>
+<g class="">
+<path d="M124.0 796.0 L135.0 796.0"/>
+<rect x="135" y="790" width="26" height="12"/>
+<path d="M161.0 796.0 L172.0 796.0"/>
+<text x="121" y="800" text-anchor="end" class="net">VBAT</text>
+<text x="175" y="800" text-anchor="start" class="net">GATE_A</text>
+<text x="148" y="783" text-anchor="middle" class="ref">R50</text>
+<text x="148" y="816" text-anchor="middle" class="does">10k 0805</text>
+</g>
+<g class="">
+<path d="M374.0 796.0 L385.0 796.0"/>
+<rect x="385" y="790" width="26" height="12"/>
+<path d="M411.0 796.0 L422.0 796.0"/>
+<text x="371" y="800" text-anchor="end" class="net">GATE_A</text>
+<text x="425" y="800" text-anchor="start" class="net">PULL_A</text>
+<text x="398" y="783" text-anchor="middle" class="ref">R51</text>
+<text x="398" y="816" text-anchor="middle" class="does">22k 0805</text>
+</g>
+<g class="">
+<path d="M624.0 796.0 L641.0 796.0"/>
+<path d="M641.0 788.0 L641.0 804.0 L655.0 796.0 L641.0 788.0"/>
+<path d="M655.0 788.0 L655.0 804.0"/>
+<path d="M655.0 796.0 L672.0 796.0"/>
+<text x="621" y="800" text-anchor="end" class="net">GATE_A</text>
+<text x="675" y="800" text-anchor="start" class="net">VBAT</text>
+<text x="648" y="783" text-anchor="middle" class="ref">D23</text>
+<text x="648" y="816" text-anchor="middle" class="does">12 V zener</text>
+</g>
+<g class="">
+<path d="M874.0 796.0 L891.0 796.0"/>
+<path d="M891.0 788.0 L891.0 804.0 L905.0 796.0 L891.0 788.0"/>
+<path d="M905.0 788.0 L905.0 804.0"/>
+<path d="M905.0 796.0 L922.0 796.0"/>
+<text x="871" y="800" text-anchor="end" class="net">GND</text>
+<text x="925" y="800" text-anchor="start" class="net">COIL_A</text>
+<text x="898" y="783" text-anchor="middle" class="ref">D20</text>
+<text x="898" y="816" text-anchor="middle" class="does">STPS3H100UF</text>
+</g>
+<g class="">
+<path d="M1124.0 796.0 L1141.0 796.0"/>
+<path d="M1141.0 788.0 L1141.0 804.0 L1155.0 796.0 L1141.0 788.0"/>
+<path d="M1155.0 788.0 L1155.0 804.0"/>
+<path d="M1155.0 796.0 L1172.0 796.0"/>
+<text x="1121" y="800" text-anchor="end" class="net">+12V</text>
+<text x="1175" y="800" text-anchor="start" class="net">BOOT_B</text>
+<text x="1148" y="783" text-anchor="middle" class="ref">D21</text>
+<text x="1148" y="816" text-anchor="middle" class="does">BAT41KFILM</text>
+</g>
+<g class="">
+<path d="M1374.0 796.0 L1395.0 796.0"/>
+<path d="M1395.0 787.0 L1395.0 805.0"/>
+<path d="M1401.0 787.0 L1401.0 805.0"/>
+<path d="M1401.0 796.0 L1422.0 796.0"/>
+<text x="1371" y="800" text-anchor="end" class="net">BOOT_B</text>
+<text x="1425" y="800" text-anchor="start" class="net">COIL_B</text>
+<text x="1398" y="783" text-anchor="middle" class="ref">C50</text>
+<text x="1398" y="816" text-anchor="middle" class="does">0.1uF 25V</text>
+</g>
+<g class="">
+<path d="M124.0 844.0 L145.0 844.0"/>
+<path d="M145.0 835.0 L145.0 853.0"/>
+<path d="M151.0 835.0 L151.0 853.0"/>
+<path d="M151.0 844.0 L172.0 844.0"/>
+<text x="121" y="848" text-anchor="end" class="net">+12V</text>
+<text x="175" y="848" text-anchor="start" class="net">GND</text>
+<text x="148" y="831" text-anchor="middle" class="ref">C51</text>
+<text x="148" y="864" text-anchor="middle" class="does">1uF 25V</text>
+</g>
+<g class="">
+<path d="M374.0 844.0 L395.0 844.0"/>
+<path d="M395.0 835.0 L395.0 853.0"/>
+<path d="M401.0 835.0 L401.0 853.0"/>
+<path d="M401.0 844.0 L422.0 844.0"/>
+<text x="371" y="848" text-anchor="end" class="net">VBAT</text>
+<text x="425" y="848" text-anchor="start" class="net">GND</text>
+<text x="398" y="831" text-anchor="middle" class="ref">C53, C54</text>
+<text x="398" y="864" text-anchor="middle" class="does">4.7uF 100V</text>
+</g>
+<g class="">
+<path d="M624.0 844.0 L635.0 844.0"/>
+<rect x="635" y="838" width="26" height="12"/>
+<path d="M661.0 844.0 L672.0 844.0"/>
+<text x="621" y="848" text-anchor="end" class="net">U23_LO</text>
+<text x="675" y="848" text-anchor="start" class="net">GATE_B</text>
+<text x="648" y="831" text-anchor="middle" class="ref">R52</text>
+<text x="648" y="864" text-anchor="middle" class="does">10</text>
+</g>
+<g class="">
+<path d="M874.0 844.0 L885.0 844.0"/>
+<rect x="885" y="838" width="26" height="12"/>
+<path d="M911.0 844.0 L922.0 844.0"/>
+<text x="871" y="848" text-anchor="end" class="net">GATE_B</text>
+<text x="925" y="848" text-anchor="start" class="net">GND</text>
+<text x="898" y="831" text-anchor="middle" class="ref">R53</text>
+<text x="898" y="864" text-anchor="middle" class="does">100k</text>
+</g>
+<g class="">
+<path d="M1124.0 844.0 L1135.0 844.0"/>
+<rect x="1135" y="838" width="26" height="12"/>
+<path d="M1161.0 844.0 L1172.0 844.0"/>
+<text x="1121" y="848" text-anchor="end" class="net">U23_HO</text>
+<text x="1175" y="848" text-anchor="start" class="net">GATE_F</text>
+<text x="1148" y="831" text-anchor="middle" class="ref">R54</text>
+<text x="1148" y="864" text-anchor="middle" class="does">10</text>
+</g>
+<g class="">
+<path d="M1374.0 844.0 L1385.0 844.0"/>
+<rect x="1385" y="838" width="26" height="12"/>
+<path d="M1411.0 844.0 L1422.0 844.0"/>
+<text x="1371" y="848" text-anchor="end" class="net">GATE_F</text>
+<text x="1425" y="848" text-anchor="start" class="net">COIL_B</text>
+<text x="1398" y="831" text-anchor="middle" class="ref">R55</text>
+<text x="1398" y="864" text-anchor="middle" class="does">100k</text>
+</g>
+<g class="">
+<path d="M124.0 892.0 L135.0 892.0"/>
+<rect x="135" y="886" width="26" height="12"/>
+<path d="M161.0 892.0 L172.0 892.0"/>
+<text x="121" y="896" text-anchor="end" class="net">COIL_A</text>
+<text x="175" y="896" text-anchor="start" class="net">COIL_P</text>
+<text x="148" y="879" text-anchor="middle" class="ref">R56</text>
+<text x="148" y="912" text-anchor="middle" class="does">10 mohm 1 W</text>
+</g>
+<g class="">
+<path d="M374.0 892.0 L395.0 892.0"/>
+<path d="M395.0 883.0 L395.0 901.0"/>
+<path d="M401.0 883.0 L401.0 901.0"/>
+<path d="M401.0 892.0 L422.0 892.0"/>
+<text x="371" y="896" text-anchor="end" class="net">+3V3</text>
+<text x="425" y="896" text-anchor="start" class="net">GND</text>
+<text x="398" y="879" text-anchor="middle" class="ref">C55</text>
+<text x="398" y="912" text-anchor="middle" class="does">0.1uF 25V</text>
+</g>
+<g class="">
+<path d="M624.0 892.0 L635.0 892.0"/>
+<rect x="635" y="886" width="26" height="12"/>
+<path d="M661.0 892.0 L672.0 892.0"/>
+<text x="621" y="896" text-anchor="end" class="net">COIL_I_RAW</text>
+<text x="675" y="896" text-anchor="start" class="net">COIL_I</text>
+<text x="648" y="879" text-anchor="middle" class="ref">R57</text>
+<text x="648" y="912" text-anchor="middle" class="does">1k</text>
+</g>
+<g class="">
+<path d="M874.0 892.0 L895.0 892.0"/>
+<path d="M895.0 883.0 L895.0 901.0"/>
+<path d="M901.0 883.0 L901.0 901.0"/>
+<path d="M901.0 892.0 L922.0 892.0"/>
+<text x="871" y="896" text-anchor="end" class="net">COIL_I</text>
+<text x="925" y="896" text-anchor="start" class="net">GND</text>
+<text x="898" y="879" text-anchor="middle" class="ref">C56</text>
+<text x="898" y="912" text-anchor="middle" class="does">1nF 50V</text>
+</g>
+<g class="">
+<path d="M1124.0 892.0 L1135.0 892.0"/>
+<rect x="1135" y="886" width="26" height="12"/>
+<path d="M1161.0 892.0 L1172.0 892.0"/>
+<text x="1121" y="896" text-anchor="end" class="net">COIL_A</text>
+<text x="1175" y="896" text-anchor="start" class="net">SEE_A</text>
+<text x="1148" y="879" text-anchor="middle" class="ref">R58</text>
+<text x="1148" y="912" text-anchor="middle" class="does">100k 0805</text>
+</g>
+<g class="">
+<path d="M1374.0 892.0 L1385.0 892.0"/>
+<rect x="1385" y="886" width="26" height="12"/>
+<path d="M1411.0 892.0 L1422.0 892.0"/>
+<text x="1371" y="896" text-anchor="end" class="net">SEE_A</text>
+<text x="1425" y="896" text-anchor="start" class="net">GND</text>
+<text x="1398" y="879" text-anchor="middle" class="ref">R59</text>
+<text x="1398" y="912" text-anchor="middle" class="does">4.02k</text>
+</g>
+<g class="">
+<path d="M124.0 940.0 L135.0 940.0"/>
+<rect x="135" y="934" width="26" height="12"/>
+<path d="M161.0 940.0 L172.0 940.0"/>
+<text x="121" y="944" text-anchor="end" class="net">COIL_B</text>
+<text x="175" y="944" text-anchor="start" class="net">SEE_B</text>
+<text x="148" y="927" text-anchor="middle" class="ref">R60</text>
+<text x="148" y="960" text-anchor="middle" class="does">100k 0805</text>
+</g>
+<g class="">
+<path d="M374.0 940.0 L385.0 940.0"/>
+<rect x="385" y="934" width="26" height="12"/>
+<path d="M411.0 940.0 L422.0 940.0"/>
+<text x="371" y="944" text-anchor="end" class="net">SEE_B</text>
+<text x="425" y="944" text-anchor="start" class="net">GND</text>
+<text x="398" y="927" text-anchor="middle" class="ref">R61</text>
+<text x="398" y="960" text-anchor="middle" class="does">4.02k</text>
+</g>
+<g class="">
+<path d="M624.0 940.0 L635.0 940.0"/>
+<rect x="635" y="934" width="26" height="12"/>
+<path d="M661.0 940.0 L672.0 940.0"/>
+<text x="621" y="944" text-anchor="end" class="net">COIL_P</text>
+<text x="675" y="944" text-anchor="start" class="net">COIL_B</text>
+<text x="648" y="927" text-anchor="middle" class="ref">J5</text>
+<text x="648" y="960" text-anchor="middle" class="does">2-way, pitch 2.5</text>
+</g>
+<path class="rule" d="M30 986 H1530"/>
+<text x="30" y="1006" text-anchor="start" class="block">permission</text>
+<rect x="150" y="1022" width="190" height="149" class=""/>
+<text x="245" y="1036" text-anchor="middle" class="ref">U27  TPS3436CGBAJDDF</text>
+<text x="245" y="1048" text-anchor="middle" class="does">watchdog: wants a pulse from the running</text>
+<text x="245" y="1059" text-anchor="middle" class="does">program every 1.1 to 3.6 ms. Too early,</text>
+<text x="245" y="1070" text-anchor="middle" class="does">too late or none: BRAKE_OK falls and</text>
+<text x="245" y="1081" text-anchor="middle" class="does">stays down until the program pulses</text>
+<text x="245" y="1092" text-anchor="middle" class="does">again. The program can also pull it down</text>
+<text x="245" y="1103" text-anchor="middle" class="does">at once by CLOSE</text>
+<path d="M150.0 1114.0 L136.0 1114.0"/>
+<text x="133" y="1117" text-anchor="end" class="net">GND</text>
+<text x="155" y="1117" text-anchor="start" class="pin">SET0</text>
+<path d="M150.0 1129.0 L136.0 1129.0"/>
+<text x="133" y="1132" text-anchor="end" class="net">CLOSE</text>
+<text x="155" y="1132" text-anchor="start" class="pin">MR</text>
+<path d="M150.0 1144.0 L136.0 1144.0"/>
+<text x="133" y="1147" text-anchor="end" class="net">WD_PULSE</text>
+<text x="155" y="1147" text-anchor="start" class="pin">WDI</text>
+<path d="M150.0 1159.0 L136.0 1159.0"/>
+<text x="133" y="1162" text-anchor="end" class="net">GND</text>
+<text x="155" y="1162" text-anchor="start" class="pin">GND</text>
+<path d="M340.0 1114.0 L354.0 1114.0"/>
+<text x="357" y="1117" text-anchor="start" class="net">+3V3</text>
+<text x="335" y="1117" text-anchor="end" class="pin">SET1</text>
+<path d="M340.0 1129.0 L354.0 1129.0"/>
+<text x="357" y="1132" text-anchor="start" class="net">+3V3</text>
+<text x="335" y="1132" text-anchor="end" class="pin">WD-EN</text>
+<path d="M340.0 1144.0 L354.0 1144.0"/>
+<text x="357" y="1147" text-anchor="start" class="net">BRAKE_OK</text>
+<text x="335" y="1147" text-anchor="end" class="pin">WDO</text>
+<path d="M340.0 1159.0 L354.0 1159.0"/>
+<text x="357" y="1162" text-anchor="start" class="net">+3V3</text>
+<text x="335" y="1162" text-anchor="end" class="pin">VDD</text>
+<rect x="580" y="1022" width="190" height="101" class=""/>
+<text x="675" y="1036" text-anchor="middle" class="ref">U26  SN74LVC1G08</text>
+<text x="675" y="1048" text-anchor="middle" class="does">lower switch&#x27;s own path: needs the</text>
+<text x="675" y="1059" text-anchor="middle" class="does">program&#x27;s order AND the watchdog. The</text>
+<text x="675" y="1070" text-anchor="middle" class="does">upper switch does not pass this chip</text>
+<path d="M580.0 1081.0 L566.0 1081.0"/>
+<text x="563" y="1084" text-anchor="end" class="net">BRAKE_B</text>
+<text x="585" y="1084" text-anchor="start" class="pin">A</text>
+<path d="M580.0 1096.0 L566.0 1096.0"/>
+<text x="563" y="1099" text-anchor="end" class="net">BRAKE_OK</text>
+<text x="585" y="1099" text-anchor="start" class="pin">B</text>
+<path d="M580.0 1111.0 L566.0 1111.0"/>
+<text x="563" y="1114" text-anchor="end" class="net">GND</text>
+<text x="585" y="1114" text-anchor="start" class="pin">GND</text>
+<path d="M770.0 1081.0 L784.0 1081.0"/>
+<text x="787" y="1084" text-anchor="start" class="net">Q2_ON</text>
+<text x="765" y="1084" text-anchor="end" class="pin">Y</text>
+<path d="M770.0 1096.0 L784.0 1096.0"/>
+<text x="787" y="1099" text-anchor="start" class="net">+3V3</text>
+<text x="765" y="1099" text-anchor="end" class="pin">VCC</text>
+<g class="">
+<path d="M124.0 1201.0 L145.0 1201.0"/>
+<path d="M145.0 1192.0 L145.0 1210.0"/>
+<path d="M151.0 1192.0 L151.0 1210.0"/>
+<path d="M151.0 1201.0 L172.0 1201.0"/>
+<text x="121" y="1205" text-anchor="end" class="net">+3V3</text>
+<text x="175" y="1205" text-anchor="start" class="net">GND</text>
+<text x="148" y="1188" text-anchor="middle" class="ref">C57, C58</text>
+<text x="148" y="1221" text-anchor="middle" class="does">0.1uF 25V</text>
+</g>
+<g class="">
+<path d="M374.0 1201.0 L385.0 1201.0"/>
+<rect x="385" y="1195" width="26" height="12"/>
+<path d="M411.0 1201.0 L422.0 1201.0"/>
+<text x="371" y="1205" text-anchor="end" class="net">BRAKE_OK</text>
+<text x="425" y="1205" text-anchor="start" class="net">GND</text>
+<text x="398" y="1188" text-anchor="middle" class="ref">R62</text>
+<text x="398" y="1221" text-anchor="middle" class="does">10k</text>
+</g>
+<g class="">
+<path d="M624.0 1201.0 L635.0 1201.0"/>
+<rect x="635" y="1195" width="26" height="12"/>
+<path d="M661.0 1201.0 L672.0 1201.0"/>
+<text x="621" y="1205" text-anchor="end" class="net">CLOSE</text>
+<text x="675" y="1205" text-anchor="start" class="net">GND</text>
+<text x="648" y="1188" text-anchor="middle" class="ref">R63</text>
+<text x="648" y="1221" text-anchor="middle" class="does">10k</text>
+</g>
+<g class="">
+<path d="M874.0 1201.0 L885.0 1201.0"/>
+<rect x="885" y="1195" width="26" height="12"/>
+<path d="M911.0 1201.0 L922.0 1201.0"/>
+<text x="871" y="1205" text-anchor="end" class="net">BRAKE_B</text>
+<text x="925" y="1205" text-anchor="start" class="net">GND</text>
+<text x="898" y="1188" text-anchor="middle" class="ref">R64</text>
+<text x="898" y="1221" text-anchor="middle" class="does">10k</text>
+</g>
+<g class="">
+<path d="M1124.0 1201.0 L1135.0 1201.0"/>
+<rect x="1135" y="1195" width="26" height="12"/>
+<path d="M1161.0 1201.0 L1172.0 1201.0"/>
+<text x="1121" y="1205" text-anchor="end" class="net">Q3_ON</text>
+<text x="1175" y="1205" text-anchor="start" class="net">GND</text>
+<text x="1148" y="1188" text-anchor="middle" class="ref">R65</text>
+<text x="1148" y="1221" text-anchor="middle" class="does">10k</text>
+</g>
+<g class="">
+<path d="M1374.0 1201.0 L1385.0 1201.0"/>
+<rect x="1385" y="1195" width="26" height="12"/>
+<path d="M1411.0 1201.0 L1422.0 1201.0"/>
+<text x="1371" y="1205" text-anchor="end" class="net">WD_PULSE</text>
+<text x="1425" y="1205" text-anchor="start" class="net">GND</text>
+<text x="1398" y="1188" text-anchor="middle" class="ref">R66</text>
+<text x="1398" y="1221" text-anchor="middle" class="does">10k</text>
+</g>
+<path class="rule" d="M30 1247 H1530"/>
+<text x="30" y="1267" text-anchor="start" class="block">processor</text>
+<rect x="150" y="1283" width="190" height="449" class=""/>
+<text x="245" y="1297" text-anchor="middle" class="ref">U1  STM32G474CEU6</text>
+<text x="245" y="1309" text-anchor="middle" class="does">runs the leg. Chosen because 36 signals,</text>
+<text x="245" y="1320" text-anchor="middle" class="does">two data lines (it has three), four</text>
+<text x="245" y="1331" text-anchor="middle" class="does">serial ports, one fast port and ten</text>
+<text x="245" y="1342" text-anchor="middle" class="does">voltage inputs fill its 48 legs exactly,</text>
+<text x="245" y="1353" text-anchor="middle" class="does">and because both motor drives use the</text>
+<text x="245" y="1364" text-anchor="middle" class="does">same family: one set of tools</text>
+<path d="M150.0 1375.0 L136.0 1375.0"/>
+<text x="133" y="1378" text-anchor="end" class="net">+3V3</text>
+<text x="155" y="1378" text-anchor="start" class="pin">VBAT</text>
+<path d="M150.0 1390.0 L136.0 1390.0"/>
+<text x="133" y="1393" text-anchor="end" class="net">FAN_LEFT_SPEED</text>
+<text x="155" y="1393" text-anchor="start" class="pin">PC13</text>
+<path d="M150.0 1405.0 L136.0 1405.0"/>
+<text x="133" y="1408" text-anchor="end" class="net">SHAKE</text>
+<text x="155" y="1408" text-anchor="start" class="pin">PC14</text>
+<path d="M150.0 1420.0 L136.0 1420.0"/>
+<text x="133" y="1423" text-anchor="end" class="net">WD_PULSE</text>
+<text x="155" y="1423" text-anchor="start" class="pin">PC15</text>
+<path d="M150.0 1435.0 L136.0 1435.0"/>
+<text x="133" y="1438" text-anchor="end" class="net">XTAL_IN</text>
+<text x="155" y="1438" text-anchor="start" class="pin">PF0</text>
+<path d="M150.0 1450.0 L136.0 1450.0"/>
+<text x="133" y="1453" text-anchor="end" class="net">XTAL_OUT</text>
+<text x="155" y="1453" text-anchor="start" class="pin">PF1</text>
+<path d="M150.0 1465.0 L136.0 1465.0"/>
+<text x="133" y="1468" text-anchor="end" class="net">RESET</text>
+<text x="155" y="1468" text-anchor="start" class="pin">NRST</text>
+<path d="M150.0 1480.0 L136.0 1480.0"/>
+<text x="133" y="1483" text-anchor="end" class="net">HEAT_1</text>
+<text x="155" y="1483" text-anchor="start" class="pin">PA0</text>
+<path d="M150.0 1495.0 L136.0 1495.0"/>
+<text x="133" y="1498" text-anchor="end" class="net">HEAT_2</text>
+<text x="155" y="1498" text-anchor="start" class="pin">PA1</text>
+<path d="M150.0 1510.0 L136.0 1510.0"/>
+<text x="133" y="1513" text-anchor="end" class="net">RADIO_TX</text>
+<text x="155" y="1513" text-anchor="start" class="pin">PA2</text>
+<path d="M150.0 1525.0 L136.0 1525.0"/>
+<text x="133" y="1528" text-anchor="end" class="net">RADIO_RX</text>
+<text x="155" y="1528" text-anchor="start" class="pin">PA3</text>
+<path d="M150.0 1540.0 L136.0 1540.0"/>
+<text x="133" y="1543" text-anchor="end" class="net">LOAD_P</text>
+<text x="155" y="1543" text-anchor="start" class="pin">PA4</text>
+<path d="M150.0 1555.0 L136.0 1555.0"/>
+<text x="133" y="1558" text-anchor="end" class="net">LOAD_N</text>
+<text x="155" y="1558" text-anchor="start" class="pin">PA5</text>
+<path d="M150.0 1570.0 L136.0 1570.0"/>
+<text x="133" y="1573" text-anchor="end" class="net">BEEP</text>
+<text x="155" y="1573" text-anchor="start" class="pin">PA6</text>
+<path d="M150.0 1585.0 L136.0 1585.0"/>
+<text x="133" y="1588" text-anchor="end" class="net">Q3_ON</text>
+<text x="155" y="1588" text-anchor="start" class="pin">PA7</text>
+<path d="M150.0 1600.0 L136.0 1600.0"/>
+<text x="133" y="1603" text-anchor="end" class="net">COIL_I</text>
+<text x="155" y="1603" text-anchor="start" class="pin">PC4</text>
+<path d="M150.0 1615.0 L136.0 1615.0"/>
+<text x="133" y="1618" text-anchor="end" class="net">SEE_A</text>
+<text x="155" y="1618" text-anchor="start" class="pin">PB0</text>
+<path d="M150.0 1630.0 L136.0 1630.0"/>
+<text x="133" y="1633" text-anchor="end" class="net">SEE_B</text>
+<text x="155" y="1633" text-anchor="start" class="pin">PB1</text>
+<path d="M150.0 1645.0 L136.0 1645.0"/>
+<text x="133" y="1648" text-anchor="end" class="net">VBAT_SEE</text>
+<text x="155" y="1648" text-anchor="start" class="pin">PB2</text>
+<path d="M150.0 1660.0 L136.0 1660.0"/>
+<text x="133" y="1663" text-anchor="end" class="net">+3V3</text>
+<text x="155" y="1663" text-anchor="start" class="pin">VREF+</text>
+<path d="M150.0 1675.0 L136.0 1675.0"/>
+<text x="133" y="1678" text-anchor="end" class="net">+3V3</text>
+<text x="155" y="1678" text-anchor="start" class="pin">VDDA</text>
+<path d="M150.0 1690.0 L136.0 1690.0"/>
+<text x="133" y="1693" text-anchor="end" class="net">ANKLE_TX</text>
+<text x="155" y="1693" text-anchor="start" class="pin">PB10</text>
+<path d="M150.0 1705.0 L136.0 1705.0"/>
+<text x="133" y="1708" text-anchor="end" class="net">+3V3</text>
+<text x="155" y="1708" text-anchor="start" class="pin">VDD ×3</text>
+<path d="M150.0 1720.0 L136.0 1720.0"/>
+<text x="133" y="1723" text-anchor="end" class="net">ANKLE_RX</text>
+<text x="155" y="1723" text-anchor="start" class="pin">PB11</text>
+<path d="M340.0 1375.0 L354.0 1375.0"/>
+<text x="357" y="1378" text-anchor="start" class="net">CAN_NODE_RX</text>
+<text x="335" y="1378" text-anchor="end" class="pin">PB12</text>
+<path d="M340.0 1390.0 L354.0 1390.0"/>
+<text x="357" y="1393" text-anchor="start" class="net">CAN_NODE_TX</text>
+<text x="335" y="1393" text-anchor="end" class="pin">PB13</text>
+<path d="M340.0 1405.0 L354.0 1405.0"/>
+<text x="357" y="1408" text-anchor="start" class="net">HEAT_3</text>
+<text x="335" y="1408" text-anchor="end" class="pin">PB14</text>
+<path d="M340.0 1420.0 L354.0 1420.0"/>
+<text x="357" y="1423" text-anchor="start" class="net">HEAT_4</text>
+<text x="335" y="1423" text-anchor="end" class="pin">PB15</text>
+<path d="M340.0 1435.0 L354.0 1435.0"/>
+<text x="357" y="1438" text-anchor="start" class="net">BRAKE_B</text>
+<text x="335" y="1438" text-anchor="end" class="pin">PC6</text>
+<path d="M340.0 1450.0 L354.0 1450.0"/>
+<text x="357" y="1453" text-anchor="start" class="net">CLOSE</text>
+<text x="335" y="1453" text-anchor="end" class="pin">PA8</text>
+<path d="M340.0 1465.0 L354.0 1465.0"/>
+<text x="357" y="1468" text-anchor="start" class="net">KNEE_TX</text>
+<text x="335" y="1468" text-anchor="end" class="pin">PA9</text>
+<path d="M340.0 1480.0 L354.0 1480.0"/>
+<text x="357" y="1483" text-anchor="start" class="net">KNEE_RX</text>
+<text x="335" y="1483" text-anchor="end" class="pin">PA10</text>
+<path d="M340.0 1495.0 L354.0 1495.0"/>
+<text x="357" y="1498" text-anchor="start" class="net">CAN_DRV_RX</text>
+<text x="335" y="1498" text-anchor="end" class="pin">PA11</text>
+<path d="M340.0 1510.0 L354.0 1510.0"/>
+<text x="357" y="1513" text-anchor="start" class="net">CAN_DRV_TX</text>
+<text x="335" y="1513" text-anchor="end" class="pin">PA12</text>
+<path d="M340.0 1525.0 L354.0 1525.0"/>
+<text x="357" y="1528" text-anchor="start" class="net">SWDIO</text>
+<text x="335" y="1528" text-anchor="end" class="pin">PA13</text>
+<path d="M340.0 1540.0 L354.0 1540.0"/>
+<text x="357" y="1543" text-anchor="start" class="net">SWCLK</text>
+<text x="335" y="1543" text-anchor="end" class="pin">PA14</text>
+<path d="M340.0 1555.0 L354.0 1555.0"/>
+<text x="357" y="1558" text-anchor="start" class="net">SEL_MOVE</text>
+<text x="335" y="1558" text-anchor="end" class="pin">PA15</text>
+<path d="M340.0 1570.0 L354.0 1570.0"/>
+<text x="357" y="1573" text-anchor="start" class="net">LINE_TX</text>
+<text x="335" y="1573" text-anchor="end" class="pin">PC10</text>
+<path d="M340.0 1585.0 L354.0 1585.0"/>
+<text x="357" y="1588" text-anchor="start" class="net">LINE_RX</text>
+<text x="335" y="1588" text-anchor="end" class="pin">PC11</text>
+<path d="M340.0 1600.0 L354.0 1600.0"/>
+<text x="357" y="1603" text-anchor="start" class="net">SPI_CLK</text>
+<text x="335" y="1603" text-anchor="end" class="pin">PB3</text>
+<path d="M340.0 1615.0 L354.0 1615.0"/>
+<text x="357" y="1618" text-anchor="start" class="net">SPI_IN</text>
+<text x="335" y="1618" text-anchor="end" class="pin">PB4</text>
+<path d="M340.0 1630.0 L354.0 1630.0"/>
+<text x="357" y="1633" text-anchor="start" class="net">SPI_OUT</text>
+<text x="335" y="1633" text-anchor="end" class="pin">PB5</text>
+<path d="M340.0 1645.0 L354.0 1645.0"/>
+<text x="357" y="1648" text-anchor="start" class="net">SEL_AIR</text>
+<text x="335" y="1648" text-anchor="end" class="pin">PB6</text>
+<path d="M340.0 1660.0 L354.0 1660.0"/>
+<text x="357" y="1663" text-anchor="start" class="net">FAN_ORDER</text>
+<text x="335" y="1663" text-anchor="end" class="pin">PB7</text>
+<path d="M340.0 1675.0 L354.0 1675.0"/>
+<text x="357" y="1678" text-anchor="start" class="net">BOOT</text>
+<text x="335" y="1678" text-anchor="end" class="pin">PB8-BOOT0</text>
+<path d="M340.0 1690.0 L354.0 1690.0"/>
+<text x="357" y="1693" text-anchor="start" class="net">FAN_RIGHT_SPEED</text>
+<text x="335" y="1693" text-anchor="end" class="pin">PB9</text>
+<path d="M340.0 1705.0 L354.0 1705.0"/>
+<text x="357" y="1708" text-anchor="start" class="net">GND</text>
+<text x="335" y="1708" text-anchor="end" class="pin">VSS</text>
+<rect x="580" y="1283" width="190" height="75" class=""/>
+<text x="675" y="1297" text-anchor="middle" class="ref">Y1  24 MHz, 3.2 x 2.5</text>
+<text x="675" y="1309" text-anchor="middle" class="does">clock: the data lines need one steadier</text>
+<text x="675" y="1320" text-anchor="middle" class="does">than the chip&#x27;s own</text>
+<path d="M580.0 1331.0 L566.0 1331.0"/>
+<text x="563" y="1334" text-anchor="end" class="net">XTAL_IN</text>
+<text x="585" y="1334" text-anchor="start" class="pin">1</text>
+<path d="M580.0 1346.0 L566.0 1346.0"/>
+<text x="563" y="1349" text-anchor="end" class="net">GND</text>
+<text x="585" y="1349" text-anchor="start" class="pin">case ×2</text>
+<path d="M770.0 1331.0 L784.0 1331.0"/>
+<text x="787" y="1334" text-anchor="start" class="net">XTAL_OUT</text>
+<text x="765" y="1334" text-anchor="end" class="pin">2</text>
+<rect x="1010" y="1283" width="190" height="101" class=""/>
+<text x="1105" y="1297" text-anchor="middle" class="ref">TP1  5 pads</text>
+<text x="1105" y="1309" text-anchor="middle" class="does">five gold pads for loading the program;</text>
+<text x="1105" y="1320" text-anchor="middle" class="does">two of the pads drawn become the</text>
+<text x="1105" y="1331" text-anchor="middle" class="does">vibration motor&#x27;s</text>
+<path d="M1010.0 1342.0 L996.0 1342.0"/>
+<text x="993" y="1345" text-anchor="end" class="net">+3V3</text>
+<text x="1015" y="1345" text-anchor="start" class="pin">3.3 V</text>
+<path d="M1010.0 1357.0 L996.0 1357.0"/>
+<text x="993" y="1360" text-anchor="end" class="net">SWDIO</text>
+<text x="1015" y="1360" text-anchor="start" class="pin">SWDIO</text>
+<path d="M1010.0 1372.0 L996.0 1372.0"/>
+<text x="993" y="1375" text-anchor="end" class="net">SWCLK</text>
+<text x="1015" y="1375" text-anchor="start" class="pin">SWCLK</text>
+<path d="M1200.0 1342.0 L1214.0 1342.0"/>
+<text x="1217" y="1345" text-anchor="start" class="net">RESET</text>
+<text x="1195" y="1345" text-anchor="end" class="pin">reset</text>
+<path d="M1200.0 1357.0 L1214.0 1357.0"/>
+<text x="1217" y="1360" text-anchor="start" class="net">GND</text>
+<text x="1195" y="1360" text-anchor="end" class="pin">ground</text>
+<rect x="150" y="1746" width="190" height="75" class=""/>
+<text x="245" y="1760" text-anchor="middle" class="ref">U3  STM32WB5MMG</text>
+<text x="245" y="1772" text-anchor="middle" class="does">radio to the wearer&#x27;s telephone and the</text>
+<text x="245" y="1783" text-anchor="middle" class="does">workshop</text>
+<path d="M150.0 1794.0 L136.0 1794.0"/>
+<text x="133" y="1797" text-anchor="end" class="net">+3V3</text>
+<text x="155" y="1797" text-anchor="start" class="pin">VDD</text>
+<path d="M150.0 1809.0 L136.0 1809.0"/>
+<text x="133" y="1812" text-anchor="end" class="net">GND</text>
+<text x="155" y="1812" text-anchor="start" class="pin">VSS</text>
+<path d="M340.0 1794.0 L354.0 1794.0"/>
+<text x="357" y="1797" text-anchor="start" class="net">RADIO_TX</text>
+<text x="335" y="1797" text-anchor="end" class="pin">in</text>
+<path d="M340.0 1809.0 L354.0 1809.0"/>
+<text x="357" y="1812" text-anchor="start" class="net">RADIO_RX</text>
+<text x="335" y="1812" text-anchor="end" class="pin">out</text>
+<g class="">
+<path d="M124.0 1851.0 L145.0 1851.0"/>
+<path d="M145.0 1842.0 L145.0 1860.0"/>
+<path d="M151.0 1842.0 L151.0 1860.0"/>
+<path d="M151.0 1851.0 L172.0 1851.0"/>
+<text x="121" y="1855" text-anchor="end" class="net">+3V3</text>
+<text x="175" y="1855" text-anchor="start" class="net">GND</text>
+<text x="148" y="1838" text-anchor="middle" class="ref">C80, C81, C82</text>
+<text x="148" y="1871" text-anchor="middle" class="does">0.1uF 25V</text>
+</g>
+<g class="">
+<path d="M374.0 1851.0 L395.0 1851.0"/>
+<path d="M395.0 1842.0 L395.0 1860.0"/>
+<path d="M401.0 1842.0 L401.0 1860.0"/>
+<path d="M401.0 1851.0 L422.0 1851.0"/>
+<text x="371" y="1855" text-anchor="end" class="net">+3V3</text>
+<text x="425" y="1855" text-anchor="start" class="net">GND</text>
+<text x="398" y="1838" text-anchor="middle" class="ref">C84, C89</text>
+<text x="398" y="1871" text-anchor="middle" class="does">1uF 25V</text>
+</g>
+<g class="">
+<path d="M624.0 1851.0 L645.0 1851.0"/>
+<path d="M645.0 1842.0 L645.0 1860.0"/>
+<path d="M651.0 1842.0 L651.0 1860.0"/>
+<path d="M651.0 1851.0 L672.0 1851.0"/>
+<text x="621" y="1855" text-anchor="end" class="net">+3V3</text>
+<text x="675" y="1855" text-anchor="start" class="net">GND</text>
+<text x="648" y="1838" text-anchor="middle" class="ref">C85</text>
+<text x="648" y="1871" text-anchor="middle" class="does">4.7uF 10V</text>
+</g>
+<g class="">
+<path d="M874.0 1851.0 L895.0 1851.0"/>
+<path d="M895.0 1842.0 L895.0 1860.0"/>
+<path d="M901.0 1842.0 L901.0 1860.0"/>
+<path d="M901.0 1851.0 L922.0 1851.0"/>
+<text x="871" y="1855" text-anchor="end" class="net">XTAL_IN</text>
+<text x="925" y="1855" text-anchor="start" class="net">GND</text>
+<text x="898" y="1838" text-anchor="middle" class="ref">C86</text>
+<text x="898" y="1871" text-anchor="middle" class="does">10pF 50V</text>
+</g>
+<g class="">
+<path d="M1124.0 1851.0 L1145.0 1851.0"/>
+<path d="M1145.0 1842.0 L1145.0 1860.0"/>
+<path d="M1151.0 1842.0 L1151.0 1860.0"/>
+<path d="M1151.0 1851.0 L1172.0 1851.0"/>
+<text x="1121" y="1855" text-anchor="end" class="net">XTAL_OUT</text>
+<text x="1175" y="1855" text-anchor="start" class="net">GND</text>
+<text x="1148" y="1838" text-anchor="middle" class="ref">C87</text>
+<text x="1148" y="1871" text-anchor="middle" class="does">10pF 50V</text>
+</g>
+<g class="">
+<path d="M1374.0 1851.0 L1395.0 1851.0"/>
+<path d="M1395.0 1842.0 L1395.0 1860.0"/>
+<path d="M1401.0 1842.0 L1401.0 1860.0"/>
+<path d="M1401.0 1851.0 L1422.0 1851.0"/>
+<text x="1371" y="1855" text-anchor="end" class="net">RESET</text>
+<text x="1425" y="1855" text-anchor="start" class="net">GND</text>
+<text x="1398" y="1838" text-anchor="middle" class="ref">C88</text>
+<text x="1398" y="1871" text-anchor="middle" class="does">0.1uF 25V</text>
+</g>
+<g class="">
+<path d="M124.0 1899.0 L135.0 1899.0"/>
+<rect x="135" y="1893" width="26" height="12"/>
+<path d="M161.0 1899.0 L172.0 1899.0"/>
+<text x="121" y="1903" text-anchor="end" class="net">BOOT</text>
+<text x="175" y="1903" text-anchor="start" class="net">GND</text>
+<text x="148" y="1886" text-anchor="middle" class="ref">R92</text>
+<text x="148" y="1919" text-anchor="middle" class="does">10k</text>
+</g>
+<g class="">
+<path d="M374.0 1899.0 L385.0 1899.0"/>
+<rect x="385" y="1893" width="26" height="12"/>
+<path d="M411.0 1899.0 L422.0 1899.0"/>
+<text x="371" y="1903" text-anchor="end" class="net">VBAT</text>
+<text x="425" y="1903" text-anchor="start" class="net">VBAT_SEE</text>
+<text x="398" y="1886" text-anchor="middle" class="ref">R90</text>
+<text x="398" y="1919" text-anchor="middle" class="does">100k 0805</text>
+</g>
+<g class="">
+<path d="M624.0 1899.0 L635.0 1899.0"/>
+<rect x="635" y="1893" width="26" height="12"/>
+<path d="M661.0 1899.0 L672.0 1899.0"/>
+<text x="621" y="1903" text-anchor="end" class="net">VBAT_SEE</text>
+<text x="675" y="1903" text-anchor="start" class="net">GND</text>
+<text x="648" y="1886" text-anchor="middle" class="ref">R91</text>
+<text x="648" y="1919" text-anchor="middle" class="does">4.02k</text>
+</g>
+<path class="rule" d="M30 1945 H1530"/>
+<text x="30" y="1965" text-anchor="start" class="block">sensors</text>
+<rect x="150" y="1981" width="190" height="101" class=""/>
+<text x="245" y="1995" text-anchor="middle" class="ref">U12  TLV75533PDBV</text>
+<text x="245" y="2007" text-anchor="middle" class="does">supply of the knee plug alone: a cable</text>
+<text x="245" y="2018" text-anchor="middle" class="does">chafed to ground dims only this sensor,</text>
+<text x="245" y="2029" text-anchor="middle" class="does">not the board</text>
+<path d="M150.0 2040.0 L136.0 2040.0"/>
+<text x="133" y="2043" text-anchor="end" class="net">+5V</text>
+<text x="155" y="2043" text-anchor="start" class="pin">IN</text>
+<path d="M150.0 2055.0 L136.0 2055.0"/>
+<text x="133" y="2058" text-anchor="end" class="net">GND</text>
+<text x="155" y="2058" text-anchor="start" class="pin">GND</text>
+<path d="M150.0 2070.0 L136.0 2070.0"/>
+<text x="133" y="2073" text-anchor="end" class="net">+5V</text>
+<text x="155" y="2073" text-anchor="start" class="pin">EN</text>
+<path d="M340.0 2040.0 L354.0 2040.0"/>
+<text x="357" y="2043" text-anchor="start" class="open">open</text>
+<text x="335" y="2043" text-anchor="end" class="pin">NC</text>
+<path d="M340.0 2055.0 L354.0 2055.0"/>
+<text x="357" y="2058" text-anchor="start" class="net">+3V3_KNEE</text>
+<text x="335" y="2058" text-anchor="end" class="pin">OUT</text>
+<rect x="580" y="1981" width="190" height="101" class=""/>
+<text x="675" y="1995" text-anchor="middle" class="ref">U13  TLV75533PDBV</text>
+<text x="675" y="2007" text-anchor="middle" class="does">supply of the ankle plug alone: a cable</text>
+<text x="675" y="2018" text-anchor="middle" class="does">chafed to ground dims only this sensor,</text>
+<text x="675" y="2029" text-anchor="middle" class="does">not the board</text>
+<path d="M580.0 2040.0 L566.0 2040.0"/>
+<text x="563" y="2043" text-anchor="end" class="net">+5V</text>
+<text x="585" y="2043" text-anchor="start" class="pin">IN</text>
+<path d="M580.0 2055.0 L566.0 2055.0"/>
+<text x="563" y="2058" text-anchor="end" class="net">GND</text>
+<text x="585" y="2058" text-anchor="start" class="pin">GND</text>
+<path d="M580.0 2070.0 L566.0 2070.0"/>
+<text x="563" y="2073" text-anchor="end" class="net">+5V</text>
+<text x="585" y="2073" text-anchor="start" class="pin">EN</text>
+<path d="M770.0 2040.0 L784.0 2040.0"/>
+<text x="787" y="2043" text-anchor="start" class="open">open</text>
+<text x="765" y="2043" text-anchor="end" class="pin">NC</text>
+<path d="M770.0 2055.0 L784.0 2055.0"/>
+<text x="787" y="2058" text-anchor="start" class="net">+3V3_ANKLE</text>
+<text x="765" y="2058" text-anchor="end" class="pin">OUT</text>
+<rect x="1010" y="1981" width="190" height="101" class=""/>
+<text x="1105" y="1995" text-anchor="middle" class="ref">U14  TLV75533PDBV</text>
+<text x="1105" y="2007" text-anchor="middle" class="does">supply of the load plug alone: a cable</text>
+<text x="1105" y="2018" text-anchor="middle" class="does">chafed to ground dims only this sensor,</text>
+<text x="1105" y="2029" text-anchor="middle" class="does">not the board</text>
+<path d="M1010.0 2040.0 L996.0 2040.0"/>
+<text x="993" y="2043" text-anchor="end" class="net">+5V</text>
+<text x="1015" y="2043" text-anchor="start" class="pin">IN</text>
+<path d="M1010.0 2055.0 L996.0 2055.0"/>
+<text x="993" y="2058" text-anchor="end" class="net">GND</text>
+<text x="1015" y="2058" text-anchor="start" class="pin">GND</text>
+<path d="M1010.0 2070.0 L996.0 2070.0"/>
+<text x="993" y="2073" text-anchor="end" class="net">+5V</text>
+<text x="1015" y="2073" text-anchor="start" class="pin">EN</text>
+<path d="M1200.0 2040.0 L1214.0 2040.0"/>
+<text x="1217" y="2043" text-anchor="start" class="open">open</text>
+<text x="1195" y="2043" text-anchor="end" class="pin">NC</text>
+<path d="M1200.0 2055.0 L1214.0 2055.0"/>
+<text x="1217" y="2058" text-anchor="start" class="net">+3V3_LOAD</text>
+<text x="1195" y="2058" text-anchor="end" class="pin">OUT</text>
+<rect x="150" y="2096" width="190" height="75" class=""/>
+<text x="245" y="2110" text-anchor="middle" class="ref">J2  4-way, pitch 1.25</text>
+<text x="245" y="2122" text-anchor="middle" class="does">knee angle: the board with three chips</text>
+<text x="245" y="2133" text-anchor="middle" class="does">and one processor</text>
+<path d="M150.0 2144.0 L136.0 2144.0"/>
+<text x="133" y="2147" text-anchor="end" class="net">+3V3_KNEE</text>
+<text x="155" y="2147" text-anchor="start" class="pin">3.3 V</text>
+<path d="M150.0 2159.0 L136.0 2159.0"/>
+<text x="133" y="2162" text-anchor="end" class="net">KNEE_RX</text>
+<text x="155" y="2162" text-anchor="start" class="pin">from the sensor</text>
+<path d="M340.0 2144.0 L354.0 2144.0"/>
+<text x="357" y="2147" text-anchor="start" class="net">KNEE_TX</text>
+<text x="335" y="2147" text-anchor="end" class="pin">to the sensor</text>
+<path d="M340.0 2159.0 L354.0 2159.0"/>
+<text x="357" y="2162" text-anchor="start" class="net">GND</text>
+<text x="335" y="2162" text-anchor="end" class="pin">ground</text>
+<rect x="580" y="2096" width="190" height="64" class=""/>
+<text x="675" y="2110" text-anchor="middle" class="ref">J6  6-way, pitch 1.25</text>
+<text x="675" y="2122" text-anchor="middle" class="does">ankle angle: the same kind of board</text>
+<path d="M580.0 2133.0 L566.0 2133.0"/>
+<text x="563" y="2136" text-anchor="end" class="net">+3V3_ANKLE</text>
+<text x="585" y="2136" text-anchor="start" class="pin">3.3 V ×2</text>
+<path d="M580.0 2148.0 L566.0 2148.0"/>
+<text x="563" y="2151" text-anchor="end" class="net">GND</text>
+<text x="585" y="2151" text-anchor="start" class="pin">ground ×2</text>
+<path d="M770.0 2133.0 L784.0 2133.0"/>
+<text x="787" y="2136" text-anchor="start" class="net">ANKLE_RX</text>
+<text x="765" y="2136" text-anchor="end" class="pin">from the sensor</text>
+<path d="M770.0 2148.0 L784.0 2148.0"/>
+<text x="787" y="2151" text-anchor="start" class="net">ANKLE_TX</text>
+<text x="765" y="2151" text-anchor="end" class="pin">to the sensor</text>
+<rect x="1010" y="2096" width="190" height="86" class=""/>
+<text x="1105" y="2110" text-anchor="middle" class="ref">J3  4-way, pitch 1.25</text>
+<text x="1105" y="2122" text-anchor="middle" class="does">load cell in the shank: two voltages</text>
+<text x="1105" y="2133" text-anchor="middle" class="does">that mirror each other; their sum stands</text>
+<text x="1105" y="2144" text-anchor="middle" class="does">still, so a torn wire shows</text>
+<path d="M1010.0 2155.0 L996.0 2155.0"/>
+<text x="993" y="2158" text-anchor="end" class="net">+3V3_LOAD</text>
+<text x="1015" y="2158" text-anchor="start" class="pin">supply</text>
+<path d="M1010.0 2170.0 L996.0 2170.0"/>
+<text x="993" y="2173" text-anchor="end" class="net">LOAD_P</text>
+<text x="1015" y="2173" text-anchor="start" class="pin">signal up</text>
+<path d="M1200.0 2155.0 L1214.0 2155.0"/>
+<text x="1217" y="2158" text-anchor="start" class="net">LOAD_N</text>
+<text x="1195" y="2158" text-anchor="end" class="pin">signal down</text>
+<path d="M1200.0 2170.0 L1214.0 2170.0"/>
+<text x="1217" y="2173" text-anchor="start" class="net">GND</text>
+<text x="1195" y="2173" text-anchor="end" class="pin">ground</text>
+<rect x="150" y="2196" width="190" height="79" class=""/>
+<text x="245" y="2210" text-anchor="middle" class="ref">J8  6-way, pitch 1.25</text>
+<text x="245" y="2222" text-anchor="middle" class="does">four warmth beads with one common ground</text>
+<path d="M150.0 2233.0 L136.0 2233.0"/>
+<text x="133" y="2236" text-anchor="end" class="net">HEAT_1</text>
+<text x="155" y="2236" text-anchor="start" class="pin">frame left</text>
+<path d="M150.0 2248.0 L136.0 2248.0"/>
+<text x="133" y="2251" text-anchor="end" class="net">HEAT_2</text>
+<text x="155" y="2251" text-anchor="start" class="pin">frame right</text>
+<path d="M150.0 2263.0 L136.0 2263.0"/>
+<text x="133" y="2266" text-anchor="end" class="net">HEAT_3</text>
+<text x="155" y="2266" text-anchor="start" class="pin">ankle drive</text>
+<path d="M340.0 2233.0 L354.0 2233.0"/>
+<text x="357" y="2236" text-anchor="start" class="net">HEAT_4</text>
+<text x="335" y="2236" text-anchor="end" class="pin">knee drive</text>
+<path d="M340.0 2248.0 L354.0 2248.0"/>
+<text x="357" y="2251" text-anchor="start" class="net">GND</text>
+<text x="335" y="2251" text-anchor="end" class="pin">ground</text>
+<path d="M340.0 2263.0 L354.0 2263.0"/>
+<text x="357" y="2266" text-anchor="start" class="open">open</text>
+<text x="335" y="2266" text-anchor="end" class="pin">spare</text>
+<rect x="580" y="2196" width="190" height="124" class=""/>
+<text x="675" y="2210" text-anchor="middle" class="ref">U4  LSM6DSO32</text>
+<text x="675" y="2222" text-anchor="middle" class="does">motion sensor of the shank, up to 32 g</text>
+<path d="M580.0 2233.0 L566.0 2233.0"/>
+<text x="563" y="2236" text-anchor="end" class="net">SPI_IN</text>
+<text x="585" y="2236" text-anchor="start" class="pin">SDO</text>
+<path d="M580.0 2248.0 L566.0 2248.0"/>
+<text x="563" y="2251" text-anchor="end" class="net">GND</text>
+<text x="585" y="2251" text-anchor="start" class="pin">SDx</text>
+<path d="M580.0 2263.0 L566.0 2263.0"/>
+<text x="563" y="2266" text-anchor="end" class="net">GND</text>
+<text x="585" y="2266" text-anchor="start" class="pin">SCx</text>
+<path d="M580.0 2278.0 L566.0 2278.0"/>
+<text x="563" y="2281" text-anchor="end" class="open">open</text>
+<text x="585" y="2281" text-anchor="start" class="pin">INT1</text>
+<path d="M580.0 2293.0 L566.0 2293.0"/>
+<text x="563" y="2296" text-anchor="end" class="net">+3V3</text>
+<text x="585" y="2296" text-anchor="start" class="pin">VDDIO</text>
+<path d="M580.0 2308.0 L566.0 2308.0"/>
+<text x="563" y="2311" text-anchor="end" class="net">GND</text>
+<text x="585" y="2311" text-anchor="start" class="pin">GND ×2</text>
+<path d="M770.0 2233.0 L784.0 2233.0"/>
+<text x="787" y="2236" text-anchor="start" class="net">+3V3</text>
+<text x="765" y="2236" text-anchor="end" class="pin">VDD</text>
+<path d="M770.0 2248.0 L784.0 2248.0"/>
+<text x="787" y="2251" text-anchor="start" class="open">open</text>
+<text x="765" y="2251" text-anchor="end" class="pin">INT2</text>
+<path d="M770.0 2263.0 L784.0 2263.0"/>
+<text x="787" y="2266" text-anchor="start" class="open">open</text>
+<text x="765" y="2266" text-anchor="end" class="pin">NC ×2</text>
+<path d="M770.0 2278.0 L784.0 2278.0"/>
+<text x="787" y="2281" text-anchor="start" class="net">SEL_MOVE</text>
+<text x="765" y="2281" text-anchor="end" class="pin">CS</text>
+<path d="M770.0 2293.0 L784.0 2293.0"/>
+<text x="787" y="2296" text-anchor="start" class="net">SPI_CLK</text>
+<text x="765" y="2296" text-anchor="end" class="pin">SCL</text>
+<path d="M770.0 2308.0 L784.0 2308.0"/>
+<text x="787" y="2311" text-anchor="start" class="net">SPI_OUT</text>
+<text x="765" y="2311" text-anchor="end" class="pin">SDA</text>
+<rect x="1010" y="2196" width="190" height="120" class=""/>
+<text x="1105" y="2210" text-anchor="middle" class="ref">U11  LPS22HH</text>
+<text x="1105" y="2222" text-anchor="middle" class="does">air pressure in the duct: tells a closed</text>
+<text x="1105" y="2233" text-anchor="middle" class="does">inlet or a full filter</text>
+<path d="M1010.0 2244.0 L996.0 2244.0"/>
+<text x="993" y="2247" text-anchor="end" class="net">+3V3</text>
+<text x="1015" y="2247" text-anchor="start" class="pin">Vdd_IO</text>
+<path d="M1010.0 2259.0 L996.0 2259.0"/>
+<text x="993" y="2262" text-anchor="end" class="net">SPI_CLK</text>
+<text x="1015" y="2262" text-anchor="start" class="pin">SCL</text>
+<path d="M1010.0 2274.0 L996.0 2274.0"/>
+<text x="993" y="2277" text-anchor="end" class="net">GND</text>
+<text x="1015" y="2277" text-anchor="start" class="pin">RES</text>
+<path d="M1010.0 2289.0 L996.0 2289.0"/>
+<text x="993" y="2292" text-anchor="end" class="net">SPI_OUT</text>
+<text x="1015" y="2292" text-anchor="start" class="pin">SDI</text>
+<path d="M1010.0 2304.0 L996.0 2304.0"/>
+<text x="993" y="2307" text-anchor="end" class="net">SPI_IN</text>
+<text x="1015" y="2307" text-anchor="start" class="pin">SDO</text>
+<path d="M1200.0 2244.0 L1214.0 2244.0"/>
+<text x="1217" y="2247" text-anchor="start" class="net">SEL_AIR</text>
+<text x="1195" y="2247" text-anchor="end" class="pin">CS</text>
+<path d="M1200.0 2259.0 L1214.0 2259.0"/>
+<text x="1217" y="2262" text-anchor="start" class="open">open</text>
+<text x="1195" y="2262" text-anchor="end" class="pin">INT</text>
+<path d="M1200.0 2274.0 L1214.0 2274.0"/>
+<text x="1217" y="2277" text-anchor="start" class="net">GND</text>
+<text x="1195" y="2277" text-anchor="end" class="pin">GND ×2</text>
+<path d="M1200.0 2289.0 L1214.0 2289.0"/>
+<text x="1217" y="2292" text-anchor="start" class="net">+3V3</text>
+<text x="1195" y="2292" text-anchor="end" class="pin">VDD</text>
+<g class="">
+<path d="M124.0 2350.0 L145.0 2350.0"/>
+<path d="M145.0 2341.0 L145.0 2359.0"/>
+<path d="M151.0 2341.0 L151.0 2359.0"/>
+<path d="M151.0 2350.0 L172.0 2350.0"/>
+<text x="121" y="2354" text-anchor="end" class="net">+5V</text>
+<text x="175" y="2354" text-anchor="start" class="net">GND</text>
+<text x="148" y="2337" text-anchor="middle" class="ref">C42, C44, C46</text>
+<text x="148" y="2370" text-anchor="middle" class="does">1uF 25V</text>
+</g>
+<g class="">
+<path d="M374.0 2350.0 L395.0 2350.0"/>
+<path d="M395.0 2341.0 L395.0 2359.0"/>
+<path d="M401.0 2341.0 L401.0 2359.0"/>
+<path d="M401.0 2350.0 L422.0 2350.0"/>
+<text x="371" y="2354" text-anchor="end" class="net">+3V3_KNEE</text>
+<text x="425" y="2354" text-anchor="start" class="net">GND</text>
+<text x="398" y="2337" text-anchor="middle" class="ref">C43</text>
+<text x="398" y="2370" text-anchor="middle" class="does">1uF 25V</text>
+</g>
+<g class="">
+<path d="M624.0 2350.0 L645.0 2350.0"/>
+<path d="M645.0 2341.0 L645.0 2359.0"/>
+<path d="M651.0 2341.0 L651.0 2359.0"/>
+<path d="M651.0 2350.0 L672.0 2350.0"/>
+<text x="621" y="2354" text-anchor="end" class="net">+3V3_ANKLE</text>
+<text x="675" y="2354" text-anchor="start" class="net">GND</text>
+<text x="648" y="2337" text-anchor="middle" class="ref">C45</text>
+<text x="648" y="2370" text-anchor="middle" class="does">1uF 25V</text>
+</g>
+<g class="">
+<path d="M874.0 2350.0 L895.0 2350.0"/>
+<path d="M895.0 2341.0 L895.0 2359.0"/>
+<path d="M901.0 2341.0 L901.0 2359.0"/>
+<path d="M901.0 2350.0 L922.0 2350.0"/>
+<text x="871" y="2354" text-anchor="end" class="net">+3V3_LOAD</text>
+<text x="925" y="2354" text-anchor="start" class="net">GND</text>
+<text x="898" y="2337" text-anchor="middle" class="ref">C47</text>
+<text x="898" y="2370" text-anchor="middle" class="does">1uF 25V</text>
+</g>
+<g class="">
+<path d="M1124.0 2350.0 L1135.0 2350.0"/>
+<rect x="1135" y="2344" width="26" height="12"/>
+<path d="M1161.0 2350.0 L1172.0 2350.0"/>
+<text x="1121" y="2354" text-anchor="end" class="net">+3V3</text>
+<text x="1175" y="2354" text-anchor="start" class="net">HEAT_1</text>
+<text x="1148" y="2337" text-anchor="middle" class="ref">R71</text>
+<text x="1148" y="2370" text-anchor="middle" class="does">10k</text>
+</g>
+<g class="">
+<path d="M1374.0 2350.0 L1395.0 2350.0"/>
+<path d="M1395.0 2341.0 L1395.0 2359.0"/>
+<path d="M1401.0 2341.0 L1401.0 2359.0"/>
+<path d="M1401.0 2350.0 L1422.0 2350.0"/>
+<text x="1371" y="2354" text-anchor="end" class="net">HEAT_1</text>
+<text x="1425" y="2354" text-anchor="start" class="net">GND</text>
+<text x="1398" y="2337" text-anchor="middle" class="ref">C71</text>
+<text x="1398" y="2370" text-anchor="middle" class="does">0.1uF 25V</text>
+</g>
+<g class="">
+<path d="M124.0 2398.0 L135.0 2398.0"/>
+<rect x="135" y="2392" width="26" height="12"/>
+<path d="M161.0 2398.0 L172.0 2398.0"/>
+<text x="121" y="2402" text-anchor="end" class="net">+3V3</text>
+<text x="175" y="2402" text-anchor="start" class="net">HEAT_2</text>
+<text x="148" y="2385" text-anchor="middle" class="ref">R72</text>
+<text x="148" y="2418" text-anchor="middle" class="does">10k</text>
+</g>
+<g class="">
+<path d="M374.0 2398.0 L395.0 2398.0"/>
+<path d="M395.0 2389.0 L395.0 2407.0"/>
+<path d="M401.0 2389.0 L401.0 2407.0"/>
+<path d="M401.0 2398.0 L422.0 2398.0"/>
+<text x="371" y="2402" text-anchor="end" class="net">HEAT_2</text>
+<text x="425" y="2402" text-anchor="start" class="net">GND</text>
+<text x="398" y="2385" text-anchor="middle" class="ref">C72</text>
+<text x="398" y="2418" text-anchor="middle" class="does">0.1uF 25V</text>
+</g>
+<g class="">
+<path d="M624.0 2398.0 L635.0 2398.0"/>
+<rect x="635" y="2392" width="26" height="12"/>
+<path d="M661.0 2398.0 L672.0 2398.0"/>
+<text x="621" y="2402" text-anchor="end" class="net">+3V3</text>
+<text x="675" y="2402" text-anchor="start" class="net">HEAT_3</text>
+<text x="648" y="2385" text-anchor="middle" class="ref">R73</text>
+<text x="648" y="2418" text-anchor="middle" class="does">10k</text>
+</g>
+<g class="">
+<path d="M874.0 2398.0 L895.0 2398.0"/>
+<path d="M895.0 2389.0 L895.0 2407.0"/>
+<path d="M901.0 2389.0 L901.0 2407.0"/>
+<path d="M901.0 2398.0 L922.0 2398.0"/>
+<text x="871" y="2402" text-anchor="end" class="net">HEAT_3</text>
+<text x="925" y="2402" text-anchor="start" class="net">GND</text>
+<text x="898" y="2385" text-anchor="middle" class="ref">C73</text>
+<text x="898" y="2418" text-anchor="middle" class="does">0.1uF 25V</text>
+</g>
+<g class="">
+<path d="M1124.0 2398.0 L1135.0 2398.0"/>
+<rect x="1135" y="2392" width="26" height="12"/>
+<path d="M1161.0 2398.0 L1172.0 2398.0"/>
+<text x="1121" y="2402" text-anchor="end" class="net">+3V3</text>
+<text x="1175" y="2402" text-anchor="start" class="net">HEAT_4</text>
+<text x="1148" y="2385" text-anchor="middle" class="ref">R74</text>
+<text x="1148" y="2418" text-anchor="middle" class="does">10k</text>
+</g>
+<g class="">
+<path d="M1374.0 2398.0 L1395.0 2398.0"/>
+<path d="M1395.0 2389.0 L1395.0 2407.0"/>
+<path d="M1401.0 2389.0 L1401.0 2407.0"/>
+<path d="M1401.0 2398.0 L1422.0 2398.0"/>
+<text x="1371" y="2402" text-anchor="end" class="net">HEAT_4</text>
+<text x="1425" y="2402" text-anchor="start" class="net">GND</text>
+<text x="1398" y="2385" text-anchor="middle" class="ref">C74</text>
+<text x="1398" y="2418" text-anchor="middle" class="does">0.1uF 25V</text>
+</g>
+<g class="">
+<path d="M124.0 2446.0 L145.0 2446.0"/>
+<path d="M145.0 2437.0 L145.0 2455.0"/>
+<path d="M151.0 2437.0 L151.0 2455.0"/>
+<path d="M151.0 2446.0 L172.0 2446.0"/>
+<text x="121" y="2450" text-anchor="end" class="net">+3V3</text>
+<text x="175" y="2450" text-anchor="start" class="net">GND</text>
+<text x="148" y="2433" text-anchor="middle" class="ref">C48, C49</text>
+<text x="148" y="2466" text-anchor="middle" class="does">0.1uF 25V</text>
+</g>
+<path class="rule" d="M30 2492 H1530"/>
+<text x="30" y="2512" text-anchor="start" class="block">data lines</text>
+<rect x="150" y="2528" width="190" height="116" class=""/>
+<text x="245" y="2542" text-anchor="middle" class="ref">U7  TCAN1044AV</text>
+<text x="245" y="2554" text-anchor="middle" class="does">the line to both motor drives; this</text>
+<text x="245" y="2565" text-anchor="middle" class="does">board sits in its middle, so no closing</text>
+<text x="245" y="2576" text-anchor="middle" class="does">resistor here</text>
+<path d="M150.0 2587.0 L136.0 2587.0"/>
+<text x="133" y="2590" text-anchor="end" class="net">CAN_DRV_TX</text>
+<text x="155" y="2590" text-anchor="start" class="pin">TXD</text>
+<path d="M150.0 2602.0 L136.0 2602.0"/>
+<text x="133" y="2605" text-anchor="end" class="net">GND</text>
+<text x="155" y="2605" text-anchor="start" class="pin">GND</text>
+<path d="M150.0 2617.0 L136.0 2617.0"/>
+<text x="133" y="2620" text-anchor="end" class="net">+5V</text>
+<text x="155" y="2620" text-anchor="start" class="pin">VCC</text>
+<path d="M150.0 2632.0 L136.0 2632.0"/>
+<text x="133" y="2635" text-anchor="end" class="net">CAN_DRV_RX</text>
+<text x="155" y="2635" text-anchor="start" class="pin">RXD</text>
+<path d="M340.0 2587.0 L354.0 2587.0"/>
+<text x="357" y="2590" text-anchor="start" class="net">+3V3</text>
+<text x="335" y="2590" text-anchor="end" class="pin">VIO</text>
+<path d="M340.0 2602.0 L354.0 2602.0"/>
+<text x="357" y="2605" text-anchor="start" class="net">CAN_DRV_L</text>
+<text x="335" y="2605" text-anchor="end" class="pin">CANL</text>
+<path d="M340.0 2617.0 L354.0 2617.0"/>
+<text x="357" y="2620" text-anchor="start" class="net">CAN_DRV_H</text>
+<text x="335" y="2620" text-anchor="end" class="pin">CANH</text>
+<path d="M340.0 2632.0 L354.0 2632.0"/>
+<text x="357" y="2635" text-anchor="start" class="net">GND</text>
+<text x="335" y="2635" text-anchor="end" class="pin">STB</text>
+<rect x="580" y="2528" width="190" height="94" class=""/>
+<text x="675" y="2542" text-anchor="middle" class="ref">U9  TCAN1044AV</text>
+<text x="675" y="2554" text-anchor="middle" class="does">the line to the knee node</text>
+<path d="M580.0 2565.0 L566.0 2565.0"/>
+<text x="563" y="2568" text-anchor="end" class="net">CAN_NODE_TX</text>
+<text x="585" y="2568" text-anchor="start" class="pin">TXD</text>
+<path d="M580.0 2580.0 L566.0 2580.0"/>
+<text x="563" y="2583" text-anchor="end" class="net">GND</text>
+<text x="585" y="2583" text-anchor="start" class="pin">GND</text>
+<path d="M580.0 2595.0 L566.0 2595.0"/>
+<text x="563" y="2598" text-anchor="end" class="net">+5V</text>
+<text x="585" y="2598" text-anchor="start" class="pin">VCC</text>
+<path d="M580.0 2610.0 L566.0 2610.0"/>
+<text x="563" y="2613" text-anchor="end" class="net">CAN_NODE_RX</text>
+<text x="585" y="2613" text-anchor="start" class="pin">RXD</text>
+<path d="M770.0 2565.0 L784.0 2565.0"/>
+<text x="787" y="2568" text-anchor="start" class="net">+3V3</text>
+<text x="765" y="2568" text-anchor="end" class="pin">VIO</text>
+<path d="M770.0 2580.0 L784.0 2580.0"/>
+<text x="787" y="2583" text-anchor="start" class="net">CAN_NODE_L</text>
+<text x="765" y="2583" text-anchor="end" class="pin">CANL</text>
+<path d="M770.0 2595.0 L784.0 2595.0"/>
+<text x="787" y="2598" text-anchor="start" class="net">CAN_NODE_H</text>
+<text x="765" y="2598" text-anchor="end" class="pin">CANH</text>
+<path d="M770.0 2610.0 L784.0 2610.0"/>
+<text x="787" y="2613" text-anchor="start" class="net">GND</text>
+<text x="765" y="2613" text-anchor="end" class="pin">STB</text>
+<rect x="1010" y="2528" width="190" height="79" class=""/>
+<text x="1105" y="2542" text-anchor="middle" class="ref">J9  6-way, pitch 1.25</text>
+<text x="1105" y="2554" text-anchor="middle" class="does">to both drives, three wires each</text>
+<path d="M1010.0 2565.0 L996.0 2565.0"/>
+<text x="993" y="2568" text-anchor="end" class="net">CAN_DRV_H</text>
+<text x="1015" y="2568" text-anchor="start" class="pin">knee high</text>
+<path d="M1010.0 2580.0 L996.0 2580.0"/>
+<text x="993" y="2583" text-anchor="end" class="net">CAN_DRV_L</text>
+<text x="1015" y="2583" text-anchor="start" class="pin">knee low</text>
+<path d="M1010.0 2595.0 L996.0 2595.0"/>
+<text x="993" y="2598" text-anchor="end" class="net">GND</text>
+<text x="1015" y="2598" text-anchor="start" class="pin">knee ground</text>
+<path d="M1200.0 2565.0 L1214.0 2565.0"/>
+<text x="1217" y="2568" text-anchor="start" class="net">CAN_DRV_H</text>
+<text x="1195" y="2568" text-anchor="end" class="pin">ankle high</text>
+<path d="M1200.0 2580.0 L1214.0 2580.0"/>
+<text x="1217" y="2583" text-anchor="start" class="net">CAN_DRV_L</text>
+<text x="1195" y="2583" text-anchor="end" class="pin">ankle low</text>
+<path d="M1200.0 2595.0 L1214.0 2595.0"/>
+<text x="1217" y="2598" text-anchor="start" class="net">GND</text>
+<text x="1195" y="2598" text-anchor="end" class="pin">ankle ground</text>
+<rect x="150" y="2658" width="190" height="79" class=""/>
+<text x="245" y="2672" text-anchor="middle" class="ref">J1  5-way, pitch 1.25</text>
+<text x="245" y="2684" text-anchor="middle" class="does">to the knee node</text>
+<path d="M150.0 2695.0 L136.0 2695.0"/>
+<text x="133" y="2698" text-anchor="end" class="net">+5V</text>
+<text x="155" y="2698" text-anchor="start" class="pin">5 V</text>
+<path d="M150.0 2710.0 L136.0 2710.0"/>
+<text x="133" y="2713" text-anchor="end" class="net">GND</text>
+<text x="155" y="2713" text-anchor="start" class="pin">ground</text>
+<path d="M150.0 2725.0 L136.0 2725.0"/>
+<text x="133" y="2728" text-anchor="end" class="net">CAN_NODE_H</text>
+<text x="155" y="2728" text-anchor="start" class="pin">high</text>
+<path d="M340.0 2695.0 L354.0 2695.0"/>
+<text x="357" y="2698" text-anchor="start" class="net">CAN_NODE_L</text>
+<text x="335" y="2698" text-anchor="end" class="pin">low</text>
+<path d="M340.0 2710.0 L354.0 2710.0"/>
+<text x="357" y="2713" text-anchor="start" class="net">LINE</text>
+<text x="335" y="2713" text-anchor="end" class="pin">pack&#x27;s wire</text>
+<g class="">
+<path d="M124.0 2767.0 L145.0 2767.0"/>
+<path d="M145.0 2758.0 L145.0 2776.0"/>
+<path d="M151.0 2758.0 L151.0 2776.0"/>
+<path d="M151.0 2767.0 L172.0 2767.0"/>
+<text x="121" y="2771" text-anchor="end" class="net">+5V</text>
+<text x="175" y="2771" text-anchor="start" class="net">GND</text>
+<text x="148" y="2754" text-anchor="middle" class="ref">C60, C62</text>
+<text x="148" y="2787" text-anchor="middle" class="does">0.1uF 25V</text>
+</g>
+<g class="">
+<path d="M374.0 2767.0 L395.0 2767.0"/>
+<path d="M395.0 2758.0 L395.0 2776.0"/>
+<path d="M401.0 2758.0 L401.0 2776.0"/>
+<path d="M401.0 2767.0 L422.0 2767.0"/>
+<text x="371" y="2771" text-anchor="end" class="net">+3V3</text>
+<text x="425" y="2771" text-anchor="start" class="net">GND</text>
+<text x="398" y="2754" text-anchor="middle" class="ref">C61, C63</text>
+<text x="398" y="2787" text-anchor="middle" class="does">0.1uF 25V</text>
+</g>
+<g class="">
+<path d="M624.0 2767.0 L635.0 2767.0"/>
+<rect x="635" y="2761" width="26" height="12"/>
+<path d="M661.0 2767.0 L672.0 2767.0"/>
+<text x="621" y="2771" text-anchor="end" class="net">CAN_NODE_H</text>
+<text x="675" y="2771" text-anchor="start" class="net">CAN_NODE_L</text>
+<text x="648" y="2754" text-anchor="middle" class="ref">R70</text>
+<text x="648" y="2787" text-anchor="middle" class="does">120</text>
+</g>
+<path class="rule" d="M30 2813 H1530"/>
+<text x="30" y="2833" text-anchor="start" class="block">fans and alarms</text>
+<rect x="150" y="2849" width="190" height="64" class=""/>
+<text x="245" y="2863" text-anchor="middle" class="ref">J4  4-way, pitch 1.25</text>
+<text x="245" y="2875" text-anchor="middle" class="does">left fan</text>
+<path d="M150.0 2886.0 L136.0 2886.0"/>
+<text x="133" y="2889" text-anchor="end" class="net">+12V</text>
+<text x="155" y="2889" text-anchor="start" class="pin">12 V</text>
+<path d="M150.0 2901.0 L136.0 2901.0"/>
+<text x="133" y="2904" text-anchor="end" class="net">GND</text>
+<text x="155" y="2904" text-anchor="start" class="pin">ground</text>
+<path d="M340.0 2886.0 L354.0 2886.0"/>
+<text x="357" y="2889" text-anchor="start" class="net">FAN_LEFT_SPEED</text>
+<text x="335" y="2889" text-anchor="end" class="pin">speed signal</text>
+<path d="M340.0 2901.0 L354.0 2901.0"/>
+<text x="357" y="2904" text-anchor="start" class="net">FAN_ORDER</text>
+<text x="335" y="2904" text-anchor="end" class="pin">speed order, one for both fans</text>
+<rect x="580" y="2849" width="190" height="64" class=""/>
+<text x="675" y="2863" text-anchor="middle" class="ref">J7  4-way, pitch 1.25</text>
+<text x="675" y="2875" text-anchor="middle" class="does">right fan</text>
+<path d="M580.0 2886.0 L566.0 2886.0"/>
+<text x="563" y="2889" text-anchor="end" class="net">+12V</text>
+<text x="585" y="2889" text-anchor="start" class="pin">12 V</text>
+<path d="M580.0 2901.0 L566.0 2901.0"/>
+<text x="563" y="2904" text-anchor="end" class="net">GND</text>
+<text x="585" y="2904" text-anchor="start" class="pin">ground</text>
+<path d="M770.0 2886.0 L784.0 2886.0"/>
+<text x="787" y="2889" text-anchor="start" class="net">FAN_RIGHT_SPEED</text>
+<text x="765" y="2889" text-anchor="end" class="pin">speed signal</text>
+<path d="M770.0 2901.0 L784.0 2901.0"/>
+<text x="787" y="2904" text-anchor="start" class="net">FAN_ORDER</text>
+<text x="765" y="2904" text-anchor="end" class="pin">speed order, one for both fans</text>
+<rect x="1010" y="2849" width="190" height="64" class=""/>
+<text x="1105" y="2863" text-anchor="middle" class="ref">Q4  small N-channel, 30 V or more</text>
+<text x="1105" y="2875" text-anchor="middle" class="does">switches the beeper</text>
+<path d="M1010.0 2886.0 L996.0 2886.0"/>
+<text x="993" y="2889" text-anchor="end" class="net">BEEP</text>
+<text x="1015" y="2889" text-anchor="start" class="pin">G</text>
+<path d="M1010.0 2901.0 L996.0 2901.0"/>
+<text x="993" y="2904" text-anchor="end" class="net">GND</text>
+<text x="1015" y="2904" text-anchor="start" class="pin">S</text>
+<path d="M1200.0 2886.0 L1214.0 2886.0"/>
+<text x="1217" y="2889" text-anchor="start" class="net">BEEP_LOW</text>
+<text x="1195" y="2889" text-anchor="end" class="pin">D</text>
+<rect x="150" y="2927" width="190" height="64" class=""/>
+<text x="245" y="2941" text-anchor="middle" class="ref">Q5  small N-channel, 30 V or more</text>
+<text x="245" y="2953" text-anchor="middle" class="does">switches the vibration motor</text>
+<path d="M150.0 2964.0 L136.0 2964.0"/>
+<text x="133" y="2967" text-anchor="end" class="net">SHAKE</text>
+<text x="155" y="2967" text-anchor="start" class="pin">G</text>
+<path d="M150.0 2979.0 L136.0 2979.0"/>
+<text x="133" y="2982" text-anchor="end" class="net">GND</text>
+<text x="155" y="2982" text-anchor="start" class="pin">S</text>
+<path d="M340.0 2964.0 L354.0 2964.0"/>
+<text x="357" y="2967" text-anchor="start" class="net">SHAKE_LOW</text>
+<text x="335" y="2967" text-anchor="end" class="pin">D</text>
+<g class="">
+<path d="M124.0 3021.0 L135.0 3021.0"/>
+<rect x="135" y="3015" width="26" height="12"/>
+<path d="M161.0 3021.0 L172.0 3021.0"/>
+<text x="121" y="3025" text-anchor="end" class="net">+3V3</text>
+<text x="175" y="3025" text-anchor="start" class="net">FAN_LEFT_SPEED</text>
+<text x="148" y="3008" text-anchor="middle" class="ref">R80</text>
+<text x="148" y="3041" text-anchor="middle" class="does">10k</text>
+</g>
+<g class="">
+<path d="M374.0 3021.0 L385.0 3021.0"/>
+<rect x="385" y="3015" width="26" height="12"/>
+<path d="M411.0 3021.0 L422.0 3021.0"/>
+<text x="371" y="3025" text-anchor="end" class="net">+3V3</text>
+<text x="425" y="3025" text-anchor="start" class="net">FAN_RIGHT_SPEED</text>
+<text x="398" y="3008" text-anchor="middle" class="ref">R81</text>
+<text x="398" y="3041" text-anchor="middle" class="does">10k</text>
+</g>
+<g class="">
+<path d="M624.0 3021.0 L635.0 3021.0"/>
+<rect x="635" y="3015" width="26" height="12"/>
+<path d="M661.0 3021.0 L672.0 3021.0"/>
+<text x="621" y="3025" text-anchor="end" class="net">BEEP</text>
+<text x="675" y="3025" text-anchor="start" class="net">GND</text>
+<text x="648" y="3008" text-anchor="middle" class="ref">R82</text>
+<text x="648" y="3041" text-anchor="middle" class="does">100k</text>
+</g>
+<g class="">
+<path d="M874.0 3021.0 L891.0 3021.0"/>
+<path d="M891.0 3013.0 L891.0 3029.0 L905.0 3021.0 L891.0 3013.0"/>
+<path d="M905.0 3013.0 L905.0 3029.0"/>
+<path d="M905.0 3021.0 L922.0 3021.0"/>
+<text x="871" y="3025" text-anchor="end" class="net">BEEP_LOW</text>
+<text x="925" y="3025" text-anchor="start" class="net">+5V</text>
+<text x="898" y="3008" text-anchor="middle" class="ref">D24</text>
+<text x="898" y="3041" text-anchor="middle" class="does">30 V or more</text>
+</g>
+<g class="">
+<path d="M1124.0 3021.0 L1135.0 3021.0"/>
+<rect x="1135" y="3015" width="26" height="12"/>
+<path d="M1161.0 3021.0 L1172.0 3021.0"/>
+<text x="1121" y="3025" text-anchor="end" class="net">SHAKE</text>
+<text x="1175" y="3025" text-anchor="start" class="net">GND</text>
+<text x="1148" y="3008" text-anchor="middle" class="ref">R83</text>
+<text x="1148" y="3041" text-anchor="middle" class="does">100k</text>
+</g>
+<g class="">
+<path d="M1374.0 3021.0 L1391.0 3021.0"/>
+<path d="M1391.0 3013.0 L1391.0 3029.0 L1405.0 3021.0 L1391.0 3013.0"/>
+<path d="M1405.0 3013.0 L1405.0 3029.0"/>
+<path d="M1405.0 3021.0 L1422.0 3021.0"/>
+<text x="1371" y="3025" text-anchor="end" class="net">SHAKE_LOW</text>
+<text x="1425" y="3025" text-anchor="start" class="net">+5V</text>
+<text x="1398" y="3008" text-anchor="middle" class="ref">D25</text>
+<text x="1398" y="3041" text-anchor="middle" class="does">30 V or more</text>
+</g>
+<g class="">
+<path d="M124.0 3069.0 L135.0 3069.0"/>
+<rect x="135" y="3063" width="26" height="12"/>
+<path d="M161.0 3069.0 L172.0 3069.0"/>
+<text x="121" y="3073" text-anchor="end" class="net">+5V</text>
+<text x="175" y="3073" text-anchor="start" class="net">BEEP_LOW</text>
+<text x="148" y="3056" text-anchor="middle" class="ref">BZ1</text>
+<text x="148" y="3089" text-anchor="middle" class="does"></text>
+</g>
+<g class="">
+<path d="M374.0 3069.0 L385.0 3069.0"/>
+<rect x="385" y="3063" width="26" height="12"/>
+<path d="M411.0 3069.0 L422.0 3069.0"/>
+<text x="371" y="3073" text-anchor="end" class="net">+5V</text>
+<text x="425" y="3073" text-anchor="start" class="net">SHAKE_LOW</text>
+<text x="398" y="3056" text-anchor="middle" class="ref">M1</text>
+<text x="398" y="3089" text-anchor="middle" class="does">coin, 8 x 2.7</text>
+</g>
+<path class="rule" d="M30 3115 H1530"/>
+<text x="30" y="3135" text-anchor="start" class="block">12 V</text>
+<rect x="150" y="3151" width="190" height="120" class=""/>
+<text x="245" y="3165" text-anchor="middle" class="ref">U20  LMR38010</text>
+<text x="245" y="3177" text-anchor="middle" class="does">converter, battery to 12 V, for two fans</text>
+<text x="245" y="3188" text-anchor="middle" class="does">and the brake&#x27;s gate drivers</text>
+<path d="M150.0 3199.0 L136.0 3199.0"/>
+<text x="133" y="3202" text-anchor="end" class="net">GND</text>
+<text x="155" y="3202" text-anchor="start" class="pin">GND</text>
+<path d="M150.0 3214.0 L136.0 3214.0"/>
+<text x="133" y="3217" text-anchor="end" class="net">VBAT</text>
+<text x="155" y="3217" text-anchor="start" class="pin">EN</text>
+<path d="M150.0 3229.0 L136.0 3229.0"/>
+<text x="133" y="3232" text-anchor="end" class="net">VBAT</text>
+<text x="155" y="3232" text-anchor="start" class="pin">VIN</text>
+<path d="M150.0 3244.0 L136.0 3244.0"/>
+<text x="133" y="3247" text-anchor="end" class="net">X12_RT</text>
+<text x="155" y="3247" text-anchor="start" class="pin">RT/SYNC</text>
+<path d="M150.0 3259.0 L136.0 3259.0"/>
+<text x="133" y="3262" text-anchor="end" class="net">X12_FB</text>
+<text x="155" y="3262" text-anchor="start" class="pin">FB</text>
+<path d="M340.0 3199.0 L354.0 3199.0"/>
+<text x="357" y="3202" text-anchor="start" class="open">open</text>
+<text x="335" y="3202" text-anchor="end" class="pin">PG</text>
+<path d="M340.0 3214.0 L354.0 3214.0"/>
+<text x="357" y="3217" text-anchor="start" class="net">X12_BOOT</text>
+<text x="335" y="3217" text-anchor="end" class="pin">BOOT</text>
+<path d="M340.0 3229.0 L354.0 3229.0"/>
+<text x="357" y="3232" text-anchor="start" class="net">X12_SW</text>
+<text x="335" y="3232" text-anchor="end" class="pin">SW</text>
+<path d="M340.0 3244.0 L354.0 3244.0"/>
+<text x="357" y="3247" text-anchor="start" class="net">GND</text>
+<text x="335" y="3247" text-anchor="end" class="pin">THERMAL PAD</text>
+<g class="">
+<path d="M124.0 3301.0 L134.0 3301.0"/>
+<path d="M134 3301 q4 -11 7 0 q4 -11 7 0 q4 -11 7 0 q4 -11 7 0"/>
+<path d="M162.0 3301.0 L172.0 3301.0"/>
+<text x="121" y="3305" text-anchor="end" class="net">X12_SW</text>
+<text x="175" y="3305" text-anchor="start" class="net">+12V</text>
+<text x="148" y="3288" text-anchor="middle" class="ref">L3</text>
+<text x="148" y="3321" text-anchor="middle" class="does"></text>
+</g>
+<g class="">
+<path d="M374.0 3301.0 L395.0 3301.0"/>
+<path d="M395.0 3292.0 L395.0 3310.0"/>
+<path d="M401.0 3292.0 L401.0 3310.0"/>
+<path d="M401.0 3301.0 L422.0 3301.0"/>
+<text x="371" y="3305" text-anchor="end" class="net">VBAT</text>
+<text x="425" y="3305" text-anchor="start" class="net">GND</text>
+<text x="398" y="3288" text-anchor="middle" class="ref">C20</text>
+<text x="398" y="3321" text-anchor="middle" class="does">4.7uF 100V</text>
+</g>
+<g class="">
+<path d="M624.0 3301.0 L645.0 3301.0"/>
+<path d="M645.0 3292.0 L645.0 3310.0"/>
+<path d="M651.0 3292.0 L651.0 3310.0"/>
+<path d="M651.0 3301.0 L672.0 3301.0"/>
+<text x="621" y="3305" text-anchor="end" class="net">VBAT</text>
+<text x="675" y="3305" text-anchor="start" class="net">GND</text>
+<text x="648" y="3288" text-anchor="middle" class="ref">C21</text>
+<text x="648" y="3321" text-anchor="middle" class="does">0.1uF 100V</text>
+</g>
+<g class="">
+<path d="M874.0 3301.0 L895.0 3301.0"/>
+<path d="M895.0 3292.0 L895.0 3310.0"/>
+<path d="M901.0 3292.0 L901.0 3310.0"/>
+<path d="M901.0 3301.0 L922.0 3301.0"/>
+<text x="871" y="3305" text-anchor="end" class="net">X12_BOOT</text>
+<text x="925" y="3305" text-anchor="start" class="net">X12_SW</text>
+<text x="898" y="3288" text-anchor="middle" class="ref">C22</text>
+<text x="898" y="3321" text-anchor="middle" class="does">0.1uF 25V</text>
+</g>
+<g class="">
+<path d="M1124.0 3301.0 L1145.0 3301.0"/>
+<path d="M1145.0 3292.0 L1145.0 3310.0"/>
+<path d="M1151.0 3292.0 L1151.0 3310.0"/>
+<path d="M1151.0 3301.0 L1172.0 3301.0"/>
+<text x="1121" y="3305" text-anchor="end" class="net">+12V</text>
+<text x="1175" y="3305" text-anchor="start" class="net">GND</text>
+<text x="1148" y="3288" text-anchor="middle" class="ref">C23, C24</text>
+<text x="1148" y="3321" text-anchor="middle" class="does">22uF 25V</text>
+</g>
+<g class="">
+<path d="M1374.0 3301.0 L1385.0 3301.0"/>
+<rect x="1385" y="3295" width="26" height="12"/>
+<path d="M1411.0 3301.0 L1422.0 3301.0"/>
+<text x="1371" y="3305" text-anchor="end" class="net">+12V</text>
+<text x="1425" y="3305" text-anchor="start" class="net">X12_FB</text>
+<text x="1398" y="3288" text-anchor="middle" class="ref">R20</text>
+<text x="1398" y="3321" text-anchor="middle" class="does">100k 1%</text>
+</g>
+<g class="">
+<path d="M124.0 3349.0 L135.0 3349.0"/>
+<rect x="135" y="3343" width="26" height="12"/>
+<path d="M161.0 3349.0 L172.0 3349.0"/>
+<text x="121" y="3353" text-anchor="end" class="net">X12_FB</text>
+<text x="175" y="3353" text-anchor="start" class="net">GND</text>
+<text x="148" y="3336" text-anchor="middle" class="ref">R21</text>
+<text x="148" y="3369" text-anchor="middle" class="does">9.09k 1%</text>
+</g>
+<g class="">
+<path d="M374.0 3349.0 L385.0 3349.0"/>
+<rect x="385" y="3343" width="26" height="12"/>
+<path d="M411.0 3349.0 L422.0 3349.0"/>
+<text x="371" y="3353" text-anchor="end" class="net">X12_RT</text>
+<text x="425" y="3353" text-anchor="start" class="net">GND</text>
+<text x="398" y="3336" text-anchor="middle" class="ref">R22</text>
+<text x="398" y="3369" text-anchor="middle" class="does">value open</text>
+</g>
+<path class="rule" d="M30 3395 H1530"/>
+<text x="30" y="3415" text-anchor="start" class="block">5 V</text>
+<rect x="150" y="3431" width="190" height="120" class=""/>
+<text x="245" y="3445" text-anchor="middle" class="ref">U21  LMR38010</text>
+<text x="245" y="3457" text-anchor="middle" class="does">converter, battery to 5 V, for 3.3 V,</text>
+<text x="245" y="3468" text-anchor="middle" class="does">data lines, beeper, vibration motor</text>
+<path d="M150.0 3479.0 L136.0 3479.0"/>
+<text x="133" y="3482" text-anchor="end" class="net">GND</text>
+<text x="155" y="3482" text-anchor="start" class="pin">GND</text>
+<path d="M150.0 3494.0 L136.0 3494.0"/>
+<text x="133" y="3497" text-anchor="end" class="net">VBAT</text>
+<text x="155" y="3497" text-anchor="start" class="pin">EN</text>
+<path d="M150.0 3509.0 L136.0 3509.0"/>
+<text x="133" y="3512" text-anchor="end" class="net">VBAT</text>
+<text x="155" y="3512" text-anchor="start" class="pin">VIN</text>
+<path d="M150.0 3524.0 L136.0 3524.0"/>
+<text x="133" y="3527" text-anchor="end" class="net">X5_RT</text>
+<text x="155" y="3527" text-anchor="start" class="pin">RT/SYNC</text>
+<path d="M150.0 3539.0 L136.0 3539.0"/>
+<text x="133" y="3542" text-anchor="end" class="net">X5_FB</text>
+<text x="155" y="3542" text-anchor="start" class="pin">FB</text>
+<path d="M340.0 3479.0 L354.0 3479.0"/>
+<text x="357" y="3482" text-anchor="start" class="open">open</text>
+<text x="335" y="3482" text-anchor="end" class="pin">PG</text>
+<path d="M340.0 3494.0 L354.0 3494.0"/>
+<text x="357" y="3497" text-anchor="start" class="net">X5_BOOT</text>
+<text x="335" y="3497" text-anchor="end" class="pin">BOOT</text>
+<path d="M340.0 3509.0 L354.0 3509.0"/>
+<text x="357" y="3512" text-anchor="start" class="net">X5_SW</text>
+<text x="335" y="3512" text-anchor="end" class="pin">SW</text>
+<path d="M340.0 3524.0 L354.0 3524.0"/>
+<text x="357" y="3527" text-anchor="start" class="net">GND</text>
+<text x="335" y="3527" text-anchor="end" class="pin">THERMAL PAD</text>
+<g class="">
+<path d="M124.0 3581.0 L134.0 3581.0"/>
+<path d="M134 3581 q4 -11 7 0 q4 -11 7 0 q4 -11 7 0 q4 -11 7 0"/>
+<path d="M162.0 3581.0 L172.0 3581.0"/>
+<text x="121" y="3585" text-anchor="end" class="net">X5_SW</text>
+<text x="175" y="3585" text-anchor="start" class="net">+5V</text>
+<text x="148" y="3568" text-anchor="middle" class="ref">L4</text>
+<text x="148" y="3601" text-anchor="middle" class="does"></text>
+</g>
+<g class="">
+<path d="M374.0 3581.0 L395.0 3581.0"/>
+<path d="M395.0 3572.0 L395.0 3590.0"/>
+<path d="M401.0 3572.0 L401.0 3590.0"/>
+<path d="M401.0 3581.0 L422.0 3581.0"/>
+<text x="371" y="3585" text-anchor="end" class="net">VBAT</text>
+<text x="425" y="3585" text-anchor="start" class="net">GND</text>
+<text x="398" y="3568" text-anchor="middle" class="ref">C30</text>
+<text x="398" y="3601" text-anchor="middle" class="does">4.7uF 100V</text>
+</g>
+<g class="">
+<path d="M624.0 3581.0 L645.0 3581.0"/>
+<path d="M645.0 3572.0 L645.0 3590.0"/>
+<path d="M651.0 3572.0 L651.0 3590.0"/>
+<path d="M651.0 3581.0 L672.0 3581.0"/>
+<text x="621" y="3585" text-anchor="end" class="net">VBAT</text>
+<text x="675" y="3585" text-anchor="start" class="net">GND</text>
+<text x="648" y="3568" text-anchor="middle" class="ref">C31</text>
+<text x="648" y="3601" text-anchor="middle" class="does">0.1uF 100V</text>
+</g>
+<g class="">
+<path d="M874.0 3581.0 L895.0 3581.0"/>
+<path d="M895.0 3572.0 L895.0 3590.0"/>
+<path d="M901.0 3572.0 L901.0 3590.0"/>
+<path d="M901.0 3581.0 L922.0 3581.0"/>
+<text x="871" y="3585" text-anchor="end" class="net">X5_BOOT</text>
+<text x="925" y="3585" text-anchor="start" class="net">X5_SW</text>
+<text x="898" y="3568" text-anchor="middle" class="ref">C32</text>
+<text x="898" y="3601" text-anchor="middle" class="does">0.1uF 25V</text>
+</g>
+<g class="">
+<path d="M1124.0 3581.0 L1145.0 3581.0"/>
+<path d="M1145.0 3572.0 L1145.0 3590.0"/>
+<path d="M1151.0 3572.0 L1151.0 3590.0"/>
+<path d="M1151.0 3581.0 L1172.0 3581.0"/>
+<text x="1121" y="3585" text-anchor="end" class="net">+5V</text>
+<text x="1175" y="3585" text-anchor="start" class="net">GND</text>
+<text x="1148" y="3568" text-anchor="middle" class="ref">C33, C34</text>
+<text x="1148" y="3601" text-anchor="middle" class="does">22uF 25V</text>
+</g>
+<g class="">
+<path d="M1374.0 3581.0 L1385.0 3581.0"/>
+<rect x="1385" y="3575" width="26" height="12"/>
+<path d="M1411.0 3581.0 L1422.0 3581.0"/>
+<text x="1371" y="3585" text-anchor="end" class="net">+5V</text>
+<text x="1425" y="3585" text-anchor="start" class="net">X5_FB</text>
+<text x="1398" y="3568" text-anchor="middle" class="ref">R30</text>
+<text x="1398" y="3601" text-anchor="middle" class="does">100k 1%</text>
+</g>
+<g class="">
+<path d="M124.0 3629.0 L135.0 3629.0"/>
+<rect x="135" y="3623" width="26" height="12"/>
+<path d="M161.0 3629.0 L172.0 3629.0"/>
+<text x="121" y="3633" text-anchor="end" class="net">X5_FB</text>
+<text x="175" y="3633" text-anchor="start" class="net">GND</text>
+<text x="148" y="3616" text-anchor="middle" class="ref">R31</text>
+<text x="148" y="3649" text-anchor="middle" class="does">24.9k 1%</text>
+</g>
+<g class="">
+<path d="M374.0 3629.0 L385.0 3629.0"/>
+<rect x="385" y="3623" width="26" height="12"/>
+<path d="M411.0 3629.0 L422.0 3629.0"/>
+<text x="371" y="3633" text-anchor="end" class="net">X5_RT</text>
+<text x="425" y="3633" text-anchor="start" class="net">GND</text>
+<text x="398" y="3616" text-anchor="middle" class="ref">R32</text>
+<text x="398" y="3649" text-anchor="middle" class="does">value open</text>
+</g>
+<path class="rule" d="M30 3675 H1530"/>
+<text x="30" y="3695" text-anchor="start" class="block">3.3 V</text>
+<rect x="150" y="3711" width="190" height="90" class=""/>
+<text x="245" y="3725" text-anchor="middle" class="ref">U10  TLV75533PDBV</text>
+<text x="245" y="3737" text-anchor="middle" class="does">regulator for processor, sensors and</text>
+<text x="245" y="3748" text-anchor="middle" class="does">chips</text>
+<path d="M150.0 3759.0 L136.0 3759.0"/>
+<text x="133" y="3762" text-anchor="end" class="net">+5V</text>
+<text x="155" y="3762" text-anchor="start" class="pin">IN</text>
+<path d="M150.0 3774.0 L136.0 3774.0"/>
+<text x="133" y="3777" text-anchor="end" class="net">GND</text>
+<text x="155" y="3777" text-anchor="start" class="pin">GND</text>
+<path d="M150.0 3789.0 L136.0 3789.0"/>
+<text x="133" y="3792" text-anchor="end" class="net">+5V</text>
+<text x="155" y="3792" text-anchor="start" class="pin">EN</text>
+<path d="M340.0 3759.0 L354.0 3759.0"/>
+<text x="357" y="3762" text-anchor="start" class="open">open</text>
+<text x="335" y="3762" text-anchor="end" class="pin">NC</text>
+<path d="M340.0 3774.0 L354.0 3774.0"/>
+<text x="357" y="3777" text-anchor="start" class="net">+3V3</text>
+<text x="335" y="3777" text-anchor="end" class="pin">OUT</text>
+<g class="">
+<path d="M124.0 3831.0 L145.0 3831.0"/>
+<path d="M145.0 3822.0 L145.0 3840.0"/>
+<path d="M151.0 3822.0 L151.0 3840.0"/>
+<path d="M151.0 3831.0 L172.0 3831.0"/>
+<text x="121" y="3835" text-anchor="end" class="net">+5V</text>
+<text x="175" y="3835" text-anchor="start" class="net">GND</text>
+<text x="148" y="3818" text-anchor="middle" class="ref">C40</text>
+<text x="148" y="3851" text-anchor="middle" class="does">1uF 25V</text>
+</g>
+<g class="">
+<path d="M374.0 3831.0 L395.0 3831.0"/>
+<path d="M395.0 3822.0 L395.0 3840.0"/>
+<path d="M401.0 3822.0 L401.0 3840.0"/>
+<path d="M401.0 3831.0 L422.0 3831.0"/>
+<text x="371" y="3835" text-anchor="end" class="net">+3V3</text>
+<text x="425" y="3835" text-anchor="start" class="net">GND</text>
+<text x="398" y="3818" text-anchor="middle" class="ref">C41</text>
+<text x="398" y="3851" text-anchor="middle" class="does">10uF 10V</text>
+</g>
+<path class="rule" d="M30 3877 H1530"/>
+<text x="30" y="3897" text-anchor="start" class="block">what the supplies carry</text>
+<text x="30" y="3915" text-anchor="start" class="note">12 V</text>
+<text x="100" y="3915" text-anchor="start" class="note">two fans at full speed</text>
+<text x="360" y="3915" text-anchor="start" class="note">4.0 W</text>
+<text x="590" y="3915" text-anchor="start" class="note">2.0 W each, from the fan sum in fans.json, at the most</text>
+<text x="30" y="3931" text-anchor="start" class="note">12 V</text>
+<text x="100" y="3931" text-anchor="start" class="note">gate drivers</text>
+<text x="360" y="3931" text-anchor="start" class="note">0.1 W</text>
+<text x="590" y="3931" text-anchor="start" class="note">assumed</text>
+<text x="30" y="3947" text-anchor="start" class="note">5 V</text>
+<text x="100" y="3947" text-anchor="start" class="note">3.3 V regulator</text>
+<text x="360" y="3947" text-anchor="start" class="note">1.7 W</text>
+<text x="590" y="3947" text-anchor="start" class="note">0.33 A: processor 0.2, three sensor boards 0.05, chips 0.08, all assumed</text>
+<text x="30" y="3963" text-anchor="start" class="note">5 V</text>
+<text x="100" y="3963" text-anchor="start" class="note">two data lines</text>
+<text x="360" y="3963" text-anchor="start" class="note">0.5 W</text>
+<text x="590" y="3963" text-anchor="start" class="note">assumed</text>
+<text x="30" y="3979" text-anchor="start" class="note">5 V</text>
+<text x="100" y="3979" text-anchor="start" class="note">beeper and vibration motor together</text>
+<text x="360" y="3979" text-anchor="start" class="note">0.9 W</text>
+<text x="590" y="3979" text-anchor="start" class="note">assumed, seconds at a time</text>
+<text x="30" y="3995" text-anchor="start" class="note">5 V</text>
+<text x="100" y="3995" text-anchor="start" class="note">knee node through its trunk</text>
+<text x="360" y="3995" text-anchor="start" class="note">0 W</text>
+<text x="590" y="3995" text-anchor="start" class="note">the node has its own battery feed: see open</text>
+<text x="30" y="4011" text-anchor="start" class="note">battery</text>
+<text x="100" y="4011" text-anchor="start" class="note">brake held open at 2.5 A</text>
+<text x="360" y="4011" text-anchor="start" class="note">2.9 W cold, 3.9 W at 100 C</text>
+<text x="590" y="4011" text-anchor="start" class="note">computed, coil only</text>
+<text x="30" y="4027" text-anchor="start" class="note">battery</text>
+<text x="100" y="4027" text-anchor="start" class="note">all, converters at 88 %</text>
+<text x="360" y="4027" text-anchor="start" class="note">about 11 W, 0.27 A at 42 V, 0.37 A at 30 V</text>
+<text x="590" y="4027" text-anchor="start" class="note">the feed&#x27;s fuse: 3 A slow, number open</text>
+<path class="rule" d="M30 4053 H1530"/>
+<text x="30" y="4073" text-anchor="start" class="block">open</text>
+<text x="30" y="4091" text-anchor="start" class="note">Fuse of the feed: two fuses on the plate beside the pack socket, one for this board, one for the knee node. 60 V direct current or more, breaking 1000 A, 5 A2s or more to melt, about 3 A; type not chosen,</text>
+<text x="42" y="4106" text-anchor="start" class="note">no sheet opened.</text>
+<text x="30" y="4125" text-anchor="start" class="note">Watchdog and program together: if the watchdog chip itself fails with its output high AND the program dies with its order standing, the brake stays open. Two faults; the watchdog is tested at every</text>
+<text x="42" y="4140" text-anchor="start" class="note">switch-on by leaving out a pulse.</text>
+<text x="30" y="4159" text-anchor="start" class="note">Q2 and Q3 on together short the supply through the feed&#x27;s fuse; only the processor&#x27;s timer keeps them apart.</text>
+<text x="30" y="4178" text-anchor="start" class="note">Watchdog: the pulse must come from the walking loop itself, never from a timer. Its exact variant is spelled by the maker&#x27;s own scheme; whether he sells it from stock is not known.</text>
+<text x="30" y="4197" text-anchor="start" class="note">Load cell: taken as a cell with its own amplifiers that give two mirrored voltages. To be confirmed by the cell&#x27;s owner.</text>
+<text x="30" y="4216" text-anchor="start" class="note">Radio module: its leg numbers wait. Its aerial wants free air on one side: aluminium plate in front, frames beside. How far it reaches from there is not computed.</text>
+<text x="30" y="4235" text-anchor="start" class="note">Quartz, the small transistors, the zeners and the beeper: no maker&#x27;s number chosen.</text>
+<text x="30" y="4254" text-anchor="start" class="note">Knee node&#x27;s data line: the first of the two lines carries the drives; both run at the rate to be set with their owners.</text>
+<text x="30" y="4273" text-anchor="start" class="note">Brake coil&#x27;s current, held at 2.5 A: 3 to 4 W whenever the knee is free, about as much as everything else on this board.</text></svg>

@@ -1,0 +1,157 @@
+{
+ "state": "may the motor lift the toes against the helper spring in swing? Heat and current for today's spring (from 0 degrees) and the same discs from -2 (a possible change, not drawn). 80 kg, level 1.25 m/s, stairs up; heat sum of lessheat.py. ",
+ "toe_tip_mm_per_degree": 3.0,
+ "level": {
+  "1.51 Nm/kg": [
+   {
+    "spring": "start 0 (drawn)",
+    "highest_ankle_deg_in_swing": -1.1,
+    "ankle_heat_W": 44.4,
+    "of_it_swing_W": 1.6,
+    "most_A_in_swing": 1.8,
+    "missing_Nm": 0.0
+   },
+   {
+    "spring": "start -2 (not drawn)",
+    "highest_ankle_deg_in_swing": -1.1,
+    "ankle_heat_W": 39.5,
+    "of_it_swing_W": 2.8,
+    "most_A_in_swing": 9.6,
+    "missing_Nm": 0.0
+   },
+   {
+    "spring": "start 0 (drawn)",
+    "highest_ankle_deg_in_swing": 0.0,
+    "ankle_heat_W": 45.6,
+    "of_it_swing_W": 4.2,
+    "most_A_in_swing": 9.2,
+    "missing_Nm": 0.0
+   },
+   {
+    "spring": "start -2 (not drawn)",
+    "highest_ankle_deg_in_swing": 0.0,
+    "ankle_heat_W": 41.6,
+    "of_it_swing_W": 6.2,
+    "most_A_in_swing": 11.2,
+    "missing_Nm": 0.0
+   },
+   {
+    "spring": "start 0 (drawn)",
+    "highest_ankle_deg_in_swing": 2.0,
+    "ankle_heat_W": 48.1,
+    "of_it_swing_W": 6.7,
+    "most_A_in_swing": 11.5,
+    "missing_Nm": 0.0
+   },
+   {
+    "spring": "start -2 (not drawn)",
+    "highest_ankle_deg_in_swing": 2.0,
+    "ankle_heat_W": 44.1,
+    "of_it_swing_W": 8.7,
+    "most_A_in_swing": 13.4,
+    "missing_Nm": 0.0
+   },
+   {
+    "spring": "start 0 (drawn)",
+    "highest_ankle_deg_in_swing": 5.0,
+    "ankle_heat_W": 52.3,
+    "of_it_swing_W": 10.9,
+    "most_A_in_swing": 14.9,
+    "missing_Nm": 0.0
+   },
+   {
+    "spring": "start -2 (not drawn)",
+    "highest_ankle_deg_in_swing": 5.0,
+    "ankle_heat_W": 49.1,
+    "of_it_swing_W": 13.7,
+    "most_A_in_swing": 16.9,
+    "missing_Nm": 0.0
+   }
+  ],
+  "1.2 Nm/kg": [
+   {
+    "spring": "start 0 (drawn)",
+    "highest_ankle_deg_in_swing": -1.1,
+    "ankle_heat_W": 24.0,
+    "of_it_swing_W": 1.5,
+    "most_A_in_swing": 1.6,
+    "missing_Nm": 0.0
+   },
+   {
+    "spring": "start -2 (not drawn)",
+    "highest_ankle_deg_in_swing": -1.1,
+    "ankle_heat_W": 22.2,
+    "of_it_swing_W": 2.8,
+    "most_A_in_swing": 9.6,
+    "missing_Nm": 0.0
+   },
+   {
+    "spring": "start 0 (drawn)",
+    "highest_ankle_deg_in_swing": 0.0,
+    "ankle_heat_W": 26.0,
+    "of_it_swing_W": 4.1,
+    "most_A_in_swing": 9.2,
+    "missing_Nm": 0.0
+   },
+   {
+    "spring": "start -2 (not drawn)",
+    "highest_ankle_deg_in_swing": 0.0,
+    "ankle_heat_W": 25.1,
+    "of_it_swing_W": 6.1,
+    "most_A_in_swing": 11.1,
+    "missing_Nm": 0.0
+   },
+   {
+    "spring": "start 0 (drawn)",
+    "highest_ankle_deg_in_swing": 2.0,
+    "ankle_heat_W": 28.5,
+    "of_it_swing_W": 6.6,
+    "most_A_in_swing": 11.4,
+    "missing_Nm": 0.0
+   },
+   {
+    "spring": "start -2 (not drawn)",
+    "highest_ankle_deg_in_swing": 2.0,
+    "ankle_heat_W": 27.7,
+    "of_it_swing_W": 8.6,
+    "most_A_in_swing": 13.3,
+    "missing_Nm": 0.0
+   },
+   {
+    "spring": "start 0 (drawn)",
+    "highest_ankle_deg_in_swing": 5.0,
+    "ankle_heat_W": 32.7,
+    "of_it_swing_W": 10.8,
+    "most_A_in_swing": 14.9,
+    "missing_Nm": 0.0
+   },
+   {
+    "spring": "start -2 (not drawn)",
+    "highest_ankle_deg_in_swing": 5.0,
+    "ankle_heat_W": 32.6,
+    "of_it_swing_W": 13.6,
+    "most_A_in_swing": 16.9,
+    "missing_Nm": 0.0
+   }
+  ]
+ },
+ "stairs_up": {
+  "start 0 (drawn)": {
+   "ankle_heat_W": 56.6,
+   "of_it_swing_W": 27.9
+  },
+  "start -2 (not drawn)": {
+   "ankle_heat_W": 59.9,
+   "of_it_swing_W": 33.0
+  }
+ },
+ "motor_off": {
+  "case": "battery empty or board failed: nothing lifts the toes and the wearer has to walk home",
+  "highest_the_foot_can_swing_free_deg": {
+   "start 0 (drawn)": 0,
+   "start -2 (not drawn)": -2
+  },
+  "toe_tip_lower_mm": 6.1,
+  "note": "this is the best the foot can do without touching the spring; unpowered the toes may hang lower than that with either spring, down to the stop at -20, by weight against the drive's friction, not computed here. So start at 0 is the better one here, and a dead leg must be swung from the hip in both cases"
+ }
+}

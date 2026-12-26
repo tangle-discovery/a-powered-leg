@@ -1,0 +1,1167 @@
+{
+ "solids_of_commit": "6a0df59",
+ "condition": "with the space behind the knee closed; that part is drawn, its leak not yet measured; limits count the air behind the guards as in the leg with its knee top shut, which is decided but not drawn; the leg as drawn today (open there) carries less, 4 to 13 kg by a quick sum",
+ "made_from": "f74634b0b088",
+ "kind": "computed",
+ "case": "80 kg, 1.2 Nm/kg, trousers, 30 C, an hour, 1.0 l/s",
+ "bounds": {
+  "film_x": 0.7,
+  "field_x": 0.7,
+  "inner_h": 0.5,
+  "inner_air": 0.7,
+  "film": 0.75,
+  "cloth": 1.6,
+  "emissivity": 0.85,
+  "inlet_x": 2.0,
+  "foil_x": 1.5,
+  "flow_x": 0.7,
+  "board_K_W": 1.4,
+  "drag_still": 1.25,
+  "drag_speed": 3.0,
+  "needle": 2.0,
+  "screw_mu": 1.6,
+  "winding_to_can": 1.5,
+  "can_to_frame": 1.4,
+  "brake_W": 2.25
+ },
+ "as_chosen": {
+  "winding": 95,
+  "frame": 78,
+  "guard": 60,
+  "field": 49,
+  "shells": 48,
+  "board_room_K": 11,
+  "air_out_C": 65.4,
+  "into_the_guards_C": 55.3,
+  "guard_swept_C": 60.2,
+  "guard_unswept_C": 59.4,
+  "guard_low_C": 52.9,
+  "field_W": 8.4,
+  "frame_W": 18.1,
+  "cans_W": 9.8,
+  "inner_face_W": 6.0,
+  "Pa": 56.8,
+  "holds": false,
+  "worst": "guard",
+  "over_K": 0.2,
+  "heaviest_kg": {
+   "kg": 79,
+   "bites": "guard"
+  },
+  "heaviest_kg_at_1_51": {
+   "kg": 66,
+   "bites": "guard"
+  }
+ },
+ "block": {
+  "stages' block at 0.5 of its solved W/K, lucky": {
+   "winding": 87,
+   "frame": 71,
+   "guard": 59,
+   "field": 50,
+   "shells": 44,
+   "board_room_K": 10,
+   "air_out_C": 64.8,
+   "into_the_guards_C": 57.5,
+   "guard_swept_C": 58.6,
+   "guard_unswept_C": 53.9,
+   "guard_low_C": 48.1,
+   "field_W": 8.1,
+   "frame_W": 14.9,
+   "cans_W": 10.9,
+   "inner_face_W": 9.9,
+   "Pa": 56.8,
+   "holds": true,
+   "worst": "guard",
+   "over_K": -1.4,
+   "heaviest_kg": [
+    {
+     "kg": 68,
+     "bites": "guard"
+    },
+    {
+     "kg": 81,
+     "bites": "guard"
+    }
+   ]
+  },
+  "stages' block at 0.5 of its solved W/K, middle": {
+   "winding": 95,
+   "frame": 78,
+   "guard": 60,
+   "field": 56,
+   "shells": 48,
+   "board_room_K": 4,
+   "air_out_C": 65.2,
+   "into_the_guards_C": 55.0,
+   "guard_swept_C": 60.1,
+   "guard_unswept_C": 59.3,
+   "guard_low_C": 52.9,
+   "field_W": 7.9,
+   "frame_W": 18.2,
+   "cans_W": 9.9,
+   "inner_face_W": 6.1,
+   "Pa": 56.8,
+   "holds": false,
+   "worst": "guard",
+   "over_K": 0.1,
+   "heaviest_kg": [
+    {
+     "kg": 66,
+     "bites": "guard"
+    },
+    {
+     "kg": 79,
+     "bites": "guard"
+    }
+   ]
+  },
+  "stages' block at 0.5 of its solved W/K, unlucky_films": {
+   "winding": 105,
+   "frame": 88,
+   "guard": 67,
+   "field": 66,
+   "shells": 55,
+   "board_room_K": -6,
+   "air_out_C": 66.8,
+   "into_the_guards_C": 55.6,
+   "guard_swept_C": 63.6,
+   "guard_unswept_C": 66.8,
+   "guard_low_C": 59.9,
+   "field_W": 7.5,
+   "frame_W": 19.6,
+   "cans_W": 8.6,
+   "inner_face_W": 2.7,
+   "Pa": 56.8,
+   "holds": false,
+   "worst": "guard",
+   "over_K": 6.8,
+   "heaviest_kg": [
+    {
+     "kg": 56,
+     "bites": "board"
+    },
+    {
+     "kg": 68,
+     "bites": "board"
+    }
+   ]
+  },
+  "stages' block at 0.75 of its solved W/K, lucky": {
+   "winding": 87,
+   "frame": 71,
+   "guard": 59,
+   "field": 47,
+   "shells": 44,
+   "board_room_K": 14,
+   "air_out_C": 64.9,
+   "into_the_guards_C": 57.7,
+   "guard_swept_C": 58.6,
+   "guard_unswept_C": 53.9,
+   "guard_low_C": 48.1,
+   "field_W": 8.5,
+   "frame_W": 14.8,
+   "cans_W": 10.8,
+   "inner_face_W": 9.8,
+   "Pa": 56.8,
+   "holds": true,
+   "worst": "guard",
+   "over_K": -1.4,
+   "heaviest_kg": [
+    {
+     "kg": 68,
+     "bites": "guard"
+    },
+    {
+     "kg": 81,
+     "bites": "guard"
+    }
+   ]
+  },
+  "stages' block at 0.75 of its solved W/K, middle": {
+   "winding": 95,
+   "frame": 78,
+   "guard": 60,
+   "field": 52,
+   "shells": 48,
+   "board_room_K": 9,
+   "air_out_C": 65.4,
+   "into_the_guards_C": 55.2,
+   "guard_swept_C": 60.2,
+   "guard_unswept_C": 59.4,
+   "guard_low_C": 52.9,
+   "field_W": 8.2,
+   "frame_W": 18.1,
+   "cans_W": 9.9,
+   "inner_face_W": 6.0,
+   "Pa": 56.8,
+   "holds": false,
+   "worst": "guard",
+   "over_K": 0.2,
+   "heaviest_kg": [
+    {
+     "kg": 66,
+     "bites": "guard"
+    },
+    {
+     "kg": 79,
+     "bites": "guard"
+    }
+   ]
+  },
+  "stages' block at 0.75 of its solved W/K, unlucky_films": {
+   "winding": 105,
+   "frame": 88,
+   "guard": 67,
+   "field": 61,
+   "shells": 54,
+   "board_room_K": 0,
+   "air_out_C": 66.9,
+   "into_the_guards_C": 55.9,
+   "guard_swept_C": 63.8,
+   "guard_unswept_C": 66.8,
+   "guard_low_C": 59.9,
+   "field_W": 7.9,
+   "frame_W": 19.6,
+   "cans_W": 8.5,
+   "inner_face_W": 2.7,
+   "Pa": 56.8,
+   "holds": false,
+   "worst": "guard",
+   "over_K": 6.8,
+   "heaviest_kg": [
+    {
+     "kg": 58,
+     "bites": "guard"
+    },
+    {
+     "kg": 69,
+     "bites": "guard"
+    }
+   ]
+  },
+  "stages' block at 1.0 of its solved W/K, lucky": {
+   "winding": 87,
+   "frame": 71,
+   "guard": 59,
+   "field": 45,
+   "shells": 44,
+   "board_room_K": 16,
+   "air_out_C": 64.9,
+   "into_the_guards_C": 57.8,
+   "guard_swept_C": 58.7,
+   "guard_unswept_C": 53.9,
+   "guard_low_C": 48.1,
+   "field_W": 8.7,
+   "frame_W": 14.8,
+   "cans_W": 10.7,
+   "inner_face_W": 9.8,
+   "Pa": 56.8,
+   "holds": true,
+   "worst": "guard",
+   "over_K": -1.3,
+   "heaviest_kg": [
+    {
+     "kg": 68,
+     "bites": "guard"
+    },
+    {
+     "kg": 81,
+     "bites": "guard"
+    }
+   ]
+  },
+  "stages' block at 1.0 of its solved W/K, middle": {
+   "winding": 95,
+   "frame": 78,
+   "guard": 60,
+   "field": 49,
+   "shells": 48,
+   "board_room_K": 11,
+   "air_out_C": 65.4,
+   "into_the_guards_C": 55.3,
+   "guard_swept_C": 60.2,
+   "guard_unswept_C": 59.4,
+   "guard_low_C": 52.9,
+   "field_W": 8.4,
+   "frame_W": 18.1,
+   "cans_W": 9.8,
+   "inner_face_W": 6.0,
+   "Pa": 56.8,
+   "holds": false,
+   "worst": "guard",
+   "over_K": 0.2,
+   "heaviest_kg": [
+    {
+     "kg": 66,
+     "bites": "guard"
+    },
+    {
+     "kg": 79,
+     "bites": "guard"
+    }
+   ]
+  },
+  "stages' block at 1.0 of its solved W/K, unlucky_films": {
+   "winding": 105,
+   "frame": 88,
+   "guard": 67,
+   "field": 57,
+   "shells": 54,
+   "board_room_K": 3,
+   "air_out_C": 67.0,
+   "into_the_guards_C": 56.0,
+   "guard_swept_C": 63.8,
+   "guard_unswept_C": 66.8,
+   "guard_low_C": 59.9,
+   "field_W": 8.1,
+   "frame_W": 19.5,
+   "cans_W": 8.5,
+   "inner_face_W": 2.7,
+   "Pa": 56.8,
+   "holds": false,
+   "worst": "guard",
+   "over_K": 6.8,
+   "heaviest_kg": [
+    {
+     "kg": 58,
+     "bites": "guard"
+    },
+    {
+     "kg": 69,
+     "bites": "guard"
+    }
+   ]
+  }
+ },
+ "unlucky_films_together": {
+  "1.0 l/s": {
+   "winding": 105,
+   "frame": 88,
+   "guard": 67,
+   "field": 57,
+   "shells": 54,
+   "board_room_K": 3,
+   "air_out_C": 67.0,
+   "into_the_guards_C": 56.0,
+   "guard_swept_C": 63.8,
+   "guard_unswept_C": 66.8,
+   "guard_low_C": 59.9,
+   "field_W": 8.1,
+   "frame_W": 19.5,
+   "cans_W": 8.5,
+   "inner_face_W": 2.7,
+   "Pa": 56.8,
+   "holds": false,
+   "worst": "guard",
+   "over_K": 6.8
+  },
+  "1.3 l/s": {
+   "winding": 103,
+   "frame": 86,
+   "guard": 66,
+   "field": 56,
+   "shells": 54,
+   "board_room_K": 5,
+   "air_out_C": 62.2,
+   "into_the_guards_C": 52.5,
+   "guard_swept_C": 60.6,
+   "guard_unswept_C": 65.5,
+   "guard_low_C": 58.9,
+   "field_W": 8.1,
+   "frame_W": 20.6,
+   "cans_W": 8.8,
+   "inner_face_W": 2.8,
+   "Pa": 85.6,
+   "holds": false,
+   "worst": "guard",
+   "over_K": 5.5
+  },
+  "2 l/s": {
+   "winding": 100,
+   "frame": 83,
+   "guard": 64,
+   "field": 55,
+   "shells": 53,
+   "board_room_K": 5,
+   "air_out_C": 55.7,
+   "into_the_guards_C": 48.2,
+   "guard_swept_C": 56.2,
+   "guard_unswept_C": 63.8,
+   "guard_low_C": 57.6,
+   "field_W": 8.0,
+   "frame_W": 22.3,
+   "cans_W": 9.2,
+   "inner_face_W": 2.9,
+   "Pa": 137.4,
+   "holds": false,
+   "worst": "guard",
+   "over_K": 3.8
+  },
+  "3 l/s": {
+   "winding": 97,
+   "frame": 81,
+   "guard": 62,
+   "field": 55,
+   "shells": 52,
+   "board_room_K": 5,
+   "air_out_C": 51.2,
+   "into_the_guards_C": 45.4,
+   "guard_swept_C": 52.9,
+   "guard_unswept_C": 62.4,
+   "guard_low_C": 56.5,
+   "field_W": 8.0,
+   "frame_W": 24.1,
+   "cans_W": 9.4,
+   "inner_face_W": 3.0,
+   "Pa": 240.8,
+   "holds": false,
+   "worst": "guard",
+   "over_K": 2.4
+  },
+  "holds_from_l_s": 7.2,
+  "heaviest_kg_at_1_0": {
+   "1.51": {
+    "kg": 58,
+    "bites": "guard"
+   },
+   "1.2": {
+    "kg": 69,
+    "bites": "guard"
+   }
+  }
+ },
+ "everything_unlucky": {
+  "1.0 l/s": {
+   "winding": 144,
+   "frame": 114,
+   "guard": 85,
+   "field": 63,
+   "shells": 65,
+   "board_room_K": -9,
+   "air_out_C": 89.2,
+   "into_the_guards_C": 69.1,
+   "guard_swept_C": 83.6,
+   "guard_unswept_C": 84.9,
+   "guard_low_C": 74.0,
+   "field_W": 9.2,
+   "frame_W": 28.5,
+   "cans_W": 11.7,
+   "inner_face_W": 3.9,
+   "Pa": 34.2,
+   "holds": false,
+   "worst": "guard",
+   "over_K": 24.9
+  },
+  "1.3 l/s": {
+   "winding": 141,
+   "frame": 111,
+   "guard": 83,
+   "field": 61,
+   "shells": 64,
+   "board_room_K": -6,
+   "air_out_C": 81.1,
+   "into_the_guards_C": 62.9,
+   "guard_swept_C": 78.2,
+   "guard_unswept_C": 82.7,
+   "guard_low_C": 72.3,
+   "field_W": 9.2,
+   "frame_W": 30.0,
+   "cans_W": 12.3,
+   "inner_face_W": 4.2,
+   "Pa": 49.3,
+   "holds": false,
+   "worst": "guard",
+   "over_K": 22.7
+  },
+  "3 l/s": {
+   "winding": 132,
+   "frame": 103,
+   "guard": 77,
+   "field": 58,
+   "shells": 61,
+   "board_room_K": -3,
+   "air_out_C": 61.5,
+   "into_the_guards_C": 50.1,
+   "guard_swept_C": 64.6,
+   "guard_unswept_C": 77.4,
+   "guard_low_C": 68.2,
+   "field_W": 9.2,
+   "frame_W": 34.8,
+   "cans_W": 13.5,
+   "inner_face_W": 4.5,
+   "Pa": 146.2,
+   "holds": false,
+   "worst": "guard",
+   "over_K": 17.4
+  },
+  "heaviest_kg_at_1_0": {
+   "kg": 0,
+   "bites": "guard"
+  }
+ },
+ "with_the_strap_0.2_W_K": {
+  "winding": 90,
+  "frame": 75,
+  "guard": 59,
+  "field": 49,
+  "shells": 60,
+  "board_room_K": 11,
+  "air_out_C": 63.6,
+  "into_the_guards_C": 54.5,
+  "guard_swept_C": 58.7,
+  "guard_unswept_C": 57.7,
+  "guard_low_C": 51.7,
+  "field_W": 8.5,
+  "frame_W": 16.6,
+  "cans_W": 9.0,
+  "inner_face_W": 5.5,
+  "Pa": 56.8,
+  "holds": false,
+  "worst": "shells",
+  "over_K": 7.4
+ },
+ "flow": {
+  "0.6": {
+   "winding": 101,
+   "frame": 84,
+   "guard": 68,
+   "field": 53,
+   "shells": 50,
+   "board_room_K": 8,
+   "air_out_C": 76.2,
+   "into_the_guards_C": 66.5,
+   "guard_swept_C": 67.7,
+   "guard_unswept_C": 62.9,
+   "guard_low_C": 55.5,
+   "field_W": 8.4,
+   "frame_W": 15.7,
+   "cans_W": 8.7,
+   "inner_face_W": 4.9,
+   "Pa": 28.3,
+   "holds": false,
+   "worst": "guard",
+   "over_K": 7.7,
+   "heaviest_kg": [
+    {
+     "kg": 57,
+     "bites": "guard"
+    },
+    {
+     "kg": 68,
+     "bites": "guard"
+    }
+   ]
+  },
+  "0.8": {
+   "winding": 97,
+   "frame": 80,
+   "guard": 63,
+   "field": 51,
+   "shells": 48,
+   "board_room_K": 10,
+   "air_out_C": 70.1,
+   "into_the_guards_C": 59.8,
+   "guard_swept_C": 63.4,
+   "guard_unswept_C": 60.8,
+   "guard_low_C": 54.0,
+   "field_W": 8.4,
+   "frame_W": 17.0,
+   "cans_W": 9.4,
+   "inner_face_W": 5.6,
+   "Pa": 40.5,
+   "holds": false,
+   "worst": "guard",
+   "over_K": 3.4,
+   "heaviest_kg": [
+    {
+     "kg": 62,
+     "bites": "guard"
+    },
+    {
+     "kg": 74,
+     "bites": "guard"
+    }
+   ]
+  },
+  "1.0": {
+   "winding": 95,
+   "frame": 78,
+   "guard": 60,
+   "field": 49,
+   "shells": 48,
+   "board_room_K": 11,
+   "air_out_C": 65.4,
+   "into_the_guards_C": 55.3,
+   "guard_swept_C": 60.2,
+   "guard_unswept_C": 59.4,
+   "guard_low_C": 52.9,
+   "field_W": 8.4,
+   "frame_W": 18.1,
+   "cans_W": 9.8,
+   "inner_face_W": 6.0,
+   "Pa": 56.8,
+   "holds": false,
+   "worst": "guard",
+   "over_K": 0.2,
+   "heaviest_kg": [
+    {
+     "kg": 66,
+     "bites": "guard"
+    },
+    {
+     "kg": 79,
+     "bites": "guard"
+    }
+   ]
+  },
+  "1.3": {
+   "winding": 92,
+   "frame": 76,
+   "guard": 58,
+   "field": 48,
+   "shells": 47,
+   "board_room_K": 13,
+   "air_out_C": 60.4,
+   "into_the_guards_C": 50.9,
+   "guard_swept_C": 56.7,
+   "guard_unswept_C": 57.9,
+   "guard_low_C": 51.8,
+   "field_W": 8.4,
+   "frame_W": 19.4,
+   "cans_W": 10.2,
+   "inner_face_W": 6.4,
+   "Pa": 85.6,
+   "holds": true,
+   "worst": "guard",
+   "over_K": -2.1,
+   "heaviest_kg": [
+    {
+     "kg": 69,
+     "bites": "guard"
+    },
+    {
+     "kg": 82,
+     "bites": "guard"
+    }
+   ]
+  },
+  "1.6": {
+   "winding": 90,
+   "frame": 74,
+   "guard": 57,
+   "field": 47,
+   "shells": 46,
+   "board_room_K": 13,
+   "air_out_C": 56.8,
+   "into_the_guards_C": 48.0,
+   "guard_swept_C": 54.2,
+   "guard_unswept_C": 56.8,
+   "guard_low_C": 51.0,
+   "field_W": 8.4,
+   "frame_W": 20.5,
+   "cans_W": 10.5,
+   "inner_face_W": 6.6,
+   "Pa": 105.7,
+   "holds": true,
+   "worst": "guard",
+   "over_K": -3.2,
+   "heaviest_kg": [
+    {
+     "kg": 70,
+     "bites": "winding"
+    },
+    {
+     "kg": 84,
+     "bites": "guard"
+    }
+   ]
+  },
+  "2.0": {
+   "winding": 88,
+   "frame": 72,
+   "guard": 56,
+   "field": 47,
+   "shells": 46,
+   "board_room_K": 13,
+   "air_out_C": 53.3,
+   "into_the_guards_C": 45.5,
+   "guard_swept_C": 51.7,
+   "guard_unswept_C": 55.9,
+   "guard_low_C": 50.3,
+   "field_W": 8.3,
+   "frame_W": 21.7,
+   "cans_W": 10.7,
+   "inner_face_W": 6.7,
+   "Pa": 137.4,
+   "holds": true,
+   "worst": "guard",
+   "over_K": -4.1,
+   "heaviest_kg": [
+    {
+     "kg": 70,
+     "bites": "winding"
+    },
+    {
+     "kg": 85,
+     "bites": "guard"
+    }
+   ]
+  }
+ },
+ "inlet": {
+  "30": {
+   "winding": 92,
+   "frame": 76,
+   "guard": 58,
+   "field": 44,
+   "shells": 46,
+   "board_room_K": 16,
+   "air_out_C": 62.2,
+   "into_the_guards_C": 51.2,
+   "guard_swept_C": 57.5,
+   "guard_unswept_C": 57.7,
+   "guard_low_C": 51.7,
+   "field_W": 8.6,
+   "frame_W": 18.2,
+   "cans_W": 10.3,
+   "inner_face_W": 6.4,
+   "Pa": 56.8,
+   "holds": true,
+   "worst": "guard",
+   "over_K": -2.3,
+   "share_drawn_in_again": 0.0
+  },
+  "35": {
+   "winding": 95,
+   "frame": 78,
+   "guard": 60,
+   "field": 49,
+   "shells": 48,
+   "board_room_K": 11,
+   "air_out_C": 65.4,
+   "into_the_guards_C": 55.3,
+   "guard_swept_C": 60.2,
+   "guard_unswept_C": 59.4,
+   "guard_low_C": 52.9,
+   "field_W": 8.4,
+   "frame_W": 18.1,
+   "cans_W": 9.8,
+   "inner_face_W": 6.0,
+   "Pa": 56.8,
+   "holds": false,
+   "worst": "guard",
+   "over_K": 0.2,
+   "share_drawn_in_again": 0.14
+  },
+  "40": {
+   "winding": 97,
+   "frame": 81,
+   "guard": 63,
+   "field": 54,
+   "shells": 49,
+   "board_room_K": 7,
+   "air_out_C": 68.7,
+   "into_the_guards_C": 59.5,
+   "guard_swept_C": 63.0,
+   "guard_unswept_C": 61.0,
+   "guard_low_C": 54.2,
+   "field_W": 8.2,
+   "frame_W": 17.9,
+   "cans_W": 9.3,
+   "inner_face_W": 5.6,
+   "Pa": 56.8,
+   "holds": false,
+   "worst": "guard",
+   "over_K": 3.0,
+   "share_drawn_in_again": 0.26
+  },
+  "45": {
+   "winding": 100,
+   "frame": 83,
+   "guard": 66,
+   "field": 58,
+   "shells": 50,
+   "board_room_K": 2,
+   "air_out_C": 72.0,
+   "into_the_guards_C": 63.6,
+   "guard_swept_C": 65.7,
+   "guard_unswept_C": 62.6,
+   "guard_low_C": 55.4,
+   "field_W": 8.0,
+   "frame_W": 17.8,
+   "cans_W": 8.9,
+   "inner_face_W": 5.2,
+   "Pa": 56.8,
+   "holds": false,
+   "worst": "guard",
+   "over_K": 5.7,
+   "share_drawn_in_again": 0.36
+  },
+  "most": {
+   "winding": 94,
+   "frame": 78,
+   "guard": 60,
+   "field": 49,
+   "shells": 47,
+   "board_room_K": 12,
+   "air_out_C": 65.1,
+   "into_the_guards_C": 54.9,
+   "guard_swept_C": 59.9,
+   "guard_unswept_C": 59.2,
+   "guard_low_C": 52.8,
+   "field_W": 8.4,
+   "frame_W": 18.1,
+   "cans_W": 9.9,
+   "inner_face_W": 6.0,
+   "Pa": 56.8,
+   "holds": true,
+   "worst": "guard",
+   "over_K": -0.1,
+   "inlet_C": 34.5,
+   "share_drawn_in_again": 0.13
+  }
+ },
+ "one_at_a_time": {
+  "middle_kg": 79,
+  "drag_speed": {
+   "0.6": 80,
+   "3.0": 72
+  },
+  "needle": {
+   "0.7": 80,
+   "2.0": 74
+  },
+  "inlet_x": {
+   "0.6": 81,
+   "2.0": 74
+  },
+  "cloth": {
+   "0.6": 81,
+   "1.6": 76
+  },
+  "brake_W": {
+   "0.75": 80,
+   "2.25": 76
+  },
+  "film_x": {
+   "0.7": 77,
+   "1.4": 77
+  },
+  "drag_still": {
+   "0.75": 81,
+   "1.25": 77
+  },
+  "inner_h": {
+   "0.5": 80,
+   "1.7": 78
+  },
+  "inner_air": {
+   "0.7": 78,
+   "1.4": 80
+  },
+  "field_x": {
+   "0.5": 79,
+   "1.5": 79
+  },
+  "filter_x": {
+   "1.0": 79,
+   "4.0": 79
+  },
+  "duct_x": {
+   "0.8": 79,
+   "1.5": 79
+  },
+  "rear_cm2": {
+   "1.5": 79,
+   "1.6": 79
+  },
+  "stage_losses": {
+   "0.69": 81,
+   "1.0": 79
+  },
+  "board_K_W": {
+   "0.8": 79,
+   "1.4": 79
+  },
+  "screw_mu": {
+   "0.8": 79,
+   "1.6": 79
+  },
+  "winding_to_can": {
+   "0.7": 79,
+   "1.5": 79
+  },
+  "can_to_frame": {
+   "0.6": 80,
+   "1.4": 79
+  },
+  "film": {
+   "0.75": 79,
+   "1.4": 79
+  },
+  "emissivity": {
+   "0.85": 80,
+   "1.1": 79
+  },
+  "foil_x": {
+   "0.5": 79,
+   "1.5": 79
+  },
+  "fan_x": {
+   "0.7": 81,
+   "1.0": 83
+  }
+ },
+ "calf_shell": {
+  "as it is": {
+   "calf_shell": 54.3,
+   "front_shells": 47.9,
+   "ankle_winding": 104.9,
+   "inside_air": 70.2,
+   "guard": 66.8,
+   "W_into_the_calf_shell": {
+    "ankle_housing": 0.51,
+    "knee_housing": 0.66,
+    "inside_air": 1.34
+   }
+  },
+  "bright foil inside": {
+   "calf_shell": 50.0,
+   "front_shells": 47.8,
+   "ankle_winding": 105.6,
+   "inside_air": 69.8,
+   "guard": 67.2,
+   "W_into_the_calf_shell": {
+    "ankle_housing": 0.13,
+    "knee_housing": 0.17,
+    "inside_air": 1.76
+   }
+  },
+  "2 mm foam inside": {
+   "calf_shell": 53.5,
+   "front_shells": 48.0,
+   "ankle_winding": 104.9,
+   "inside_air": 70.5,
+   "guard": 66.8,
+   "W_into_the_calf_shell": {
+    "ankle_housing": 0.52,
+    "knee_housing": 0.68,
+    "inside_air": 1.23
+   }
+  },
+  "foil on 2 mm foam": {
+   "calf_shell": 48.9,
+   "front_shells": 47.9,
+   "ankle_winding": 105.7,
+   "inside_air": 70.1,
+   "guard": 67.2,
+   "W_into_the_calf_shell": {
+    "ankle_housing": 0.13,
+    "knee_housing": 0.17,
+    "inside_air": 1.64
+   }
+  },
+  "grams": {
+   "foil_0_05_mm": 3.8,
+   "foam_2_mm": 5.6
+  }
+ },
+ "flight_of_ten_steps_min": {
+  "stride_s": 1.19,
+  "step_over_step": 0.1,
+  "one_foot_always_first": 0.2,
+  "note": "stride of able people on the stair, from the case; the second assumes the same stride for every step"
+ },
+ "still_top": {
+  "frame_C": 78.0,
+  "gap 4 mm": 62.8,
+  "gap 5 mm": 61.1,
+  "gap 6 mm": 59.3,
+  "gap 8 mm": 56.0,
+  "gap 4 mm, bright inside, no pane there": 58.6,
+  "second skin 3 mm outside a 4 mm gap": 56.3
+ },
+ "missing_as_in_a_published_knee": {
+  "watts_at_72_kg": 4.9,
+  "heaviest_kg": {
+   "into the knee's motor, middle": [
+    {
+     "kg": 64,
+     "bites": "guard"
+    },
+    {
+     "kg": 76,
+     "bites": "guard"
+    }
+   ],
+   "into the knee's motor, unlucky films": [
+    {
+     "kg": 55,
+     "bites": "guard"
+    },
+    {
+     "kg": 63,
+     "bites": "guard"
+    }
+   ],
+   "into the knee's drive board, middle": [
+    {
+     "kg": 58,
+     "bites": "board"
+    },
+    {
+     "kg": 60,
+     "bites": "board"
+    }
+   ],
+   "into the knee's drive board, unlucky films": [
+    {
+     "kg": 0,
+     "bites": "board"
+    },
+    {
+     "kg": 0,
+     "bites": "board"
+    }
+   ]
+  },
+  "check": {
+   "0.8 m/s, scaled": {
+    "swing_ours_J": -3.46,
+    "swing_measured_J": [
+     -0.003,
+     0.04
+    ],
+    "swing_work_at_the_joint_J": -7.37,
+    "stride_ours_J": 14.39,
+    "stride_measured_J": 14.7,
+    "missing_W": 0.2,
+    "stride_s": 1.53
+   },
+   "0.8 m/s, their peaks": {
+    "swing_ours_J": -2.66,
+    "swing_measured_J": [
+     -0.003,
+     0.04
+    ],
+    "swing_work_at_the_joint_J": -6.09,
+    "stride_ours_J": 15.22,
+    "stride_measured_J": 14.7,
+    "missing_W": -0.3,
+    "stride_s": 1.53
+   },
+   "1.2 m/s, scaled": {
+    "swing_ours_J": -2.32,
+    "swing_measured_J": [
+     -0.21,
+     0.21
+    ],
+    "swing_work_at_the_joint_J": -6.14,
+    "stride_ours_J": 8.16,
+    "stride_measured_J": 14.3,
+    "missing_W": 5.4,
+    "stride_s": 1.13
+   },
+   "1.2 m/s, their peaks": {
+    "swing_ours_J": -1.85,
+    "swing_measured_J": [
+     -0.21,
+     0.21
+    ],
+    "swing_work_at_the_joint_J": -5.04,
+    "stride_ours_J": 8.73,
+    "stride_measured_J": 14.3,
+    "missing_W": 4.9,
+    "stride_s": 1.13
+   },
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13015942/",
+   "note": "moments and motion inside stance are able people's, theirs are only drawn, not listed"
+  }
+ },
+ "fan_dead": {
+  "level": {
+   "at_the_stop_C": 59,
+   "nearest_cell_at_the_stop_C": 55.6,
+   "min_to_68": 4.1,
+   "min_to_75": 7.5,
+   "min_to_60_at_the_nearest_cell": 8.8,
+   "nearest_cell_C_then": 60.0
+  },
+  "stairs": {
+   "at_the_stop_C": 59,
+   "nearest_cell_at_the_stop_C": 55.6,
+   "min_to_68": 0.7,
+   "min_to_60_at_the_nearest_cell": 1.7,
+   "min_to_75": 2.0,
+   "nearest_cell_C_then": 61.1
+  },
+  "level_100": {
+   "at_the_stop_C": 70,
+   "nearest_cell_at_the_stop_C": 83.3,
+   "min_to_68": 0.1,
+   "min_to_60_at_the_nearest_cell": 0.1,
+   "min_to_75": 1.8,
+   "nearest_cell_C_then": 85.7
+  },
+  "level_half_help": {
+   "at_the_stop_C": 59,
+   "nearest_cell_at_the_stop_C": 55.6,
+   "min_to_68": 4.4,
+   "min_to_75": 7.9,
+   "min_to_60_at_the_nearest_cell": 9.8,
+   "nearest_cell_C_then": 60.0
+  },
+  "stairs_half_help": {
+   "at_the_stop_C": 59,
+   "nearest_cell_at_the_stop_C": 55.6,
+   "min_to_68": 0.9,
+   "min_to_60_at_the_nearest_cell": 1.8,
+   "min_to_75": 2.5,
+   "nearest_cell_C_then": 62.1
+  },
+  "level_ankle_off": {
+   "at_the_stop_C": 59,
+   "nearest_cell_at_the_stop_C": 55.6,
+   "min_to_68": 6.3,
+   "min_to_75": 11.9,
+   "min_to_60_at_the_nearest_cell": 27.2,
+   "nearest_cell_C_then": 60.0
+  },
+  "stairs_ankle_off": {
+   "at_the_stop_C": 59,
+   "nearest_cell_at_the_stop_C": 55.6,
+   "min_to_68": 1.1,
+   "min_to_60_at_the_nearest_cell": 2.0,
+   "min_to_75": 3.7,
+   "nearest_cell_C_then": 63.5
+  },
+  "without_end": {
+   "level_1.25": {
+    "boards_and_windings": {
+     "share": null,
+     "over_K_with_motor_off": 43.4,
+     "first": "board"
+    },
+    "every_limit": {
+     "share": null,
+     "over_K_with_motor_off": 43.4,
+     "first": "board"
+    }
+   },
+   "level_0.8": {
+    "boards_and_windings": {
+     "share": null,
+     "over_K_with_motor_off": 26.6,
+     "first": "board"
+    },
+    "every_limit": {
+     "share": null,
+     "over_K_with_motor_off": 26.6,
+     "first": "board"
+    }
+   },
+   "share_of_the_time_walking_at_1.25_with_full_help": 0.0
+  }
+ }
+}

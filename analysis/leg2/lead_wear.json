@@ -1,0 +1,89 @@
+{
+ "about": "can the leg feel at switch-on that a moving motor lead loses strands? Writes lead_wear.json; states.py reads it. Computed; nothing measured.",
+ "one_phase_mohm_20C": 96.5,
+ "warmth_mohm_per_K": 0.38,
+ "brake_coil_mohm": 470.0,
+ "brake_warmth_mohm_per_K": 1.85,
+ "smallest_rise_seen_mohm": {
+  "alone": 2.4,
+  "three_phases_compared": 1.0,
+  "brake": 13.9
+ },
+ "leads": {
+  "knee phase": {
+   "mm2": 0.75,
+   "mohm_per_m": 23.3,
+   "half_the_strands_gone_mohm": {
+    "3 mm carried by the rest": 0.07,
+    "10 mm carried by the rest": 0.23,
+    "60 mm carried by the rest": 1.4
+   },
+   "seen_when_this_share_is_gone_pct": {
+    "3 mm": 93.5,
+    "10 mm": 81.1,
+    "60 mm": 41.7
+   },
+   "one_phase_alone_pct": {
+    "3 mm": 97.2,
+    "10 mm": 91.1
+   }
+  },
+  "ankle phase": {
+   "mm2": 0.5,
+   "mohm_per_m": 35.0,
+   "half_the_strands_gone_mohm": {
+    "3 mm carried by the rest": 0.11,
+    "10 mm carried by the rest": 0.35,
+    "60 mm carried by the rest": 2.1
+   },
+   "seen_when_this_share_is_gone_pct": {
+    "3 mm": 90.5,
+    "10 mm": 74.1,
+    "60 mm": 32.3
+   },
+   "one_phase_alone_pct": {
+    "3 mm": 95.8,
+    "10 mm": 87.3
+   }
+  },
+  "brake wire": {
+   "mm2": 0.14,
+   "mohm_per_m": 125.0,
+   "half_the_strands_gone_mohm": {
+    "3 mm carried by the rest": 0.38,
+    "10 mm carried by the rest": 1.25,
+    "60 mm carried by the rest": 7.5
+   },
+   "seen_when_this_share_is_gone_pct": {
+    "3 mm": 97.4,
+    "10 mm": 91.8,
+    "60 mm": 65.0
+   }
+  }
+ },
+ "warn_mohm": 2.0,
+ "stop_mohm": 10.0,
+ "share_gone_pct": {
+  "knee phase, 2 mohm": {
+   "3 mm": 96.6,
+   "10 mm": 89.6
+  },
+  "knee phase, 10 mohm": {
+   "3 mm": 99.3,
+   "10 mm": 97.7
+  },
+  "ankle phase, 2 mohm": {
+   "3 mm": 95.0,
+   "10 mm": 85.1
+  },
+  "ankle phase, 10 mohm": {
+   "3 mm": 99.0,
+   "10 mm": 96.6
+  }
+ },
+ "heat_at_the_spot_W": {
+  "2 mohm at 20 A rms": 0.8,
+  "10 mohm at 20 A rms": 4.0
+ },
+ "verdict": "not in time: a lead is felt only when nearly all strands at one spot are gone. The interval of change protects the wearer; the test catches the last stretch and a clean break"
+}

@@ -1,0 +1,257 @@
+{
+ "about": "python analysis/leg2/bushpress.py     pressure of the trunnions on their bushes as it really lies, solved on a grid, and the choice of the bush. Two minutes; writes bushpress.json\nSleeve or pin ground to a barrel, .05 of play, tilted by the frame. Half space of steel on bronze; the bush's thin wall and the soft aluminium behind it are left out: they spread the load, so this is on the high side.\nLoads: drivejoints.py, 100 kg, half to each side; tilt: the frame's first coarse solve; the dead motor's push is not solved, taken as that of a step. Limits are the maker's, force over bore times width (SRC); the sheet does not say whether the strip in touch or the peak on the grid may be held against them; both are written down.\nLife: SKF's rule for the same sliding pair, steel on PTFE in sintered bronze, taken over from its ball rings (SRC2, page 54). Nothing was built or measured.",
+ "sources": [
+  "https://cdn.skfmediahub.skf.com/api/public/0901d19680090e01/pdf_preview_medium/0901d19680090e01_pdf_preview_medium.pdf",
+  "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf"
+ ],
+ "choice": [
+  {
+   "bush": "solid bronze, greased",
+   "moving": 25,
+   "at_rest": 45,
+   "tilt": "good",
+   "heat": "best",
+   "verdict": "ankle 22.5 at each step, 38 in the stumble: too near"
+  },
+  {
+   "bush": "wrapped bronze, greased",
+   "moving": 40,
+   "at_rest": 120,
+   "tilt": "suitable",
+   "heat": "good",
+   "verdict": "enough by area, not by the length that touches; needs grease"
+  },
+  {
+   "bush": "PTFE in porous bronze on steel, dry (PCM, PCMF)",
+   "moving": 80,
+   "at_rest": 250,
+   "tilt": "not suitable",
+   "heat": "good, a thin layer",
+   "verdict": "falls: the maker calls it not suitable for misalignment, and only this sum of ours speaks against him"
+  },
+  {
+   "bush": "wound fibre with PTFE, dry (PWM)",
+   "moving": 140,
+   "at_rest": 200,
+   "tilt": "good",
+   "heat": ".4 W/mK, and it insulates",
+   "verdict": "strongest, but SKF calls it not suitable for small play and stocks none under a bore of 20: falls"
+  },
+  {
+   "bush": "ball ring, PTFE on sintered bronze (GE .. C)",
+   "moving": 100,
+   "at_rest": 250,
+   "tilt": "10 to 15 degrees by the maker's table",
+   "heat": "ring poor, greased disc beside it stays",
+   "verdict": "CHOSEN: analysis/leg2/trunnions.py"
+  }
+ ],
+ "cases": {
+  "knee": {
+   "plain cylinder": {
+    "each step": {
+     "peak_MPa": 441,
+     "arc_deg": 63,
+     "length_mm": 1.1,
+     "force_over_D_times_length_in_touch": 73.1,
+     "force_over_whole_area": 7.5
+    },
+    "stumble": {
+     "peak_MPa": 621,
+     "arc_deg": 77,
+     "length_mm": 1.4,
+     "force_over_D_times_length_in_touch": 108.5,
+     "force_over_whole_area": 14.1
+    },
+    "dead motor": {
+     "peak_MPa": 571,
+     "arc_deg": 63,
+     "length_mm": 0.4,
+     "force_over_D_times_length_in_touch": 201.1,
+     "force_over_whole_area": 7.5
+    }
+   },
+   "barrel 400": {
+    "each step": {
+     "peak_MPa": 137,
+     "arc_deg": 49,
+     "length_mm": 2.5,
+     "force_over_D_times_length_in_touch": 32.2,
+     "force_over_whole_area": 7.5
+    },
+    "stumble": {
+     "peak_MPa": 173,
+     "arc_deg": 63,
+     "length_mm": 3.2,
+     "force_over_D_times_length_in_touch": 47.5,
+     "force_over_whole_area": 14.1
+    },
+    "dead motor": {
+     "peak_MPa": 136,
+     "arc_deg": 49,
+     "length_mm": 2.9,
+     "force_over_D_times_length_in_touch": 27.7,
+     "force_over_whole_area": 7.5
+    }
+   },
+   "barrel 500": {
+    "each step": {
+     "peak_MPa": 126,
+     "arc_deg": 49,
+     "length_mm": 3.2,
+     "force_over_D_times_length_in_touch": 25.1,
+     "force_over_whole_area": 7.5
+    },
+    "stumble": {
+     "peak_MPa": 158,
+     "arc_deg": 56,
+     "length_mm": 3.9,
+     "force_over_D_times_length_in_touch": 38.9,
+     "force_over_whole_area": 14.1
+    },
+    "dead motor": {
+     "peak_MPa": 165,
+     "arc_deg": 49,
+     "length_mm": 2.5,
+     "force_over_D_times_length_in_touch": 32.2,
+     "force_over_whole_area": 7.5
+    }
+   },
+   "barrel 640": {
+    "each step": {
+     "peak_MPa": 113,
+     "arc_deg": 49,
+     "length_mm": 3.6,
+     "force_over_D_times_length_in_touch": 22.3,
+     "force_over_whole_area": 7.5
+    },
+    "stumble": {
+     "peak_MPa": 144,
+     "arc_deg": 56,
+     "length_mm": 4.3,
+     "force_over_D_times_length_in_touch": 35.3,
+     "force_over_whole_area": 14.1
+    },
+    "dead motor": {
+     "peak_MPa": 324,
+     "arc_deg": 56,
+     "length_mm": 1.4,
+     "force_over_D_times_length_in_touch": 57.4,
+     "force_over_whole_area": 7.5
+    }
+   }
+  },
+  "ankle": {
+   "plain cylinder": {
+    "each step": {
+     "peak_MPa": 437,
+     "arc_deg": 56,
+     "length_mm": 5.1,
+     "force_over_D_times_length_in_touch": 22.5,
+     "force_over_whole_area": 22.5
+    },
+    "stumble": {
+     "peak_MPa": 544,
+     "arc_deg": 63,
+     "length_mm": 5.3,
+     "force_over_D_times_length_in_touch": 36.8,
+     "force_over_whole_area": 38.2
+    },
+    "dead motor": {
+     "peak_MPa": 731,
+     "arc_deg": 63,
+     "length_mm": 1.5,
+     "force_over_D_times_length_in_touch": 76.7,
+     "force_over_whole_area": 22.5
+    }
+   },
+   "barrel 400": {
+    "each step": {
+     "peak_MPa": 168,
+     "arc_deg": 49,
+     "length_mm": 2.9,
+     "force_over_D_times_length_in_touch": 39.7,
+     "force_over_whole_area": 22.5
+    },
+    "stumble": {
+     "peak_MPa": 205,
+     "arc_deg": 56,
+     "length_mm": 3.6,
+     "force_over_D_times_length_in_touch": 54.2,
+     "force_over_whole_area": 38.2
+    },
+    "dead motor": {
+     "peak_MPa": 168,
+     "arc_deg": 49,
+     "length_mm": 2.9,
+     "force_over_D_times_length_in_touch": 39.7,
+     "force_over_whole_area": 22.5
+    }
+   },
+   "barrel 500": {
+    "each step": {
+     "peak_MPa": 153,
+     "arc_deg": 49,
+     "length_mm": 3.4,
+     "force_over_D_times_length_in_touch": 33.8,
+     "force_over_whole_area": 22.5
+    },
+    "stumble": {
+     "peak_MPa": 188,
+     "arc_deg": 56,
+     "length_mm": 4.1,
+     "force_over_D_times_length_in_touch": 47.6,
+     "force_over_whole_area": 38.2
+    },
+    "dead motor": {
+     "peak_MPa": 226,
+     "arc_deg": 49,
+     "length_mm": 2.7,
+     "force_over_D_times_length_in_touch": 42.6,
+     "force_over_whole_area": 22.5
+    }
+   },
+   "barrel 640": {
+    "each step": {
+     "peak_MPa": 141,
+     "arc_deg": 49,
+     "length_mm": 3.7,
+     "force_over_D_times_length_in_touch": 31.1,
+     "force_over_whole_area": 22.5
+    },
+    "stumble": {
+     "peak_MPa": 172,
+     "arc_deg": 56,
+     "length_mm": 4.2,
+     "force_over_D_times_length_in_touch": 46.4,
+     "force_over_whole_area": 38.2
+    },
+    "dead motor": {
+     "peak_MPa": 347,
+     "arc_deg": 49,
+     "length_mm": 2.5,
+     "force_over_D_times_length_in_touch": 46.0,
+     "force_over_whole_area": 22.5
+    }
+   }
+  }
+ },
+ "ptfe_bush_figures_for_comparison_only": {
+  "knee": {
+   "barrel": "barrel 500",
+   "MPa_each_step": 25.1,
+   "factor_on_80": 3.2,
+   "MPa_stumble": 38.9,
+   "factor_on_250": 6.4,
+   "million_swings": 10.2
+  },
+  "ankle": {
+   "barrel": "barrel 500",
+   "MPa_each_step": 33.8,
+   "factor_on_80": 2.4,
+   "MPa_stumble": 47.6,
+   "factor_on_250": 5.3,
+   "million_swings": 15.6
+  }
+ }
+}

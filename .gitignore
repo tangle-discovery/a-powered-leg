@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.frd
+*.dat.big
+validation/raw/
+node_modules/
+*.xdmf
+*.h5
+.lock
+.tmp
+__tracked_surface.stl

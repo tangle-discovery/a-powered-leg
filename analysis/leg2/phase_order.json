@@ -1,0 +1,52 @@
+{
+ "about": "Do the three phases of a motor sit on the right terminals? A check at switch-on, before the leg carries anybody. Writes phase_order.json.",
+ "current_A": 5.0,
+ "torque_Nm": 0.19,
+ "friction_assumed_Nm": 0.05,
+ "play_deg": 3.9,
+ "play_electrical_deg": 39.0,
+ "sensor_step_deg": 0.022,
+ "torque_of_each_wrong_order": {
+  "note": "share of the asked torque, least and greatest over all rotor angles",
+  "orders": {
+   "ACB": [
+    -1.0,
+    1.0
+   ],
+   "BAC": [
+    -1.0,
+    1.0
+   ],
+   "BCA": [
+    -0.5,
+    -0.5
+   ],
+   "CAB": [
+    -0.5,
+    -0.5
+   ],
+   "CBA": [
+    -1.0,
+    1.0
+   ]
+  }
+ },
+ "least_difference_in_motion_deg": {
+  "push to and fro only": {
+   "ACB": 0.0,
+   "BAC": 0.0,
+   "BCA": 5.38,
+   "CAB": 5.38,
+   "CBA": 0.0
+  },
+  "push to and fro, and a current along the field at either end": {
+   "ACB": 2.48,
+   "BAC": 2.48,
+   "BCA": 3.9,
+   "CAB": 5.38,
+   "CBA": 2.48
+  }
+ },
+ "answer": "every wrong order differs from the right one by at least 2.48 degrees at the motor's shaft, 113 steps of the sensor",
+ "how": "moteus: 'd dq <d_A> <q_A>', https://raw.githubusercontent.com/mjbots/moteus/main/docs/protocol/diagnostic.md"
+}

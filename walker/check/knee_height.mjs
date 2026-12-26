@@ -1,0 +1,6 @@
+// node walker/check/knee_height.mjs [n] [seed] : the frozen walker (two sound legs, 1.80 m) on his own knee height, and on the powered leg's (both sides). Same people, same trips, practice seeds only.
+import { trial, draw } from '../rig.mjs'; import { RULES as R } from '../count.mjs'; import { LEG } from '../src/legdata.js';
+const [, , n = 300, seed = 620] = process.argv, G = LEG.geometry; if ([7301, 7302, R.gate.seed, R.gate.beside_it.seed, ...R.if_it_fails.next_seeds.flat(), ...R.freeze.seeds].includes(+seed)) throw Error('that seed is kept for counting');
+const c = { own: {}, moved: { kneeZ: G.knee_over_floor_m, ankleZ: G.ankle_over_floor_m } }, k = { both: 0, only_own: 0, only_moved: 0, neither: 0 }, skip = { own: {}, moved: {} };
+for (let i = 0; i < +n; i++) { const ok = {}; for (const v in c) { const r = trial(draw(+seed, i % 2, i, { height: 1.8, speed: R.gate.speed_mps.able, ...c[v] }), 'able'); ok[v] = !!r.ok; if (r.skip) { const s = r.skip.replace(/[-\d.]+/g, '#'); skip[v][s] = (skip[v][s] || 0) + 1; } } k[ok.own ? ok.moved ? 'both' : 'only_own' : ok.moved ? 'only_moved' : 'neither']++; }
+console.log(`${n} trips, seed ${seed}, 1.80 m: own knee ${k.both + k.only_own}, knee ${G.knee_over_floor_m * 1000} mm ${k.both + k.only_moved}`, JSON.stringify(k), 'thrown out:', JSON.stringify(skip));

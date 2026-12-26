@@ -1,0 +1,110 @@
+{
+ "columns": [
+  {
+   "root_mm": 10.6,
+   "free_length_mm": 108.0,
+   "load_N": 4252.0,
+   "buckles_at_N": 108022,
+   "times": 25.4,
+   "press_MPa": 48,
+   "with_runout_MPa": 50,
+   "twist_MPa": 13,
+   "together_MPa": 55,
+   "with_notch_2": 110
+  },
+  {
+   "root_mm": 10.6,
+   "free_length_mm": 78.0,
+   "load_N": 4252.0,
+   "buckles_at_N": 207096,
+   "times": 48.7,
+   "press_MPa": 48,
+   "with_runout_MPa": 50,
+   "twist_MPa": 13,
+   "together_MPa": 55,
+   "with_notch_2": 110
+  },
+  {
+   "root_mm": 9.6,
+   "free_length_mm": 108.0,
+   "load_N": 4252.0,
+   "buckles_at_N": 72673,
+   "times": 17.1,
+   "press_MPa": 59,
+   "with_runout_MPa": 61,
+   "twist_MPa": 17,
+   "together_MPa": 68,
+   "with_notch_2": 136
+  },
+  {
+   "root_mm": 9.6,
+   "free_length_mm": 78.0,
+   "load_N": 4252.0,
+   "buckles_at_N": 139326,
+   "times": 32.8,
+   "press_MPa": 59,
+   "with_runout_MPa": 61,
+   "twist_MPa": 17,
+   "together_MPa": 68,
+   "with_notch_2": 136
+  }
+ ],
+ "whirl_rpm": {
+  "root 10.6": {
+   "between_bearing_and_nut_108": 109690,
+   "free_tail_behind_nut_at_120_degrees_90": 56264
+  },
+  "root 9.6": {
+   "between_bearing_and_nut_108": 99342,
+   "free_tail_behind_nut_at_120_degrees_90": 50956
+  }
+ },
+ "top_rpm": {
+  "stairs": 5711,
+  "motor_limit": 12000
+ },
+ "crest": {
+  "width_on_top_mm": 0.76,
+  "width_at_contact_mm": 1.47,
+  "worst_ball_push_N": 420,
+  "shear_MPa": 88,
+  "bending_MPa": 232,
+  "ellipse_ends_from_groove_edge_degrees": 5.6,
+  "note": "load taken over the pitch of one ball only"
+ },
+ "trueness": {
+  "what": "spread (one standard deviation) of ball and track together, from ball to ball over the 1.5 loaded turns",
+  "rows": [
+   {
+    "error_um": 0.5,
+    "dents_at_N": 6204,
+    "safety": 1.46
+   },
+   {
+    "error_um": 1.0,
+    "dents_at_N": 5607,
+    "safety": 1.32
+   },
+   {
+    "error_um": 1.5,
+    "dents_at_N": 5104,
+    "safety": 1.2
+   },
+   {
+    "error_um": 2.0,
+    "dents_at_N": 4676,
+    "safety": 1.1
+   },
+   {
+    "error_um": 2.5,
+    "dents_at_N": 4298,
+    "safety": 1.01
+   },
+   {
+    "error_um": 3.0,
+    "dents_at_N": 3962,
+    "safety": 0.93
+   }
+  ]
+ }
+}

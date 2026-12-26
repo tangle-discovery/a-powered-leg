@@ -1,0 +1,735 @@
+{
+ "what": "Written on 24 December 2026, before the full run on the leg with its knee top shut. Not to be changed afterwards; the run's result is set beside it.",
+ "case": "an hour level at 1.25 m/s, room 30 C, trousers, 7075 frames, knee top shut",
+ "expected_kg": {
+  "middle": {
+   "1.2 Nm/kg": {
+    "best_guess": 75,
+    "between": [
+     70,
+     81
+    ]
+   },
+   "1.51 Nm/kg": {
+    "best_guess": 64,
+    "between": [
+     62,
+     66
+    ]
+   }
+  },
+  "weight_to_write_on_the_leg_95_of_100_draws": {
+   "1.2 Nm/kg": {
+    "best_guess": 66,
+    "between": [
+     61,
+     72
+    ]
+   },
+   "1.51 Nm/kg": {
+    "best_guess": 57,
+    "between": [
+     55,
+     59
+    ]
+   }
+  }
+ },
+ "where_from": {
+  "middle": "rows below with everything added: the lower end is the knee can without fan air, the upper end cooled as in the old sum; best guess about half way",
+  "to_write_on_the_leg": "the middle less 9 and 7 kg, the distance between middle (78, 65) and quoted (69, 58) in the last full run; that the distance stays the same is assumed"
+ },
+ "limits_expected_to_bite": {
+  "first, both push-offs": "60 C on the guard right over a trunnion (touch under a minute, plastic, quoted second hand)",
+  "next at 1.2 Nm/kg": "the first drive board or the battery, well above the first limit",
+  "next at 1.51 Nm/kg": "the ankle's winding at 120 C, about 69 kg",
+  "not expected": "calf cover, front shells"
+ },
+ "expected_at_69_kg_and_1_2_Nm_kg": {
+  "knee_copper_C": [
+   83,
+   93
+  ],
+  "ankle_copper_C": [
+   74,
+   76
+  ],
+  "plate_C": [
+   52,
+   54
+  ],
+  "guard_over_the_trunnions_C": [
+   55,
+   60
+  ]
+ },
+ "counted": [
+  "knee top shut, air shares from the duct runs, two meshes, as a range",
+  "ordinary lithium grease 0.15 W/mK, gap 0.10 mm, knee 0.15 as the poor case",
+  "brake at 2.5 A: 2.9 W cold, 3.8 at 100 C, 0.12 in its switch",
+  "boards 3.6 W with the knee node, assumed",
+  "warm spot round each trunnion, by the sheet model of frame_metal.py",
+  "the right guard with its own, smaller air",
+  "inlet air 5 K over the room, drawn between 3 and 10, until the heel outlet's run is in"
+ ],
+ "fixed_before": "Limits stay as they are: winding 120, guard 60 under a minute, cover 60, boards by the maker's rule less 7 K. Bounds of the assumed numbers stay as in carries.py; new ones are named with their reason before the run starts. If an input is changed after the first result, both results are published.",
+ "we_were_wrong_if": [
+  "a weight falls outside its range",
+  "another limit than the guard over a trunnion bites first",
+  "the ankle's winding passes 110 C at 69 kg, 1.2 Nm/kg, even in the poor grease case",
+  "the two meshes differ by more than 3 kg"
+ ],
+ "weak_points": [
+  "the guard over the trunnion is scaled from the frame beneath and lies on the high side; judged by the guard's mean the middle would be 84 to 86 and 69 kg",
+  "the shares come from one mesh so far",
+  "the quick sum rounds some temperatures, worth 1 to 2 kg",
+  "solids of 6a0df59, not the closed box"
+ ],
+ "kind": "computed forecast, nothing built",
+ "quick_sum": {
+  "made_from": "f74634b0b088",
+  "kind": "computed",
+  "rows": {
+   "shut, knee can as today, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "knee_copper": 75.4,
+      "ankle_copper": 69.7,
+      "plate": 51.7,
+      "frame_mean": 59,
+      "guard_mean": 49,
+      "guard_over_the_trunnions": 53.8,
+      "cans_W": 10.6,
+      "frame_W": 8.0
+     },
+     "80": {
+      "knee_copper": 83.9,
+      "ankle_copper": 83.3,
+      "plate": 55.2,
+      "frame_mean": 65,
+      "guard_mean": 54,
+      "guard_over_the_trunnions": 59.4,
+      "cans_W": 14.0,
+      "frame_W": 10.1
+     }
+    },
+    "heaviest": {
+     "kg": 80,
+     "bites": "guard over the hot spot"
+    },
+    "heaviest_by_mean_guard": {
+     "kg": 87,
+     "bites": "board"
+    }
+   },
+   "shut, knee can as today, 1.51 Nm/kg": {
+    "at": {
+     "69": {
+      "knee_copper": 81.4,
+      "ankle_copper": 92.9,
+      "plate": 56.1,
+      "frame_mean": 66,
+      "guard_mean": 55,
+      "guard_over_the_trunnions": 61.8,
+      "cans_W": 15.4,
+      "frame_W": 10.6
+     },
+     "80": {
+      "knee_copper": 98.1,
+      "ankle_copper": 142.2,
+      "plate": 65.2,
+      "frame_mean": 83,
+      "guard_mean": 66,
+      "guard_over_the_trunnions": 80.6,
+      "cans_W": 26.0,
+      "frame_W": 16.8
+     }
+    },
+    "heaviest": {
+     "kg": 66,
+     "bites": "guard over the hot spot"
+    },
+    "heaviest_by_mean_guard": {
+     "kg": 70,
+     "bites": "winding"
+    }
+   },
+   "shut, knee can without air, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "knee_copper": 80.8,
+      "ankle_copper": 70.9,
+      "plate": 52.6,
+      "frame_mean": 61,
+      "guard_mean": 51,
+      "guard_over_the_trunnions": 57.6,
+      "cans_W": 6.8,
+      "frame_W": 8.9
+     },
+     "80": {
+      "knee_copper": 90.7,
+      "ankle_copper": 84.9,
+      "plate": 56.4,
+      "frame_mean": 67,
+      "guard_mean": 55,
+      "guard_over_the_trunnions": 62.7,
+      "cans_W": 9.4,
+      "frame_W": 11.3
+     }
+    },
+    "heaviest": {
+     "kg": 74,
+     "bites": "guard over the hot spot"
+    },
+    "heaviest_by_mean_guard": {
+     "kg": 85,
+     "bites": "board"
+    }
+   },
+   "shut, knee can without air, 1.51 Nm/kg": {
+    "at": {
+     "69": {
+      "knee_copper": 87.6,
+      "ankle_copper": 94.4,
+      "plate": 57.2,
+      "frame_mean": 69,
+      "guard_mean": 56,
+      "guard_over_the_trunnions": 61.6,
+      "cans_W": 11.1,
+      "frame_W": 11.6
+     },
+     "80": {
+      "knee_copper": 106.9,
+      "ankle_copper": 144.9,
+      "plate": 66.8,
+      "frame_mean": 86,
+      "guard_mean": 68,
+      "guard_over_the_trunnions": 82.1,
+      "cans_W": 20.0,
+      "frame_W": 18.3
+     }
+    },
+    "heaviest": {
+     "kg": 65,
+     "bites": "guard over the hot spot"
+    },
+    "heaviest_by_mean_guard": {
+     "kg": 69,
+     "bites": "winding"
+    }
+   },
+   "+ grease 0.15, knee can as today, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "knee_copper": 79.3,
+      "ankle_copper": 72.8,
+      "plate": 51.2,
+      "frame_mean": 58,
+      "guard_mean": 49,
+      "guard_over_the_trunnions": 53.3,
+      "cans_W": 12.2,
+      "frame_W": 7.2
+     },
+     "80": {
+      "knee_copper": 88.3,
+      "ankle_copper": 88.6,
+      "plate": 54.7,
+      "frame_mean": 63,
+      "guard_mean": 53,
+      "guard_over_the_trunnions": 58.2,
+      "cans_W": 16.4,
+      "frame_W": 9.1
+     }
+    },
+    "heaviest": {
+     "kg": 82,
+     "bites": "guard over the hot spot"
+    },
+    "heaviest_by_mean_guard": {
+     "kg": 88,
+     "bites": "board"
+    }
+   },
+   "+ grease 0.15, knee can as today, 1.51 Nm/kg": {
+    "at": {
+     "69": {
+      "knee_copper": 84.8,
+      "ankle_copper": 100.9,
+      "plate": 55.5,
+      "frame_mean": 65,
+      "guard_mean": 54,
+      "guard_over_the_trunnions": 59.5,
+      "cans_W": 18.3,
+      "frame_W": 9.4
+     },
+     "80": {
+      "knee_copper": 102.8,
+      "ankle_copper": 167.0,
+      "plate": 65.2,
+      "frame_mean": 83,
+      "guard_mean": 67,
+      "guard_over_the_trunnions": 80.5,
+      "cans_W": 33.0,
+      "frame_W": 15.3
+     }
+    },
+    "heaviest": {
+     "kg": 69,
+     "bites": "winding"
+    },
+    "heaviest_by_mean_guard": {
+     "kg": 69,
+     "bites": "winding"
+    }
+   },
+   "+ grease 0.15, knee can without air, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "knee_copper": 87.4,
+      "ankle_copper": 74.1,
+      "plate": 52.3,
+      "frame_mean": 60,
+      "guard_mean": 50,
+      "guard_over_the_trunnions": 56.1,
+      "cans_W": 7.7,
+      "frame_W": 8.2
+     },
+     "80": {
+      "knee_copper": 98.3,
+      "ankle_copper": 90.3,
+      "plate": 56.0,
+      "frame_mean": 66,
+      "guard_mean": 55,
+      "guard_over_the_trunnions": 62.3,
+      "cans_W": 10.9,
+      "frame_W": 10.4
+     }
+    },
+    "heaviest": {
+     "kg": 75,
+     "bites": "guard over the hot spot"
+    },
+    "heaviest_by_mean_guard": {
+     "kg": 86,
+     "bites": "board"
+    }
+   },
+   "+ grease 0.15, knee can without air, 1.51 Nm/kg": {
+    "at": {
+     "69": {
+      "knee_copper": 93.8,
+      "ankle_copper": 102.5,
+      "plate": 56.7,
+      "frame_mean": 68,
+      "guard_mean": 56,
+      "guard_over_the_trunnions": 61.2,
+      "cans_W": 13.3,
+      "frame_W": 10.5
+     },
+     "80": {
+      "knee_copper": 115.3,
+      "ankle_copper": 169.7,
+      "plate": 66.9,
+      "frame_mean": 86,
+      "guard_mean": 69,
+      "guard_over_the_trunnions": 82.1,
+      "cans_W": 26.2,
+      "frame_W": 16.9
+     }
+    },
+    "heaviest": {
+     "kg": 66,
+     "bites": "guard over the hot spot"
+    },
+    "heaviest_by_mean_guard": {
+     "kg": 69,
+     "bites": "winding"
+    }
+   },
+   "+ brake 3.8 W, knee can as today, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "knee_copper": 82.1,
+      "ankle_copper": 73.5,
+      "plate": 51.8,
+      "frame_mean": 59,
+      "guard_mean": 50,
+      "guard_over_the_trunnions": 54.9,
+      "cans_W": 12.8,
+      "frame_W": 7.7
+     },
+     "80": {
+      "knee_copper": 91.2,
+      "ankle_copper": 89.4,
+      "plate": 55.2,
+      "frame_mean": 64,
+      "guard_mean": 54,
+      "guard_over_the_trunnions": 59.9,
+      "cans_W": 17.0,
+      "frame_W": 9.6
+     }
+    },
+    "heaviest": {
+     "kg": 80,
+     "bites": "guard over the hot spot"
+    },
+    "heaviest_by_mean_guard": {
+     "kg": 87,
+     "bites": "board"
+    }
+   },
+   "+ brake 3.8 W, knee can as today, 1.51 Nm/kg": {
+    "at": {
+     "69": {
+      "knee_copper": 87.7,
+      "ankle_copper": 101.7,
+      "plate": 56.0,
+      "frame_mean": 66,
+      "guard_mean": 55,
+      "guard_over_the_trunnions": 60.4,
+      "cans_W": 19.0,
+      "frame_W": 9.9
+     },
+     "80": {
+      "knee_copper": 105.8,
+      "ankle_copper": 168.1,
+      "plate": 65.8,
+      "frame_mean": 84,
+      "guard_mean": 68,
+      "guard_over_the_trunnions": 81.6,
+      "cans_W": 33.7,
+      "frame_W": 15.8
+     }
+    },
+    "heaviest": {
+     "kg": 68,
+     "bites": "guard over the hot spot"
+    },
+    "heaviest_by_mean_guard": {
+     "kg": 69,
+     "bites": "winding"
+    }
+   },
+   "+ brake 3.8 W, knee can without air, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "knee_copper": 91.0,
+      "ankle_copper": 74.9,
+      "plate": 53.0,
+      "frame_mean": 61,
+      "guard_mean": 51,
+      "guard_over_the_trunnions": 58.1,
+      "cans_W": 7.9,
+      "frame_W": 8.8
+     },
+     "80": {
+      "knee_copper": 102.1,
+      "ankle_copper": 91.2,
+      "plate": 56.7,
+      "frame_mean": 68,
+      "guard_mean": 55,
+      "guard_over_the_trunnions": 62.2,
+      "cans_W": 11.1,
+      "frame_W": 11.0
+     }
+    },
+    "heaviest": {
+     "kg": 74,
+     "bites": "guard over the hot spot"
+    },
+    "heaviest_by_mean_guard": {
+     "kg": 85,
+     "bites": "board"
+    }
+   },
+   "+ brake 3.8 W, knee can without air, 1.51 Nm/kg": {
+    "at": {
+     "69": {
+      "knee_copper": 97.4,
+      "ankle_copper": 103.5,
+      "plate": 57.3,
+      "frame_mean": 69,
+      "guard_mean": 57,
+      "guard_over_the_trunnions": 63.2,
+      "cans_W": 13.5,
+      "frame_W": 11.1
+     },
+     "80": {
+      "knee_copper": 119.1,
+      "ankle_copper": 171.1,
+      "plate": 67.6,
+      "frame_mean": 88,
+      "guard_mean": 70,
+      "guard_over_the_trunnions": 82.4,
+      "cans_W": 26.4,
+      "frame_W": 17.6
+     }
+    },
+    "heaviest": {
+     "kg": 63,
+     "bites": "guard over the hot spot"
+    },
+    "heaviest_by_mean_guard": {
+     "kg": 69,
+     "bites": "winding"
+    }
+   },
+   "+ boards 3.6 W, knee can as today, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "knee_copper": 83.4,
+      "ankle_copper": 74.3,
+      "plate": 52.5,
+      "frame_mean": 60,
+      "guard_mean": 50,
+      "guard_over_the_trunnions": 54.8,
+      "cans_W": 13.1,
+      "frame_W": 8.0
+     },
+     "80": {
+      "knee_copper": 92.6,
+      "ankle_copper": 90.2,
+      "plate": 55.9,
+      "frame_mean": 65,
+      "guard_mean": 54,
+      "guard_over_the_trunnions": 59.9,
+      "cans_W": 17.3,
+      "frame_W": 10.0
+     }
+    },
+    "heaviest": {
+     "kg": 80,
+     "bites": "guard over the hot spot"
+    },
+    "heaviest_by_mean_guard": {
+     "kg": 86,
+     "bites": "board"
+    }
+   },
+   "+ boards 3.6 W, knee can as today, 1.51 Nm/kg": {
+    "at": {
+     "69": {
+      "knee_copper": 89.0,
+      "ankle_copper": 102.6,
+      "plate": 56.8,
+      "frame_mean": 67,
+      "guard_mean": 56,
+      "guard_over_the_trunnions": 61.5,
+      "cans_W": 19.3,
+      "frame_W": 10.3
+     },
+     "80": {
+      "knee_copper": 107.2,
+      "ankle_copper": 169.4,
+      "plate": 66.5,
+      "frame_mean": 85,
+      "guard_mean": 69,
+      "guard_over_the_trunnions": 82.7,
+      "cans_W": 34.1,
+      "frame_W": 16.3
+     }
+    },
+    "heaviest": {
+     "kg": 66,
+     "bites": "guard over the hot spot"
+    },
+    "heaviest_by_mean_guard": {
+     "kg": 69,
+     "bites": "winding"
+    }
+   },
+   "+ boards 3.6 W, knee can without air, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "knee_copper": 92.6,
+      "ankle_copper": 75.7,
+      "plate": 53.7,
+      "frame_mean": 62,
+      "guard_mean": 52,
+      "guard_over_the_trunnions": 59.4,
+      "cans_W": 8.0,
+      "frame_W": 9.2
+     },
+     "80": {
+      "knee_copper": 103.8,
+      "ankle_copper": 92.1,
+      "plate": 57.4,
+      "frame_mean": 69,
+      "guard_mean": 56,
+      "guard_over_the_trunnions": 63.5,
+      "cans_W": 11.2,
+      "frame_W": 11.4
+     }
+    },
+    "heaviest": {
+     "kg": 70,
+     "bites": "guard over the hot spot"
+    },
+    "heaviest_by_mean_guard": {
+     "kg": 84,
+     "bites": "pack"
+    }
+   },
+   "+ boards 3.6 W, knee can without air, 1.51 Nm/kg": {
+    "at": {
+     "69": {
+      "knee_copper": 99.0,
+      "ankle_copper": 104.4,
+      "plate": 58.1,
+      "frame_mean": 70,
+      "guard_mean": 57,
+      "guard_over_the_trunnions": 63.2,
+      "cans_W": 13.7,
+      "frame_W": 11.6
+     },
+     "80": {
+      "knee_copper": 120.9,
+      "ankle_copper": 172.4,
+      "plate": 68.4,
+      "frame_mean": 89,
+      "guard_mean": 71,
+      "guard_over_the_trunnions": 83.6,
+      "cans_W": 26.7,
+      "frame_W": 18.1
+     }
+    },
+    "heaviest": {
+     "kg": 63,
+     "bites": "guard over the hot spot"
+    },
+    "heaviest_by_mean_guard": {
+     "kg": 69,
+     "bites": "winding"
+    }
+   },
+   "+ right side's air, knee can as today, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "knee_copper": 83.5,
+      "ankle_copper": 74.4,
+      "plate": 52.5,
+      "frame_mean": 60,
+      "guard_mean": 50,
+      "guard_over_the_trunnions": 54.9,
+      "cans_W": 13.2,
+      "frame_W": 7.9
+     },
+     "80": {
+      "knee_copper": 92.7,
+      "ankle_copper": 90.3,
+      "plate": 56.0,
+      "frame_mean": 66,
+      "guard_mean": 54,
+      "guard_over_the_trunnions": 59.1,
+      "cans_W": 17.3,
+      "frame_W": 9.8
+     }
+    },
+    "heaviest": {
+     "kg": 81,
+     "bites": "guard over the hot spot"
+    },
+    "heaviest_by_mean_guard": {
+     "kg": 86,
+     "bites": "board"
+    }
+   },
+   "+ right side's air, knee can as today, 1.51 Nm/kg": {
+    "at": {
+     "69": {
+      "knee_copper": 89.1,
+      "ankle_copper": 102.7,
+      "plate": 56.8,
+      "frame_mean": 67,
+      "guard_mean": 56,
+      "guard_over_the_trunnions": 61.5,
+      "cans_W": 19.3,
+      "frame_W": 10.1
+     },
+     "80": {
+      "knee_copper": 107.4,
+      "ankle_copper": 169.5,
+      "plate": 66.6,
+      "frame_mean": 85,
+      "guard_mean": 69,
+      "guard_over_the_trunnions": 82.9,
+      "cans_W": 34.2,
+      "frame_W": 16.0
+     }
+    },
+    "heaviest": {
+     "kg": 66,
+     "bites": "guard over the hot spot"
+    },
+    "heaviest_by_mean_guard": {
+     "kg": 69,
+     "bites": "winding"
+    }
+   },
+   "+ right side's air, knee can without air, 1.2 Nm/kg": {
+    "at": {
+     "69": {
+      "knee_copper": 92.7,
+      "ankle_copper": 75.8,
+      "plate": 53.8,
+      "frame_mean": 62,
+      "guard_mean": 52,
+      "guard_over_the_trunnions": 59.5,
+      "cans_W": 8.1,
+      "frame_W": 9.0
+     },
+     "80": {
+      "knee_copper": 103.9,
+      "ankle_copper": 92.2,
+      "plate": 57.5,
+      "frame_mean": 69,
+      "guard_mean": 56,
+      "guard_over_the_trunnions": 63.6,
+      "cans_W": 11.3,
+      "frame_W": 11.2
+     }
+    },
+    "heaviest": {
+     "kg": 70,
+     "bites": "guard over the hot spot"
+    },
+    "heaviest_by_mean_guard": {
+     "kg": 84,
+     "bites": "pack"
+    }
+   },
+   "+ right side's air, knee can without air, 1.51 Nm/kg": {
+    "at": {
+     "69": {
+      "knee_copper": 99.2,
+      "ankle_copper": 104.6,
+      "plate": 58.2,
+      "frame_mean": 70,
+      "guard_mean": 58,
+      "guard_over_the_trunnions": 64.6,
+      "cans_W": 13.7,
+      "frame_W": 11.4
+     },
+     "80": {
+      "knee_copper": 121.0,
+      "ankle_copper": 172.6,
+      "plate": 68.5,
+      "frame_mean": 89,
+      "guard_mean": 71,
+      "guard_over_the_trunnions": 83.8,
+      "cans_W": 26.7,
+      "frame_W": 17.8
+     }
+    },
+    "heaviest": {
+     "kg": 62,
+     "bites": "guard over the hot spot"
+    },
+    "heaviest_by_mean_guard": {
+     "kg": 69,
+     "bites": "winding"
+    }
+   }
+  }
+ }
+}

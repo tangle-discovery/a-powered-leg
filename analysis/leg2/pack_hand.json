@@ -1,0 +1,75 @@
+{
+ "posture": "sitting, foot on the floor, knee bent; the trouser leg must be rolled up above the knee, because the cover's hook lies just under it. A narrow trouser leg may not go that far: then the trousers come down",
+ "hand": "one hand, thumb and forefinger 15 mm thick (assumed)",
+ "latch": {
+  "reach": {
+   "arm at rest": {
+    "flesh_gives_mm": 0.7,
+    "fingertip_centre": [
+     44.0,
+     26.0,
+     432.0
+    ]
+   },
+   "tooth free, arm pressed 2.9 mm": {
+    "flesh_gives_mm": 1.4,
+    "fingertip_centre": [
+     43.5,
+     25.0,
+     432.0
+    ]
+   }
+  },
+  "tooth_behind_keeper_mm": 1.1,
+  "arm_travel_to_free_mm": 2.9,
+  "free_at_degrees": 6,
+  "note": "turned and drawn out on the solids: held at rest after 0.3 to 0.6 mm of play, free from 6 degrees on"
+ },
+ "thumb_on_release": {},
+ "steps": [
+  {
+   "does": "sit, roll the trouser leg up above the knee",
+   "seconds": 15,
+   "room": "cloth, not drawn"
+  },
+  {
+   "does": "thumb on the release button, forefinger in the hollow at the cover's foot side; the cover comes off, onto the lap",
+   "seconds": 6,
+   "room": "see thumb_on_release"
+  },
+  {
+   "does": "thumb and forefinger pinch the two latch arms at the pack's front corners and pull; the supply goes, the brake closes by its springs: sitting, nothing moves",
+   "seconds": 5,
+   "room": "see latch"
+  },
+  {
+   "does": "the pack slides forward 60 mm out of its rails; the hand takes it whole, 0.62 kg",
+   "seconds": 3,
+   "room": "way proven in order/battery.json, last step"
+  },
+  {
+   "does": "old pack into the bag, new pack out, its contact cap off",
+   "seconds": 10,
+   "room": "one hand, on the lap"
+  },
+  {
+   "does": "pack set on its rails and pushed until both latches click; the leg's side fills in 0.3 s, then it starts",
+   "seconds": 6,
+   "room": "battery.json, last step; states.json, precharge"
+  },
+  {
+   "does": "cover: upper edge up behind the brow, then its foot swings shut on its magnets",
+   "seconds": 5,
+   "room": "covers' owner, step 340"
+  },
+  {
+   "does": "trouser leg down, one press on the check button before standing: lights and one buzz",
+   "seconds": 8,
+   "room": ""
+  }
+ ],
+ "seconds": {
+  "sum": 58,
+  "say": "40 to 60 s, a guess: no hand has done it"
+ }
+}

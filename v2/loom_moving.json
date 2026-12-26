@@ -1,0 +1,133 @@
+{
+ "igus": {
+  "product": "igus chainflex CF98.PLUS.01.04, 4 x 0.14 mm2",
+  "thick": 5.0,
+  "ampere": 2.5,
+  "rule": [
+   [
+    5000000.0,
+    3
+   ],
+   [
+    40000000.0,
+    5
+   ],
+   [
+    100000000.0,
+    6
+   ]
+  ],
+  "what": "double strokes, least bend radius in cable thicknesses, -25 to +80 C, special alloy conductors, largest outside thickness",
+  "source": "https://www.igus.com/ContentData/Products/Downloads/EU_Data_sheet_chainflex_CF98.PLUS.pdf"
+ },
+ "strides_between_services": 1500000.0,
+ "cables": [
+  {
+   "cable": "thigh",
+   "carries": "load cell signal over the knee",
+   "smallest_bend_mm": 7.42,
+   "makers_figure": "igus chainflex CF98.PLUS.01.04, 4 x 0.14 mm2: 5000000 double strokes at bends of 15 mm or wider; does not fit the way drawn",
+   "life": "unknown, to be tested",
+   "test": "five samples in a rig that moves the real plugs through the real travel, 3000000 strides (twice the year assumed between services), 40 C, one stride a second, its own current flowing, each core's resistance logged; broken = 10 percent more, or an open contact for 1 ms",
+   "on_break": {
+    "notices": "proposal: 1 megaohm from one signal wire to the supply and from the other to ground; an open wire drives the reading to its end stop. Two touching signal wires read exactly zero, which a walking leg never does for a whole stride. Checked at every reading, not only at the start",
+    "within_ms": "open wire 5; two touching: one stride, unless the ankle's motor current and the knee angle disagree earlier",
+    "then": "the foot counts as loaded: the knee does not swing free by the load cell alone; warned, and passive at the next standing",
+    "status": "proposal; no amplifier is chosen or drawn as a named part"
+   }
+  },
+  {
+   "cable": "load_cell",
+   "carries": "load cell signal at the ankle",
+   "smallest_bend_mm": "not solved",
+   "makers_figure": "igus chainflex CF98.PLUS.01.04, 4 x 0.14 mm2: 5000000 double strokes at bends of 15 mm or wider; does not fit the way drawn",
+   "life": "unknown, to be tested",
+   "test": "five samples in a rig that moves the real plugs through the real travel, 3000000 strides (twice the year assumed between services), 40 C, one stride a second, its own current flowing, each core's resistance logged; broken = 10 percent more, or an open contact for 1 ms",
+   "on_break": {
+    "notices": "proposal: 1 megaohm from one signal wire to the supply and from the other to ground; an open wire drives the reading to its end stop. Two touching signal wires read exactly zero, which a walking leg never does for a whole stride. Checked at every reading, not only at the start",
+    "within_ms": "open wire 5; two touching: one stride, unless the ankle's motor current and the knee angle disagree earlier",
+    "then": "the foot counts as loaded: the knee does not swing free by the load cell alone; warned, and passive at the next standing",
+    "status": "proposal; no amplifier is chosen or drawn as a named part"
+   }
+  },
+  {
+   "cable": "knee_enc",
+   "carries": "knee motor sensor",
+   "smallest_bend_mm": "not solved",
+   "makers_figure": "none found for this size",
+   "life": "unknown, to be tested",
+   "test": "five samples in a rig that moves the real plugs through the real travel, 3000000 strides (twice the year assumed between services), 40 C, one stride a second, its own current flowing, each core's resistance logged; broken = 10 percent more, or an open contact for 1 ms",
+   "on_break": {
+    "notices": "the drive stage itself: its software takes a source as dead after servo setting timeout_s, 0.2 s as delivered, then faults (42, theta invalid) and opens the windings. Read in the maker's source, commit 5d9c669. To be set to 0.01 s, untried",
+    "within_ms": "200 as delivered, 10 as proposed; frozen data with a good check sum is seen only by comparing with the joint's own sensor, 20",
+    "then": "windings open. With the foot loaded the brake is let go of its current and closes in 20 to 50 ms (assumed); with the foot in the air the knee stays free, and the brake closes only when both feet stand. What a brake that falls in mid swing does is being tried on the walker, no result yet. Ankle: runs free against its helper spring; no push",
+    "status": "proposal"
+   }
+  },
+  {
+   "cable": "ankle_enc",
+   "carries": "ankle motor sensor",
+   "smallest_bend_mm": "not solved",
+   "makers_figure": "none found for this size",
+   "life": "unknown, to be tested",
+   "test": "five samples in a rig that moves the real plugs through the real travel, 3000000 strides (twice the year assumed between services), 40 C, one stride a second, its own current flowing, each core's resistance logged; broken = 10 percent more, or an open contact for 1 ms",
+   "on_break": {
+    "notices": "the drive stage itself: its software takes a source as dead after servo setting timeout_s, 0.2 s as delivered, then faults (42, theta invalid) and opens the windings. Read in the maker's source, commit 5d9c669. To be set to 0.01 s, untried",
+    "within_ms": "200 as delivered, 10 as proposed; frozen data with a good check sum is seen only by comparing with the joint's own sensor, 20",
+    "then": "windings open. With the foot loaded the brake is let go of its current and closes in 20 to 50 ms (assumed); with the foot in the air the knee stays free, and the brake closes only when both feet stand. What a brake that falls in mid swing does is being tried on the walker, no result yet. Ankle: runs free against its helper spring; no push",
+    "status": "proposal"
+   }
+  },
+  {
+   "cable": "knee_lead",
+   "carries": "knee motor phase",
+   "smallest_bend_mm": "not solved",
+   "makers_figure": "none found for this size",
+   "life": "unknown, to be tested",
+   "test": "five samples in a rig that moves the real plugs through the real travel, 3000000 strides (twice the year assumed between services), 40 C, one stride a second, its own current flowing, each core's resistance logged; broken = 10 percent more, or an open contact for 1 ms",
+   "on_break": {
+    "notices": "the stage does not name this fault. The current asked for does not flow, torque ripples; the main board sees joint and motor lag",
+    "within_ms": "open: 50 is a guess",
+    "then": "stage stopped by the main board. With the foot loaded the brake is let go of its current and closes in 20 to 50 ms (assumed); with the foot in the air the knee stays free, and the brake closes only when both feet stand. What a brake that falls in mid swing does is being tried on the walker, no result yet.",
+    "status": "open"
+   }
+  },
+  {
+   "cable": "ankle_phase",
+   "carries": "ankle motor phase",
+   "smallest_bend_mm": "not solved",
+   "makers_figure": "none found for this size",
+   "life": "unknown, to be tested",
+   "test": "five samples in a rig that moves the real plugs through the real travel, 3000000 strides (twice the year assumed between services), 40 C, one stride a second, its own current flowing, each core's resistance logged; broken = 10 percent more, or an open contact for 1 ms",
+   "on_break": {
+    "notices": "the stage does not name this fault. The current asked for does not flow, torque ripples; the main board sees joint and motor lag",
+    "within_ms": "open: 50 is a guess",
+    "then": "stage stopped by the main board. With the foot loaded the brake is let go of its current and closes in 20 to 50 ms (assumed); with the foot in the air the knee stays free, and the brake closes only when both feet stand. What a brake that falls in mid swing does is being tried on the walker, no result yet.",
+    "status": "open"
+   }
+  },
+  {
+   "cable": "brake_lead",
+   "carries": "brake coil",
+   "smallest_bend_mm": "not solved",
+   "makers_figure": "none found for this size",
+   "life": "unknown, to be tested",
+   "test": "five samples in a rig that moves the real plugs through the real travel, 3000000 strides (twice the year assumed between services), 40 C, one stride a second, its own current flowing, each core's resistance logged; broken = 10 percent more, or an open contact for 1 ms",
+   "on_break": {
+    "notices": "the coil's current is measured: none flows though it is switched on",
+    "within_ms": "closes in 20 to 50 (assumed), seen in 5",
+    "then": "without current the brake is CLOSED: the knee is stiff at the angle it has. In stance good, in swing a stiff leg in the air: he may stumble. Nothing in the control can open it",
+    "status": "decided by the drawing; what the stumble does is open"
+   }
+  },
+  {
+   "cable": "release_sheath",
+   "carries": "emergency release of the brake: a steel wire in a sheath, no copper",
+   "smallest_bend_mm": "not solved",
+   "makers_figure": "none found for this size",
+   "life": "unknown, to be tested",
+   "test": "five samples in a rig that moves the real plugs through the real travel, 3000000 strides (twice the year assumed between services), 40 C, one stride a second, pulled at its working force every 10000 strides; broken = one strand, or a tenth more force",
+   "on_break": "states.json has no line for it"
+  }
+ ]
+}

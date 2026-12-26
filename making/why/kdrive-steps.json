@@ -1,0 +1,766 @@
+{
+ "step/kdrive.990": {
+  "words": "9daa595ca1",
+  "how": "cut"
+ },
+ "step/kdrive.991": {
+  "words": "12aab40a87",
+  "how": "cut"
+ },
+ "step/kdrive.992": {
+  "words": "9daa595ca1",
+  "how": "cut"
+ },
+ "step/kdrive.993": {
+  "words": "12aab40a87",
+  "how": "cut"
+ },
+ "step/kdrive.010": {
+  "words": "d3acc42ea3",
+  "how": "cut"
+ },
+ "step/kdrive.012": {
+  "words": "a75c426a62",
+  "how": "cut"
+ },
+ "step/kdrive.014": {
+  "words": "6c171029b8",
+  "how": "cut"
+ },
+ "step/kdrive.015": {
+  "words": "b8db24efe9",
+  "how": "cut"
+ },
+ "step/kdrive.016": {
+  "words": "2f2654340f",
+  "how": "cut"
+ },
+ "step/kdrive.018": {
+  "words": "9799982d26",
+  "how": "cut"
+ },
+ "step/kdrive.020": {
+  "words": "4056c82793",
+  "how": "cut"
+ },
+ "step/kdrive.030": {
+  "words": "6b3ded0342",
+  "how": "cut"
+ },
+ "step/kdrive.032": {
+  "words": "b6a3fa752b",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.032",
+  "saw": "lamination pushed on: with it in place stops after 0.08 mm; taken out: 1.28 mm, then coil",
+  "written": "after"
+ },
+ "step/kdrive.034": {
+  "words": "aaa8019ee4",
+  "how": "cut"
+ },
+ "step/kdrive.205": {
+  "words": "3c6929badc",
+  "how": "cut"
+ },
+ "step/kdrive.036": {
+  "words": "f2971a6756",
+  "how": "cut"
+ },
+ "step/kdrive.037": {
+  "words": "d77c5c0bfc",
+  "how": "cut"
+ },
+ "step/kdrive.379": {
+  "words": "1ab8691937",
+  "how": "cut"
+ },
+ "step/kdrive.050": {
+  "words": "cf6eaeb238",
+  "how": "cut"
+ },
+ "step/kdrive.051": {
+  "words": "5521f5436a",
+  "how": "cut"
+ },
+ "step/kdrive.052": {
+  "words": "3ef682ceed",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.052",
+  "saw": "washer_housing pushed on: with it in place stops after 0.0 mm; taken out: free for 5 mm",
+  "written": "after"
+ },
+ "step/kdrive.053": {
+  "words": "35f34ae0b5",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.053",
+  "saw": "washer_shaft pushed on: with it in place stops after 0.02 mm; taken out: 2.0 mm, then washer_housing",
+  "written": "after"
+ },
+ "step/kdrive.0521": {
+  "words": "d3fb84677c",
+  "how": "cut"
+ },
+ "step/kdrive.054": {
+  "words": "4de915d084",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.054",
+  "saw": "needle and what is joined to it pushed on: with it in place stops after 0.02 mm; taken out: 1.33 mm, then pull_outer",
+  "written": "after"
+ },
+ "step/kdrive.055": {
+  "words": "a0d5a23850",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.055",
+  "saw": "pull_inner pushed on: with it in place stops after 0.0 mm; taken out: 0.3 mm, then washer_shaft",
+  "written": "after"
+ },
+ "step/kdrive.0522": {
+  "words": "7d5d8b50c3",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.0522",
+  "saw": "turned about the drive: with it in place stops after 1.0 degrees; taken out: 6 degrees",
+  "written": "after"
+ },
+ "step/kdrive.056": {
+  "words": "478186cdcd",
+  "how": "cut"
+ },
+ "step/kdrive.057": {
+  "words": "f97276d9e9",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.057",
+  "saw": "way in with pull_ball in place: blocked over 36.0 mm2; without: free // turned about the drive: with it in place stops after 2.0 degrees; taken out: 15 degrees",
+  "written": "after"
+ },
+ "step/kdrive.058": {
+  "words": "ec2d9d806a",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.058",
+  "saw": "way in with pull_outer in place: blocked over 7.9 mm2; without: free",
+  "written": "after"
+ },
+ "step/kdrive.059": {
+  "words": "7c53e9a143",
+  "how": "cut"
+ },
+ "step/kdrive.060": {
+  "words": "5dd4957f13",
+  "how": "cut"
+ },
+ "step/kdrive.061": {
+  "words": "fb5deb2020",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.061",
+  "saw": "pull_inner and what is joined to it pushed on: with it in place stops after 0.02 mm; taken out: 2.02 mm, then upper // pull_inner and what is joined to it pushed on: with it in place stops after 0.01 mm; taken out: 2.02 mm, then upper",
+  "written": "after"
+ },
+ "step/kdrive.062": {
+  "words": "9363665983",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.062",
+  "saw": "pull_outer and what is joined to it pushed on: with it in place stops after 0.0 mm; taken out: free for 5 mm",
+  "written": "after"
+ },
+ "step/kdrive.070": {
+  "words": "346d636783",
+  "how": "cut"
+ },
+ "step/kdrive.071": {
+  "words": "e4133a07a6",
+  "how": "cut"
+ },
+ "step/kdrive.072": {
+  "words": "5be479f489",
+  "how": "cut"
+ },
+ "step/kdrive.073": {
+  "words": "70a243e7c9",
+  "how": "cut"
+ },
+ "step/kdrive.074": {
+  "words": "79e8d53b00",
+  "how": "cut"
+ },
+ "step/kdrive.075": {
+  "words": "a46759adef",
+  "how": "cut"
+ },
+ "step/kdrive.076": {
+  "words": "0e49ba8eba",
+  "how": "cut"
+ },
+ "step/kdrive.077": {
+  "words": "2f2ebe7d84",
+  "how": "cut"
+ },
+ "step/kdrive.080": {
+  "words": "4e29f98db3",
+  "how": "cut"
+ },
+ "step/kdrive.082": {
+  "words": "635b4af93a",
+  "how": "cut"
+ },
+ "step/kdrive.084": {
+  "words": "c67f1dc460",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.084",
+  "saw": "screw and what is joined to it pushed on: with it in place stops after 0.02 mm; taken out: free for 5 mm",
+  "written": "after"
+ },
+ "step/kdrive.090": {
+  "words": "84ec028eb0",
+  "how": "cut"
+ },
+ "step/kdrive.091": {
+  "words": "86a8c5367b",
+  "how": "cut"
+ },
+ "step/kdrive.092": {
+  "words": "dc6aba0801",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.092",
+  "saw": "wiper pushed on: with it in place stops after 0.1 mm; taken out: free for 5 mm",
+  "written": "after"
+ },
+ "step/kdrive.093": {
+  "words": "f496764916",
+  "how": "cut"
+ },
+ "step/kdrive.094": {
+  "words": "0a3bd7526d",
+  "how": "cut"
+ },
+ "step/kdrive.095": {
+  "words": "5d3a763a47",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.095",
+  "saw": "way in with eye in place: blocked over 54.3 mm2; without: free",
+  "written": "after"
+ },
+ "step/kdrive.096": {
+  "words": "fd175d157f",
+  "how": "cut"
+ },
+ "step/kdrive.097": {
+  "words": "aff33cda6b",
+  "how": "cut"
+ },
+ "step/kdrive.098": {
+  "words": "4a2561f356",
+  "how": "cut"
+ },
+ "step/kdrive.099": {
+  "words": "cf13ac0765",
+  "how": "cut"
+ },
+ "step/kdrive.100": {
+  "words": "be4d048fbc",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.100",
+  "saw": "were it there first, the way in of gland, gland_clip, gland_oring, guide_ring, rod_seal, wiper would be blocked over 59.3 mm2; without it: free",
+  "written": "after"
+ },
+ "step/kdrive.101": {
+  "words": "9d3ee09d25",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.101",
+  "saw": "eye and what is joined to it pushed on: with it in place stops after 0.0 mm; taken out: free for 5 mm",
+  "written": "after"
+ },
+ "step/kdrive.102": {
+  "words": "8de521ef44",
+  "how": "cut"
+ },
+ "step/kdrive.103": {
+  "words": "63804c1f92",
+  "how": "cut"
+ },
+ "step/kdrive.110": {
+  "words": "ff59d8a111",
+  "how": "cut"
+ },
+ "step/kdrive.111": {
+  "words": "099fc7d4d0",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.111",
+  "saw": "upper and what is joined to it pushed on: with it in place stops after 0.0 mm; taken out: 0.1 mm, then can",
+  "written": "after"
+ },
+ "step/kdrive.112": {
+  "words": "8c6a39d033",
+  "how": "cut"
+ },
+ "step/kdrive.113": {
+  "words": "e4466fa3c0",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.113",
+  "saw": "upper and what is joined to it pushed on: with it in place stops after 0.0 mm; taken out: free for 5 mm",
+  "written": "after"
+ },
+ "step/kdrive.120": {
+  "words": "c26f265283",
+  "how": "cut"
+ },
+ "step/kdrive.121": {
+  "words": "755a3b9cb8",
+  "how": "cut"
+ },
+ "step/kdrive.122": {
+  "words": "9df96b7055",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.122",
+  "saw": "back_iron pushed on: with it in place stops after 0.0 mm; taken out: free for 5 mm",
+  "written": "after"
+ },
+ "step/kdrive.130": {
+  "words": "902f4405f6",
+  "how": "cut"
+ },
+ "step/kdrive.131": {
+  "words": "838d7a263b",
+  "how": "cut"
+ },
+ "step/kdrive.132": {
+  "words": "4416e5117d",
+  "how": "cut"
+ },
+ "step/kdrive.133": {
+  "words": "f6e5f4b9f3",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.133",
+  "saw": "way in with lock_nut in place: blocked over 105.7 mm2; without: free",
+  "written": "after"
+ },
+ "step/kdrive.134": {
+  "words": "bc71f07631",
+  "how": "cut"
+ },
+ "step/kdrive.140": {
+  "words": "5823911f40",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.140",
+  "saw": "disc_carrier pushed on: with it in place stops after 0.0 mm; taken out: 5.0 mm, then screw",
+  "written": "after"
+ },
+ "step/kdrive.141": {
+  "words": "03b7bf8aba",
+  "how": "cut"
+ },
+ "step/kdrive.142": {
+  "words": "215271f146",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.142",
+  "saw": "turned about the drive: with it in place stops after 1.0 degrees; taken out: nothing in 30 degrees",
+  "written": "after"
+ },
+ "step/kdrive.143": {
+  "words": "5b83047a93",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.143",
+  "saw": "disc_carrier pushed on: with it in place stops after 0.0 mm; taken out: free for 5 mm",
+  "written": "after"
+ },
+ "step/kdrive.150": {
+  "words": "13bf64e36f",
+  "how": "cut"
+ },
+ "step/kdrive.151": {
+  "words": "59f45b625e",
+  "how": "cut"
+ },
+ "step/kdrive.152": {
+  "words": "31f3326b11",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.152",
+  "saw": "way in with armature in place: blocked over 518.1 mm2; without: free // way in with release_ball in place: blocked over 14.6 mm2; without: free",
+  "written": "after"
+ },
+ "step/kdrive.153": {
+  "words": "f5c65169a3",
+  "how": "cut"
+ },
+ "step/kdrive.154": {
+  "words": "ff69792913",
+  "how": "cut"
+ },
+ "step/kdrive.155": {
+  "words": "4929825824",
+  "how": "cut"
+ },
+ "step/kdrive.156": {
+  "words": "7a0c3fe8f7",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.156",
+  "saw": "release_ball pushed on: with it in place stops after 0.06 mm; taken out: free for 5 mm",
+  "written": "after"
+ },
+ "step/kdrive.157": {
+  "words": "130c910f7c",
+  "how": "cut"
+ },
+ "step/kdrive.158": {
+  "words": "27ba347dbd",
+  "how": "cut"
+ },
+ "step/kdrive.159": {
+  "words": "78ae2ccdc0",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.159",
+  "saw": "brake_coil pushed on: with it in place stops after 0.09 mm; taken out: free for 5 mm",
+  "written": "after"
+ },
+ "step/kdrive.1595": {
+  "words": "8c2d8103fa",
+  "how": "cut"
+ },
+ "step/kdrive.160": {
+  "words": "bec9703f7a",
+  "how": "cut"
+ },
+ "step/kdrive.1605": {
+  "words": "6f8f05d517",
+  "how": "cut"
+ },
+ "step/kdrive.161": {
+  "words": "bdf47309de",
+  "how": "cut"
+ },
+ "step/kdrive.162": {
+  "words": "04aeabf169",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.162",
+  "saw": "brake_body and what is joined to it pushed on: with it in place stops after 0.0 mm; taken out: free for 5 mm",
+  "written": "after"
+ },
+ "step/kdrive.170": {
+  "words": "fd196ab743",
+  "how": "cut"
+ },
+ "step/kdrive.171": {
+  "words": "1a8a7f5ffb",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.171",
+  "saw": "turned about the drive: with it in place stops after 1.0 degrees; taken out: nothing in 30 degrees",
+  "written": "after"
+ },
+ "step/kdrive.1721": {
+  "words": "4d878ba850",
+  "how": "cut"
+ },
+ "step/kdrive.172201": {
+  "words": "dbc7985dfa",
+  "how": "cut"
+ },
+ "step/kdrive.172202": {
+  "words": "d8dcea8d80",
+  "how": "cut"
+ },
+ "step/kdrive.172203": {
+  "words": "9cc0968955",
+  "how": "cut"
+ },
+ "step/kdrive.172204": {
+  "words": "00d8f55f7a",
+  "how": "cut"
+ },
+ "step/kdrive.172205": {
+  "words": "b16c28e035",
+  "how": "cut"
+ },
+ "step/kdrive.172206": {
+  "words": "9cc0968955",
+  "how": "cut"
+ },
+ "step/kdrive.172207": {
+  "words": "00d8f55f7a",
+  "how": "cut"
+ },
+ "step/kdrive.172208": {
+  "words": "b16c28e035",
+  "how": "cut"
+ },
+ "step/kdrive.172209": {
+  "words": "9cc0968955",
+  "how": "cut"
+ },
+ "step/kdrive.172210": {
+  "words": "00d8f55f7a",
+  "how": "cut"
+ },
+ "step/kdrive.172211": {
+  "words": "b16c28e035",
+  "how": "cut"
+ },
+ "step/kdrive.172212": {
+  "words": "9cc0968955",
+  "how": "cut"
+ },
+ "step/kdrive.172213": {
+  "words": "00d8f55f7a",
+  "how": "cut"
+ },
+ "step/kdrive.172214": {
+  "words": "b16c28e035",
+  "how": "cut"
+ },
+ "step/kdrive.172215": {
+  "words": "9cc0968955",
+  "how": "cut"
+ },
+ "step/kdrive.172216": {
+  "words": "00d8f55f7a",
+  "how": "cut"
+ },
+ "step/kdrive.172217": {
+  "words": "b16c28e035",
+  "how": "cut"
+ },
+ "step/kdrive.172218": {
+  "words": "9cc0968955",
+  "how": "cut"
+ },
+ "step/kdrive.172219": {
+  "words": "00d8f55f7a",
+  "how": "cut"
+ },
+ "step/kdrive.172220": {
+  "words": "b16c28e035",
+  "how": "cut"
+ },
+ "step/kdrive.172221": {
+  "words": "9cc0968955",
+  "how": "cut"
+ },
+ "step/kdrive.172222": {
+  "words": "b16c28e035",
+  "how": "cut"
+ },
+ "step/kdrive.172223": {
+  "words": "9cc0968955",
+  "how": "cut"
+ },
+ "step/kdrive.172224": {
+  "words": "ff4be5cd2e",
+  "how": "cut"
+ },
+ "step/kdrive.172225": {
+  "words": "0d62152fd4",
+  "how": "cut"
+ },
+ "step/kdrive.172226": {
+  "words": "0d62152fd4",
+  "how": "cut"
+ },
+ "step/kdrive.172227": {
+  "words": "0d62152fd4",
+  "how": "cut"
+ },
+ "step/kdrive.172228": {
+  "words": "0d62152fd4",
+  "how": "cut"
+ },
+ "step/kdrive.172229": {
+  "words": "0d62152fd4",
+  "how": "cut"
+ },
+ "step/kdrive.172230": {
+  "words": "0d62152fd4",
+  "how": "cut"
+ },
+ "step/kdrive.172231": {
+  "words": "0d62152fd4",
+  "how": "cut"
+ },
+ "step/kdrive.172232": {
+  "words": "0d62152fd4",
+  "how": "cut"
+ },
+ "step/kdrive.1724": {
+  "words": "7684833050",
+  "how": "cut"
+ },
+ "step/kdrive.1725": {
+  "words": "c25a9cba2a",
+  "how": "cut"
+ },
+ "step/kdrive.172": {
+  "words": "08e796866a",
+  "how": "cut"
+ },
+ "step/kdrive.173": {
+  "words": "8605ec3bc2",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.173",
+  "saw": "were it there first, the way in of armature, brake_body, brake_plate would be blocked over 9.3 mm2; without it: free",
+  "written": "after"
+ },
+ "step/kdrive.174": {
+  "words": "1117c8ac54",
+  "how": "cut"
+ },
+ "step/kdrive.175": {
+  "words": "148a453746",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.175",
+  "saw": "release_stop pushed on: with it in place stops after 0.0 mm; taken out: free for 5 mm",
+  "written": "after"
+ },
+ "step/kdrive.176": {
+  "words": "604d04f905",
+  "how": "cut"
+ },
+ "step/kdrive.180": {
+  "words": "ed84a78d95",
+  "how": "cut"
+ },
+ "step/kdrive.181": {
+  "words": "6fbda59aa6",
+  "how": "cut"
+ },
+ "step/kdrive.182": {
+  "words": "455db07caa",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.182",
+  "saw": "brake_bracket pushed on: with it in place stops after 0.0 mm; taken out: free for 5 mm",
+  "written": "after"
+ },
+ "step/kdrive.183": {
+  "words": "72aa7e309c",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.183",
+  "saw": "were it there first, the way in of brake_bracket would be blocked over 1.9 mm2; without it: free",
+  "written": "after"
+ },
+ "step/kdrive.190": {
+  "words": "010904250f",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.190",
+  "saw": "encoder_magnet pushed on: with it in place stops after 0.0 mm; taken out: free for 5 mm",
+  "written": "after"
+ },
+ "step/kdrive.191": {
+  "words": "57dd6ac6bf",
+  "how": "taken out",
+  "by": "python making/why/phases.py magnet_9deg",
+  "saw": "magnet right: full torque (1.0); nine degrees out: 0.000 of it at the same current",
+  "written": "after"
+ },
+ "step/kdrive.192": {
+  "words": "35b199097c",
+  "how": "taken out",
+  "by": "python making/why/phases.py magnet_3deg",
+  "saw": "the same current: magnet right 1.0 of the torque, 3 degrees out .866, 9 out 0, 18 out -1 (phases.py magnet_9deg, magnet_18deg)",
+  "written": "after"
+ },
+ "step/kdrive.193": {
+  "words": "f68fdc2493",
+  "how": "cut"
+ },
+ "step/kdrive.194": {
+  "words": "d9a2cd11ea",
+  "how": "cut"
+ },
+ "step/kdrive.195": {
+  "words": "e5f31daa55",
+  "how": "cut"
+ },
+ "step/kdrive.196": {
+  "words": "2993f513bc",
+  "how": "cut"
+ },
+ "step/kdrive.197": {
+  "words": "fc10cade95",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.197",
+  "saw": "encoder_board and what is joined to it pushed on: with it in place stops after 0.0 mm; taken out: 0.5 mm, then encoder_magnet",
+  "written": "after"
+ },
+ "step/kdrive.198": {
+  "words": "81f41e8c6d",
+  "how": "cut"
+ },
+ "step/kdrive.199": {
+  "words": "da6a91b821",
+  "how": "cut"
+ },
+ "step/kdrive.200": {
+  "words": "a3fe94081b",
+  "how": "cut"
+ },
+ "step/kdrive.201": {
+  "words": "c9a5dad9c1",
+  "how": "cut"
+ },
+ "step/kdrive.184": {
+  "words": "a3fe94081b",
+  "how": "cut"
+ },
+ "step/kdrive.185": {
+  "words": "0176be851c",
+  "how": "cut"
+ },
+ "step/kdrive.038": {
+  "words": "fcfe4b104d",
+  "how": "cut"
+ },
+ "step/kdrive.039": {
+  "words": "6fbda59aa6",
+  "how": "cut"
+ },
+ "step/kdrive.040": {
+  "words": "455db07caa",
+  "how": "taken out",
+  "by": "python making/why/steps.py kdrive kdrive.040",
+  "saw": "motor_bracket pushed on: with it in place stops after 0.0 mm; taken out: free for 5 mm",
+  "written": "after"
+ },
+ "step/kdrive.041": {
+  "words": "faa6ff5403",
+  "how": "cut"
+ },
+ "step/kdrive.042": {
+  "words": "6905f107f6",
+  "how": "cut"
+ },
+ "step/kdrive.202": {
+  "words": "4c2afccdc2",
+  "how": "cut"
+ },
+ "step/kdrive.203": {
+  "words": "ab5cab88e4",
+  "how": "cut"
+ },
+ "step/kdrive.204": {
+  "words": "118965e194",
+  "how": "cut"
+ },
+ "step/kdrive.210": {
+  "words": "e6db8e938e",
+  "how": "cut"
+ },
+ "step/kdrive.214": {
+  "words": "f810092f63",
+  "how": "cut"
+ },
+ "step/kdrive.215": {
+  "words": "d603c689e4",
+  "how": "cut"
+ },
+ "step/kdrive.9040": {
+  "words": "e4510c42ce",
+  "how": "cut"
+ },
+ "step/kdrive.9041": {
+  "words": "b69137b5b6",
+  "how": "cut"
+ },
+ "step/kdrive.220": {
+  "words": "ff9f93bee3",
+  "how": "cut"
+ },
+ "step/kdrive.900": {
+  "words": "52c9551f3a",
+  "how": "cut"
+ }
+}

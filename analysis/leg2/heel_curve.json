@@ -1,0 +1,321 @@
+{
+ "state": "chosen, not tested; nothing built",
+ "what": "force against travel at the ground under heel, ball and toe tip, for the walker. Calculated, nothing built.",
+ "ankle_axis": "x 0, z 92; ground 115 below; toes +x",
+ "heel": {
+  "point_behind_ankle_mm": 60,
+  "curve_force_N_travel_mm_springshortens_mm": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    48,
+    0.43,
+    0.25
+   ],
+   [
+    97,
+    0.86,
+    0.5
+   ],
+   [
+    146,
+    1.27,
+    0.75
+   ],
+   [
+    194,
+    1.68,
+    0.99
+   ],
+   [
+    242,
+    2.1,
+    1.22
+   ],
+   [
+    291,
+    2.49,
+    1.46
+   ],
+   [
+    340,
+    2.89,
+    1.68
+   ],
+   [
+    388,
+    3.28,
+    1.91
+   ],
+   [
+    436,
+    3.66,
+    2.13
+   ],
+   [
+    485,
+    4.04,
+    2.34
+   ],
+   [
+    534,
+    4.42,
+    2.55
+   ],
+   [
+    582,
+    4.79,
+    2.76
+   ],
+   [
+    630,
+    5.15,
+    2.96
+   ],
+   [
+    679,
+    5.51,
+    3.16
+   ],
+   [
+    728,
+    5.86,
+    3.36
+   ],
+   [
+    776,
+    6.21,
+    3.55
+   ],
+   [
+    824,
+    6.55,
+    3.74
+   ],
+   [
+    873,
+    6.9,
+    3.93
+   ],
+   [
+    922,
+    7.23,
+    4.11
+   ],
+   [
+    970,
+    7.56,
+    4.29
+   ],
+   [
+    1080,
+    8.3,
+    4.68
+   ],
+   [
+    1295,
+    9.68,
+    5.42
+   ],
+   [
+    1511,
+    11.01,
+    6.1
+   ],
+   [
+    1727,
+    12.26,
+    6.73
+   ],
+   [
+    1943,
+    13.45,
+    7.32
+   ],
+   [
+    2159,
+    14.59,
+    7.87
+   ],
+   [
+    2375,
+    15.69,
+    8.38
+   ],
+   [
+    2591,
+    16.74,
+    8.86
+   ],
+   [
+    2807,
+    17.75,
+    9.32
+   ],
+   [
+    3023,
+    18.72,
+    9.74
+   ],
+   [
+    3238,
+    19.67,
+    10.15
+   ],
+   [
+    3454,
+    20.57,
+    10.53
+   ],
+   [
+    3670,
+    21.45,
+    10.89
+   ],
+   [
+    3886,
+    22.31,
+    11.23
+   ],
+   [
+    4102,
+    23.15,
+    11.55
+   ],
+   [
+    4318,
+    23.96,
+    11.86
+   ]
+  ],
+  "note": "solved on the finest of three meshes (travel grows by 3 % from the mesh before; 1.3/0.9/0.65). Foot blade, spool and its contact are solved; the sole's foam is added as 1122 N/mm, assumed. Rubber law and stiffness assumed (polyurethane 80 Shore A, shear modulus 3.2)",
+  "other_points": [
+   {
+    "behind_mm": 44,
+    "share_of_travel_at_same_force": 0.68
+   },
+   {
+    "behind_mm": 70,
+    "share_of_travel_at_same_force": null,
+    "note": "spring shortens 4.06 instead of 3.90 at 970 N; the end of the blade itself was not read: take 1.17 times (hand sum from tilt)"
+   }
+  ],
+  "loss_share": "not known; polyurethane gives back most, 15 to 30 % lost ASSUMED",
+  "weight_g": 41,
+  "height_mm": 32.9,
+  "rubber_height_mm": 29.9,
+  "damping": "15 to 30 % of the energy lost at each strike, ASSUMED, no sheet and no test",
+  "material": "cast polyurethane, polyether type, 80 Shore A",
+  "temperature": "curve holds for about 20 C. At -10 and 40 C NOT KNOWN, no sheet opened; at -10 C the heel may be hard as a stone until it is walked warm"
+ },
+ "ball": {
+  "state": "provisional: computed, not built, not tested",
+  "point_ahead_of_ankle_mm": 129,
+  "N_per_mm": 374,
+  "N_per_mm_range": [
+   310,
+   420
+  ],
+  "curve_force_N_travel_mm_blades_only_mm": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    400,
+    1.06,
+    0.83
+   ],
+   [
+    800,
+    2.13,
+    1.68
+   ],
+   [
+    1200,
+    3.21,
+    2.54
+   ],
+   [
+    1600,
+    4.31,
+    3.41
+   ],
+   [
+    2000,
+    5.41,
+    4.29
+   ],
+   [
+    2400,
+    6.53,
+    5.19
+   ],
+   [
+    2800,
+    7.66,
+    6.09
+   ],
+   [
+    3200,
+    8.8,
+    7.01
+   ],
+   [
+    3600,
+    9.95,
+    7.94
+   ],
+   [
+    4000,
+    11.12,
+    8.88
+   ]
+  ],
+  "note": "force straight down, spread over 18 mm of length across the whole blade, foot held rigidly at the clamp's edge. Blades: analysis/leg2/ball_fe.py, three meshes give 8.24, 8.80, 8.88 mm at 4000 N, so the last step is 1 percent. Sole foam added by hand as 1785 N/mm, ASSUMED; the range is that foam half or twice as stiff. The curve softens by about 4 percent up to 4000 N, it does not firm up. Before: 465, from blades by a coarser sum (629 without foam), too stiff"
+ },
+ "toe_tip": {
+  "state": "provisional: computed, not built, not tested",
+  "point_ahead_of_ankle_mm": 174,
+  "N_per_mm": 137,
+  "curve_force_N_travel_mm": [
+   [
+    0,
+    0
+   ],
+   [
+    160,
+    1.16
+   ],
+   [
+    320,
+    2.33
+   ],
+   [
+    480,
+    3.49
+   ],
+   [
+    640,
+    4.66
+   ],
+   [
+    800,
+    5.83
+   ],
+   [
+    960,
+    6.99
+   ],
+   [
+    1120,
+    8.16
+   ]
+  ],
+  "note": "blades only, WITHOUT sole foam and rubber, whose share under the toes is not known; force straight down over 10 mm of length, across the whole width. Three meshes 5.64, 5.83, 5.83 mm at 800 N. The split between big toe and the others is left out: one toe alone is softer"
+ }
+}

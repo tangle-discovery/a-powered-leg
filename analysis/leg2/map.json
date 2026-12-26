@@ -1,0 +1,1858 @@
+{
+ "solids_of_commit": "6a0df59",
+ "condition": "with the space behind the knee closed; that part is drawn, its leak not yet measured; limits count the air behind the guards as in the leg with its knee top shut, which is decided but not drawn; the leg as drawn today (open there) carries less, 4 to 13 kg by a quick sum",
+ "made_from": "f74634b0b088",
+ "kind": "computed",
+ "walks_an_hour": {
+  "0.8 m/s, blower dead, room 20, shorts, 1.2 Nm/kg": {
+   "kg": 58,
+   "bites": "board"
+  },
+  "0.8 m/s, blower dead, room 20, shorts, 1.51 Nm/kg": {
+   "kg": 50,
+   "bites": "board"
+  },
+  "0.8 m/s, blower dead, room 20, trousers, 1.2 Nm/kg": {
+   "kg": 55,
+   "bites": "board"
+  },
+  "0.8 m/s, blower dead, room 20, trousers, 1.51 Nm/kg": {
+   "kg": 47,
+   "bites": "board"
+  },
+  "0.8 m/s, blower dead, room 30, shorts, 1.2 Nm/kg": {
+   "kg": 0,
+   "bites": "board"
+  },
+  "0.8 m/s, blower dead, room 30, shorts, 1.51 Nm/kg": {
+   "kg": 0,
+   "bites": "board"
+  },
+  "0.8 m/s, blower dead, room 30, trousers, 1.2 Nm/kg": {
+   "kg": 0,
+   "bites": "board"
+  },
+  "0.8 m/s, blower dead, room 30, trousers, 1.51 Nm/kg": {
+   "kg": 0,
+   "bites": "board"
+  },
+  "0.8 m/s, one line, 1.0 l/s, room 20, shorts, 1.2 Nm/kg": {
+   "kg": 115,
+   "bites": "winding"
+  },
+  "0.8 m/s, one line, 1.0 l/s, room 20, shorts, 1.51 Nm/kg": {
+   "kg": 94,
+   "bites": "winding"
+  },
+  "0.8 m/s, one line, 1.0 l/s, room 20, trousers, 1.2 Nm/kg": {
+   "kg": 112,
+   "bites": "winding"
+  },
+  "0.8 m/s, one line, 1.0 l/s, room 20, trousers, 1.51 Nm/kg": {
+   "kg": 91,
+   "bites": "winding"
+  },
+  "0.8 m/s, one line, 1.0 l/s, room 30, shorts, 1.2 Nm/kg": {
+   "kg": 111,
+   "bites": "winding"
+  },
+  "0.8 m/s, one line, 1.0 l/s, room 30, shorts, 1.51 Nm/kg": {
+   "kg": 90,
+   "bites": "winding"
+  },
+  "0.8 m/s, one line, 1.0 l/s, room 30, trousers, 1.2 Nm/kg": {
+   "kg": 103,
+   "bites": "guard"
+  },
+  "0.8 m/s, one line, 1.0 l/s, room 30, trousers, 1.51 Nm/kg": {
+   "kg": 84,
+   "bites": "guard"
+  },
+  "1.25 m/s, blower dead, room 20, shorts, 1.2 Nm/kg": {
+   "kg": 0,
+   "bites": "board"
+  },
+  "1.25 m/s, blower dead, room 20, shorts, 1.51 Nm/kg": {
+   "kg": 0,
+   "bites": "board"
+  },
+  "1.25 m/s, blower dead, room 20, trousers, 1.2 Nm/kg": {
+   "kg": 0,
+   "bites": "board"
+  },
+  "1.25 m/s, blower dead, room 20, trousers, 1.51 Nm/kg": {
+   "kg": 0,
+   "bites": "board"
+  },
+  "1.25 m/s, blower dead, room 30, shorts, 1.2 Nm/kg": {
+   "kg": 0,
+   "bites": "board"
+  },
+  "1.25 m/s, blower dead, room 30, shorts, 1.51 Nm/kg": {
+   "kg": 0,
+   "bites": "board"
+  },
+  "1.25 m/s, blower dead, room 30, trousers, 1.2 Nm/kg": {
+   "kg": 0,
+   "bites": "board"
+  },
+  "1.25 m/s, blower dead, room 30, trousers, 1.51 Nm/kg": {
+   "kg": 0,
+   "bites": "board"
+  },
+  "1.25 m/s, one line, 1.0 l/s, room 20, shorts, 1.2 Nm/kg": {
+   "kg": 95,
+   "bites": "winding"
+  },
+  "1.25 m/s, one line, 1.0 l/s, room 20, shorts, 1.51 Nm/kg": {
+   "kg": 76,
+   "bites": "winding"
+  },
+  "1.25 m/s, one line, 1.0 l/s, room 20, trousers, 1.2 Nm/kg": {
+   "kg": 91,
+   "bites": "winding"
+  },
+  "1.25 m/s, one line, 1.0 l/s, room 20, trousers, 1.51 Nm/kg": {
+   "kg": 73,
+   "bites": "winding"
+  },
+  "1.25 m/s, one line, 1.0 l/s, room 30, shorts, 1.2 Nm/kg": {
+   "kg": 91,
+   "bites": "winding"
+  },
+  "1.25 m/s, one line, 1.0 l/s, room 30, shorts, 1.51 Nm/kg": {
+   "kg": 72,
+   "bites": "winding"
+  },
+  "1.25 m/s, one line, 1.0 l/s, room 30, trousers, 1.2 Nm/kg": {
+   "kg": 79,
+   "bites": "guard"
+  },
+  "1.25 m/s, one line, 1.0 l/s, room 30, trousers, 1.51 Nm/kg": {
+   "kg": 66,
+   "bites": "guard"
+  },
+  "1.6 m/s, blower dead, room 20, shorts, 1.2 Nm/kg": {
+   "kg": 0,
+   "bites": "board"
+  },
+  "1.6 m/s, blower dead, room 20, shorts, 1.51 Nm/kg": {
+   "kg": 0,
+   "bites": "board"
+  },
+  "1.6 m/s, blower dead, room 20, trousers, 1.2 Nm/kg": {
+   "kg": 0,
+   "bites": "board"
+  },
+  "1.6 m/s, blower dead, room 20, trousers, 1.51 Nm/kg": {
+   "kg": 0,
+   "bites": "board"
+  },
+  "1.6 m/s, blower dead, room 30, shorts, 1.2 Nm/kg": {
+   "kg": 0,
+   "bites": "board"
+  },
+  "1.6 m/s, blower dead, room 30, shorts, 1.51 Nm/kg": {
+   "kg": 0,
+   "bites": "board"
+  },
+  "1.6 m/s, blower dead, room 30, trousers, 1.2 Nm/kg": {
+   "kg": 0,
+   "bites": "board"
+  },
+  "1.6 m/s, blower dead, room 30, trousers, 1.51 Nm/kg": {
+   "kg": 0,
+   "bites": "board"
+  },
+  "1.6 m/s, one line, 1.0 l/s, room 20, shorts, 1.2 Nm/kg": {
+   "kg": 80,
+   "bites": "winding"
+  },
+  "1.6 m/s, one line, 1.0 l/s, room 20, shorts, 1.51 Nm/kg": {
+   "kg": 64,
+   "bites": "winding"
+  },
+  "1.6 m/s, one line, 1.0 l/s, room 20, trousers, 1.2 Nm/kg": {
+   "kg": 73,
+   "bites": "guard"
+  },
+  "1.6 m/s, one line, 1.0 l/s, room 20, trousers, 1.51 Nm/kg": {
+   "kg": 61,
+   "bites": "winding"
+  },
+  "1.6 m/s, one line, 1.0 l/s, room 30, shorts, 1.2 Nm/kg": {
+   "kg": 73,
+   "bites": "winding"
+  },
+  "1.6 m/s, one line, 1.0 l/s, room 30, shorts, 1.51 Nm/kg": {
+   "kg": 61,
+   "bites": "winding"
+  },
+  "1.6 m/s, one line, 1.0 l/s, room 30, trousers, 1.2 Nm/kg": {
+   "kg": 59,
+   "bites": "guard"
+  },
+  "1.6 m/s, one line, 1.0 l/s, room 30, trousers, 1.51 Nm/kg": {
+   "kg": 50,
+   "bites": "guard"
+  }
+ },
+ "stairs_after_the_hour": {
+  "100 kg, 10 % charge, room 20, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 0.7,
+    "asked": 121.6,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 0.8,
+    "asked": 121.6,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   }
+  },
+  "100 kg, 10 % charge, room 20, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 89.9,
+    "asked": 121.6,
+    "bites": "battery sag",
+    "ankle_Nm": 66.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 70.8,
+    "asked": 121.6,
+    "bites": "copper",
+    "ankle_Nm": 61.9,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 64.2,
+    "asked": 121.6,
+    "bites": "copper",
+    "ankle_Nm": 36.4,
+    "ankle_asked": 117.9
+   }
+  },
+  "100 kg, 10 % charge, room 30, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   }
+  },
+  "100 kg, 10 % charge, room 30, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 89.8,
+    "asked": 121.6,
+    "bites": "battery sag",
+    "ankle_Nm": 45.7,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 69.6,
+    "asked": 121.6,
+    "bites": "copper",
+    "ankle_Nm": 37.8,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 63.9,
+    "asked": 121.6,
+    "bites": "copper",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   }
+  },
+  "100 kg, 100 % charge, room 20, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 0.4,
+    "asked": 121.6,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   }
+  },
+  "100 kg, 100 % charge, room 20, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 104.4,
+    "asked": 121.6,
+    "bites": "motor torque",
+    "ankle_Nm": 66.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 69.3,
+    "asked": 121.6,
+    "bites": "copper",
+    "ankle_Nm": 61.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 64.1,
+    "asked": 121.6,
+    "bites": "copper",
+    "ankle_Nm": 35.7,
+    "ankle_asked": 117.9
+   }
+  },
+  "100 kg, 100 % charge, room 30, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   }
+  },
+  "100 kg, 100 % charge, room 30, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 104.1,
+    "asked": 121.6,
+    "bites": "motor torque",
+    "ankle_Nm": 45.7,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 68.5,
+    "asked": 121.6,
+    "bites": "copper",
+    "ankle_Nm": 36.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 63.7,
+    "asked": 121.6,
+    "bites": "copper",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   }
+  },
+  "100 kg, 30 % charge, room 20, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 1.9,
+    "asked": 121.6,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 0.7,
+    "asked": 121.6,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   }
+  },
+  "100 kg, 30 % charge, room 20, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 97.7,
+    "asked": 121.6,
+    "bites": "voltage",
+    "ankle_Nm": 66.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 69.8,
+    "asked": 121.6,
+    "bites": "copper",
+    "ankle_Nm": 61.7,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 64.2,
+    "asked": 121.6,
+    "bites": "copper",
+    "ankle_Nm": 36.0,
+    "ankle_asked": 117.9
+   }
+  },
+  "100 kg, 30 % charge, room 30, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   }
+  },
+  "100 kg, 30 % charge, room 30, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 97.6,
+    "asked": 121.6,
+    "bites": "voltage",
+    "ankle_Nm": 45.7,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 68.8,
+    "asked": 121.6,
+    "bites": "copper",
+    "ankle_Nm": 37.2,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 63.8,
+    "asked": 121.6,
+    "bites": "copper",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   }
+  },
+  "110 kg, 10 % charge, room 20, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 133.8,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   },
+   "1 min": {
+    "knee_Nm": 0.4,
+    "asked": 133.8,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   },
+   "3 min": {
+    "knee_Nm": 2.9,
+    "asked": 133.8,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   }
+  },
+  "110 kg, 10 % charge, room 20, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 89.1,
+    "asked": 133.8,
+    "bites": "copper",
+    "ankle_Nm": 58.4,
+    "ankle_asked": 129.7
+   },
+   "1 min": {
+    "knee_Nm": 63.8,
+    "asked": 133.8,
+    "bites": "copper",
+    "ankle_Nm": 54.0,
+    "ankle_asked": 129.7
+   },
+   "3 min": {
+    "knee_Nm": 60.2,
+    "asked": 133.8,
+    "bites": "copper",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   }
+  },
+  "110 kg, 10 % charge, room 30, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 133.8,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 133.8,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 133.8,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   }
+  },
+  "110 kg, 10 % charge, room 30, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 89.0,
+    "asked": 133.8,
+    "bites": "copper",
+    "ankle_Nm": 35.6,
+    "ankle_asked": 129.7
+   },
+   "1 min": {
+    "knee_Nm": 63.4,
+    "asked": 133.8,
+    "bites": "copper",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   },
+   "3 min": {
+    "knee_Nm": 59.8,
+    "asked": 133.8,
+    "bites": "copper",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   }
+  },
+  "110 kg, 100 % charge, room 20, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 133.8,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   },
+   "1 min": {
+    "knee_Nm": 0.1,
+    "asked": 133.8,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   },
+   "3 min": {
+    "knee_Nm": 0.1,
+    "asked": 133.8,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   }
+  },
+  "110 kg, 100 % charge, room 20, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 97.8,
+    "asked": 133.8,
+    "bites": "copper",
+    "ankle_Nm": 58.4,
+    "ankle_asked": 129.7
+   },
+   "1 min": {
+    "knee_Nm": 65.1,
+    "asked": 133.8,
+    "bites": "copper",
+    "ankle_Nm": 53.8,
+    "ankle_asked": 129.7
+   },
+   "3 min": {
+    "knee_Nm": 60.2,
+    "asked": 133.8,
+    "bites": "copper",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   }
+  },
+  "110 kg, 100 % charge, room 30, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 133.8,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 133.8,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 133.8,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   }
+  },
+  "110 kg, 100 % charge, room 30, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 96.8,
+    "asked": 133.8,
+    "bites": "copper",
+    "ankle_Nm": 35.6,
+    "ankle_asked": 129.7
+   },
+   "1 min": {
+    "knee_Nm": 64.6,
+    "asked": 133.8,
+    "bites": "copper",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   },
+   "3 min": {
+    "knee_Nm": 59.8,
+    "asked": 133.8,
+    "bites": "copper",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   }
+  },
+  "110 kg, 30 % charge, room 20, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 133.8,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 133.8,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 133.8,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   }
+  },
+  "110 kg, 30 % charge, room 20, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 97.0,
+    "asked": 133.8,
+    "bites": "copper",
+    "ankle_Nm": 58.4,
+    "ankle_asked": 129.7
+   },
+   "1 min": {
+    "knee_Nm": 64.3,
+    "asked": 133.8,
+    "bites": "copper",
+    "ankle_Nm": 53.9,
+    "ankle_asked": 129.7
+   },
+   "3 min": {
+    "knee_Nm": 60.2,
+    "asked": 133.8,
+    "bites": "copper",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   }
+  },
+  "110 kg, 30 % charge, room 30, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 133.8,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 133.8,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 133.8,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   }
+  },
+  "110 kg, 30 % charge, room 30, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 96.8,
+    "asked": 133.8,
+    "bites": "copper",
+    "ankle_Nm": 35.6,
+    "ankle_asked": 129.7
+   },
+   "1 min": {
+    "knee_Nm": 63.8,
+    "asked": 133.8,
+    "bites": "copper",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   },
+   "3 min": {
+    "knee_Nm": 59.9,
+    "asked": 133.8,
+    "bites": "copper",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 129.7
+   }
+  },
+  "60 kg, 10 % charge, room 20, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 4.1,
+    "asked": 73.0,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 70.7
+   },
+   "1 min": {
+    "knee_Nm": 2.1,
+    "asked": 73.0,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 70.7
+   },
+   "3 min": {
+    "knee_Nm": 2.0,
+    "asked": 73.0,
+    "bites": "board",
+    "ankle_Nm": 34.9,
+    "ankle_asked": 70.7
+   }
+  },
+  "60 kg, 10 % charge, room 20, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 73.0,
+    "asked": 73.0,
+    "bites": "nothing",
+    "ankle_Nm": 70.7,
+    "ankle_asked": 70.7
+   },
+   "1 min": {
+    "knee_Nm": 73.0,
+    "asked": 73.0,
+    "bites": "nothing",
+    "ankle_Nm": 70.7,
+    "ankle_asked": 70.7
+   },
+   "3 min": {
+    "knee_Nm": 73.0,
+    "asked": 73.0,
+    "bites": "nothing",
+    "ankle_Nm": 70.7,
+    "ankle_asked": 70.7
+   }
+  },
+  "60 kg, 10 % charge, room 30, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 73.0,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 70.7
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 73.0,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 70.7
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 73.0,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 70.7
+   }
+  },
+  "60 kg, 10 % charge, room 30, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 73.0,
+    "asked": 73.0,
+    "bites": "nothing",
+    "ankle_Nm": 70.7,
+    "ankle_asked": 70.7
+   },
+   "1 min": {
+    "knee_Nm": 73.0,
+    "asked": 73.0,
+    "bites": "nothing",
+    "ankle_Nm": 70.7,
+    "ankle_asked": 70.7
+   },
+   "3 min": {
+    "knee_Nm": 73.0,
+    "asked": 73.0,
+    "bites": "nothing",
+    "ankle_Nm": 70.7,
+    "ankle_asked": 70.7
+   }
+  },
+  "60 kg, 100 % charge, room 20, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 2.0,
+    "asked": 73.0,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 70.7
+   },
+   "1 min": {
+    "knee_Nm": 3.2,
+    "asked": 73.0,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 70.7
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 73.0,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 70.7
+   }
+  },
+  "60 kg, 100 % charge, room 20, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 73.0,
+    "asked": 73.0,
+    "bites": "nothing",
+    "ankle_Nm": 70.7,
+    "ankle_asked": 70.7
+   },
+   "1 min": {
+    "knee_Nm": 73.0,
+    "asked": 73.0,
+    "bites": "nothing",
+    "ankle_Nm": 70.7,
+    "ankle_asked": 70.7
+   },
+   "3 min": {
+    "knee_Nm": 73.0,
+    "asked": 73.0,
+    "bites": "nothing",
+    "ankle_Nm": 70.7,
+    "ankle_asked": 70.7
+   }
+  },
+  "60 kg, 100 % charge, room 30, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 73.0,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 70.7
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 73.0,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 70.7
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 73.0,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 70.7
+   }
+  },
+  "60 kg, 100 % charge, room 30, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 73.0,
+    "asked": 73.0,
+    "bites": "nothing",
+    "ankle_Nm": 70.7,
+    "ankle_asked": 70.7
+   },
+   "1 min": {
+    "knee_Nm": 73.0,
+    "asked": 73.0,
+    "bites": "nothing",
+    "ankle_Nm": 70.7,
+    "ankle_asked": 70.7
+   },
+   "3 min": {
+    "knee_Nm": 73.0,
+    "asked": 73.0,
+    "bites": "nothing",
+    "ankle_Nm": 70.0,
+    "ankle_asked": 70.7
+   }
+  },
+  "60 kg, 30 % charge, room 20, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 3.0,
+    "asked": 73.0,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 70.7
+   },
+   "1 min": {
+    "knee_Nm": 2.3,
+    "asked": 73.0,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 70.7
+   },
+   "3 min": {
+    "knee_Nm": 0.6,
+    "asked": 73.0,
+    "bites": "board",
+    "ankle_Nm": 34.6,
+    "ankle_asked": 70.7
+   }
+  },
+  "60 kg, 30 % charge, room 20, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 73.0,
+    "asked": 73.0,
+    "bites": "nothing",
+    "ankle_Nm": 70.7,
+    "ankle_asked": 70.7
+   },
+   "1 min": {
+    "knee_Nm": 73.0,
+    "asked": 73.0,
+    "bites": "nothing",
+    "ankle_Nm": 70.7,
+    "ankle_asked": 70.7
+   },
+   "3 min": {
+    "knee_Nm": 73.0,
+    "asked": 73.0,
+    "bites": "nothing",
+    "ankle_Nm": 70.7,
+    "ankle_asked": 70.7
+   }
+  },
+  "60 kg, 30 % charge, room 30, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 73.0,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 70.7
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 73.0,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 70.7
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 73.0,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 70.7
+   }
+  },
+  "60 kg, 30 % charge, room 30, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 73.0,
+    "asked": 73.0,
+    "bites": "nothing",
+    "ankle_Nm": 70.7,
+    "ankle_asked": 70.7
+   },
+   "1 min": {
+    "knee_Nm": 73.0,
+    "asked": 73.0,
+    "bites": "nothing",
+    "ankle_Nm": 70.7,
+    "ankle_asked": 70.7
+   },
+   "3 min": {
+    "knee_Nm": 73.0,
+    "asked": 73.0,
+    "bites": "nothing",
+    "ankle_Nm": 70.7,
+    "ankle_asked": 70.7
+   }
+  },
+  "70 kg, 10 % charge, room 20, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 2.9,
+    "asked": 85.1,
+    "bites": "board",
+    "ankle_Nm": 37.3,
+    "ankle_asked": 82.5
+   },
+   "1 min": {
+    "knee_Nm": 0.4,
+    "asked": 85.1,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 82.5
+   },
+   "3 min": {
+    "knee_Nm": 1.0,
+    "asked": 85.1,
+    "bites": "board",
+    "ankle_Nm": 34.6,
+    "ankle_asked": 82.5
+   }
+  },
+  "70 kg, 10 % charge, room 20, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 85.1,
+    "asked": 85.1,
+    "bites": "nothing",
+    "ankle_Nm": 82.5,
+    "ankle_asked": 82.5
+   },
+   "1 min": {
+    "knee_Nm": 85.1,
+    "asked": 85.1,
+    "bites": "nothing",
+    "ankle_Nm": 82.5,
+    "ankle_asked": 82.5
+   },
+   "3 min": {
+    "knee_Nm": 85.1,
+    "asked": 85.1,
+    "bites": "nothing",
+    "ankle_Nm": 76.3,
+    "ankle_asked": 82.5
+   }
+  },
+  "70 kg, 10 % charge, room 30, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 85.1,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 82.5
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 85.1,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 82.5
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 85.1,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 82.5
+   }
+  },
+  "70 kg, 10 % charge, room 30, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 85.1,
+    "asked": 85.1,
+    "bites": "nothing",
+    "ankle_Nm": 72.5,
+    "ankle_asked": 82.5
+   },
+   "1 min": {
+    "knee_Nm": 85.1,
+    "asked": 85.1,
+    "bites": "nothing",
+    "ankle_Nm": 66.2,
+    "ankle_asked": 82.5
+   },
+   "3 min": {
+    "knee_Nm": 85.1,
+    "asked": 85.1,
+    "bites": "nothing",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 82.5
+   }
+  },
+  "70 kg, 100 % charge, room 20, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 1.3,
+    "asked": 85.1,
+    "bites": "board",
+    "ankle_Nm": 37.3,
+    "ankle_asked": 82.5
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 85.1,
+    "bites": "board",
+    "ankle_Nm": 34.6,
+    "ankle_asked": 82.5
+   },
+   "3 min": {
+    "knee_Nm": 2.1,
+    "asked": 85.1,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 82.5
+   }
+  },
+  "70 kg, 100 % charge, room 20, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 85.1,
+    "asked": 85.1,
+    "bites": "nothing",
+    "ankle_Nm": 82.5,
+    "ankle_asked": 82.5
+   },
+   "1 min": {
+    "knee_Nm": 85.1,
+    "asked": 85.1,
+    "bites": "nothing",
+    "ankle_Nm": 82.5,
+    "ankle_asked": 82.5
+   },
+   "3 min": {
+    "knee_Nm": 85.1,
+    "asked": 85.1,
+    "bites": "nothing",
+    "ankle_Nm": 76.2,
+    "ankle_asked": 82.5
+   }
+  },
+  "70 kg, 100 % charge, room 30, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 85.1,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 82.5
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 85.1,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 82.5
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 85.1,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 82.5
+   }
+  },
+  "70 kg, 100 % charge, room 30, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 85.1,
+    "asked": 85.1,
+    "bites": "nothing",
+    "ankle_Nm": 72.5,
+    "ankle_asked": 82.5
+   },
+   "1 min": {
+    "knee_Nm": 85.1,
+    "asked": 85.1,
+    "bites": "nothing",
+    "ankle_Nm": 65.7,
+    "ankle_asked": 82.5
+   },
+   "3 min": {
+    "knee_Nm": 85.1,
+    "asked": 85.1,
+    "bites": "nothing",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 82.5
+   }
+  },
+  "70 kg, 30 % charge, room 20, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 1.8,
+    "asked": 85.1,
+    "bites": "board",
+    "ankle_Nm": 37.3,
+    "ankle_asked": 82.5
+   },
+   "1 min": {
+    "knee_Nm": 2.8,
+    "asked": 85.1,
+    "bites": "board",
+    "ankle_Nm": 34.7,
+    "ankle_asked": 82.5
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 85.1,
+    "bites": "board",
+    "ankle_Nm": 34.6,
+    "ankle_asked": 82.5
+   }
+  },
+  "70 kg, 30 % charge, room 20, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 85.1,
+    "asked": 85.1,
+    "bites": "nothing",
+    "ankle_Nm": 82.5,
+    "ankle_asked": 82.5
+   },
+   "1 min": {
+    "knee_Nm": 85.1,
+    "asked": 85.1,
+    "bites": "nothing",
+    "ankle_Nm": 82.5,
+    "ankle_asked": 82.5
+   },
+   "3 min": {
+    "knee_Nm": 85.1,
+    "asked": 85.1,
+    "bites": "nothing",
+    "ankle_Nm": 76.3,
+    "ankle_asked": 82.5
+   }
+  },
+  "70 kg, 30 % charge, room 30, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 85.1,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 82.5
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 85.1,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 82.5
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 85.1,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 82.5
+   }
+  },
+  "70 kg, 30 % charge, room 30, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 85.1,
+    "asked": 85.1,
+    "bites": "nothing",
+    "ankle_Nm": 72.5,
+    "ankle_asked": 82.5
+   },
+   "1 min": {
+    "knee_Nm": 85.1,
+    "asked": 85.1,
+    "bites": "nothing",
+    "ankle_Nm": 66.1,
+    "ankle_asked": 82.5
+   },
+   "3 min": {
+    "knee_Nm": 85.1,
+    "asked": 85.1,
+    "bites": "nothing",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 82.5
+   }
+  },
+  "80 kg, 10 % charge, room 20, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 1.5,
+    "asked": 97.3,
+    "bites": "board",
+    "ankle_Nm": 36.4,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 0.3,
+    "asked": 97.3,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 1.4,
+    "asked": 97.3,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   }
+  },
+  "80 kg, 10 % charge, room 20, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 91.3,
+    "asked": 97.3,
+    "bites": "battery sag",
+    "ankle_Nm": 82.8,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 89.5,
+    "asked": 97.3,
+    "bites": "battery sag",
+    "ankle_Nm": 78.3,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 76.3,
+    "asked": 97.3,
+    "bites": "copper",
+    "ankle_Nm": 46.6,
+    "ankle_asked": 94.3
+   }
+  },
+  "80 kg, 10 % charge, room 30, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   }
+  },
+  "80 kg, 10 % charge, room 30, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 91.1,
+    "asked": 97.3,
+    "bites": "battery sag",
+    "ankle_Nm": 63.5,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 89.4,
+    "asked": 97.3,
+    "bites": "copper",
+    "ankle_Nm": 56.4,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 75.3,
+    "asked": 97.3,
+    "bites": "copper",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   }
+  },
+  "80 kg, 100 % charge, room 20, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 1.5,
+    "asked": 97.3,
+    "bites": "board",
+    "ankle_Nm": 36.4,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "bites": "board",
+    "ankle_Nm": 34.6,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 2.4,
+    "asked": 97.3,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   }
+  },
+  "80 kg, 100 % charge, room 20, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 97.3,
+    "asked": 97.3,
+    "bites": "nothing",
+    "ankle_Nm": 82.8,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 97.3,
+    "asked": 97.3,
+    "bites": "nothing",
+    "ankle_Nm": 78.3,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 76.3,
+    "asked": 97.3,
+    "bites": "copper",
+    "ankle_Nm": 46.4,
+    "ankle_asked": 94.3
+   }
+  },
+  "80 kg, 100 % charge, room 30, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   }
+  },
+  "80 kg, 100 % charge, room 30, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 97.3,
+    "asked": 97.3,
+    "bites": "nothing",
+    "ankle_Nm": 63.5,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 97.3,
+    "asked": 97.3,
+    "bites": "nothing",
+    "ankle_Nm": 55.9,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 75.3,
+    "asked": 97.3,
+    "bites": "copper",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   }
+  },
+  "80 kg, 30 % charge, room 20, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 1.5,
+    "asked": 97.3,
+    "bites": "board",
+    "ankle_Nm": 36.4,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   }
+  },
+  "80 kg, 30 % charge, room 20, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 97.3,
+    "asked": 97.3,
+    "bites": "nothing",
+    "ankle_Nm": 82.8,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 97.3,
+    "asked": 97.3,
+    "bites": "voltage",
+    "ankle_Nm": 78.3,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 76.3,
+    "asked": 97.3,
+    "bites": "copper",
+    "ankle_Nm": 46.4,
+    "ankle_asked": 94.3
+   }
+  },
+  "80 kg, 30 % charge, room 30, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   }
+  },
+  "80 kg, 30 % charge, room 30, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 97.3,
+    "asked": 97.3,
+    "bites": "nothing",
+    "ankle_Nm": 63.5,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 97.3,
+    "asked": 97.3,
+    "bites": "copper",
+    "ankle_Nm": 56.2,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 75.3,
+    "asked": 97.3,
+    "bites": "copper",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   }
+  },
+  "90 kg, 10 % charge, room 20, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.2,
+    "asked": 109.5,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 106.1
+   },
+   "1 min": {
+    "knee_Nm": 1.5,
+    "asked": 109.5,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 106.1
+   },
+   "3 min": {
+    "knee_Nm": 1.2,
+    "asked": 109.5,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 106.1
+   }
+  },
+  "90 kg, 10 % charge, room 20, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 90.6,
+    "asked": 109.5,
+    "bites": "battery sag",
+    "ankle_Nm": 74.7,
+    "ankle_asked": 106.1
+   },
+   "1 min": {
+    "knee_Nm": 86.5,
+    "asked": 109.5,
+    "bites": "copper",
+    "ankle_Nm": 70.1,
+    "ankle_asked": 106.1
+   },
+   "3 min": {
+    "knee_Nm": 69.4,
+    "asked": 109.5,
+    "bites": "copper",
+    "ankle_Nm": 40.9,
+    "ankle_asked": 106.1
+   }
+  },
+  "90 kg, 10 % charge, room 30, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 109.5,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 106.1
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 109.5,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 106.1
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 109.5,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 106.1
+   }
+  },
+  "90 kg, 10 % charge, room 30, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 90.5,
+    "asked": 109.5,
+    "bites": "battery sag",
+    "ankle_Nm": 54.7,
+    "ankle_asked": 106.1
+   },
+   "1 min": {
+    "knee_Nm": 84.2,
+    "asked": 109.5,
+    "bites": "copper",
+    "ankle_Nm": 47.1,
+    "ankle_asked": 106.1
+   },
+   "3 min": {
+    "knee_Nm": 68.9,
+    "asked": 109.5,
+    "bites": "copper",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 106.1
+   }
+  },
+  "90 kg, 100 % charge, room 20, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 2.3,
+    "asked": 109.5,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 106.1
+   },
+   "1 min": {
+    "knee_Nm": 2.3,
+    "asked": 109.5,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 106.1
+   },
+   "3 min": {
+    "knee_Nm": 2.5,
+    "asked": 109.5,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 106.1
+   }
+  },
+  "90 kg, 100 % charge, room 20, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 105.2,
+    "asked": 109.5,
+    "bites": "motor torque",
+    "ankle_Nm": 74.7,
+    "ankle_asked": 106.1
+   },
+   "1 min": {
+    "knee_Nm": 81.1,
+    "asked": 109.5,
+    "bites": "copper",
+    "ankle_Nm": 69.7,
+    "ankle_asked": 106.1
+   },
+   "3 min": {
+    "knee_Nm": 69.2,
+    "asked": 109.5,
+    "bites": "copper",
+    "ankle_Nm": 40.1,
+    "ankle_asked": 106.1
+   }
+  },
+  "90 kg, 100 % charge, room 30, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 109.5,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 106.1
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 109.5,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 106.1
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 109.5,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 106.1
+   }
+  },
+  "90 kg, 100 % charge, room 30, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 105.0,
+    "asked": 109.5,
+    "bites": "motor torque",
+    "ankle_Nm": 54.7,
+    "ankle_asked": 106.1
+   },
+   "1 min": {
+    "knee_Nm": 79.1,
+    "asked": 109.5,
+    "bites": "copper",
+    "ankle_Nm": 45.8,
+    "ankle_asked": 106.1
+   },
+   "3 min": {
+    "knee_Nm": 68.7,
+    "asked": 109.5,
+    "bites": "copper",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 106.1
+   }
+  },
+  "90 kg, 30 % charge, room 20, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 1.8,
+    "asked": 109.5,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 106.1
+   },
+   "1 min": {
+    "knee_Nm": 1.9,
+    "asked": 109.5,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 106.1
+   },
+   "3 min": {
+    "knee_Nm": 2.6,
+    "asked": 109.5,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 106.1
+   }
+  },
+  "90 kg, 30 % charge, room 20, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 98.6,
+    "asked": 109.5,
+    "bites": "voltage",
+    "ankle_Nm": 74.7,
+    "ankle_asked": 106.1
+   },
+   "1 min": {
+    "knee_Nm": 83.3,
+    "asked": 109.5,
+    "bites": "copper",
+    "ankle_Nm": 69.9,
+    "ankle_asked": 106.1
+   },
+   "3 min": {
+    "knee_Nm": 69.3,
+    "asked": 109.5,
+    "bites": "copper",
+    "ankle_Nm": 40.5,
+    "ankle_asked": 106.1
+   }
+  },
+  "90 kg, 30 % charge, room 30, trousers, blower dead": {
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 109.5,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 106.1
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 109.5,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 106.1
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 109.5,
+    "bites": "board",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 106.1
+   }
+  },
+  "90 kg, 30 % charge, room 30, trousers, one line, 1.0 l/s": {
+   "0.25 min": {
+    "knee_Nm": 98.4,
+    "asked": 109.5,
+    "bites": "voltage",
+    "ankle_Nm": 54.7,
+    "ankle_asked": 106.1
+   },
+   "1 min": {
+    "knee_Nm": 80.9,
+    "asked": 109.5,
+    "bites": "copper",
+    "ankle_Nm": 46.5,
+    "ankle_asked": 106.1
+   },
+   "3 min": {
+    "knee_Nm": 68.8,
+    "asked": 109.5,
+    "bites": "copper",
+    "ankle_Nm": 34.5,
+    "ankle_asked": 106.1
+   }
+  }
+ }
+}

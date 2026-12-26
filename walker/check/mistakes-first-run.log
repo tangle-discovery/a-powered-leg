@@ -1,0 +1,35 @@
+First run of check/mistakes_table.mjs, network pow9 (practice), 24 December 2026, stopped after 31 records. Kept, not used. Why stopped: cost was measured in level walking only, so eight brake mistakes showed none; and a fall after 27.6 minutes did not count as a fall. The rules were changed and committed (3abd2b4) before the second run.
+80 kg, right leg: {"speed":0.801,"stride":1.49,"pushoff_peak":1.23,"pushoff_work":0.121,"hip_leg":0.233,"sound_leg":0.399,"knee_swing":54.8,"stance_leg":66.8,"stance_sound":67,"battery":10.9,"knee_heat":1.92,"ankle_heat":3.27} scenes that count: 1111111111 repeats lost: 0 0 0 0 0 0 0 0 0 0
+100 kg, right leg: {"speed":0.805,"stride":1.48,"pushoff_peak":1.19,"pushoff_work":0.115,"hip_leg":0.238,"sound_leg":0.407,"knee_swing":55.7,"stance_leg":67.2,"stance_sound":68,"battery":15.1,"knee_heat":2.53,"ankle_heat":5.04} scenes that count: 1111111111 repeats lost: 0 0 0 0 0 0 0 0 0 0
+an hour, right leg {"knee_copper_C":58,"ankle_copper_C":77,"holds_back_after_min":{"knee":null,"ankle":null},"holds_back_from_C":105}
+falls      one_nut_both 10 scenes, first: 80 kg, the same, middle (0.45) 1.28 {"knee_copper_C":118,"ankle_copper_C":55,"holds_back_after_min":{"knee":0.983,"ankle":null},"holds_back_from_C":105}
+falls      nut_missing 8 scenes, first: 80 kg, the same, middle (0.45) 1.28 {"knee_copper_C":118,"ankle_copper_C":55,"holds_back_after_min":{"knee":0.983,"ankle":null},"holds_back_from_C":105}
+falls      taper_missing 8 scenes, first: 80 kg, the same, middle (0.45) 1.28 {"knee_copper_C":118,"ankle_copper_C":55,"holds_back_after_min":{"knee":0.983,"ankle":null},"holds_back_from_C":105}
+not shown  brake_key_missing  {"knee_copper_C":58,"ankle_copper_C":77,"holds_back_after_min":{"knee":null,"ankle":null},"holds_back_from_C":105}
+felt       thrust_swapped speed, m/s 5%; machine ankle, highest power, W/kg 9%; hip on the machine's side, work done per metre, J/kg/m 19% {"fell_after_min":27.6}
+felt       ball_bearing_reversed speed, m/s 4%; machine ankle, highest power, W/kg 6%; hip on the machine's side, work done per metre, J/kg/m 15% {"knee_copper_C":117,"ankle_copper_C":54,"holds_back_after_min":{"knee":1.02,"ankle":null},"holds_back_from_C":105}
+not shown  disc_greased  {"knee_copper_C":58,"ankle_copper_C":77,"holds_back_after_min":{"knee":null,"ankle":null},"holds_back_from_C":105}
+not shown  springs_three  {"knee_copper_C":58,"ankle_copper_C":77,"holds_back_after_min":{"knee":null,"ankle":null},"holds_back_from_C":105}
+not shown  spring_nest  {"knee_copper_C":58,"ankle_copper_C":77,"holds_back_after_min":{"knee":null,"ankle":null},"holds_back_from_C":105}
+not shown  spring_one  {"knee_copper_C":58,"ankle_copper_C":77,"holds_back_after_min":{"knee":null,"ankle":null},"holds_back_from_C":105}
+not shown  spring_inner_one  {"knee_copper_C":58,"ankle_copper_C":77,"holds_back_after_min":{"knee":null,"ankle":null},"holds_back_from_C":105}
+not shown  release_tight  {"knee_copper_C":58,"ankle_copper_C":77,"holds_back_after_min":{"knee":null,"ankle":null},"holds_back_from_C":105}
+not shown  release_half  {"knee_copper_C":58,"ankle_copper_C":77,"holds_back_after_min":{"knee":null,"ankle":null},"holds_back_from_C":105}
+falls      brake_shim_three 2 scenes, first: 80 kg, the same, middle (0.45) 2.05 {"knee_copper_C":118,"ankle_copper_C":54,"holds_back_after_min":{"knee":0.483,"ankle":null},"holds_back_from_C":105}
+falls      balls_ten 2 scenes, first: 80 kg, shove from behind, 300 N 1.02 {"knee_copper_C":58,"ankle_copper_C":77,"holds_back_after_min":{"knee":null,"ankle":null},"holds_back_from_C":105}
+not shown  balls_three  {"knee_copper_C":58,"ankle_copper_C":77,"holds_back_after_min":{"knee":null,"ankle":null},"holds_back_from_C":105}
+felt       cross_pin_missing speed, m/s 5%; machine ankle, highest power, W/kg 9%; hip on the machine's side, work done per metre, J/kg/m 19% {"fell_after_min":27.6}
+falls      magnet_9deg 8 scenes, first: 80 kg, the same, middle (0.45) 1.28 {"knee_copper_C":118,"ankle_copper_C":55,"holds_back_after_min":{"knee":0.983,"ankle":null},"holds_back_from_C":105}
+falls      magnet_18deg 10 scenes, first: 80 kg, block at the machine's foot, early in its swing (0.2) 1.32 ""
+felt       magnet_3deg machine ankle, highest power, W/kg -3%; machine ankle, work done per metre, J/kg/m -4%; from the battery, W 4% {"knee_copper_C":67,"ankle_copper_C":78,"holds_back_after_min":{"knee":null,"ankle":null},"holds_back_from_C":105}
+felt       rotor_magnet_flipped machine ankle, work done per metre, J/kg/m -3%; from the battery, W 2%; knee motor, heat, W 29% {"knee_copper_C":64,"ankle_copper_C":78,"holds_back_after_min":{"knee":null,"ankle":null},"holds_back_from_C":105}
+falls      phases_swapped 8 scenes, first: 80 kg, the same, middle (0.45) 1.28 {"knee_copper_C":118,"ankle_copper_C":55,"holds_back_after_min":{"knee":0.983,"ankle":null},"holds_back_from_C":105}
+not shown  wound_delta  {"knee_copper_C":58,"ankle_copper_C":77,"holds_back_after_min":{"knee":null,"ankle":null},"holds_back_from_C":105}
+falls      star_end_swapped 1 scenes, first: 80 kg, shove from behind, 300 N 3.72 {"knee_copper_C":115,"ankle_copper_C":54,"holds_back_after_min":{"knee":4.3,"ankle":null},"holds_back_from_C":105}
+felt       star_end_open machine ankle, highest power, W/kg -23%; machine ankle, work done per metre, J/kg/m -10%; hip on the machine's side, work done per metre, J/kg/m -10% {"knee_copper_C":88,"ankle_copper_C":60,"holds_back_after_min":{"knee":26.6,"ankle":null},"holds_back_from_C":105}
+falls      stator_unglued 8 scenes, first: 80 kg, the same, middle (0.45) 1.28 {"knee_copper_C":118,"ankle_copper_C":55,"holds_back_after_min":{"knee":0.983,"ankle":null},"holds_back_from_C":105}
+not shown  sensor_loose  {"knee_copper_C":58,"ankle_copper_C":77,"holds_back_after_min":{"knee":null,"ankle":null},"holds_back_from_C":105}
+falls      knee_angle_data_swapped 8 scenes, first: 80 kg, the same, middle (0.45) 1.28 {"knee_copper_C":118,"ankle_copper_C":55,"holds_back_after_min":{"knee":0.983,"ankle":null},"holds_back_from_C":105}
+falls      knee_angle_power_swapped 8 scenes, first: 80 kg, the same, middle (0.45) 1.28 {"knee_copper_C":118,"ankle_copper_C":55,"holds_back_after_min":{"knee":0.983,"ankle":null},"holds_back_from_C":105}
+felt       knee_angle_magnet_loose machine ankle, highest power, W/kg -10%; machine ankle, work done per metre, J/kg/m -13%; hip on the machine's side, work done per metre, J/kg/m -5% {"knee_copper_C":78,"ankle_copper_C":68,"holds_back_after_min":{"knee":null,"ankle":null},"holds_back_from_C":105}
+felt       ankle_angle_data_swapped speed, m/s -6%; stride time, s 8%; machine ankle, highest power, W/kg 71% {"knee_copper_C":58,"ankle_copper_C":89,"holds_back_after_min":{"knee":null,"ankle":2.32},"holds_back_from_C":105}

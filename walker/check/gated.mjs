@@ -1,0 +1,4 @@
+// Has the network in this walker's folder passed the gate? Read from the files, never said by hand: the candidate's fingerprint is the frozen one, and its held-out count reached the line. Returns null or { id, gate }.
+import fs from 'fs'; import { resolve } from 'path';
+export async function gated(F) { const d = resolve(F), f = `${d}/frozen/powered.json`, h = d + '/heldout'; if (!fs.existsSync(f) || !fs.existsSync(h)) return null; const { fingerprint, RULES } = await import(d + '/count.mjs'), id = fingerprint('powered'); if (JSON.parse(fs.readFileSync(f)).id !== id) return null;
+  const T = fs.readdirSync(h).filter(n => /^powered-try\d+\.json$/.test(n)).map(n => JSON.parse(fs.readFileSync(`${h}/${n}`))).find(t => t.id === id); return T && T.gate.survived >= RULES.gate.needs ? { id, gate: `${T.gate.survived} of ${T.gate.n}` } : null; }

@@ -1,0 +1,81 @@
+{
+ "part": "kdrive/screw",
+ "name": "Ball screw: bearing steel 52100, about 1 % carbon and 1.5 % chromium",
+ "steps": [
+  {
+   "scale": "atom",
+   "what": "Iron ore gives up its oxygen to carbon; or scrap is melted again. What counts: iron atoms, one carbon to about 21 of them by number, a little chromium.",
+   "why": "Carbon will lock the iron's lattice; chromium lets the quench reach the core.",
+   "source": "common practice, not looked up"
+  },
+  {
+   "scale": "melt",
+   "what": "Vacuum over the melt draws gas out. Oxygen is kept under 10 parts in a million.",
+   "why": "Oxygen makes hard oxide grains, and rolling cracks start at them.",
+   "source": "https://www.phase-trans.msm.cam.ac.uk/2011/Bearings"
+  },
+  {
+   "scale": "bar",
+   "what": "Cast, rolled hot, cooled fast enough that no net of carbide forms.",
+   "why": "A net round the grains makes the steel brittle.",
+   "source": "https://www.phase-trans.msm.cam.ac.uk/2011/Bearings"
+  },
+  {
+   "scale": "grain",
+   "what": "Soft annealed: the carbide plates draw together into little balls.",
+   "why": "Now it can be turned and the ball groove cut.",
+   "source": "https://www.phase-trans.msm.cam.ac.uk/2011/Bearings"
+  },
+  {
+   "scale": "part",
+   "what": "Bar turned, groove, keyway and slots cut, a little too large.",
+   "why": "Soft steel cuts easily.",
+   "source": "common practice, not looked up"
+  },
+  {
+   "scale": "lattice",
+   "what": "Heated to about 840 C for about 20 minutes: carbon goes into solution, 3 to 4 % of carbide stays.",
+   "why": "The carbide left over keeps the grains small and resists wear.",
+   "source": "https://www.phase-trans.msm.cam.ac.uk/2011/Bearings"
+  },
+  {
+   "scale": "lattice",
+   "what": "Quenched: the lattice shears into martensite with the carbon caught inside; about 6 % stays as the old lattice.",
+   "why": "Caught carbon is what makes it hard.",
+   "source": "https://www.phase-trans.msm.cam.ac.uk/2011/Bearings"
+  },
+  {
+   "scale": "lattice",
+   "what": "Tempered at about 160 C.",
+   "why": "Takes the glassy brittleness out, keeps the hardness.",
+   "source": "https://www.phase-trans.msm.cam.ac.uk/2011/Bearings"
+  },
+  {
+   "scale": "surface",
+   "what": "Groove and bearing seats ground, then lapped.",
+   "why": "Balls run on a track true to a few thousandths of a millimetre.",
+   "source": "common practice, not looked up"
+  },
+  {
+   "scale": "inspection",
+   "what": "Hardness, lead, run-out and cracks tested.",
+   "why": "A soft track cannot be seen by eye.",
+   "source": "common practice, not looked up"
+  }
+ ],
+ "spoil": {
+  "step": 6,
+  "title": "Quenched too slowly",
+  "how": "The bar lies in still air instead of oil: carbon has time to leave the lattice, pearlite forms instead of martensite, about 40 HRC instead of 60.",
+  "changes": [
+   {
+    "parameter": "knee.push_capacity_N",
+    "right": 7091,
+    "wrong": 1226
+   }
+  ],
+  "felt": "Level walking is quiet. On stairs the balls press dents into the track (asked 2.3 kN), the knee turns rough and then ticks at the same bend each step.",
+  "computed_by": "making/materials.py, steel()",
+  "assumed": "hardness of both; force borne goes with the third power of hardness"
+ }
+}

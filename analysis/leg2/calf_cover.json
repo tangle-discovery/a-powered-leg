@@ -1,0 +1,1068 @@
+{
+ "solids_of_commit": "6a0df59",
+ "condition": "with the space behind the knee closed; that part is drawn, its leak not yet measured; limits count the air behind the guards as in the leg with its knee top shut, which is decided but not drawn; the leg as drawn today (open there) carries less, 4 to 13 kg by a quick sum",
+ "made_from": "f74634b0b088",
+ "kind": "computed",
+ "joint_W_K": {
+  "poor": 1.7033463035019456,
+  "good": 4.51298969072165
+ },
+ "feet_W_K": {
+  "metal": [
+   0.5873511240992173,
+   2.027351124099217
+  ],
+  "glass_fibre_1_mm_pins_titanium": [
+   0.40735112409921714,
+   0.4564420331901263
+  ],
+  "glass_fibre_1_mm_pins_stainless": [
+   0.8017780817574157,
+   0.8508689908483248
+  ],
+  "glass_fibre_1_mm_pins_hardened_steel": [
+   2.0317116056378195,
+   2.080802514728729
+  ]
+ },
+ "cover_limit_C": {
+  "plastic_under_a_minute_as_quoted": 60,
+  "a_minute_or_longer_as_quoted": 44,
+  "carbon": "not named in either standard"
+ },
+ "skin_C_on_the_cover_80_kg_trousers": {
+  "1 s": 44.0,
+  "10 s": 43.8,
+  "60 s": 41.0,
+  "600 s": 45.5,
+  "1800 s": 47.9
+ },
+ "rows": {
+  "shell as drawn today": {
+   "trousers": {
+    "after_an_hour": {
+     "cover": 47.1,
+     "wall": 47.1,
+     "frame": 76.7,
+     "guard": 58.5,
+     "knee_copper": 87.7,
+     "ankle_copper": 93.0,
+     "plate": 47.7
+    },
+    "fans_fail_then_4_minutes_on": {
+     "cover": 48.1,
+     "wall": 48.1,
+     "frame": 80.8,
+     "guard": 64.8,
+     "knee_copper": 92.2,
+     "ankle_copper": 97.1,
+     "plate": 56.8
+    },
+    "sits_down_fans_off_warmest_cover": {
+     "cover": 47.2,
+     "wall": 47.2,
+     "frame": 77.0,
+     "guard": 62.1,
+     "knee_copper": 80.9,
+     "ankle_copper": 83.7,
+     "plate": 48.6
+    },
+    "fails_4_minutes_on_then_sits_warmest_cover": {
+     "cover": 48.5,
+     "wall": 48.5,
+     "frame": 80.7,
+     "guard": 64.8,
+     "knee_copper": 83.1,
+     "ankle_copper": 84.3,
+     "plate": 57.9
+    }
+   },
+   "shorts": {
+    "after_an_hour": {
+     "cover": 38.9,
+     "wall": 38.9,
+     "frame": 71.8,
+     "guard": 48.4,
+     "knee_copper": 82.6,
+     "ankle_copper": 87.6,
+     "plate": 42.6
+    },
+    "fans_fail_then_4_minutes_on": {
+     "cover": 39.5,
+     "wall": 39.5,
+     "frame": 75.2,
+     "guard": 51.9,
+     "knee_copper": 86.7,
+     "ankle_copper": 91.3,
+     "plate": 51.8
+    },
+    "sits_down_fans_off_warmest_cover": {
+     "cover": 40.1,
+     "wall": 40.1,
+     "frame": 70.0,
+     "guard": 51.9,
+     "knee_copper": 71.3,
+     "ankle_copper": 71.6,
+     "plate": 46.0
+    },
+    "fails_4_minutes_on_then_sits_warmest_cover": {
+     "cover": 41.1,
+     "wall": 41.1,
+     "frame": 73.3,
+     "guard": 53.7,
+     "knee_copper": 74.8,
+     "ankle_copper": 75.0,
+     "plate": 54.1
+    }
+   },
+   "heaviest_kg_1.2": {
+    "kg": 82,
+    "bites": "guard"
+   },
+   "heaviest_kg_1.51": {
+    "kg": 68,
+    "bites": "guard"
+   }
+  },
+  "wall and cover, poor joint": {
+   "trousers": {
+    "after_an_hour": {
+     "cover": 59.2,
+     "wall": 70.4,
+     "frame": 73.5,
+     "guard": 56.5,
+     "knee_copper": 84.9,
+     "ankle_copper": 90.0,
+     "plate": 47.9
+    },
+    "fans_fail_then_4_minutes_on": {
+     "cover": 61.4,
+     "wall": 73.3,
+     "frame": 77.1,
+     "guard": 62.2,
+     "knee_copper": 89.0,
+     "ankle_copper": 93.8,
+     "plate": 57.1
+    },
+    "sits_down_fans_off_warmest_cover": {
+     "cover": 59.4,
+     "wall": 70.6,
+     "frame": 73.7,
+     "guard": 59.9,
+     "knee_copper": 78.2,
+     "ankle_copper": 80.8,
+     "plate": 48.8
+    },
+    "fails_4_minutes_on_then_sits_warmest_cover": {
+     "cover": 61.7,
+     "wall": 73.8,
+     "frame": 77.4,
+     "guard": 62.4,
+     "knee_copper": 82.3,
+     "ankle_copper": 84.6,
+     "plate": 57.7
+    }
+   },
+   "shorts": {
+    "after_an_hour": {
+     "cover": 48.0,
+     "wall": 63.4,
+     "frame": 67.4,
+     "guard": 46.6,
+     "knee_copper": 78.8,
+     "ankle_copper": 83.5,
+     "plate": 42.7
+    },
+    "fans_fail_then_4_minutes_on": {
+     "cover": 49.2,
+     "wall": 65.7,
+     "frame": 70.3,
+     "guard": 49.4,
+     "knee_copper": 82.3,
+     "ankle_copper": 86.7,
+     "plate": 52.0
+    },
+    "sits_down_fans_off_warmest_cover": {
+     "cover": 50.1,
+     "wall": 63.8,
+     "frame": 67.5,
+     "guard": 50.6,
+     "knee_copper": 72.1,
+     "ankle_copper": 74.5,
+     "plate": 43.7
+    },
+    "fails_4_minutes_on_then_sits_warmest_cover": {
+     "cover": 51.6,
+     "wall": 66.4,
+     "frame": 70.5,
+     "guard": 52.1,
+     "knee_copper": 75.5,
+     "ankle_copper": 77.7,
+     "plate": 52.6
+    }
+   },
+   "heaviest_kg_1.2": {
+    "kg": 85,
+    "bites": "guard"
+   },
+   "heaviest_kg_1.2_cover_kept_under_60": {
+    "kg": 81,
+    "bites": "cover"
+   },
+   "heaviest_kg_1.51": {
+    "kg": 70,
+    "bites": "winding"
+   },
+   "heaviest_kg_1.51_cover_kept_under_60": {
+    "kg": 67,
+    "bites": "cover"
+   }
+  },
+  "wall and cover, good joint": {
+   "trousers": {
+    "after_an_hour": {
+     "cover": 60.4,
+     "wall": 72.0,
+     "frame": 73.2,
+     "guard": 56.3,
+     "knee_copper": 84.7,
+     "ankle_copper": 89.8,
+     "plate": 47.9
+    },
+    "fans_fail_then_4_minutes_on": {
+     "cover": 62.8,
+     "wall": 75.2,
+     "frame": 76.8,
+     "guard": 62.0,
+     "knee_copper": 88.7,
+     "ankle_copper": 93.5,
+     "plate": 57.1
+    },
+    "sits_down_fans_off_warmest_cover": {
+     "cover": 60.5,
+     "wall": 72.2,
+     "frame": 73.4,
+     "guard": 59.7,
+     "knee_copper": 77.9,
+     "ankle_copper": 80.5,
+     "plate": 48.8
+    },
+    "fails_4_minutes_on_then_sits_warmest_cover": {
+     "cover": 63.1,
+     "wall": 75.6,
+     "frame": 77.0,
+     "guard": 62.2,
+     "knee_copper": 82.0,
+     "ankle_copper": 84.3,
+     "plate": 57.7
+    }
+   },
+   "shorts": {
+    "after_an_hour": {
+     "cover": 49.0,
+     "wall": 65.3,
+     "frame": 67.0,
+     "guard": 46.5,
+     "knee_copper": 78.3,
+     "ankle_copper": 83.1,
+     "plate": 42.7
+    },
+    "fans_fail_then_4_minutes_on": {
+     "cover": 50.4,
+     "wall": 67.9,
+     "frame": 69.8,
+     "guard": 49.1,
+     "knee_copper": 81.8,
+     "ankle_copper": 86.2,
+     "plate": 52.0
+    },
+    "sits_down_fans_off_warmest_cover": {
+     "cover": 51.2,
+     "wall": 65.6,
+     "frame": 67.1,
+     "guard": 50.3,
+     "knee_copper": 71.7,
+     "ankle_copper": 74.1,
+     "plate": 43.7
+    },
+    "fails_4_minutes_on_then_sits_warmest_cover": {
+     "cover": 52.7,
+     "wall": 68.3,
+     "frame": 69.9,
+     "guard": 51.9,
+     "knee_copper": 75.0,
+     "ankle_copper": 77.2,
+     "plate": 52.6
+    }
+   },
+   "heaviest_kg_1.2": {
+    "kg": 85,
+    "bites": "guard"
+   },
+   "heaviest_kg_1.2_cover_kept_under_60": {
+    "kg": 79,
+    "bites": "cover"
+   },
+   "heaviest_kg_1.51": {
+    "kg": 70,
+    "bites": "winding"
+   },
+   "heaviest_kg_1.51_cover_kept_under_60": {
+    "kg": 65,
+    "bites": "cover"
+   }
+  },
+  "good joint, wall bright outside (0.2)": {
+   "trousers": {
+    "after_an_hour": {
+     "cover": 57.4,
+     "wall": 72.5,
+     "frame": 73.7,
+     "guard": 56.6,
+     "knee_copper": 85.1,
+     "ankle_copper": 90.2,
+     "plate": 47.9
+    },
+    "fans_fail_then_4_minutes_on": {
+     "cover": 59.6,
+     "wall": 75.9,
+     "frame": 77.3,
+     "guard": 62.4,
+     "knee_copper": 89.2,
+     "ankle_copper": 94.0,
+     "plate": 57.1
+    },
+    "sits_down_fans_off_warmest_cover": {
+     "cover": 57.6,
+     "wall": 72.7,
+     "frame": 73.9,
+     "guard": 60.0,
+     "knee_copper": 78.3,
+     "ankle_copper": 81.0,
+     "plate": 48.8
+    },
+    "fails_4_minutes_on_then_sits_warmest_cover": {
+     "cover": 59.8,
+     "wall": 76.3,
+     "frame": 77.5,
+     "guard": 62.5,
+     "knee_copper": 82.4,
+     "ankle_copper": 84.8,
+     "plate": 57.8
+    }
+   },
+   "shorts": {
+    "after_an_hour": {
+     "cover": 46.4,
+     "wall": 66.3,
+     "frame": 67.8,
+     "guard": 46.8,
+     "knee_copper": 79.1,
+     "ankle_copper": 83.9,
+     "plate": 42.8
+    },
+    "fans_fail_then_4_minutes_on": {
+     "cover": 47.6,
+     "wall": 69.0,
+     "frame": 70.7,
+     "guard": 49.5,
+     "knee_copper": 82.7,
+     "ankle_copper": 87.1,
+     "plate": 52.1
+    },
+    "sits_down_fans_off_warmest_cover": {
+     "cover": 48.7,
+     "wall": 66.6,
+     "frame": 67.9,
+     "guard": 50.8,
+     "knee_copper": 72.4,
+     "ankle_copper": 74.9,
+     "plate": 43.7
+    },
+    "fails_4_minutes_on_then_sits_warmest_cover": {
+     "cover": 50.1,
+     "wall": 69.4,
+     "frame": 70.9,
+     "guard": 52.4,
+     "knee_copper": 75.9,
+     "ankle_copper": 78.1,
+     "plate": 52.7
+    }
+   },
+   "heaviest_kg_1.2": {
+    "kg": 84,
+    "bites": "guard"
+   },
+   "heaviest_kg_1.2_cover_kept_under_60": {
+    "kg": 83,
+    "bites": "cover"
+   },
+   "heaviest_kg_1.51": {
+    "kg": 70,
+    "bites": "winding"
+   },
+   "heaviest_kg_1.51_cover_kept_under_60": {
+    "kg": 70,
+    "bites": "winding"
+   }
+  },
+  "good joint, gap blown with 0.16 l/s": {
+   "trousers": {
+    "after_an_hour": {
+     "cover": 62.2,
+     "wall": 70.5,
+     "frame": 72.1,
+     "guard": 55.6,
+     "knee_copper": 83.6,
+     "ankle_copper": 88.6,
+     "plate": 47.8
+    },
+    "fans_fail_then_4_minutes_on": {
+     "cover": 62.0,
+     "wall": 74.2,
+     "frame": 75.8,
+     "guard": 61.3,
+     "knee_copper": 87.6,
+     "ankle_copper": 92.3,
+     "plate": 56.9
+    },
+    "sits_down_fans_off_warmest_cover": {
+     "cover": 59.7,
+     "wall": 71.1,
+     "frame": 72.3,
+     "guard": 58.9,
+     "knee_copper": 76.8,
+     "ankle_copper": 79.4,
+     "plate": 48.7
+    },
+    "fails_4_minutes_on_then_sits_warmest_cover": {
+     "cover": 62.3,
+     "wall": 74.6,
+     "frame": 76.0,
+     "guard": 61.4,
+     "knee_copper": 80.9,
+     "ankle_copper": 83.2,
+     "plate": 57.5
+    }
+   },
+   "shorts": {
+    "after_an_hour": {
+     "cover": 51.9,
+     "wall": 63.9,
+     "frame": 65.9,
+     "guard": 46.0,
+     "knee_copper": 77.3,
+     "ankle_copper": 82.0,
+     "plate": 42.6
+    },
+    "fans_fail_then_4_minutes_on": {
+     "cover": 49.9,
+     "wall": 66.9,
+     "frame": 68.8,
+     "guard": 48.6,
+     "knee_copper": 80.7,
+     "ankle_copper": 85.1,
+     "plate": 51.8
+    },
+    "sits_down_fans_off_warmest_cover": {
+     "cover": 50.6,
+     "wall": 64.5,
+     "frame": 66.0,
+     "guard": 49.7,
+     "knee_copper": 70.6,
+     "ankle_copper": 73.0,
+     "plate": 43.6
+    },
+    "fails_4_minutes_on_then_sits_warmest_cover": {
+     "cover": 52.2,
+     "wall": 67.4,
+     "frame": 69.0,
+     "guard": 51.4,
+     "knee_copper": 74.0,
+     "ankle_copper": 76.2,
+     "plate": 52.5
+    }
+   },
+   "heaviest_kg_1.2": {
+    "kg": 86,
+    "bites": "guard"
+   },
+   "heaviest_kg_1.2_cover_kept_under_60": {
+    "kg": 75,
+    "bites": "cover"
+   },
+   "heaviest_kg_1.51": {
+    "kg": 70,
+    "bites": "winding"
+   },
+   "heaviest_kg_1.51_cover_kept_under_60": {
+    "kg": 63,
+    "bites": "cover"
+   }
+  },
+  "good joint, gap blown with the whole stream": {
+   "trousers": {
+    "after_an_hour": {
+     "cover": 57.7,
+     "wall": 68.3,
+     "frame": 70.3,
+     "guard": 54.5,
+     "knee_copper": 81.9,
+     "ankle_copper": 86.8,
+     "plate": 47.7
+    },
+    "fans_fail_then_4_minutes_on": {
+     "cover": 60.9,
+     "wall": 72.7,
+     "frame": 74.2,
+     "guard": 60.2,
+     "knee_copper": 85.9,
+     "ankle_copper": 90.6,
+     "plate": 56.7
+    },
+    "sits_down_fans_off_warmest_cover": {
+     "cover": 58.5,
+     "wall": 69.3,
+     "frame": 70.6,
+     "guard": 57.7,
+     "knee_copper": 75.2,
+     "ankle_copper": 77.7,
+     "plate": 48.6
+    },
+    "fails_4_minutes_on_then_sits_warmest_cover": {
+     "cover": 61.2,
+     "wall": 73.1,
+     "frame": 74.5,
+     "guard": 60.4,
+     "knee_copper": 79.3,
+     "ankle_copper": 81.5,
+     "plate": 57.3
+    }
+   },
+   "shorts": {
+    "after_an_hour": {
+     "cover": 48.9,
+     "wall": 62.0,
+     "frame": 64.3,
+     "guard": 45.4,
+     "knee_copper": 75.9,
+     "ankle_copper": 80.4,
+     "plate": 42.5
+    },
+    "fans_fail_then_4_minutes_on": {
+     "cover": 49.2,
+     "wall": 65.7,
+     "frame": 67.5,
+     "guard": 47.9,
+     "knee_copper": 79.3,
+     "ankle_copper": 83.7,
+     "plate": 51.7
+    },
+    "sits_down_fans_off_warmest_cover": {
+     "cover": 49.7,
+     "wall": 63.1,
+     "frame": 64.6,
+     "guard": 48.9,
+     "knee_copper": 69.2,
+     "ankle_copper": 71.5,
+     "plate": 43.4
+    },
+    "fails_4_minutes_on_then_sits_warmest_cover": {
+     "cover": 51.5,
+     "wall": 66.2,
+     "frame": 67.7,
+     "guard": 50.7,
+     "knee_copper": 72.7,
+     "ankle_copper": 74.8,
+     "plate": 52.3
+    }
+   },
+   "heaviest_kg_1.2": {
+    "kg": 88,
+    "bites": "guard"
+   },
+   "heaviest_kg_1.2_cover_kept_under_60": {
+    "kg": 83,
+    "bites": "cover"
+   },
+   "heaviest_kg_1.51": {
+    "kg": 71,
+    "bites": "winding"
+   },
+   "heaviest_kg_1.51_cover_kept_under_60": {
+    "kg": 70,
+    "bites": "winding"
+   }
+  },
+  "good joint, wall tarnished (0.4)": {
+   "trousers": {
+    "after_an_hour": {
+     "cover": 58.6,
+     "wall": 72.3,
+     "frame": 73.5,
+     "guard": 56.5,
+     "knee_copper": 84.9,
+     "ankle_copper": 90.0,
+     "plate": 47.9
+    },
+    "fans_fail_then_4_minutes_on": {
+     "cover": 60.8,
+     "wall": 75.6,
+     "frame": 77.1,
+     "guard": 62.2,
+     "knee_copper": 89.0,
+     "ankle_copper": 93.8,
+     "plate": 57.1
+    },
+    "sits_down_fans_off_warmest_cover": {
+     "cover": 58.7,
+     "wall": 72.5,
+     "frame": 73.7,
+     "guard": 59.9,
+     "knee_copper": 78.2,
+     "ankle_copper": 80.8,
+     "plate": 48.8
+    },
+    "fails_4_minutes_on_then_sits_warmest_cover": {
+     "cover": 61.1,
+     "wall": 76.0,
+     "frame": 77.3,
+     "guard": 62.4,
+     "knee_copper": 82.2,
+     "ankle_copper": 84.6,
+     "plate": 57.7
+    }
+   },
+   "shorts": {
+    "after_an_hour": {
+     "cover": 47.4,
+     "wall": 65.9,
+     "frame": 67.5,
+     "guard": 46.7,
+     "knee_copper": 78.8,
+     "ankle_copper": 83.6,
+     "plate": 42.8
+    },
+    "fans_fail_then_4_minutes_on": {
+     "cover": 48.7,
+     "wall": 68.6,
+     "frame": 70.4,
+     "guard": 49.4,
+     "knee_copper": 82.3,
+     "ankle_copper": 86.8,
+     "plate": 52.1
+    },
+    "sits_down_fans_off_warmest_cover": {
+     "cover": 49.7,
+     "wall": 66.2,
+     "frame": 67.6,
+     "guard": 50.6,
+     "knee_copper": 72.1,
+     "ankle_copper": 74.6,
+     "plate": 43.7
+    },
+    "fails_4_minutes_on_then_sits_warmest_cover": {
+     "cover": 51.1,
+     "wall": 69.0,
+     "frame": 70.5,
+     "guard": 52.2,
+     "knee_copper": 75.6,
+     "ankle_copper": 77.8,
+     "plate": 52.7
+    }
+   },
+   "heaviest_kg_1.2": {
+    "kg": 85,
+    "bites": "guard"
+   },
+   "heaviest_kg_1.2_cover_kept_under_60": {
+    "kg": 81,
+    "bites": "cover"
+   },
+   "heaviest_kg_1.51": {
+    "kg": 70,
+    "bites": "winding"
+   },
+   "heaviest_kg_1.51_cover_kept_under_60": {
+    "kg": 68,
+    "bites": "cover"
+   }
+  },
+  "good joint, bright, plate on bare metal feet": {
+   "trousers": {
+    "after_an_hour": {
+     "cover": 54.1,
+     "wall": 67.2,
+     "frame": 68.2,
+     "guard": 55.5,
+     "knee_copper": 80.3,
+     "ankle_copper": 84.9,
+     "plate": 62.6
+    },
+    "fans_fail_then_4_minutes_on": {
+     "cover": 56.5,
+     "wall": 71.0,
+     "frame": 72.3,
+     "guard": 58.8,
+     "knee_copper": 83.9,
+     "ankle_copper": 88.4,
+     "plate": 72.3
+    },
+    "sits_down_fans_off_warmest_cover": {
+     "cover": 54.2,
+     "wall": 67.4,
+     "frame": 68.3,
+     "guard": 56.1,
+     "knee_copper": 73.4,
+     "ankle_copper": 75.7,
+     "plate": 65.2
+    },
+    "fails_4_minutes_on_then_sits_warmest_cover": {
+     "cover": 56.8,
+     "wall": 71.5,
+     "frame": 72.6,
+     "guard": 59.1,
+     "knee_copper": 77.4,
+     "ankle_copper": 79.6,
+     "plate": 72.4
+    }
+   },
+   "shorts": {
+    "after_an_hour": {
+     "cover": 44.1,
+     "wall": 61.2,
+     "frame": 62.3,
+     "guard": 46.2,
+     "knee_copper": 74.4,
+     "ankle_copper": 78.6,
+     "plate": 57.0
+    },
+    "fans_fail_then_4_minutes_on": {
+     "cover": 45.6,
+     "wall": 64.4,
+     "frame": 65.9,
+     "guard": 47.1,
+     "knee_copper": 77.6,
+     "ankle_copper": 81.8,
+     "plate": 66.3
+    },
+    "sits_down_fans_off_warmest_cover": {
+     "cover": 46.2,
+     "wall": 61.4,
+     "frame": 62.4,
+     "guard": 47.8,
+     "knee_copper": 67.6,
+     "ankle_copper": 69.7,
+     "plate": 59.6
+    },
+    "fails_4_minutes_on_then_sits_warmest_cover": {
+     "cover": 48.0,
+     "wall": 65.0,
+     "frame": 66.3,
+     "guard": 49.9,
+     "knee_copper": 71.1,
+     "ankle_copper": 73.1,
+     "plate": 66.3
+    }
+   },
+   "heaviest_kg_1.2": {
+    "kg": 76,
+    "bites": "board"
+   },
+   "heaviest_kg_1.2_cover_kept_under_60": {
+    "kg": 76,
+    "bites": "board"
+   },
+   "heaviest_kg_1.51": {
+    "kg": 63,
+    "bites": "board"
+   },
+   "heaviest_kg_1.51_cover_kept_under_60": {
+    "kg": 63,
+    "bites": "board"
+   }
+  },
+  "good joint, bright, washers, pins titanium": {
+   "trousers": {
+    "after_an_hour": {
+     "cover": 55.6,
+     "wall": 69.5,
+     "frame": 70.5,
+     "guard": 55.9,
+     "knee_copper": 82.4,
+     "ankle_copper": 87.2,
+     "plate": 56.3
+    },
+    "fans_fail_then_4_minutes_on": {
+     "cover": 57.5,
+     "wall": 72.7,
+     "frame": 74.0,
+     "guard": 60.0,
+     "knee_copper": 86.0,
+     "ankle_copper": 90.5,
+     "plate": 68.7
+    },
+    "sits_down_fans_off_warmest_cover": {
+     "cover": 55.6,
+     "wall": 69.6,
+     "frame": 70.6,
+     "guard": 57.7,
+     "knee_copper": 75.6,
+     "ankle_copper": 78.0,
+     "plate": 58.7
+    },
+    "fails_4_minutes_on_then_sits_warmest_cover": {
+     "cover": 57.8,
+     "wall": 73.1,
+     "frame": 74.2,
+     "guard": 60.2,
+     "knee_copper": 79.2,
+     "ankle_copper": 81.5,
+     "plate": 69.5
+    }
+   },
+   "shorts": {
+    "after_an_hour": {
+     "cover": 45.1,
+     "wall": 63.4,
+     "frame": 64.7,
+     "guard": 46.4,
+     "knee_copper": 76.4,
+     "ankle_copper": 80.9,
+     "plate": 50.9
+    },
+    "fans_fail_then_4_minutes_on": {
+     "cover": 46.3,
+     "wall": 66.0,
+     "frame": 67.5,
+     "guard": 47.9,
+     "knee_copper": 79.5,
+     "ankle_copper": 83.8,
+     "plate": 63.0
+    },
+    "sits_down_fans_off_warmest_cover": {
+     "cover": 47.3,
+     "wall": 63.5,
+     "frame": 64.7,
+     "guard": 49.0,
+     "knee_copper": 69.6,
+     "ankle_copper": 71.9,
+     "plate": 53.3
+    },
+    "fails_4_minutes_on_then_sits_warmest_cover": {
+     "cover": 48.7,
+     "wall": 66.4,
+     "frame": 67.7,
+     "guard": 50.7,
+     "knee_copper": 72.8,
+     "ankle_copper": 74.9,
+     "plate": 63.8
+    }
+   },
+   "heaviest_kg_1.2": {
+    "kg": 85,
+    "bites": "board"
+   },
+   "heaviest_kg_1.2_cover_kept_under_60": {
+    "kg": 85,
+    "bites": "board"
+   },
+   "heaviest_kg_1.51": {
+    "kg": 70,
+    "bites": "winding"
+   },
+   "heaviest_kg_1.51_cover_kept_under_60": {
+    "kg": 70,
+    "bites": "winding"
+   }
+  },
+  "good joint, bright, washers, pins stainless": {
+   "trousers": {
+    "after_an_hour": {
+     "cover": 54.9,
+     "wall": 68.5,
+     "frame": 69.5,
+     "guard": 55.7,
+     "knee_copper": 81.5,
+     "ankle_copper": 86.1,
+     "plate": 59.2
+    },
+    "fans_fail_then_4_minutes_on": {
+     "cover": 57.0,
+     "wall": 71.8,
+     "frame": 73.1,
+     "guard": 59.4,
+     "knee_copper": 85.0,
+     "ankle_copper": 89.5,
+     "plate": 71.1
+    },
+    "sits_down_fans_off_warmest_cover": {
+     "cover": 55.0,
+     "wall": 68.6,
+     "frame": 69.5,
+     "guard": 56.9,
+     "knee_copper": 74.6,
+     "ankle_copper": 76.9,
+     "plate": 61.9
+    },
+    "fails_4_minutes_on_then_sits_warmest_cover": {
+     "cover": 57.3,
+     "wall": 72.3,
+     "frame": 73.4,
+     "guard": 59.6,
+     "knee_copper": 78.3,
+     "ankle_copper": 80.5,
+     "plate": 71.6
+    }
+   },
+   "shorts": {
+    "after_an_hour": {
+     "cover": 44.6,
+     "wall": 62.4,
+     "frame": 63.6,
+     "guard": 46.3,
+     "knee_copper": 75.5,
+     "ankle_copper": 79.8,
+     "plate": 53.7
+    },
+    "fans_fail_then_4_minutes_on": {
+     "cover": 45.9,
+     "wall": 65.1,
+     "frame": 66.7,
+     "guard": 47.5,
+     "knee_copper": 78.5,
+     "ankle_copper": 82.8,
+     "plate": 65.3
+    },
+    "sits_down_fans_off_warmest_cover": {
+     "cover": 46.8,
+     "wall": 62.5,
+     "frame": 63.6,
+     "guard": 48.4,
+     "knee_copper": 68.7,
+     "ankle_copper": 70.9,
+     "plate": 56.3
+    },
+    "fails_4_minutes_on_then_sits_warmest_cover": {
+     "cover": 48.3,
+     "wall": 65.7,
+     "frame": 66.9,
+     "guard": 50.2,
+     "knee_copper": 71.9,
+     "ankle_copper": 74.0,
+     "plate": 65.7
+    }
+   },
+   "heaviest_kg_1.2": {
+    "kg": 81,
+    "bites": "board"
+   },
+   "heaviest_kg_1.2_cover_kept_under_60": {
+    "kg": 81,
+    "bites": "board"
+   },
+   "heaviest_kg_1.51": {
+    "kg": 67,
+    "bites": "board"
+   },
+   "heaviest_kg_1.51_cover_kept_under_60": {
+    "kg": 67,
+    "bites": "board"
+   }
+  },
+  "good joint, bright, washers, pins hardened_steel": {
+   "trousers": {
+    "after_an_hour": {
+     "cover": 54.1,
+     "wall": 67.2,
+     "frame": 68.1,
+     "guard": 55.5,
+     "knee_copper": 80.3,
+     "ankle_copper": 84.8,
+     "plate": 62.7
+    },
+    "fans_fail_then_4_minutes_on": {
+     "cover": 56.5,
+     "wall": 70.9,
+     "frame": 72.2,
+     "guard": 58.8,
+     "knee_copper": 83.9,
+     "ankle_copper": 88.4,
+     "plate": 72.3
+    },
+    "sits_down_fans_off_warmest_cover": {
+     "cover": 54.2,
+     "wall": 67.3,
+     "frame": 68.3,
+     "guard": 56.1,
+     "knee_copper": 73.4,
+     "ankle_copper": 75.7,
+     "plate": 65.3
+    },
+    "fails_4_minutes_on_then_sits_warmest_cover": {
+     "cover": 56.8,
+     "wall": 71.5,
+     "frame": 72.6,
+     "guard": 59.1,
+     "knee_copper": 77.4,
+     "ankle_copper": 79.6,
+     "plate": 72.4
+    }
+   },
+   "shorts": {
+    "after_an_hour": {
+     "cover": 44.1,
+     "wall": 61.1,
+     "frame": 62.3,
+     "guard": 46.2,
+     "knee_copper": 74.3,
+     "ankle_copper": 78.6,
+     "plate": 57.0
+    },
+    "fans_fail_then_4_minutes_on": {
+     "cover": 45.5,
+     "wall": 64.4,
+     "frame": 65.9,
+     "guard": 47.1,
+     "knee_copper": 77.5,
+     "ankle_copper": 81.8,
+     "plate": 66.3
+    },
+    "sits_down_fans_off_warmest_cover": {
+     "cover": 46.2,
+     "wall": 61.3,
+     "frame": 62.4,
+     "guard": 47.8,
+     "knee_copper": 67.5,
+     "ankle_copper": 69.6,
+     "plate": 59.6
+    },
+    "fails_4_minutes_on_then_sits_warmest_cover": {
+     "cover": 48.0,
+     "wall": 65.0,
+     "frame": 66.3,
+     "guard": 49.9,
+     "knee_copper": 71.0,
+     "ankle_copper": 73.1,
+     "plate": 66.3
+    }
+   },
+   "heaviest_kg_1.2": {
+    "kg": 76,
+    "bites": "board"
+   },
+   "heaviest_kg_1.2_cover_kept_under_60": {
+    "kg": 76,
+    "bites": "board"
+   },
+   "heaviest_kg_1.51": {
+    "kg": 63,
+    "bites": "board"
+   },
+   "heaviest_kg_1.51_cover_kept_under_60": {
+    "kg": 63,
+    "bites": "board"
+   }
+  }
+ }
+}

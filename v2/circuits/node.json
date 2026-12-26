@@ -1,0 +1,1049 @@
+{
+ "board": "knee node: front board and power board",
+ "state": "Our own circuit, on paper: nothing built, simulated or measured. Two boards with twelve pins between them. Every part is drawn at the place v2/place.py gave it. Tracks: v2/track.py, not checked by a board maker's program.",
+ "source": "data sheets linked in the netlist, v2/circuits/node.json",
+ "partial": true,
+ "copies": [
+  {
+   "name": "node",
+   "board": "boards/kn_pcb[0]"
+  }
+ ],
+ "ground": [ "GND" ],
+ "order": [ "plugs", "charging", "processor", "data line", "3.3 V" ],
+ "nets": {
+  "VBAT": {
+   "V": [ 0, 54 ],
+   "usual": 42,
+   "A": 2.6,
+   "why": "charging at 1 C"
+  },
+  "GND": {
+   "V": [ 0, 0 ],
+   "A": 2.6
+  },
+  "CHARGE_IN": {
+   "V": [ 0, 42 ],
+   "A": 2.6
+  },
+  "CHARGE_F": {
+   "V": [ 0, 42 ],
+   "A": 2.6
+  },
+  "CHARGE_S": {
+   "V": [ 0, 54 ],
+   "A": 2.6
+  },
+  "CHARGE_M": {
+   "V": [ -1, 42 ],
+   "A": 2.6
+  },
+  "CHARGE_G": {
+   "V": [ 0, 54 ]
+  },
+  "PULL_G": {
+   "V": [ 0, 54 ]
+  },
+  "PUSH": {
+   "V": [ 0, 54 ]
+  },
+  "PUSH_D": {
+   "V": [ 0, 54 ]
+  },
+  "LINE": {
+   "V": [ 0, 54 ],
+   "usual": 3
+  },
+  "MINUS_G": {
+   "V": [ 0, 5 ]
+  },
+  "MINUS_ON": {
+   "V": [ 0, 5 ]
+  },
+  "+5V": {
+   "V": [ 5, 5 ]
+  },
+  "+3V3": {
+   "V": [ 3.3, 3.3 ]
+  },
+  "CAN_H": {
+   "V": [ -2, 7 ]
+  },
+  "CAN_L": {
+   "V": [ -2, 7 ]
+  }
+ },
+ "signal_V": [ 0, 3.3 ],
+ "parts": [
+  {
+   "ref": "J1",
+   "block": "plugs",
+   "does": "to the main board",
+   "value": "5-way, pitch 1.25",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "5 V", "+5V" ],
+    [ "2", "ground", "GND" ],
+    [ "3", "high", "CAN_H" ],
+    [ "4", "low", "CAN_L" ],
+    [ "5", "pack's wire", "LINE" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "J2",
+   "block": "plugs",
+   "does": "load cell above the knee",
+   "value": "4-way, pitch 1.25",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "supply", "+3V3" ],
+    [ "2", "signal +", "LOAD_P" ],
+    [ "3", "signal -", "LOAD_N" ],
+    [ "4", "ground", "GND" ]
+   ],
+   "drawn": [
+    "boards/v4_b[5]"
+   ]
+  },
+  {
+   "ref": "J3",
+   "block": "plugs",
+   "does": "to the pack: charging current goes down here",
+   "value": "2-way, pitch 3.9",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "plus", "VBAT" ],
+    [ "2", "minus", "GND" ]
+   ],
+   "drawn": [
+    "boards/vp2_b[0]"
+   ]
+  },
+  {
+   "ref": "J4",
+   "block": "plugs",
+   "does": "film with power key and lights",
+   "value": "4-way film socket",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "lights' plus", "+3V3" ],
+    [ "2", "lights' data", "LIGHT_DATA" ],
+    [ "3", "key joins this wire to minus", "LINE" ],
+    [ "4", "minus", "GND" ]
+   ],
+   "drawn": [
+    "boards/ff_b[0]"
+   ]
+  },
+  {
+   "ref": "P1",
+   "block": "charging",
+   "does": "charge socket, four sprung pins, two for each pole",
+   "value": null,
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "plus", "CHARGE_IN" ],
+    [ "2", "minus", "CHARGE_M" ],
+    [ "3", "plus", "CHARGE_IN" ],
+    [ "4", "minus", "CHARGE_M" ]
+   ],
+   "drawn": [
+    "boards/charge_pin[0]"
+   ],
+   "on": "power"
+  },
+  {
+   "ref": "F1",
+   "block": "charging",
+   "does": "melts if the charging current runs wild",
+   "value": "4 A",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "CHARGE_IN" ],
+    [ "2", "2", "CHARGE_F" ]
+   ],
+   "drawn": [
+    "boards/fuse_wire[0]"
+   ],
+   "on": "power"
+  },
+  {
+   "ref": "D1",
+   "block": "charging",
+   "does": "takes static sparks and the charger's spikes at the open pins",
+   "value": "45 V, one way",
+   "maker": "Vishay",
+   "number": "SMAJ45A",
+   "fitted": true,
+   "pins": [
+    [ "K", "K", "CHARGE_IN" ],
+    [ "A", "A", "CHARGE_M" ]
+   ],
+   "rated": {
+    "standoff": 45,
+    "clamp": 72.7,
+    "at": "sheet",
+    "link": "https://www.vishay.com/docs/88390/smaj50a.pdf"
+   },
+   "sees": {
+    "V": 42,
+    "why": "charger at the end of its charge"
+   },
+   "drawn": [
+    "boards/d_sma_b[1]"
+   ],
+   "on": "power"
+  },
+  {
+   "ref": "Q1",
+   "block": "charging",
+   "does": "with Q2 back to back: neither leg to pins nor pins to leg",
+   "value": "P-channel",
+   "maker": "Vishay",
+   "number": "SI7489DP",
+   "fitted": true,
+   "pins": [
+    [ "1", "S", "CHARGE_S" ],
+    [ "2", "S", "CHARGE_S" ],
+    [ "3", "S", "CHARGE_S" ],
+    [ "4", "G", "CHARGE_G" ],
+    [ "5", "D", "CHARGE_F" ]
+   ],
+   "rated": {
+    "across": 100,
+    "A": 28,
+    "at": "sheet",
+    "link": "https://www.vishay.com/docs/73436/si7489dp.pdf"
+   },
+   "drawn": [
+    "boards/q_b[1]"
+   ],
+   "on": "power"
+  },
+  {
+   "ref": "Q2",
+   "block": "charging",
+   "does": "with Q1 back to back",
+   "value": "P-channel",
+   "maker": "Vishay",
+   "number": "SI7489DP",
+   "fitted": true,
+   "pins": [
+    [ "1", "S", "CHARGE_S" ],
+    [ "2", "S", "CHARGE_S" ],
+    [ "3", "S", "CHARGE_S" ],
+    [ "4", "G", "CHARGE_G" ],
+    [ "5", "D", "VBAT" ]
+   ],
+   "rated": {
+    "across": 100,
+    "A": 28,
+    "at": "sheet",
+    "link": "https://www.vishay.com/docs/73436/si7489dp.pdf"
+   },
+   "drawn": [
+    "boards/q_b[2]"
+   ],
+   "on": "power"
+  },
+  {
+   "ref": "Q3",
+   "block": "charging",
+   "does": "second switch, in the minus: with it open the pins stay dead even if Q1 or Q2 has burnt through. Both ways are tested at each switch-on, one at a time",
+   "value": null,
+   "maker": "TI",
+   "number": "CSD19533Q5A",
+   "fitted": true,
+   "pins": [
+    [ "1", "S", "GND" ],
+    [ "2", "S", "GND" ],
+    [ "3", "S", "GND" ],
+    [ "4", "G", "MINUS_G" ],
+    [ "5", "D", "CHARGE_M" ]
+   ],
+   "rated": {
+    "across": 100,
+    "A": 100,
+    "at": "sheet",
+    "link": "https://www.ti.com/lit/ds/symlink/csd19533q5a.pdf"
+   },
+   "to_draw": true,
+   "on": "power"
+  },
+  {
+   "ref": "Q4",
+   "block": "charging",
+   "does": "opens Q1 and Q2",
+   "value": "small N-channel, 100 V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "G", "G", "CHARGE_ON" ],
+    [ "S", "S", "GND" ],
+    [ "D", "D", "PULL_G" ]
+   ],
+   "to_draw": true,
+   "on": "power"
+  },
+  {
+   "ref": "R10",
+   "block": "charging",
+   "does": "closes Q1 and Q2",
+   "value": "10k 0805",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "CHARGE_S" ],
+    [ "2", "2", "CHARGE_G" ]
+   ],
+   "sees": {
+    "V": 12,
+    "why": "held by D2"
+   },
+   "to_draw": true,
+   "on": "power"
+  },
+  {
+   "ref": "R11",
+   "block": "charging",
+   "does": "with R10",
+   "value": "22k 0805",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "CHARGE_G" ],
+    [ "2", "2", "PULL_G" ]
+   ],
+   "sees": {
+    "V": 42,
+    "why": "full pack"
+   },
+   "to_draw": true,
+   "on": "power"
+  },
+  {
+   "ref": "D2",
+   "block": "charging",
+   "does": "keeps the gates under 12 V",
+   "value": "12 V zener",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "K", "K", "CHARGE_S" ],
+    [ "A", "A", "CHARGE_G" ]
+   ],
+   "rated": {
+    "across": 60,
+    "at": "number"
+   },
+   "sees": {
+    "V": 12,
+    "why": "gate against source"
+   },
+   "to_draw": true,
+   "on": "power"
+  },
+  {
+   "ref": "R12",
+   "block": "charging",
+   "does": "off while the processor starts",
+   "value": "100k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "CHARGE_ON" ],
+    [ "2", "2", "GND" ]
+   ],
+   "to_draw": true,
+   "on": "power"
+  },
+  {
+   "ref": "Q5",
+   "block": "charging",
+   "does": "gives Q3 its gate voltage from 5 V",
+   "value": "small P-channel, 20 V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "G", "G", "MINUS_ON" ],
+    [ "S", "S", "+5V" ],
+    [ "D", "D", "MINUS_G" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R13",
+   "block": "charging",
+   "does": "off while the processor starts",
+   "value": "100k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "MINUS_ON" ],
+    [ "2", "2", "+5V" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R14",
+   "block": "charging",
+   "does": "Q3 off at rest",
+   "value": "100k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "MINUS_G" ],
+    [ "2", "2", "GND" ]
+   ],
+   "to_draw": true,
+   "on": "power"
+  },
+  {
+   "ref": "R15",
+   "block": "charging",
+   "does": "is a charger there, and does it give 36 to 43 V?",
+   "value": "100k 0805",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "CHARGE_IN" ],
+    [ "2", "2", "SEE_IN" ]
+   ],
+   "sees": {
+    "V": 54,
+    "why": "0805, commonly allowed 150 V"
+   },
+   "to_draw": true,
+   "on": "power"
+  },
+  {
+   "ref": "R16",
+   "block": "charging",
+   "does": "lower half of that divider",
+   "value": "4.02k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "SEE_IN" ],
+    [ "2", "2", "GND" ]
+   ],
+   "to_draw": true,
+   "on": "power"
+  },
+  {
+   "ref": "R17",
+   "block": "charging",
+   "does": "tells whether Q3 is really open",
+   "value": "100k 0805",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "CHARGE_M" ]
+   ],
+   "sees": {
+    "V": 42,
+    "why": "charger, Q3 open"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R18",
+   "block": "charging",
+   "does": "reads it",
+   "value": "100k 0805",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "CHARGE_M" ],
+    [ "2", "2", "SEE_M" ]
+   ],
+   "sees": {
+    "V": 42,
+    "why": "charger, Q3 open"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "D3",
+   "block": "charging",
+   "does": "holds that pin between ground and 3.6 V",
+   "value": "3.3 V zener",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "K", "K", "SEE_M" ],
+    [ "A", "A", "GND" ]
+   ],
+   "rated": {
+    "across": 54,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C8",
+   "block": "charging",
+   "does": "a charger put on while the leg is off wakes the pack: one push through the thin wire, no steady current",
+   "value": "0.1uF 100V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "CHARGE_IN" ],
+    [ "2", "2", "PUSH" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   },
+   "to_draw": true,
+   "on": "power"
+  },
+  {
+   "ref": "R19",
+   "block": "charging",
+   "does": "limits that push",
+   "value": "100k 0805",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "PUSH" ],
+    [ "2", "2", "PUSH_D" ]
+   ],
+   "sees": {
+    "V": 84,
+    "why": "charger and pack in a row, for milliseconds"
+   },
+   "to_draw": true,
+   "on": "power"
+  },
+  {
+   "ref": "D4",
+   "block": "charging",
+   "does": "lets it go one way",
+   "value": "100 V",
+   "maker": "ST",
+   "number": "BAT41KFILM",
+   "fitted": true,
+   "pins": [
+    [ "A", "A", "PUSH_D" ],
+    [ "K", "K", "LINE" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "memory"
+   },
+   "sees": {
+    "V": 54,
+    "why": "wire touching battery plus"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R20",
+   "block": "charging",
+   "does": "makes C8 ready again",
+   "value": "1M",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "CHARGE_IN" ],
+    [ "2", "2", "PUSH" ]
+   ],
+   "sees": {
+    "V": 42,
+    "why": "0805 or two in a row"
+   },
+   "to_draw": true,
+   "on": "power"
+  },
+  {
+   "ref": "U3",
+   "block": "data line",
+   "does": "line to the main board",
+   "value": "5 V, 3.3 V logic",
+   "maker": "TI",
+   "number": "TCAN1044AV",
+   "fitted": true,
+   "pins": [
+    [ "1", "TXD", "CAN_TX" ],
+    [ "2", "GND", "GND" ],
+    [ "3", "VCC", "+5V" ],
+    [ "4", "RXD", "CAN_RX" ],
+    [ "5", "VIO", "+3V3" ],
+    [ "6", "CANL", "CAN_L" ],
+    [ "7", "CANH", "CAN_H" ],
+    [ "8", "STB", "GND" ]
+   ],
+   "rated": {
+    "V": {
+     "VCC": 6,
+     "VIO": 6
+    },
+    "at": "sheet",
+    "link": "https://www.ti.com/lit/ds/symlink/tcan1044a-q1.pdf"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C1",
+   "block": "data line",
+   "does": "beside U3",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+5V" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C2",
+   "block": "data line",
+   "does": "beside U3",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R2",
+   "block": "data line",
+   "does": "closes the line at this end",
+   "value": "120",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "CAN_H" ],
+    [ "2", "2", "CAN_L" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "U4",
+   "block": "processor",
+   "does": "reads the load cell, tests and opens the charge switches, drives the lights, talks to the main board. Smallest of its family with this data line",
+   "value": "48 MHz, 3.3 V, 5 x 5 mm",
+   "maker": "ST",
+   "number": "STM32C092KCU6",
+   "fitted": true,
+   "pins": [
+    [ "1", "PB9", null ],
+    [ "2", "PC14", "XTAL_IN" ],
+    [ "3", "PC15", "XTAL_OUT" ],
+    [ "4", "VDD", "+3V3" ],
+    [ "5", "VSS", "GND" ],
+    [ "6", "NRST", "RESET" ],
+    [ "7", "PA0", "LOAD_P" ],
+    [ "8", "PA1", "LOAD_N" ],
+    [ "9", "PA2", "SEE_IN" ],
+    [ "10", "PA3", "SEE_M" ],
+    [ "11", "PA4", null ],
+    [ "12", "PA5", null ],
+    [ "13", "PA6", null ],
+    [ "14", "PA7", null ],
+    [ "15", "PB0", "CAN_RX" ],
+    [ "16", "PB1", "CAN_TX" ],
+    [ "17", "PB2", null ],
+    [ "18", "PA8", "LIGHT_DATA" ],
+    [ "19", "PA9", "CHARGE_ON" ],
+    [ "20", "PC6", "MINUS_ON" ],
+    [ "21", "PA10", null ],
+    [ "22", "PA11", null ],
+    [ "23", "PA12", null ],
+    [ "24", "PA13", "SWDIO" ],
+    [ "25", "PA14-BOOT0", "SWCLK" ],
+    [ "26", "PA15", null ],
+    [ "27", "PB3", null ],
+    [ "28", "PB4", null ],
+    [ "29", "PB5", null ],
+    [ "30", "PB6", null ],
+    [ "31", "PB7", null ],
+    [ "32", "PB8", null ],
+    [ "EP", "pad", "GND" ]
+   ],
+   "rated": {
+    "V": {
+     "VDD": 3.6
+    },
+    "at": "sheet",
+    "link": "https://www.st.com/resource/en/datasheet/stm32c092kc.pdf"
+   },
+   "nc": {
+    "PB9": "spare",
+    "PA4": "spare",
+    "PA5": "spare",
+    "PA6": "spare",
+    "PA7": "spare",
+    "PB2": "spare",
+    "PA10": "spare",
+    "PA11": "spare",
+    "PA12": "spare",
+    "PA15": "spare",
+    "PB3": "spare",
+    "PB4": "spare",
+    "PB5": "spare",
+    "PB6": "spare",
+    "PB7": "spare",
+    "PB8": "spare"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C3",
+   "block": "processor",
+   "does": "beside U4",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C6",
+   "block": "processor",
+   "does": "beside U4",
+   "value": "4.7uF 10V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 10,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C7",
+   "block": "processor",
+   "does": "calms the reset",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "RESET" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "Y1",
+   "block": "processor",
+   "does": "clock: the data line needs one steadier than the chip's own",
+   "value": "24 MHz, 3.2 x 2.5",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "XTAL_IN" ],
+    [ "2", "case", "GND" ],
+    [ "3", "2", "XTAL_OUT" ],
+    [ "4", "case", "GND" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "C9",
+   "block": "processor",
+   "does": "load of the clock",
+   "value": "10pF 50V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "XTAL_IN" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 50,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C10",
+   "block": "processor",
+   "does": "load of the clock",
+   "value": "10pF 50V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "XTAL_OUT" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 50,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "TP1",
+   "block": "processor",
+   "does": "gold pads for loading the program",
+   "value": "5 pads",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "3.3 V", "+3V3" ],
+    [ "2", "SWDIO", "SWDIO" ],
+    [ "3", "SWCLK", "SWCLK" ],
+    [ "4", "reset", "RESET" ],
+    [ "5", "ground", "GND" ]
+   ],
+   "copper": true
+  },
+  {
+   "ref": "U5",
+   "block": "3.3 V",
+   "does": "regulator from the main board's 5 V",
+   "value": "3.3 V, 0.5 A",
+   "maker": "TI",
+   "number": "TLV75533PDBV",
+   "fitted": true,
+   "pins": [
+    [ "1", "IN", "+5V" ],
+    [ "2", "GND", "GND" ],
+    [ "3", "EN", "+5V" ],
+    [ "4", "NC", null ],
+    [ "5", "OUT", "+3V3" ]
+   ],
+   "rated": {
+    "V": {
+     "IN": 6
+    },
+    "at": "sheet",
+    "link": "https://www.ti.com/lit/ds/symlink/tlv755p.pdf"
+   },
+   "nc": {
+    "NC": "not connected inside"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C4",
+   "block": "3.3 V",
+   "does": "input capacitor",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+5V" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C5",
+   "block": "3.3 V",
+   "does": "output capacitor",
+   "value": "10uF 10V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 10,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "J5",
+   "block": "plugs",
+   "does": "pin row between power board and front board: twelve pins, 2 apart, in two blocks",
+   "value": "2 x 6",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "VBAT", "VBAT" ],
+    [ "2", "VBAT", "VBAT" ],
+    [ "3", "VBAT", "VBAT" ],
+    [ "4", "CHARGE_ON", "CHARGE_ON" ],
+    [ "5", "SEE_IN", "SEE_IN" ],
+    [ "6", "PUSH_D", "PUSH_D" ],
+    [ "7", "GND", "GND" ],
+    [ "8", "GND", "GND" ],
+    [ "9", "GND", "GND" ],
+    [ "10", "GND", "GND" ],
+    [ "11", "MINUS_G", "MINUS_G" ],
+    [ "12", "CHARGE_M", "CHARGE_M" ]
+   ],
+   "on": "both",
+   "drawn": [
+    "boards/link_body[0]"
+   ]
+  }
+ ],
+ "sockets": [
+  {
+   "ref": "J3",
+   "pin": "1",
+   "pieces": [
+    "boards/vp2_c[0]"
+   ],
+   "rows": [ "node supply, wire 1 of 2" ]
+  },
+  {
+   "ref": "J3",
+   "pin": "2",
+   "pieces": [
+    "boards/vp2_c[0]"
+   ],
+   "rows": [ "node supply, wire 2 of 2" ]
+  },
+  {
+   "ref": "J2",
+   "pin": "1",
+   "pieces": [
+    "boards/v4_c[4]"
+   ],
+   "rows": [ "thigh cable, wire 1 of 4" ]
+  },
+  {
+   "ref": "J2",
+   "pin": "2",
+   "pieces": [
+    "boards/v4_c[4]"
+   ],
+   "rows": [ "thigh cable, wire 2 of 4" ]
+  },
+  {
+   "ref": "J2",
+   "pin": "3",
+   "pieces": [
+    "boards/v4_c[4]"
+   ],
+   "rows": [ "thigh cable, wire 3 of 4" ]
+  },
+  {
+   "ref": "J2",
+   "pin": "4",
+   "pieces": [
+    "boards/v4_c[4]"
+   ],
+   "rows": [ "thigh cable, wire 4 of 4" ]
+  },
+  {
+   "ref": "J1",
+   "pin": "1",
+   "pieces": [
+    "boards/v5_c[1]"
+   ],
+   "rows": [ "knee node trunk, wire 1 of 5" ]
+  },
+  {
+   "ref": "J1",
+   "pin": "2",
+   "pieces": [
+    "boards/v5_c[1]"
+   ],
+   "rows": [ "knee node trunk, wire 2 of 5" ]
+  },
+  {
+   "ref": "J1",
+   "pin": "3",
+   "pieces": [
+    "boards/v5_c[1]"
+   ],
+   "rows": [ "knee node trunk, wire 3 of 5" ]
+  },
+  {
+   "ref": "J1",
+   "pin": "4",
+   "pieces": [
+    "boards/v5_c[1]"
+   ],
+   "rows": [ "knee node trunk, wire 4 of 5" ]
+  },
+  {
+   "ref": "J1",
+   "pin": "5",
+   "pieces": [
+    "boards/v5_c[1]"
+   ],
+   "rows": [ "knee node trunk, wire 5 of 5" ]
+  },
+  {
+   "ref": "J4",
+   "pin": "3",
+   "rows": [ "power key" ],
+   "todo": "the film's four conductors are not drawn"
+  }
+ ],
+ "open": [ "Charge pins: dead by two switches, one in each pole; both are tested at every switch-on.", "A charger is recognised by its voltage and polarity only (36 to 43 V, steady for a second). A wrong charger of the same voltage is not told apart; the pack's own limits must stop it.", "MINUS_ON must reach 5 V to close Q5 wholly: the processor's pin has to be of the kind that bears 5 V and be used as an open end. Not checked.", "Load cell above the knee: taken as a cell with its own amplifiers that give two mirrored voltages. To be confirmed by its owner.", "Quartz, small transistors and zeners: no maker's number chosen." ],
+ "missing": []
+}

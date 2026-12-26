@@ -1,0 +1,120 @@
+{"who":"passive","i":0,"side":"trip prosthetic","at":0.6769342609099113,"base":{"ok":false,"fell":true,"t":2.4304999999994514,"cause":"the next foot came down too late"}}
+{"who":"powered","i":0,"side":"trip prosthetic","at":0.6769342609099113,"base":{"ok":true,"fell":false,"t":10,"err":0.008891452285854085,"cause":"","hit":true}}
+{"who":"able","i":0,"side":"trip prosthetic","at":0.6769342609099113,"base":{"ok":true,"fell":false,"t":10,"err":0.002055803667882161,"cause":"","hit":true}}
+{"who":"passive","i":1,"side":"trip sound","at":0.3451466018427164,"base":{"ok":true,"fell":false,"t":10,"err":0.00477391081298717,"cause":"","hit":true}}
+{"who":"powered","i":1,"side":"trip sound","at":0.3451466018427164,"base":{"ok":true,"fell":false,"t":10,"err":0.0075158812027874555,"cause":"","hit":true}}
+{"who":"passive","i":2,"side":"trip prosthetic","at":0.3603899685014039,"base":{"ok":false,"fell":true,"t":0.8499999999995289,"cause":"the next foot came down too late"}}
+{"who":"passive","i":3,"side":"trip sound","at":0.378262172441464,"base":{"ok":true,"fell":false,"t":10,"err":0.01204801570091274,"cause":"","hit":true}}
+{"who":"passive","i":4,"side":"trip prosthetic","at":0.5449475094117224,"base":{"ok":false,"fell":true,"t":1.4705000000000776,"cause":"the passive knee folded under load"}}
+{"who":"powered","i":2,"side":"trip prosthetic","at":0.3603899685014039,"base":{"ok":true,"fell":false,"t":10,"err":0.008057233442455236,"cause":"","hit":true}}
+{"who":"passive","i":5,"side":"trip sound","at":0.3684419831261039,"base":{"ok":true,"fell":false,"t":10,"err":0.032447880332660994,"cause":"","hit":true}}
+{"who":"passive","i":6,"side":"trip prosthetic","at":0.4188569755479694,"base":{"ok":false,"fell":true,"t":0.7499999999995843,"cause":"the next foot came down too late"}}
+{"who":"passive","i":7,"side":"trip sound","at":0.4036821456090548,"base":{"ok":false,"fell":true,"t":1.230499999999318,"cause":"the hips could not hold the trunk"}}
+{"who":"powered","i":3,"side":"trip sound","at":0.378262172441464,"base":{"ok":true,"fell":false,"t":10,"err":0.008396934327551953,"cause":"","hit":true}}
+{"who":"passive","i":8,"side":"trip prosthetic","at":0.6421401387080551,"base":{"ok":false,"fell":true,"t":2.3504999999992044,"cause":"the next foot came down too late"}}
+{"who":"passive","i":9,"side":"trip sound","at":0.3092665119399317,"base":{"ok":false,"fell":true,"t":1.2704999999995783,"cause":"the next foot came down too late"}}
+{"who":"passive","i":10,"side":"trip prosthetic","at":0.4194832045561634,"base":{"ok":false,"fell":true,"t":0.7499999999995843,"cause":"the next foot came down too late"}}
+{"who":"powered","i":4,"side":"trip prosthetic","at":0.5449475094117224,"base":{"ok":true,"fell":false,"t":10,"err":0.006641645383047123,"cause":"","hit":true}}
+{"who":"passive","i":11,"side":"trip sound","at":0.78663095287513,"base":{"ok":true,"fell":false,"t":10,"err":0.003537892567300416,"cause":"","hit":true}}
+{"who":"passive","i":12,"side":"trip prosthetic","at":0.6500356970913709,"skip":"fell before"}
+{"who":"powered","i":5,"side":"trip sound","at":0.3684419831261039,"base":{"ok":true,"fell":false,"t":10,"err":0.00676007789565003,"cause":"","hit":true}}
+{"who":"passive","i":13,"side":"trip sound","at":0.3689187533012591,"base":{"ok":true,"fell":false,"t":10,"err":0.0017423692472287033,"cause":"","hit":true}}
+{"who":"passive","i":14,"side":"trip prosthetic","at":0.17039453200995924,"base":{"ok":false,"fell":true,"t":1.0505000000003508,"cause":"the passive knee folded under load"}}
+{"who":"powered","i":6,"side":"trip prosthetic","at":0.4188569755479694,"base":{"ok":true,"fell":false,"t":10,"err":0.009939181738955916,"cause":"","hit":true}}
+{"who":"able","i":1,"side":"trip sound","at":0.3451466018427164,"base":{"ok":false,"fell":true,"t":0.5504999999999063,"cause":"the hips could not hold the trunk"},"ceiling":{"ok":false,"evals":120,"first":0,"near":0,"bestT":1.21},"ceiling2":{"ok":false,"evals":120,"first":0,"near":0,"bestT":3.19}}
+{"who":"powered","i":7,"side":"trip sound","at":0.4036821456090548,"base":{"ok":true,"fell":false,"t":10,"err":0.011237684495265854,"cause":"","hit":true}}
+{"who":"passive","i":15,"side":"trip sound","at":0.19032630459871144,"base":{"ok":true,"fell":false,"t":10,"err":0.0075652482051951075,"cause":"","hit":true}}
+{"who":"powered","i":8,"side":"trip prosthetic","at":0.6421401387080551,"base":{"ok":true,"fell":false,"t":10,"err":0.002717614804356172,"cause":"","hit":true}}
+{"who":"able","i":2,"side":"trip prosthetic","at":0.3603899685014039,"base":{"ok":true,"fell":false,"t":10,"err":0.001081062676645761,"cause":"","hit":true}}
+{"who":"powered","i":9,"side":"trip sound","at":0.3092665119399317,"base":{"ok":false,"fell":true,"t":2.310499999999206,"cause":"knee motor at its limit"}}
+{"who":"passive","i":16,"side":"trip prosthetic","at":0.7149173922021873,"base":{"ok":false,"fell":true,"t":2.8304999999988416,"cause":"foot landed too short"}}
+{"who":"powered","i":10,"side":"trip prosthetic","at":0.4194832045561634,"base":{"ok":true,"fell":false,"t":10,"err":0.006332264308542279,"cause":"","hit":true}}
+{"who":"passive","i":17,"side":"trip sound","at":0.7049439772195183,"base":{"ok":true,"fell":false,"t":10,"err":0.0022065242020242737,"cause":"","hit":true}}
+{"who":"passive","i":18,"side":"trip prosthetic","at":0.6994736253656447,"base":{"ok":false,"fell":true,"t":2.030499999999539,"cause":"the next foot came down too late"}}
+{"who":"powered","i":11,"side":"trip sound","at":0.78663095287513,"base":{"ok":true,"fell":false,"t":10,"err":0.00788054121992321,"cause":"","hit":true}}
+{"who":"passive","i":19,"side":"trip sound","at":0.5312778967758641,"base":{"ok":false,"fell":true,"t":0.630499999999862,"cause":"foot landed too short"}}
+{"who":"passive","i":20,"side":"trip prosthetic","at":0.5685883786552586,"base":{"ok":false,"fell":true,"t":2.3299999999987087,"cause":"the passive knee folded under load"}}
+{"who":"passive","i":21,"side":"trip sound","at":0.6552900792285801,"skip":"fell before"}
+{"who":"powered","i":12,"side":"trip prosthetic","at":0.6500356970913709,"base":{"ok":true,"fell":false,"t":10,"err":0.0014457188021700373,"cause":"","hit":true}}
+{"who":"passive","i":22,"side":"trip prosthetic","at":0.45650886399438606,"base":{"ok":false,"fell":true,"t":0.8105000000000935,"cause":"the next foot came down too late"}}
+{"who":"passive","i":23,"side":"trip sound","at":0.366049783427734,"base":{"ok":false,"fell":true,"t":1.5304999999995097,"cause":"fell backwards: no step was taken behind the body"}}
+{"who":"passive","i":24,"side":"trip prosthetic","at":0.5843451704317705,"base":{"ok":false,"fell":true,"t":1.4104999999998524,"cause":"the passive knee folded under load"}}
+{"who":"passive","i":25,"side":"trip sound","at":0.21474800981348383,"skip":"fell before"}
+{"who":"passive","i":26,"side":"trip prosthetic","at":0.7890018912544474,"base":{"ok":true,"fell":false,"t":10,"err":0.031309604870376595,"cause":"","hit":true}}
+{"who":"powered","i":13,"side":"trip sound","at":0.3689187533012591,"base":{"ok":true,"fell":false,"t":10,"err":0.007164252567583684,"cause":"","hit":true}}
+{"who":"passive","i":27,"side":"trip sound","at":0.4296277908049524,"base":{"ok":true,"fell":false,"t":10,"err":0.0022905669278965313,"cause":"","hit":true}}
+{"who":"powered","i":14,"side":"trip prosthetic","at":0.17039453200995924,"base":{"ok":true,"fell":false,"t":10,"err":0.0008674896244481589,"cause":"","hit":true}}
+{"who":"passive","i":28,"side":"trip prosthetic","at":0.15112496686168014,"base":{"ok":false,"fell":true,"t":0.8104999999995508,"cause":"the passive knee folded under load"}}
+{"who":"passive","i":29,"side":"trip sound","at":0.5289418601314537,"base":{"ok":false,"fell":true,"t":1.9704999999991584,"cause":"fell backwards: no step was taken behind the body"}}
+{"who":"passive","i":30,"side":"trip prosthetic","at":0.23413382630795243,"base":{"ok":false,"fell":true,"t":0.9505000000003174,"cause":"the next foot came down too late"}}
+{"who":"passive","i":31,"side":"trip sound","at":0.641467353864573,"skip":"fell before"}
+{"who":"passive","i":32,"side":"trip prosthetic","at":0.7371825424651616,"base":{"ok":false,"fell":true,"t":2.550499999999257,"cause":"foot landed too short"}}
+{"who":"able","i":3,"side":"trip sound","at":0.378262172441464,"base":{"ok":false,"fell":true,"t":3.7299999999979327,"cause":"fell backwards: no step was taken behind the body"},"ceiling":{"ok":true,"evals":42,"first":42,"near":0,"bestT":10,"p":[0.7077,0.1893,-0.7842,0.3226,-0.4323,0.6649,-0.0644,0.0408,0.0743,0.3853,-0.5748,0.2988,0.027,0.2153,0.061,0.8861,0.1077,-0.2516,-0.0641,0.2726,-0.1944,-0.0568],"avoided":false}}
+{"who":"powered","i":15,"side":"trip sound","at":0.19032630459871144,"base":{"ok":true,"fell":false,"t":10,"err":0.00377094962757063,"cause":"","hit":true}}
+{"who":"passive","i":33,"side":"trip sound","at":0.5887204847508111,"base":{"ok":false,"fell":true,"t":0.7499999999995843,"cause":"foot landed too short"}}
+{"who":"powered","i":16,"side":"trip prosthetic","at":0.7149173922021873,"base":{"ok":true,"fell":false,"t":10,"err":0.016160796080519457,"cause":"","hit":true}}
+{"who":"passive","i":34,"side":"trip prosthetic","at":0.2192208719183691,"base":{"ok":false,"fell":true,"t":0.9905000000001216,"cause":"the next foot came down too late"}}
+{"who":"powered","i":17,"side":"trip sound","at":0.7049439772195183,"base":{"ok":true,"fell":false,"t":10,"err":0.008627366658182867,"cause":"","hit":true}}
+{"who":"passive","i":35,"side":"trip sound","at":0.5374959400901571,"base":{"ok":false,"fell":true,"t":0.6699999999996287,"cause":"foot landed too short"}}
+{"who":"powered","i":18,"side":"trip prosthetic","at":0.6994736253656447,"base":{"ok":true,"fell":false,"t":10,"err":0.01675676178330887,"cause":"","hit":true}}
+{"who":"able","i":4,"side":"trip prosthetic","at":0.5449475094117224,"base":{"ok":false,"fell":true,"t":1.7504999999996356,"cause":"the foot slipped"},"ceiling":{"ok":true,"evals":6,"first":6,"near":0,"bestT":10,"p":[0.272,0.2215,-0.3349,0.1602,-0.0359,-0.5979,-0.5599,-0.0538,-0.167,-0.2563,0.5555,-0.4922,0.2866,-0.1313,0.8733,-0.3129,-0.1312,0.304,-0.5802,0.5675,0.4124,0.481],"avoided":false}}
+{"who":"passive","i":36,"side":"trip prosthetic","at":0.4756434572068975,"base":{"ok":false,"fell":true,"t":1.049999999999418,"cause":"the passive knee folded under load"}}
+{"who":"able","i":5,"side":"trip sound","at":0.3684419831261039,"base":{"ok":true,"fell":false,"t":10,"err":0.005014621899157801,"cause":"","hit":true}}
+{"who":"passive","i":37,"side":"trip sound","at":0.6746748190256767,"base":{"ok":false,"fell":true,"t":1.7304999999992763,"cause":"the passive knee folded under load"}}
+{"who":"powered","i":19,"side":"trip sound","at":0.5312778967758641,"base":{"ok":false,"fell":true,"t":0.7504999999999304,"cause":"knee motor at its limit"}}
+{"who":"passive","i":38,"side":"trip prosthetic","at":0.3279808567697182,"base":{"ok":false,"fell":true,"t":0.8105000000002707,"cause":"the next foot came down too late"}}
+{"who":"passive","i":39,"side":"trip sound","at":0.6080799645720981,"base":{"ok":false,"fell":true,"t":0.7904999999995619,"cause":"foot landed too short"}}
+{"who":"powered","i":20,"side":"trip prosthetic","at":0.5685883786552586,"base":{"ok":true,"fell":false,"t":10,"err":0.0007528701339071242,"cause":"","hit":true}}
+{"who":"powered","i":21,"side":"trip sound","at":0.6552900792285801,"base":{"ok":true,"fell":false,"t":10,"err":0.019265663276289424,"cause":"","hit":true}}
+{"who":"powered","i":22,"side":"trip prosthetic","at":0.45650886399438606,"base":{"ok":true,"fell":false,"t":10,"err":0.001615306102042302,"cause":"","hit":true}}
+{"who":"powered","i":23,"side":"trip sound","at":0.366049783427734,"base":{"ok":true,"fell":false,"t":10,"err":0.0010884910741376652,"cause":"","hit":true}}
+{"who":"able","i":6,"side":"trip prosthetic","at":0.4188569755479694,"base":{"ok":false,"fell":true,"t":3.6699999999980895,"cause":"fell backwards: no step was taken behind the body"},"ceiling":{"ok":true,"evals":2,"first":2,"near":0,"bestT":10,"p":[0.3343,0.465,-0.0971,-0.3769,0.2835,0.2332,0.3188,0.1587,0.1274,0.4864,-0.3486,-0.2985,-0.2945,-0.2932,0.2003,-0.277,-0.073,-0.096,-0.1507,-0.0692,0.4769,-0.0907],"avoided":false}}
+{"who":"powered","i":24,"side":"trip prosthetic","at":0.5843451704317705,"base":{"ok":true,"fell":false,"t":10,"err":0.0025640456642398446,"cause":"","hit":true}}
+{"who":"powered","i":25,"side":"trip sound","at":0.21474800981348383,"base":{"ok":true,"fell":false,"t":10,"err":0.0016279107163690298,"cause":"","hit":true}}
+{"who":"powered","i":26,"side":"trip prosthetic","at":0.7890018912544474,"base":{"ok":true,"fell":false,"t":10,"err":0.013840128100899518,"cause":"","hit":true}}
+{"who":"powered","i":27,"side":"trip sound","at":0.4296277908049524,"base":{"ok":true,"fell":false,"t":10,"err":0.018225809380364777,"cause":"","hit":true}}
+{"who":"powered","i":28,"side":"trip prosthetic","at":0.15112496686168014,"base":{"ok":true,"fell":false,"t":10,"err":0.007539851735691827,"cause":"","hit":true}}
+{"who":"powered","i":29,"side":"trip sound","at":0.5289418601314537,"base":{"ok":false,"fell":true,"t":0.9299999999994846,"cause":"knee motor at its limit"}}
+{"who":"powered","i":30,"side":"trip prosthetic","at":0.23413382630795243,"base":{"ok":true,"fell":false,"t":10,"err":0.005973355683055126,"cause":"","hit":true}}
+{"who":"powered","i":31,"side":"trip sound","at":0.641467353864573,"base":{"ok":true,"fell":false,"t":10,"err":0.014902370293751632,"cause":"","hit":true}}
+{"who":"powered","i":32,"side":"trip prosthetic","at":0.7371825424651616,"base":{"ok":true,"fell":false,"t":10,"err":0.011438021600865822,"cause":"","hit":true}}
+{"who":"powered","i":33,"side":"trip sound","at":0.5887204847508111,"base":{"ok":false,"fell":true,"t":3.2304999999982096,"cause":"knee motor at its limit"}}
+{"who":"powered","i":34,"side":"trip prosthetic","at":0.2192208719183691,"base":{"ok":true,"fell":false,"t":10,"err":0.00305356824887304,"cause":"","hit":true}}
+{"who":"powered","i":35,"side":"trip sound","at":0.5374959400901571,"base":{"ok":false,"fell":true,"t":1.0104999999994444,"cause":"knee motor at its limit"}}
+{"who":"able","i":7,"side":"trip sound","at":0.4036821456090548,"base":{"ok":false,"fell":true,"t":1.3505000000000562,"cause":"foot landed too short"},"ceiling":{"ok":true,"evals":43,"first":41,"near":1,"bestT":10,"p":[0.3076,0.4344,0.2048,-0.0424,0.6981,0.4024,-0.0285,-0.3376,-0.8068,0.0552,0.2326,0.1234,0.2724,0.4716,-0.2309,1,-0.2352,-0.3965,0.0673,-0.6361,-0.3953,0.8006],"avoided":false}}
+{"who":"able","i":8,"side":"trip prosthetic","at":0.6421401387080551,"base":{"ok":true,"fell":false,"t":10,"err":0.0029394754591516303,"cause":"","hit":true}}
+{"who":"able","i":9,"side":"trip sound","at":0.3092665119399317,"base":{"ok":true,"fell":false,"t":10,"err":0.0006850942404743599,"cause":"","hit":true}}
+{"who":"powered","i":36,"side":"trip prosthetic","at":0.4756434572068975,"base":{"ok":true,"fell":false,"t":10,"err":0.00429756184021457,"cause":"","hit":true}}
+{"who":"powered","i":37,"side":"trip sound","at":0.6746748190256767,"base":{"ok":true,"fell":false,"t":10,"err":0.0014341167961664514,"cause":"","hit":true}}
+{"who":"powered","i":38,"side":"trip prosthetic","at":0.3279808567697182,"base":{"ok":true,"fell":false,"t":10,"err":0.0053119556240592836,"cause":"","hit":true}}
+{"who":"able","i":10,"side":"trip prosthetic","at":0.4194832045561634,"base":{"ok":true,"fell":false,"t":10,"err":0.001237286885061195,"cause":"","hit":true}}
+{"who":"powered","i":39,"side":"trip sound","at":0.6080799645720981,"base":{"ok":true,"fell":false,"t":10,"err":0.003812657440674272,"cause":"","hit":true}}
+{"who":"able","i":11,"side":"trip sound","at":0.78663095287513,"base":{"ok":true,"fell":false,"t":10,"err":0.000603764258752193,"cause":"","hit":true}}
+{"who":"able","i":12,"side":"trip prosthetic","at":0.6500356970913709,"base":{"ok":true,"fell":false,"t":10,"err":0.015871014387906168,"cause":"","hit":true}}
+{"who":"able","i":13,"side":"trip sound","at":0.3689187533012591,"base":{"ok":false,"fell":true,"t":2.1704999999989782,"cause":"the foot slipped"},"ceiling":{"ok":true,"evals":17,"first":17,"near":0,"bestT":10,"p":[0.0207,0.2762,-0.0102,0.7041,0.2911,-0.348,-0.2672,0.1102,0.024,0.0185,-0.2077,0.3621,-0.7003,-0.2218,-0.0906,-0.5886,-0.1119,-0.7921,-0.2164,0.1644,0.1722,0.991],"avoided":false}}
+{"who":"able","i":14,"side":"trip prosthetic","at":0.17039453200995924,"base":{"ok":true,"fell":false,"t":10,"err":0.005760259943343948,"cause":"","hit":true}}
+{"who":"able","i":15,"side":"trip sound","at":0.19032630459871144,"base":{"ok":true,"fell":false,"t":10,"err":0.006629652458581381,"cause":"","hit":true}}
+{"who":"able","i":16,"side":"trip prosthetic","at":0.7149173922021873,"base":{"ok":true,"fell":false,"t":10,"err":0.0013121355300163007,"cause":"","hit":true}}
+{"who":"able","i":17,"side":"trip sound","at":0.7049439772195183,"base":{"ok":true,"fell":false,"t":10,"err":0.0008141441937061789,"cause":"","hit":true}}
+{"who":"able","i":18,"side":"trip prosthetic","at":0.6994736253656447,"base":{"ok":true,"fell":false,"t":10,"err":0.013823994332128775,"cause":"","hit":true}}
+{"who":"able","i":19,"side":"trip sound","at":0.5312778967758641,"base":{"ok":false,"fell":true,"t":1.1104999999994503,"cause":"foot landed too short"},"ceiling":{"ok":true,"evals":14,"first":14,"near":0,"bestT":10,"p":[0.1698,-1,0.9306,0.2678,-0.5571,-0.164,0.6218,-0.6767,0.4179,0.2185,0.3279,-0.1382,-0.0427,-0.2768,0.1749,0.2189,-0.4482,-0.5296,-0.1081,0.6815,0.1286,0.0374],"avoided":false}}
+{"who":"able","i":20,"side":"trip prosthetic","at":0.5685883786552586,"base":{"ok":true,"fell":false,"t":10,"err":0.004262633082628753,"cause":"","hit":true}}
+{"who":"able","i":21,"side":"trip sound","at":0.6552900792285801,"base":{"ok":true,"fell":false,"t":10,"err":0.005508591425461784,"cause":"","hit":true}}
+{"who":"able","i":22,"side":"trip prosthetic","at":0.45650886399438606,"base":{"ok":true,"fell":false,"t":10,"err":0.0017512836860482661,"cause":"","hit":true}}
+{"who":"able","i":23,"side":"trip sound","at":0.366049783427734,"base":{"ok":true,"fell":false,"t":10,"err":0.004132299688606178,"cause":"","hit":true}}
+{"who":"able","i":24,"side":"trip prosthetic","at":0.5843451704317705,"base":{"ok":true,"fell":false,"t":10,"err":0.0031526591473229892,"cause":"","hit":true}}
+{"who":"able","i":25,"side":"trip sound","at":0.21474800981348383,"base":{"ok":true,"fell":false,"t":10,"err":0.00040376748195458667,"cause":"","hit":true}}
+{"who":"able","i":26,"side":"trip prosthetic","at":0.7890018912544474,"base":{"ok":true,"fell":false,"t":10,"err":0.003513743351363008,"cause":"","hit":true}}
+{"who":"able","i":27,"side":"trip sound","at":0.4296277908049524,"base":{"ok":false,"fell":true,"t":0.5504999999999063,"cause":"the hips could not hold the trunk"},"ceiling":{"ok":true,"evals":78,"first":29,"near":1,"bestT":10,"p":[0.2256,0.4954,0.322,0.5812,-0.4538,0.1229,-0.4884,0.2652,0.7994,-0.327,-1,0.8404,0.0082,-0.2756,0.6861,-0.0429,-0.2153,-0.7093,0.6971,-0.715,0.9029,1],"avoided":false}}
+{"who":"able","i":28,"side":"trip prosthetic","at":0.15112496686168014,"base":{"ok":true,"fell":false,"t":10,"err":0.0007524472333237942,"cause":"","hit":true}}
+{"who":"able","i":29,"side":"trip sound","at":0.5289418601314537,"base":{"ok":false,"fell":true,"t":1.6104999999992726,"cause":"foot landed too short"},"ceiling":{"ok":true,"evals":3,"first":3,"near":0,"bestT":10,"p":[0.2395,0.1306,0.4138,0.533,0.035,-0.0134,0.4399,-0.3096,-0.1273,-0.2005,0.1627,-0.4684,-0.2383,0.0079,0.2241,0.9321,0.3177,-0.3919,-1,0.2287,0.1729,-0.7807],"avoided":false}}
+{"who":"able","i":30,"side":"trip prosthetic","at":0.23413382630795243,"base":{"ok":true,"fell":false,"t":10,"err":0.003893309701085146,"cause":"","hit":true}}
+{"who":"able","i":31,"side":"trip sound","at":0.641467353864573,"base":{"ok":true,"fell":false,"t":10,"err":0.0019186807645357185,"cause":"","hit":true}}
+{"who":"able","i":32,"side":"trip prosthetic","at":0.7371825424651616,"base":{"ok":true,"fell":false,"t":10,"err":0.001549188763023679,"cause":"","hit":true}}
+{"who":"able","i":33,"side":"trip sound","at":0.5887204847508111,"base":{"ok":true,"fell":false,"t":10,"err":0.003523444376537954,"cause":"","hit":true}}
+{"who":"able","i":34,"side":"trip prosthetic","at":0.2192208719183691,"base":{"ok":true,"fell":false,"t":10,"err":0.0020624242921516434,"cause":"","hit":true}}
+{"who":"able","i":35,"side":"trip sound","at":0.5374959400901571,"base":{"ok":false,"fell":true,"t":0.970500000000178,"cause":"foot landed too short"},"ceiling":{"ok":true,"evals":7,"first":7,"near":0,"bestT":10,"p":[0.1896,0.3242,-0.1083,-0.3654,0.2046,0.0375,0.6936,-0.1391,-0.5458,0.1637,-0.3651,-0.0761,0.1425,0.0552,-0.258,-0.1082,-0.1859,-0.3221,0.0502,0.3796,-0.2175,-0.1514],"avoided":false}}
+{"who":"able","i":36,"side":"trip prosthetic","at":0.4756434572068975,"base":{"ok":false,"fell":true,"t":0.5305000000001772,"cause":"the hips could not hold the trunk"},"ceiling":{"ok":true,"evals":12,"first":12,"near":0,"bestT":10,"p":[-0.4837,0.4075,0.5059,-0.0586,0.0678,0.4952,-0.3315,-0.1225,0.4873,0.9422,-0.0893,-0.0201,0.0922,-0.3641,0.2511,0.0982,-0.2813,0.3065,0.1648,-0.2263,0.713,-0.3857],"avoided":false}}
+{"who":"able","i":37,"side":"trip sound","at":0.6746748190256767,"base":{"ok":true,"fell":false,"t":10,"err":0.004860710032882132,"cause":"","hit":true}}
+{"who":"able","i":38,"side":"trip prosthetic","at":0.3279808567697182,"base":{"ok":true,"fell":false,"t":10,"err":0.023625137432653487,"cause":"","hit":true}}
+{"who":"able","i":39,"side":"trip sound","at":0.6080799645720981,"base":{"ok":true,"fell":false,"t":10,"err":0.001251410126000163,"cause":"","hit":true}}

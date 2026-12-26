@@ -1,0 +1,1110 @@
+{
+ "characteristic_current_A": 30.0,
+ "strides": [
+  {
+   "case": "level_1.25",
+   "kg": 80,
+   "charge": 60,
+   "joint": "knee",
+   "asks_Nm": 44.6,
+   "none": {
+    "at_worst_gives_Nm": 44.6,
+    "asked_there_Nm": 44.6,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 8.82,
+    "stage_W": 2.46,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 44.6,
+    "asked_there_Nm": 44.6,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 8.82,
+    "stage_W": 2.46,
+    "most_against_magnets_A": 0.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 44.6,
+    "asked_there_Nm": 44.6,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 8.82,
+    "stage_W": 2.46,
+    "most_against_magnets_A": 0.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 44.6,
+    "asked_there_Nm": 44.6,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 8.82,
+    "stage_W": 2.46,
+    "most_against_magnets_A": 0.0
+   },
+   "top_motor_rpm": 4298,
+   "bus_V_least": 31.0
+  },
+  {
+   "case": "level_1.25",
+   "kg": 80,
+   "charge": 60,
+   "joint": "ankle",
+   "asks_Nm": 120.6,
+   "none": {
+    "at_worst_gives_Nm": 120.6,
+    "asked_there_Nm": 120.6,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 31.68,
+    "stage_W": 3.63,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 120.6,
+    "asked_there_Nm": 120.6,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 31.68,
+    "stage_W": 3.63,
+    "most_against_magnets_A": 0.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 120.6,
+    "asked_there_Nm": 120.6,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 31.68,
+    "stage_W": 3.63,
+    "most_against_magnets_A": 0.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 120.6,
+    "asked_there_Nm": 120.6,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 31.68,
+    "stage_W": 3.63,
+    "most_against_magnets_A": 0.0
+   },
+   "top_motor_rpm": 3333,
+   "bus_V_least": 31.0
+  },
+  {
+   "case": "level_1.25",
+   "kg": 80,
+   "charge": 10,
+   "joint": "knee",
+   "asks_Nm": 44.6,
+   "none": {
+    "at_worst_gives_Nm": 44.6,
+    "asked_there_Nm": 44.6,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 8.82,
+    "stage_W": 2.36,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 44.6,
+    "asked_there_Nm": 44.6,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 8.82,
+    "stage_W": 2.36,
+    "most_against_magnets_A": 0.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 44.6,
+    "asked_there_Nm": 44.6,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 8.82,
+    "stage_W": 2.36,
+    "most_against_magnets_A": 0.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 44.6,
+    "asked_there_Nm": 44.6,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 8.82,
+    "stage_W": 2.36,
+    "most_against_magnets_A": 0.0
+   },
+   "top_motor_rpm": 4298,
+   "bus_V_least": 25.0
+  },
+  {
+   "case": "level_1.25",
+   "kg": 80,
+   "charge": 10,
+   "joint": "ankle",
+   "asks_Nm": 79.6,
+   "none": {
+    "at_worst_gives_Nm": 67.6,
+    "asked_there_Nm": 79.6,
+    "why": "voltage",
+    "short_ms": 23,
+    "copper_W": 27.84,
+    "stage_W": 3.21,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 70.7,
+    "asked_there_Nm": 79.6,
+    "why": "voltage",
+    "short_ms": 11,
+    "copper_W": 31.04,
+    "stage_W": 3.43,
+    "most_against_magnets_A": 5.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 72.5,
+    "asked_there_Nm": 79.6,
+    "why": "voltage",
+    "short_ms": 11,
+    "copper_W": 31.47,
+    "stage_W": 3.45,
+    "most_against_magnets_A": 10.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 73.2,
+    "asked_there_Nm": 79.6,
+    "why": "battery sag",
+    "short_ms": 11,
+    "copper_W": 31.84,
+    "stage_W": 3.47,
+    "most_against_magnets_A": 16.6
+   },
+   "top_motor_rpm": 3333,
+   "bus_V_least": 25.0
+  },
+  {
+   "case": "level_1.25",
+   "kg": 100,
+   "charge": 60,
+   "joint": "knee",
+   "asks_Nm": 55.7,
+   "none": {
+    "at_worst_gives_Nm": 55.7,
+    "asked_there_Nm": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 13.97,
+    "stage_W": 2.87,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 55.7,
+    "asked_there_Nm": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 13.97,
+    "stage_W": 2.87,
+    "most_against_magnets_A": 0.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 55.7,
+    "asked_there_Nm": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 13.97,
+    "stage_W": 2.87,
+    "most_against_magnets_A": 0.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 55.7,
+    "asked_there_Nm": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 13.97,
+    "stage_W": 2.87,
+    "most_against_magnets_A": 0.0
+   },
+   "top_motor_rpm": 4298,
+   "bus_V_least": 29.7
+  },
+  {
+   "case": "level_1.25",
+   "kg": 100,
+   "charge": 60,
+   "joint": "ankle",
+   "asks_Nm": 150.3,
+   "none": {
+    "at_worst_gives_Nm": 126.5,
+    "asked_there_Nm": 150.3,
+    "why": "motor torque",
+    "short_ms": 147,
+    "copper_W": 47.52,
+    "stage_W": 4.55,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 126.5,
+    "asked_there_Nm": 150.3,
+    "why": "motor torque",
+    "short_ms": 147,
+    "copper_W": 45.86,
+    "stage_W": 4.42,
+    "most_against_magnets_A": 5.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 126.5,
+    "asked_there_Nm": 150.3,
+    "why": "motor torque",
+    "short_ms": 136,
+    "copper_W": 48.61,
+    "stage_W": 4.6,
+    "most_against_magnets_A": 10.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 126.5,
+    "asked_there_Nm": 150.3,
+    "why": "motor torque",
+    "short_ms": 136,
+    "copper_W": 49.55,
+    "stage_W": 4.64,
+    "most_against_magnets_A": 21.2
+   },
+   "top_motor_rpm": 3333,
+   "bus_V_least": 29.7
+  },
+  {
+   "case": "level_1.25",
+   "kg": 100,
+   "charge": 10,
+   "joint": "knee",
+   "asks_Nm": 55.7,
+   "none": {
+    "at_worst_gives_Nm": 55.7,
+    "asked_there_Nm": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 13.97,
+    "stage_W": 2.74,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 55.7,
+    "asked_there_Nm": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 13.97,
+    "stage_W": 2.74,
+    "most_against_magnets_A": 0.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 55.7,
+    "asked_there_Nm": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 13.97,
+    "stage_W": 2.74,
+    "most_against_magnets_A": 0.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 55.7,
+    "asked_there_Nm": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 13.97,
+    "stage_W": 2.74,
+    "most_against_magnets_A": 0.0
+   },
+   "top_motor_rpm": 4298,
+   "bus_V_least": 25.0
+  },
+  {
+   "case": "level_1.25",
+   "kg": 100,
+   "charge": 10,
+   "joint": "ankle",
+   "asks_Nm": 99.5,
+   "none": {
+    "at_worst_gives_Nm": 67.9,
+    "asked_there_Nm": 99.5,
+    "why": "voltage",
+    "short_ms": 158,
+    "copper_W": 40.34,
+    "stage_W": 3.92,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 70.9,
+    "asked_there_Nm": 99.5,
+    "why": "voltage",
+    "short_ms": 158,
+    "copper_W": 43.77,
+    "stage_W": 4.12,
+    "most_against_magnets_A": 5.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 73.1,
+    "asked_there_Nm": 99.5,
+    "why": "voltage",
+    "short_ms": 147,
+    "copper_W": 44.1,
+    "stage_W": 4.13,
+    "most_against_magnets_A": 10.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 73.5,
+    "asked_there_Nm": 99.5,
+    "why": "battery sag",
+    "short_ms": 147,
+    "copper_W": 47.06,
+    "stage_W": 4.31,
+    "most_against_magnets_A": 17.5
+   },
+   "top_motor_rpm": 3333,
+   "bus_V_least": 25.0
+  },
+  {
+   "case": "level_1.6",
+   "kg": 80,
+   "charge": 60,
+   "joint": "knee",
+   "asks_Nm": 65.5,
+   "none": {
+    "at_worst_gives_Nm": 65.5,
+    "asked_there_Nm": 65.5,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 15.73,
+    "stage_W": 2.98,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 65.5,
+    "asked_there_Nm": 65.5,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 15.73,
+    "stage_W": 2.98,
+    "most_against_magnets_A": 0.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 65.5,
+    "asked_there_Nm": 65.5,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 15.73,
+    "stage_W": 2.98,
+    "most_against_magnets_A": 0.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 65.5,
+    "asked_there_Nm": 65.5,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 15.73,
+    "stage_W": 2.98,
+    "most_against_magnets_A": 0.0
+   },
+   "top_motor_rpm": 5097,
+   "bus_V_least": 29.7
+  },
+  {
+   "case": "level_1.6",
+   "kg": 80,
+   "charge": 60,
+   "joint": "ankle",
+   "asks_Nm": 105.9,
+   "none": {
+    "at_worst_gives_Nm": 86.0,
+    "asked_there_Nm": 105.9,
+    "why": "voltage",
+    "short_ms": 97,
+    "copper_W": 40.37,
+    "stage_W": 4.05,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 87.0,
+    "asked_there_Nm": 105.9,
+    "why": "voltage",
+    "short_ms": 87,
+    "copper_W": 38.63,
+    "stage_W": 3.92,
+    "most_against_magnets_A": 5.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 87.0,
+    "asked_there_Nm": 105.9,
+    "why": "voltage",
+    "short_ms": 87,
+    "copper_W": 43.09,
+    "stage_W": 4.22,
+    "most_against_magnets_A": 10.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 87.0,
+    "asked_there_Nm": 105.9,
+    "why": "voltage",
+    "short_ms": 87,
+    "copper_W": 44.4,
+    "stage_W": 4.28,
+    "most_against_magnets_A": 21.6
+   },
+   "top_motor_rpm": 3923,
+   "bus_V_least": 29.7
+  },
+  {
+   "case": "level_1.6",
+   "kg": 80,
+   "charge": 10,
+   "joint": "knee",
+   "asks_Nm": 65.5,
+   "none": {
+    "at_worst_gives_Nm": 65.5,
+    "asked_there_Nm": 65.5,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 15.73,
+    "stage_W": 2.84,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 65.5,
+    "asked_there_Nm": 65.5,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 15.73,
+    "stage_W": 2.84,
+    "most_against_magnets_A": 0.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 65.5,
+    "asked_there_Nm": 65.5,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 15.73,
+    "stage_W": 2.84,
+    "most_against_magnets_A": 0.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 65.5,
+    "asked_there_Nm": 65.5,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 15.73,
+    "stage_W": 2.84,
+    "most_against_magnets_A": 0.0
+   },
+   "top_motor_rpm": 5097,
+   "bus_V_least": 25.0
+  },
+  {
+   "case": "level_1.6",
+   "kg": 80,
+   "charge": 10,
+   "joint": "ankle",
+   "asks_Nm": 105.9,
+   "none": {
+    "at_worst_gives_Nm": 73.2,
+    "asked_there_Nm": 105.9,
+    "why": "voltage",
+    "short_ms": 107,
+    "copper_W": 37.15,
+    "stage_W": 3.69,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 75.5,
+    "asked_there_Nm": 105.9,
+    "why": "voltage",
+    "short_ms": 107,
+    "copper_W": 38.0,
+    "stage_W": 3.73,
+    "most_against_magnets_A": 5.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 76.9,
+    "asked_there_Nm": 105.9,
+    "why": "voltage",
+    "short_ms": 97,
+    "copper_W": 36.48,
+    "stage_W": 3.62,
+    "most_against_magnets_A": 10.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 76.9,
+    "asked_there_Nm": 105.9,
+    "why": "battery sag",
+    "short_ms": 97,
+    "copper_W": 40.59,
+    "stage_W": 3.85,
+    "most_against_magnets_A": 22.3
+   },
+   "top_motor_rpm": 3923,
+   "bus_V_least": 25.0
+  },
+  {
+   "case": "level_1.6",
+   "kg": 100,
+   "charge": 60,
+   "joint": "knee",
+   "asks_Nm": 81.9,
+   "none": {
+    "at_worst_gives_Nm": 81.9,
+    "asked_there_Nm": 81.9,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 26.21,
+    "stage_W": 3.67,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 81.9,
+    "asked_there_Nm": 81.9,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 26.21,
+    "stage_W": 3.67,
+    "most_against_magnets_A": 0.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 81.9,
+    "asked_there_Nm": 81.9,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 26.21,
+    "stage_W": 3.67,
+    "most_against_magnets_A": 0.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 81.9,
+    "asked_there_Nm": 81.9,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 26.21,
+    "stage_W": 3.67,
+    "most_against_magnets_A": 0.0
+   },
+   "top_motor_rpm": 5097,
+   "bus_V_least": 29.7
+  },
+  {
+   "case": "level_1.6",
+   "kg": 100,
+   "charge": 60,
+   "joint": "ankle",
+   "asks_Nm": 132.4,
+   "none": {
+    "at_worst_gives_Nm": 86.2,
+    "asked_there_Nm": 132.4,
+    "why": "voltage",
+    "short_ms": 145,
+    "copper_W": 46.45,
+    "stage_W": 4.49,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 87.1,
+    "asked_there_Nm": 132.4,
+    "why": "voltage",
+    "short_ms": 136,
+    "copper_W": 42.75,
+    "stage_W": 4.18,
+    "most_against_magnets_A": 5.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 87.1,
+    "asked_there_Nm": 132.4,
+    "why": "voltage",
+    "short_ms": 136,
+    "copper_W": 43.87,
+    "stage_W": 4.28,
+    "most_against_magnets_A": 10.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 87.1,
+    "asked_there_Nm": 132.4,
+    "why": "voltage",
+    "short_ms": 136,
+    "copper_W": 42.2,
+    "stage_W": 4.15,
+    "most_against_magnets_A": 6.0
+   },
+   "top_motor_rpm": 3923,
+   "bus_V_least": 29.7
+  },
+  {
+   "case": "level_1.6",
+   "kg": 100,
+   "charge": 10,
+   "joint": "knee",
+   "asks_Nm": 81.9,
+   "none": {
+    "at_worst_gives_Nm": 81.9,
+    "asked_there_Nm": 81.9,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 26.21,
+    "stage_W": 3.48,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 81.9,
+    "asked_there_Nm": 81.9,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 26.21,
+    "stage_W": 3.48,
+    "most_against_magnets_A": 0.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 81.9,
+    "asked_there_Nm": 81.9,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 26.21,
+    "stage_W": 3.48,
+    "most_against_magnets_A": 0.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 81.9,
+    "asked_there_Nm": 81.9,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 26.21,
+    "stage_W": 3.48,
+    "most_against_magnets_A": 0.0
+   },
+   "top_motor_rpm": 5097,
+   "bus_V_least": 25.0
+  },
+  {
+   "case": "level_1.6",
+   "kg": 100,
+   "charge": 10,
+   "joint": "ankle",
+   "asks_Nm": 132.4,
+   "none": {
+    "at_worst_gives_Nm": 73.4,
+    "asked_there_Nm": 132.4,
+    "why": "voltage",
+    "short_ms": 145,
+    "copper_W": 40.66,
+    "stage_W": 3.92,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 75.7,
+    "asked_there_Nm": 132.4,
+    "why": "voltage",
+    "short_ms": 145,
+    "copper_W": 41.37,
+    "stage_W": 3.95,
+    "most_against_magnets_A": 5.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 77.1,
+    "asked_there_Nm": 132.4,
+    "why": "voltage",
+    "short_ms": 145,
+    "copper_W": 44.02,
+    "stage_W": 4.12,
+    "most_against_magnets_A": 10.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 77.2,
+    "asked_there_Nm": 132.4,
+    "why": "battery sag",
+    "short_ms": 136,
+    "copper_W": 44.37,
+    "stage_W": 4.09,
+    "most_against_magnets_A": 21.3
+   },
+   "top_motor_rpm": 3923,
+   "bus_V_least": 25.0
+  },
+  {
+   "case": "stair_up",
+   "kg": 80,
+   "charge": 60,
+   "joint": "knee",
+   "asks_Nm": 97.3,
+   "none": {
+    "at_worst_gives_Nm": 97.3,
+    "asked_there_Nm": 97.3,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 35.7,
+    "stage_W": 4.24,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 97.3,
+    "asked_there_Nm": 97.3,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 35.7,
+    "stage_W": 4.24,
+    "most_against_magnets_A": 0.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 97.3,
+    "asked_there_Nm": 97.3,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 35.7,
+    "stage_W": 4.24,
+    "most_against_magnets_A": 0.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 97.3,
+    "asked_there_Nm": 97.3,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 35.7,
+    "stage_W": 4.24,
+    "most_against_magnets_A": 0.0
+   },
+   "top_motor_rpm": 5711,
+   "bus_V_least": 30.8
+  },
+  {
+   "case": "stair_up",
+   "kg": 80,
+   "charge": 60,
+   "joint": "ankle",
+   "asks_Nm": 94.3,
+   "none": {
+    "at_worst_gives_Nm": 94.3,
+    "asked_there_Nm": 94.3,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 54.87,
+    "stage_W": 5.61,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 94.3,
+    "asked_there_Nm": 94.3,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 54.87,
+    "stage_W": 5.61,
+    "most_against_magnets_A": 0.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 94.3,
+    "asked_there_Nm": 94.3,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 54.87,
+    "stage_W": 5.61,
+    "most_against_magnets_A": 0.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 94.3,
+    "asked_there_Nm": 94.3,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 54.87,
+    "stage_W": 5.61,
+    "most_against_magnets_A": 0.0
+   },
+   "top_motor_rpm": 2621,
+   "bus_V_least": 30.8
+  },
+  {
+   "case": "stair_up",
+   "kg": 80,
+   "charge": 10,
+   "joint": "knee",
+   "asks_Nm": 96.9,
+   "none": {
+    "at_worst_gives_Nm": 80.3,
+    "asked_there_Nm": 94.7,
+    "why": "voltage",
+    "short_ms": 143,
+    "copper_W": 30.54,
+    "stage_W": 3.63,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 84.1,
+    "asked_there_Nm": 94.7,
+    "why": "voltage",
+    "short_ms": 71,
+    "copper_W": 33.57,
+    "stage_W": 3.91,
+    "most_against_magnets_A": 5.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 88.5,
+    "asked_there_Nm": 96.9,
+    "why": "voltage",
+    "short_ms": 48,
+    "copper_W": 33.05,
+    "stage_W": 3.85,
+    "most_against_magnets_A": 10.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 89.1,
+    "asked_there_Nm": 96.9,
+    "why": "battery sag",
+    "short_ms": 48,
+    "copper_W": 36.36,
+    "stage_W": 4.04,
+    "most_against_magnets_A": 16.0
+   },
+   "top_motor_rpm": 5711,
+   "bus_V_least": 25.0
+  },
+  {
+   "case": "stair_up",
+   "kg": 80,
+   "charge": 10,
+   "joint": "ankle",
+   "asks_Nm": 60.9,
+   "none": {
+    "at_worst_gives_Nm": 78.0,
+    "asked_there_Nm": 82.1,
+    "why": "battery sag",
+    "short_ms": 12,
+    "copper_W": 54.53,
+    "stage_W": 5.27,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 78.0,
+    "asked_there_Nm": 82.1,
+    "why": "battery sag",
+    "short_ms": 12,
+    "copper_W": 54.53,
+    "stage_W": 5.27,
+    "most_against_magnets_A": 0.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 72.5,
+    "asked_there_Nm": 62.1,
+    "why": "battery sag",
+    "short_ms": 24,
+    "copper_W": 54.49,
+    "stage_W": 5.26,
+    "most_against_magnets_A": 0.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 73.8,
+    "asked_there_Nm": 60.9,
+    "why": "battery sag",
+    "short_ms": 83,
+    "copper_W": 54.3,
+    "stage_W": 5.23,
+    "most_against_magnets_A": 0.0
+   },
+   "top_motor_rpm": 2621,
+   "bus_V_least": 25.0
+  },
+  {
+   "case": "stair_up",
+   "kg": 100,
+   "charge": 60,
+   "joint": "knee",
+   "asks_Nm": 121.1,
+   "none": {
+    "at_worst_gives_Nm": 99.3,
+    "asked_there_Nm": 121.1,
+    "why": "voltage",
+    "short_ms": 107,
+    "copper_W": 51.69,
+    "stage_W": 5.19,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 101.8,
+    "asked_there_Nm": 121.1,
+    "why": "voltage",
+    "short_ms": 107,
+    "copper_W": 45.3,
+    "stage_W": 4.75,
+    "most_against_magnets_A": 5.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 103.4,
+    "asked_there_Nm": 121.1,
+    "why": "voltage",
+    "short_ms": 95,
+    "copper_W": 48.43,
+    "stage_W": 4.94,
+    "most_against_magnets_A": 10.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 104.1,
+    "asked_there_Nm": 121.1,
+    "why": "voltage",
+    "short_ms": 95,
+    "copper_W": 39.98,
+    "stage_W": 4.41,
+    "most_against_magnets_A": 14.9
+   },
+   "top_motor_rpm": 5711,
+   "bus_V_least": 28.5
+  },
+  {
+   "case": "stair_up",
+   "kg": 100,
+   "charge": 60,
+   "joint": "ankle",
+   "asks_Nm": 102.6,
+   "none": {
+    "at_worst_gives_Nm": 88.5,
+    "asked_there_Nm": 102.6,
+    "why": "motor torque",
+    "short_ms": 24,
+    "copper_W": 69.53,
+    "stage_W": 6.25,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 88.5,
+    "asked_there_Nm": 102.6,
+    "why": "motor torque",
+    "short_ms": 24,
+    "copper_W": 69.62,
+    "stage_W": 6.26,
+    "most_against_magnets_A": 2.3
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 88.5,
+    "asked_there_Nm": 102.6,
+    "why": "motor torque",
+    "short_ms": 24,
+    "copper_W": 69.62,
+    "stage_W": 6.26,
+    "most_against_magnets_A": 2.3
+   },
+   "free": {
+    "at_worst_gives_Nm": 88.5,
+    "asked_there_Nm": 102.6,
+    "why": "motor torque",
+    "short_ms": 24,
+    "copper_W": 69.62,
+    "stage_W": 6.26,
+    "most_against_magnets_A": 2.3
+   },
+   "top_motor_rpm": 2621,
+   "bus_V_least": 28.5
+  },
+  {
+   "case": "stair_up",
+   "kg": 100,
+   "charge": 10,
+   "joint": "knee",
+   "asks_Nm": 121.1,
+   "none": {
+    "at_worst_gives_Nm": 82.9,
+    "asked_there_Nm": 121.1,
+    "why": "voltage",
+    "short_ms": 190,
+    "copper_W": 37.03,
+    "stage_W": 4.01,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 86.4,
+    "asked_there_Nm": 121.1,
+    "why": "voltage",
+    "short_ms": 131,
+    "copper_W": 43.26,
+    "stage_W": 4.47,
+    "most_against_magnets_A": 5.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 88.9,
+    "asked_there_Nm": 121.1,
+    "why": "voltage",
+    "short_ms": 119,
+    "copper_W": 43.03,
+    "stage_W": 4.41,
+    "most_against_magnets_A": 10.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 89.1,
+    "asked_there_Nm": 121.1,
+    "why": "battery sag",
+    "short_ms": 119,
+    "copper_W": 49.23,
+    "stage_W": 4.77,
+    "most_against_magnets_A": 16.3
+   },
+   "top_motor_rpm": 5711,
+   "bus_V_least": 25.0
+  },
+  {
+   "case": "stair_up",
+   "kg": 100,
+   "charge": 10,
+   "joint": "ankle",
+   "asks_Nm": 102.6,
+   "none": {
+    "at_worst_gives_Nm": 75.1,
+    "asked_there_Nm": 102.6,
+    "why": "battery sag",
+    "short_ms": 59,
+    "copper_W": 65.24,
+    "stage_W": 5.72,
+    "most_against_magnets_A": 0.0
+   },
+   "5 A": {
+    "at_worst_gives_Nm": 75.1,
+    "asked_there_Nm": 102.6,
+    "why": "battery sag",
+    "short_ms": 59,
+    "copper_W": 65.24,
+    "stage_W": 5.71,
+    "most_against_magnets_A": 0.0
+   },
+   "10 A": {
+    "at_worst_gives_Nm": 75.1,
+    "asked_there_Nm": 102.6,
+    "why": "battery sag",
+    "short_ms": 71,
+    "copper_W": 65.24,
+    "stage_W": 5.71,
+    "most_against_magnets_A": 0.0
+   },
+   "free": {
+    "at_worst_gives_Nm": 75.1,
+    "asked_there_Nm": 102.6,
+    "why": "battery sag",
+    "short_ms": 107,
+    "copper_W": 65.21,
+    "stage_W": 5.7,
+    "most_against_magnets_A": 0.0
+   },
+   "top_motor_rpm": 2621,
+   "bus_V_least": 25.0
+  }
+ ],
+ "board_stops": {
+  "line_peak_V_per_1000_rpm": {
+   "cold": 6.29,
+   "magnets_90C": 5.8
+  },
+  "rpm_where_it_reaches_54V": {
+   "cold": 8588,
+   "magnets_90C": 9304
+  },
+  "battery_open_V": {
+   "100": 41.5,
+   "60": 37.2,
+   "10": 32.9
+  },
+  "rpm_above_which_it_pushes_current_into_the_battery": {
+   "100": 6820,
+   "60": 6146,
+   "10": 5449
+  },
+  "rotor_energy_J": {
+   "3000": 0.5,
+   "6000": 2.0,
+   "8000": 3.6
+  }
+ }
+}

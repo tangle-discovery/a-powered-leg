@@ -1,0 +1,6618 @@
+{
+ "kinds": {
+  "can": {
+   "does": "Holds motor and brake, and stands with two stubs in the frame.",
+   "without": "Nothing carries the drive: at the first bent step the thigh falls onto the shin.",
+   "made": [
+    "7075-T6 aluminium bar, d 60 x 90",
+    "turned, bore 50 for the stator finished in one clamping",
+    "ribs, ports and holes milled",
+    "hard anodised black, bores masked",
+    "bore and both stubs measured for line on a coordinate measuring machine"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "bore 50 from the motor's drawing, all else chosen",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/drawing/drawing_ilm50x14_rev.0101.pdf"
+   },
+   "mass_g": null,
+   "looks": "Matt black, dense; turning lines and cutter steps still show through; masked seats bare silver.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "trunnion_sleeve": {
+   "does": "Inner half of the bought ball ring: the knee drive swings and tilts on it, dry.",
+   "without": "The drive drops out of the frame at the first step.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "ball and bore turned",
+    "hardened to about 60 HRC",
+    "ground, hard chromium on the ball"
+   ],
+   "size": {
+    "from": "published",
+    "note": "GE 12 C: 12 x 22 x 10, outer ring 7 wide, dry; read in the maker's catalogue of plain bearings",
+    "link": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf"
+   },
+   "mass_g": null,
+   "looks": "Mirror bright ball with a cold blue tinge, ground end faces, a fine chamfer at the bore.",
+   "supply": {
+    "as": "bought",
+    "maker": "SKF",
+    "number": "GE 12 C",
+    "link": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf"
+   }
+  },
+  "trunnion_washer": {
+   "does": "Keeps the can from rubbing on the frame, and leads the motor's heat into it through a film of grease.",
+   "without": "Left out: aluminium rubs on aluminium, a squeak at every bend. Put in dry: the motor runs hotter; by how much belongs to analysis/leg2/heat.py.",
+   "made": [
+    "bronze sheet .25",
+    "punched",
+    "deburred in a drum",
+    "thickness and flatness checked",
+    "lapped to .22"
+   ],
+   "size": {
+    "from": "computed",
+    "note": ".10 and more of grease beside it, so that the plates may close: analysis/leg2/trunnions.py",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Rolled faces with a faint grain one way, half bright, half torn edge; corners rounded by the drum.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "upper": {
+   "does": "Carries the bearings and guides the push tube; its lip takes the whole push of the knee. With the rod end hung in, it stays clear of the pack up to the knee's steel stop at 112 degrees, by more than the 1.6 mm it has left at 120. The pack goes in after the drive is hung, so it is not there while the rod end is loose.",
+   "without": "The screw has no seat: the leg folds under the first load.",
+   "made": [
+    "7075-T6 aluminium bar, d 56 x 130",
+    "bored 26 and turned from both ends",
+    "windows and ribs milled",
+    "hard anodised, seats masked",
+    "lip thickness and seat measured"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt dark grey, dense; turning lines and cutter steps still show through; masked seats bare silver.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "sight": {
+   "does": "Lets one look at the screw and its grease.",
+   "without": "Dirt and damp get to the screw through an open window.",
+   "made": [
+    "borosilicate glass tube",
+    "cut by diamond saw",
+    "ground to 14.4 x 4.5",
+    "edges flame polished",
+    "looked at for cracks"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Clear glass, polished ends with a soft edge.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "flange_screw": {
+   "does": "Eight of them join the two halves of the housing.",
+   "without": "The pull in swing opens the joint and the motor's air gap goes crooked. Four of the eight would still hold.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Deep black with a touch of brown, slightly oily; rolled thread smooth and shining on its crests, socket with a punched floor.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "flange_dowel": {
+   "does": "Sets the halves true to each other.",
+   "without": "The halves sit up to .15 mm off centre: the rotor runs nearer to one side and hums.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "pin turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "flange_oring": {
+   "does": "Keeps sweat out of the joint.",
+   "without": "Damp reaches winding and bearing; rust after a season.",
+   "made": [
+    "bought",
+    "nitrile rubber",
+    "injection moulded",
+    "sprue cut off",
+    "looked at"
+   ],
+   "size": {
+    "from": "published",
+    "note": "free: inside 34.65, cord 1.78 (a listed inch size, number 28). Groove 35.2 across its floor, 1.40 deep, 2.35 wide; stretched 1.6 %; squeezed .38, 21 %. Who says so: NASA SP-8119 table V (page 109), static O-rings: 16.5 to 26 % radial, 19 to 32 % between flat faces, for cord 1.78; ring 34.65 x 1.78",
+    "link": "https://ntrs.nasa.gov/api/citations/19770017247/downloads/19770017247.pdf"
+   },
+   "mass_g": null,
+   "looks": "Even satin from the mould, a hair of a parting line, one small cut mark where the sprue was.",
+   "squeezed": {
+    "free": 1.78,
+    "gap": 1.4,
+    "mm": 0.38,
+    "percent": 21.3,
+    "by": "NASA SP-8119 table V (page 109), static O-rings: 16.5 to 26 % radial, 19 to 32 % between flat faces, for cord 1.78; ring 34.65 x 1.78",
+    "between": [
+     "kdrive/can",
+     "kdrive/upper"
+    ]
+   },
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "lamination": {
+   "does": "Leads the magnets' field round the coils.",
+   "without": "No torque.",
+   "made": [
+    "electrical steel strip .35 to .5",
+    "insulated on both faces by its maker",
+    "punched",
+    "annealed",
+    "stacked and glued",
+    "stack height measured"
+   ],
+   "size": {
+    "from": "published",
+    "note": "outside 50 and bore 36.3 from the maker's drawing; 18 teeth and the sheet's thickness assumed",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/drawing/drawing_ilm50x14_rev.0101.pdf"
+   },
+   "mass_g": null,
+   "looks": "Blue grey varnish on the faces, bright sheared edge with a fine burr on one side; thin dark lines of glue between sheets.",
+   "supply": {
+    "as": "bought",
+    "maker": "TQ-Systems, RoboDrive",
+    "number": "ILM50x14, one kit of stator and rotor",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+   }
+  },
+  "slot_liner": {
+   "does": "Paper between copper and iron.",
+   "without": "A wire chafes through on the iron and the housing gets live; the board switches off.",
+   "made": [
+    "aramid paper .2",
+    "cut",
+    "folded over a former",
+    "pushed into the slot",
+    "500 V test against the iron after winding"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Cream paper with fibres, sharp folds.",
+   "supply": {
+    "as": "bought",
+    "maker": "TQ-Systems, RoboDrive",
+    "number": "ILM50x14, one kit of stator and rotor",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+   }
+  },
+  "coil": {
+   "does": "Makes the field that turns the rotor.",
+   "without": "No field, no torque.",
+   "made": [
+    "bought wire",
+    "copper cathode",
+    "cast, rolled, drawn to .5",
+    "annealed",
+    "enamelled in many passes and baked",
+    "wound on the tooth",
+    "resistance and surge test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "turns, wire and tooth count assumed; the maker gives only torque per ampere and resistance",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/drawing/drawing_ilm50x14_rev.0101.pdf"
+   },
+   "mass_g": null,
+   "looks": "Copper red shining through clear enamel, turns lie side by side, small gaps where they cross.",
+   "supply": {
+    "as": "bought",
+    "maker": "TQ-Systems, RoboDrive",
+    "number": "ILM50x14, one kit of stator and rotor",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+   }
+  },
+  "lacing": {
+   "does": "Ties the ends of the coils.",
+   "without": "Coil ends shake and chafe.",
+   "made": [
+    "bought",
+    "polyester yarn",
+    "braided",
+    "waxed",
+    "tied"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Off white flat braid, waxed, pulled into the coils.",
+   "supply": {
+    "as": "bought",
+    "maker": "TQ-Systems, RoboDrive",
+    "number": "ILM50x14, one kit of stator and rotor",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+   }
+  },
+  "lace_knot": {
+   "does": "Holds the lacing.",
+   "without": "The cord comes undone.",
+   "made": [
+    "polyester cord",
+    "tied by hand",
+    "a drop of varnish",
+    "pulled at"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Off white cord, a hard clear drop on the knot.",
+   "supply": {
+    "as": "bought",
+    "maker": "TQ-Systems, RoboDrive",
+    "number": "ILM50x14, one kit of stator and rotor",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+   }
+  },
+  "star_ring": {
+   "does": "Joins the far ends of the three phases in one point: star. Only three leads go out.",
+   "without": "The phases have no common point: no current flows and the leg stays limp.",
+   "made": [
+    "copper strands",
+    "cut",
+    "the three phase ends crimped on",
+    "sleeve shrunk over",
+    "resistance between each two leads compared, .19 ohm"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt black sleeve, tight over bumps of the joints.",
+   "supply": {
+    "as": "bought",
+    "maker": "TQ-Systems, RoboDrive",
+    "number": "ILM50x14, one kit of stator and rotor",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+   }
+  },
+  "splice": {
+   "does": "Joins coil wire and lead.",
+   "without": "A bad crimp gets hot and opens: the motor stops in mid step.",
+   "made": [
+    "copper tube",
+    "cut",
+    "tinned",
+    "crimped",
+    "pulled and measured"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Bright tin, two flats from the crimping jaws.",
+   "supply": {
+    "as": "bought",
+    "maker": "TQ-Systems, RoboDrive",
+    "number": "ILM50x14, one kit of stator and rotor",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+   }
+  },
+  "thermistor": {
+   "does": "Tells the board how hot the copper is.",
+   "without": "The board cannot slow down in time; the varnish cooks.",
+   "made": [
+    "ceramic oxide powder pressed and sintered",
+    "leads soldered",
+    "dipped in resin",
+    "measured at two temperatures"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Black glossy drop with two leads.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "magnet": {
+   "does": "Gives the rotor its field.",
+   "without": "One missing: a twentieth less torque, and the rotor catches eighteen times a turn.",
+   "made": [
+    "neodymium, iron, boron melted",
+    "strip cast",
+    "milled to a few thousandths of a millimetre",
+    "pressed in a field",
+    "sintered at about 1000 C",
+    "annealed at 500 to 600 C",
+    "ground to shape",
+    "nickel plated",
+    "magnetised",
+    "field measured"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "20 because the maker states 10 pole pairs; thickness assumed",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+   },
+   "mass_g": null,
+   "looks": "Bright nickel, softly rounded edges, faint grinding lines under it.",
+   "supply": {
+    "as": "bought",
+    "maker": "TQ-Systems, RoboDrive",
+    "number": "ILM50x14, one kit of stator and rotor",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+   }
+  },
+  "stator_spacer": {
+   "does": "Sets where the stator stands along the can.",
+   "without": "The stator sits too far forward and the magnets only half in it: about a tenth less torque.",
+   "made": [
+    "aluminium tube",
+    "turned",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine even turning rings, broken edges, light catches in a fan on flat faces.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "back_iron": {
+   "does": "Closes the field behind the magnets and holds them.",
+   "without": "The field leaks into the aluminium: far less torque.",
+   "made": [
+    "low carbon steel tube",
+    "turned, bore 30 H7",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer"
+   ],
+   "size": {
+    "from": "published",
+    "note": "bore 30 H7; 16.1 long",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/drawing/drawing_ilm50x14_rev.0101.pdf"
+   },
+   "mass_g": null,
+   "looks": "Fine even turning rings, broken edges, light catches in a fan on flat faces.",
+   "supply": {
+    "as": "bought",
+    "maker": "TQ-Systems, RoboDrive",
+    "number": "ILM50x14, one kit of stator and rotor",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+   }
+  },
+  "hub": {
+   "does": "Joins rotor and shaft.",
+   "without": "The rotor has no hold on the screw.",
+   "made": [
+    "7075-T6 aluminium bar",
+    "turned, taper bored, eight holes drilled for less weight",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer",
+    "balanced with the rotor on"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine even turning rings, broken edges, light catches in a fan on flat faces.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "taper_sleeve": {
+   "does": "Pressed into the hub it grips the shaft all round, without a key.",
+   "without": "The rotor spins on the screw: no drive, only the brake.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "sleeve turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "hub_spacer": {
+   "does": "Passes the nut's grip through the needle bearing to the ball bearing.",
+   "without": "The nut has nothing to press against: the hub slides forward and rubs on the lip.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "sleeve turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "tab_washer": {
+   "does": "Its tongue sits in the shaft, its tab in the nut: the nut cannot creep.",
+   "without": "Nothing at first, and nothing in this walk: no torque passes the nut. It could creep loose over many hours; not computed.",
+   "made": [
+    "spring steel strip .6",
+    "punched",
+    "deburred in a drum",
+    "thickness and flatness checked"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "0.6 thick: no maker's list we opened has it; SKF's MB 0 is 1 thick",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Rolled faces with a faint grain one way, half bright, half torn edge; corners rounded by the drum.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "lock_nut": {
+   "does": "Presses sleeve, hub, spacer and bearing ring together and carries the pull of the knee.",
+   "without": "The rotor slips, and in swing the screw slides forward.",
+   "made": [
+    "steel bar d 18",
+    "turned, M10 x .75 cut, four slots milled",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "16.4 across, 3.2 high: no maker's list we opened has it; SKF's KM 0 is 18 across and 4 high and does not fit",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine even turning rings, broken edges, light catches in a fan on flat faces.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "washer_housing": {
+   "does": "Hard track for the needles, on the lip.",
+   "without": "The needles dig into the aluminium at the first stair.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "washer turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "needle": {
+   "does": "Twenty of them carry the push of the bent knee while the screw turns.",
+   "without": "The screw grinds on the lip, the motor stalls.",
+   "made": [
+    "bought",
+    "bearing steel wire",
+    "cut to length",
+    "hardened and tempered",
+    "ground and lapped for days between plates",
+    "sorted by diameter, looked at under light"
+   ],
+   "size": {
+    "from": "published",
+    "note": "size and ratings of the bought bearing 12 x 26 x 2",
+    "link": "https://www.skf.com/binaries/pub12/Images/0901d196802809de-Rolling-bearings---17000_1-EN_tcm_12-121486.pdf"
+   },
+   "mass_g": null,
+   "looks": "Mirror bright, no lines at all; greasy film.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "needle_cage": {
+   "does": "Keeps the needles pointing at the middle.",
+   "without": "Needles run askew and bind.",
+   "made": [
+    "steel strip",
+    "punched",
+    "deburred in a drum",
+    "thickness and flatness checked"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Rolled faces with a faint grain one way, half bright, half torn edge; corners rounded by the drum.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "washer_shaft": {
+   "does": "Hard track for the needles that turns with the screw.",
+   "without": "The needles cut into the shim.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "washer turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "bearing_shim": {
+   "does": "Sets the play of the bearing pair; chosen from a set when measured.",
+   "without": "Two or three tenths of play: a knock when the knee changes from push to pull.",
+   "made": [
+    "hard steel shim",
+    "punched",
+    "deburred in a drum",
+    "thickness and flatness checked"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Rolled faces with a faint grain one way, half bright, half torn edge; corners rounded by the drum.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "pull_outer": {
+   "does": "Outer track of the bearing that takes the pull.",
+   "without": "The pull of the knee has no bearing left.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "ring turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size"
+   ],
+   "size": {
+    "from": "published",
+    "note": "10 x 22 x 6, 25 degrees: a size sold for machine spindles; outside sizes and static rating (1.06 kN, SKF 71900 ACD/P4A) published by its maker; balls, grooves and shoulders are drawn by us",
+    "link": "https://cdn.skfmediahub.skf.com/api/public/0901d19680495562/pdf_preview_medium/0901d19680495562_pdf_preview_medium.pdf"
+   },
+   "mass_g": null,
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "pull_inner": {
+   "does": "Inner track of the same bearing.",
+   "without": "The bearing falls apart.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "ring turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size"
+   ],
+   "size": {
+    "from": "published",
+    "note": "10 x 22 x 6, 25 degrees: a size sold for machine spindles; outside sizes and static rating (1.06 kN, SKF 71900 ACD/P4A) published by its maker; balls, grooves and shoulders are drawn by us",
+    "link": "https://cdn.skfmediahub.skf.com/api/public/0901d19680495562/pdf_preview_medium/0901d19680495562_pdf_preview_medium.pdf"
+   },
+   "mass_g": null,
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "pull_ball": {
+   "does": "Eleven of them carry the pull and keep the screw in the middle.",
+   "without": "The rotor touches the stator.",
+   "made": [
+    "bought",
+    "bearing steel wire",
+    "cold headed between two cups",
+    "flash ground off",
+    "hardened and tempered",
+    "ground and lapped for days between plates",
+    "sorted by diameter, looked at under light"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Mirror bright, no lines at all; greasy film.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "pull_cage": {
+   "does": "Keeps the balls apart.",
+   "without": "Balls rub on each other, the bearing runs hot.",
+   "made": [
+    "bought",
+    "brass tube",
+    "turned",
+    "pockets drilled",
+    "deburred",
+    "one ball tried in every pocket"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Yellow brass, turning rings, small bright pockets.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "bearing_sleeve": {
+   "does": "Fills the room between the 22 mm bearing and the 26 mm bore.",
+   "without": "The bearing lies loose and the screw whips.",
+   "made": [
+    "bearing steel tube",
+    "sleeve turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size",
+    "a groove round it and three slots to its end ground in, for grease"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "bearing_nut": {
+   "does": "Holds the bearing in the neck.",
+   "without": "In swing the bearing walks out of its seat.",
+   "made": [
+    "steel bar d 28",
+    "turned, M27 x .75 cut, four slots milled",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "3 thick. 1.5, as we ourselves had drawn it until 24 December, would have tipped in its short thread and yielded at half of what the motor can pull. Now 2.0 times that by our solve; steel assumed",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine even turning rings, broken edges, light catches in a fan on flat faces.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "screw": {
+   "does": "Turns the motor's turning into push and pull; carries rotor and brake.",
+   "without": "No knee drive at all.",
+   "made": [
+    "52100 bearing steel bar, d 14",
+    "turned",
+    "ball groove cut soft",
+    "hardened from about 840 C and tempered",
+    "groove and seats ground",
+    "slots ground",
+    "run-out measured",
+    "track measured at every quarter turn over balls of 3.175 laid in the groove, about 15.93 across two of them: what counts is that the reading stays within .002 all along"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "d 12, lead 4 chosen by the lead. Ground track within 2 micrometres: with a spread of 1 a stumble leaves 1.32 of safety against dents, with 2 1.10, with 3 .93 (analysis/leg2/screwroot.py). 15.93 follows from groove radius 1.69 on a circle of 12.96",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine even turning rings, broken edges, light catches in a fan on flat faces.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "brake_body": {
+   "does": "Iron path and housing of the brake's magnet.",
+   "without": "The coil pulls on nothing: the brake never lets go.",
+   "made": [
+    "low carbon steel bar d 52",
+    "turned, ring groove and holes for springs",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine even turning rings, broken edges, light catches in a fan on flat faces.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "brake_mount": {
+   "does": "Six radial screws carry the brake's torque into the can.",
+   "without": "The brake turns in the can and tears its two leads.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Deep black with a touch of brown, slightly oily; rolled thread smooth and shining on its crests, socket with a punched floor.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "brake_coil": {
+   "does": "Pulls the armature back while there is power.",
+   "without": "The brake stays on: the motor pushes against it and gets hot.",
+   "made": [
+    "enamelled copper wire",
+    "copper drawn to .7 and enamelled",
+    "wound on a former",
+    "tied",
+    "resistance measured"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "80 turns drawn",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Copper red shining through clear enamel, turns lie side by side, small gaps where they cross.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "brake_potting": {
+   "does": "Holds the coil still and leads its heat to the iron.",
+   "without": "The coil hums, chafes and fails.",
+   "made": [
+    "epoxy resin",
+    "mixed, air drawn off",
+    "poured",
+    "cured in the oven",
+    "insulation test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dull black, slightly sunk in the middle.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "brake_shim": {
+   "does": "Keeps armature and magnet .05 apart while the brake is held open.",
+   "without": "Iron sticks to iron by what is left of the field: the brake closes late.",
+   "made": [
+    "brass foil .05",
+    "punched",
+    "laid flat",
+    "thickness measured"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "ring 11.2 to 25.4 across, .05 thick, six holes 5.2: analysis/leg2/braketest.py",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Rolled faces with a faint grain one way, half bright, half torn edge; corners rounded by the drum.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "rear_outer ring": {
+   "does": "Outer track of the rear bearing.",
+   "without": "The shaft's tail whips.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "ring turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size"
+   ],
+   "size": {
+    "from": "published",
+    "note": "size 628/8 class, 16 x 8 x 5",
+    "link": "https://www.skf.com/binaries/pub12/Images/0901d196802809de-Rolling-bearings---17000_1-EN_tcm_12-121486.pdf"
+   },
+   "mass_g": null,
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "rear_inner ring": {
+   "does": "Inner track of the rear bearing.",
+   "without": "The shaft's tail whips.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "ring turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size"
+   ],
+   "size": {
+    "from": "published",
+    "note": "size 628/8 class, 16 x 8 x 5",
+    "link": "https://www.skf.com/binaries/pub12/Images/0901d196802809de-Rolling-bearings---17000_1-EN_tcm_12-121486.pdf"
+   },
+   "mass_g": null,
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "rear_ball": {
+   "does": "Keeps the tail of the screw in the middle.",
+   "without": "The rotor touches the stator.",
+   "made": [
+    "bought",
+    "bearing steel wire",
+    "cold headed between two cups",
+    "flash ground off",
+    "hardened and tempered",
+    "ground and lapped for days between plates",
+    "sorted by diameter, looked at under light"
+   ],
+   "size": {
+    "from": "published",
+    "note": "size 628/8 class, 16 x 8 x 5",
+    "link": "https://www.skf.com/binaries/pub12/Images/0901d196802809de-Rolling-bearings---17000_1-EN_tcm_12-121486.pdf"
+   },
+   "mass_g": null,
+   "looks": "Mirror bright, no lines at all; greasy film.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "rear_cage": {
+   "does": "Keeps the balls apart.",
+   "without": "The bearing runs rough.",
+   "made": [
+    "bought",
+    "brass tube",
+    "turned",
+    "pockets drilled",
+    "deburred",
+    "one ball tried in every pocket"
+   ],
+   "size": {
+    "from": "published",
+    "note": "size 628/8 class, 16 x 8 x 5",
+    "link": "https://www.skf.com/binaries/pub12/Images/0901d196802809de-Rolling-bearings---17000_1-EN_tcm_12-121486.pdf"
+   },
+   "mass_g": null,
+   "looks": "Yellow brass, turning rings, small bright pockets.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "rear_shield": {
+   "does": "Keeps brake dust out of the bearing.",
+   "without": "Grey dust gets in; the bearing grows loud.",
+   "made": [
+    "steel strip .25",
+    "punched",
+    "deburred in a drum",
+    "thickness and flatness checked"
+   ],
+   "size": {
+    "from": "published",
+    "note": "size 628/8 class, 16 x 8 x 5",
+    "link": "https://www.skf.com/binaries/pub12/Images/0901d196802809de-Rolling-bearings---17000_1-EN_tcm_12-121486.pdf"
+   },
+   "mass_g": null,
+   "looks": "Rolled faces with a faint grain one way, half bright, half torn edge; corners rounded by the drum.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "rear_sleeve": {
+   "does": "Holds the disc's hub away from the rear bearing.",
+   "without": "The hub slides back and the disc drags.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "sleeve turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "brake_spring": {
+   "does": "The outer of each pair: six pairs press the brake shut when the power is off.",
+   "without": "One missing: 2.9 of 3.3 Nm left, enough at 119 kg for a stumble as hard as the mean of seven people; harder ones happen. All missing: no brake.",
+   "made": [
+    "bought to our drawing",
+    "spring steel wire .95",
+    "coiled",
+    "end turns closed and ground",
+    "stress relieved",
+    "pressed solid once",
+    "force measured at 7.50 and 7.25 mm"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "4.8 outside, 5.75 active turns, 40 N shut, 46 N open: analysis/leg2/brakeparts.py",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Drawn wire: smooth grey with fine lines along it, ends ground flat and bright.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "brake_spring_inner": {
+   "does": "Stands inside the outer one, wound the other way so that they cannot catch.",
+   "without": "One missing: 3.2 of 3.3 Nm left.",
+   "made": [
+    "bought to our drawing",
+    "spring steel wire .6",
+    "coiled",
+    "end turns closed and ground",
+    "stress relieved",
+    "pressed solid once",
+    "force measured at 7.50 and 7.25 mm"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "2.6 outside, 10 active turns, 15 N shut, 19 N open: analysis/leg2/brakeparts.py",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Drawn wire: smooth grey with fine lines along it, ends ground flat and bright.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "armature": {
+   "does": "The plate the springs press on the disc and the magnet pulls off.",
+   "without": "No brake.",
+   "made": [
+    "low carbon steel plate",
+    "turned, ramps milled, faces ground",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dull steel grey; ground faces with straight or crossing fine lines, sides with turning rings.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "release_ring": {
+   "does": "Turned by hand, its three ramps lift the armature. The first 4 degrees are free, so that .15 mm of worn lining does not leave the brake half open.",
+   "without": "With a dead battery the knee cannot be bent to sit down.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "ring, ramps milled turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "release_ball": {
+   "does": "Rolls up the ramps, so that a thin cable is enough.",
+   "without": "The ring slides instead of rolling, or lifts one side only: the brake half lets go.",
+   "made": [
+    "bought",
+    "bearing steel wire",
+    "cold headed between two cups",
+    "flash ground off",
+    "hardened and tempered",
+    "ground and lapped for days between plates",
+    "sorted by diameter, looked at under light"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Mirror bright, no lines at all; greasy film.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "release_washer": {
+   "does": "Lets the ring turn against the end plate.",
+   "without": "The lever goes hard.",
+   "made": [
+    "PTFE sheet .3",
+    "punched",
+    "deburred in a drum",
+    "thickness and flatness checked"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Off white or bronze brown, waxy, faint turning or cutting marks.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "release_pin": {
+   "does": "Joins cable and ring through a slot in the can.",
+   "without": "The lever pulls on nothing.",
+   "made": [
+    "steel bar d 6",
+    "turned, thread cut, cross hole drilled",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer",
+    "painted orange"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Orange paint, slightly soft at the edges, turning lines hidden.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "release_stop": {
+   "does": "Holds the outer sheath of the release cable.",
+   "without": "Pulling the cable bends it instead of turning the ring.",
+   "made": [
+    "7075-T6 aluminium bar plate",
+    "milled",
+    "anodised",
+    "hole tried with the sheath"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Satin black, overlapping arcs of the cutter just visible, edges broken.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "release_stop_screw": {
+   "does": "Holds the cable stop.",
+   "without": "The stop tears off when the lever is pulled.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Deep black with a touch of brown, slightly oily; rolled thread smooth and shining on its crests, socket with a punched floor.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "release_spring": {
+   "does": "Pulls the ring back when the lever is let go.",
+   "without": "The ring may stay half turned and the brake holds less, unseen.",
+   "made": [
+    "bought",
+    "spring steel wire .4",
+    "coiled",
+    "force measured"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "flex": {
+    "how": "springs",
+    "mm": 1.2
+   },
+   "looks": "Drawn wire: smooth grey with fine lines along it, ends ground flat and bright.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "disc_ring": {
+   "does": "Front stop of the disc's hub.",
+   "without": "The hub walks forward and the disc rubs on the end plate.",
+   "made": [
+    "bought",
+    "spring steel strip",
+    "punched",
+    "hardened",
+    "tried in a groove gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "flex": {
+    "how": "springs",
+    "mm": 0.5
+   },
+   "looks": "Rolled faces with a faint grain one way, half bright, half torn edge; corners rounded by the drum.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "friction_disc": {
+   "does": "Is squeezed between plate and armature and stops the screw.",
+   "without": "No brake: when the power goes, a knee that is bent under his weight folds, a straight one may carry him on.",
+   "made": [
+    "fibres, resin and filler mixed",
+    "pressed hot",
+    "cured",
+    "ground flat",
+    "hexagon broached",
+    "friction tried on a sample"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "friction .35 assumed",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dark brown grey, flat, ground lines and specks of fibre; a dull even sheen once run in.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "disc_carrier": {
+   "does": "Six flats turn the disc and let it slide.",
+   "without": "The disc is loose on the shaft: no brake.",
+   "made": [
+    "steel bar d 16",
+    "turned, hexagon milled, keyway broached",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine even turning rings, broken edges, light catches in a fan on flat faces.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "disc_key": {
+   "does": "Carries the brake's torque from hub to shaft.",
+   "without": "The motor works and nobody notices. When the power goes, the brake grips a disc that is not joined to the screw: a knee that is bent under his weight then folds, a straight one may carry him on.",
+   "made": [
+    "bought",
+    "drawn key steel 2 x 2",
+    "sawn",
+    "ends rounded",
+    "micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Bright drawn faces with lines along them, sawn ends rounded.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "brake_plate": {
+   "does": "Fixed face the disc is pressed against.",
+   "without": "Nothing to press against: no brake.",
+   "made": [
+    "steel plate",
+    "turned, faces ground",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dull steel grey; ground faces with straight or crossing fine lines, sides with turning rings.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "brake_spacer": {
+   "does": "Sets the brake's gap and keeps the armature from turning.",
+   "without": "The gap closes and the brake drags; the motor runs hot.",
+   "made": [
+    "brass tube",
+    "turned",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine even turning rings, broken edges, light catches in a fan on flat faces.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "brake_screw": {
+   "does": "Clamps body, spacers and plate.",
+   "without": "The brake falls open.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Deep black with a touch of brown, slightly oily; rolled thread smooth and shining on its crests, socket with a punched floor.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "magnet_cup": {
+   "does": "Holds the encoder's magnet on the shaft, away from steel.",
+   "without": "The angle of the rotor is unknown: no torque.",
+   "made": [
+    "brass bar d 10",
+    "turned",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine even turning rings, broken edges, light catches in a fan on flat faces.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "encoder_magnet": {
+   "does": "Its field shows the chip how far the rotor has turned.",
+   "without": "No angle, no torque. Glued in 9 degrees out: full current, no torque.",
+   "made": [
+    "neodymium powder pressed, sintered, ground",
+    "nickel plated",
+    "magnetised across",
+    "field measured"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Bright nickel, slightly rounded edges.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "encoder_board": {
+   "does": "Carries chip and plug.",
+   "without": "No angle.",
+   "made": [
+    "glass cloth and epoxy with copper foil",
+    "drilled",
+    "plated",
+    "etched",
+    "solder mask",
+    "tested by needles"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Green lacquer over faint copper tracks, sawn edge pale with glass fibres.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "board_post": {
+   "does": "Sets the chip's distance from the magnet.",
+   "without": "The chip sits too near or far and reads wrongly.",
+   "made": [
+    "brass tube",
+    "turned",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine even turning rings, broken edges, light catches in a fan on flat faces.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "cap_post": {
+   "does": "Keeps the end cap off the parts of the board.",
+   "without": "The cap presses on the chips.",
+   "made": [
+    "brass tube",
+    "turned",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine even turning rings, broken edges, light catches in a fan on flat faces.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "cap_screw": {
+   "does": "Holds cap, posts and board.",
+   "without": "The board shakes loose.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Deep black with a touch of brown, slightly oily; rolled thread smooth and shining on its crests, socket with a punched floor.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "encoder_chip": {
+   "does": "Reads the magnet's angle and sends it to the drive board over five wires; one more brings the winding sensor.",
+   "without": "The motor does not know when to push.",
+   "made": [
+    "bought",
+    "silicon wafer",
+    "etched and doped",
+    "sawn",
+    "bonded and moulded in",
+    "tested by its maker"
+   ],
+   "size": {
+    "from": "published",
+    "note": "AS5047P; footprint and 3.3 V supply from the moteus n1's own schematic; its field limits are not opened",
+    "link": "https://github.com/mjbots/moteus/blob/main/hw/n1/moteus_n1.sch"
+   },
+   "mass_g": null,
+   "looks": "Matt black, a dimple for the first leg, letters by laser.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "chip_leg": {
+   "does": "Joins chip and board.",
+   "without": "One open joint: the angle jumps.",
+   "made": [
+    "tin, silver, copper paste",
+    "printed",
+    "melted in the oven",
+    "looked at by camera"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Bright silver, hollow curve up the leg, smooth.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "chip_part": {
+   "does": "Steadies the supply of the chips.",
+   "without": "The angle gets noisy: the motor growls.",
+   "made": [
+    "ceramic powder cast to foil",
+    "metal printed",
+    "stacked",
+    "fired",
+    "ends plated",
+    "measured"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dull ceramic with silver ends.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "end_cap": {
+   "does": "Closes the drive at the back.",
+   "without": "Sweat on the encoder: the leg goes dead.",
+   "made": [
+    "7075-T6 aluminium bar",
+    "turned, engraved",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer",
+    "anodised black"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Satin black, fine rings from turning, engraved letters with bright floors dulled by the dye.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "nut": {
+   "does": "Runs along the screw and carries the push tube.",
+   "without": "Motor turns, knee does not move.",
+   "made": [
+    "52100 bearing steel bar d 28",
+    "turned",
+    "return holes drilled",
+    "hardened and tempered",
+    "groove ground",
+    "track tried with balls sorted in steps of .001 on a master screw",
+    "the size that turns freely with play under .005 is used"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Bright ground seats and groove with fine lines along the thread; the untouched places stay dull brown grey from hardening.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "ball": {
+   "does": "18 of them carry all the force between nut and screw.",
+   "without": "Two missing: nothing felt. Seven left in: a stumble presses them over their rating.",
+   "made": [
+    "bought",
+    "bearing steel wire",
+    "cold headed between two cups",
+    "flash ground off",
+    "hardened and tempered",
+    "ground and lapped for days between plates",
+    "sorted by diameter, looked at under light"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "3.175 mm is 1/8 inch, a common size. Balls of one lot of grade 10 differ by .25 micrometre at most (https://en.wikipedia.org/wiki/Ball_(bearing), opened; the standard itself was not); 3/32 inch left only 4 % of reserve in a stumble with a micrometre of error",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Mirror bright, no lines at all; greasy film.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "ball_return": {
+   "does": "The same balls on their way back.",
+   "without": "A gap in the row; the nut runs with a tick.",
+   "made": [
+    "bought",
+    "bearing steel wire",
+    "cold headed between two cups",
+    "flash ground off",
+    "hardened and tempered",
+    "ground and lapped for days between plates",
+    "sorted by diameter, looked at under light"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Mirror bright, no lines at all; greasy film.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "return_tube": {
+   "does": "Leads the balls from the end of the track back to its start.",
+   "without": "The balls fall into the neck and the nut jams.",
+   "made": [
+    "brass tube",
+    "bent over a mandrel with a filler",
+    "ends milled to tongues",
+    "one ball rolled through"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Brass, drawn lines along it, slightly darker at the bends.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "nut_wiper": {
+   "does": "Keeps dirt out of the nut.",
+   "without": "Nothing at once; dirt wears the track over weeks.",
+   "made": [
+    "bought",
+    "polyamide",
+    "injection moulded",
+    "sprue cut off",
+    "looked at"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Even satin from the mould, a hair of a parting line, one small cut mark where the sprue was.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "tube_set": {
+   "does": "Keep nut and tube from creeping apart.",
+   "without": "Nothing in this walk: friction in the thread holds. It could creep over days.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Deep black with a touch of brown, slightly oily; rolled thread smooth and shining on its crests, socket with a punched floor.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "push_tube": {
+   "does": "Carries push and pull from nut to knee.",
+   "without": "No knee drive.",
+   "made": [
+    "42CrMo4 steel tube",
+    "turned, thread cut",
+    "hardened and tempered",
+    "ground to d 20",
+    "straightness checked"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Ground outside, bright with fine lines round it; threads and bore darker from hardening.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "eye_pin": {
+   "does": "Keeps the eye in the tube when the knee is pulled.",
+   "without": "The tube pulls off in the first swing.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "pin turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "eye": {
+   "does": "Joins the push tube to the knee's crank pin.",
+   "without": "Nothing moves the knee.",
+   "made": [
+    "titanium grade 5 bar d 22",
+    "turned",
+    "eye bored and split",
+    "edges blended",
+    "crack test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Warm grey, fine turning rings, blended edges.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "eye_bush": {
+   "does": "Soft bearing on the knee's pin; its rounded back lets the eye tilt with the frame.",
+   "without": "Titanium gnaws on steel: play and a click within days.",
+   "made": [
+    "bronze bar",
+    "turned",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine even turning rings, broken edges, light catches in a fan on flat faces.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "eye_clamp": {
+   "does": "Two screws close the eye on its bush.",
+   "without": "The bush creeps round in the eye.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Deep black with a touch of brown, slightly oily; rolled thread smooth and shining on its crests, socket with a punched floor.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "gland": {
+   "does": "Holds guide, seal and wiper at the mouth of the neck.",
+   "without": "The tube rattles in the neck.",
+   "made": [
+    "7075-T6 aluminium bar",
+    "turned",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer",
+    "anodised black"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Satin black, turning rings or cutter arcs just visible.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "gland_screw": {
+   "does": "Six hold the gland cap.",
+   "without": "The cap lifts with the tube's friction.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Deep black with a touch of brown, slightly oily; rolled thread smooth and shining on its crests, socket with a punched floor.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "gland_oring": {
+   "does": "Seals the cap on the neck.",
+   "without": "Grease creeps out at the joint.",
+   "made": [
+    "bought",
+    "nitrile rubber",
+    "injection moulded",
+    "sprue cut off",
+    "looked at"
+   ],
+   "size": {
+    "from": "published",
+    "note": "free: inside 28.2, cord 1.0. Groove in the gland's face .78 deep, 1.45 wide; squeezed .22, 22 %. Who says so: NASA SP-8119 table V (page 109), static O-rings: 16.5 to 26 % radial, 19 to 32 % between flat faces, for cord 1.78, taken over to cord 1",
+    "link": "https://ntrs.nasa.gov/api/citations/19770017247/downloads/19770017247.pdf"
+   },
+   "mass_g": null,
+   "looks": "Even satin from the mould, a hair of a parting line, one small cut mark where the sprue was.",
+   "squeezed": {
+    "free": 1.0,
+    "gap": 0.78,
+    "mm": 0.22,
+    "percent": 22,
+    "by": "NASA SP-8119 table V (page 109), static O-rings: 16.5 to 26 % radial, 19 to 32 % between flat faces, for cord 1.78, taken over to cord 1",
+    "between": [
+     "kdrive/upper",
+     "kdrive/gland"
+    ]
+   },
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "guide_ring": {
+   "does": "Bears the side load of the push tube.",
+   "without": "The tube scrapes on the aluminium.",
+   "made": [
+    "PTFE tube with bronze",
+    "turned",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer",
+    "split"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Off white or bronze brown, waxy, faint turning or cutting marks.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "rod_seal": {
+   "does": "Keeps grease in.",
+   "without": "Grease on the trouser leg.",
+   "made": [
+    "bought",
+    "nitrile rubber",
+    "injection moulded",
+    "sprue cut off",
+    "looked at"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "free: lip 19.5, heel 25.9 across; tube 20.0, seat 25.6. Lip bent back .25 all round (2.5 %), heel pressed .15. Who says so: own sum, analysis/leg2/seals.py; no maker's sheet for such a lip could be opened",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Even satin from the mould, a hair of a parting line, one small cut mark where the sprue was.",
+   "squeezed": {
+    "free": 3.2,
+    "gap": 2.8,
+    "mm": 0.4,
+    "percent": 12.5,
+    "by": "own sum, analysis/leg2/seals.py; no maker's sheet for such a lip could be opened",
+    "between": [
+     "kdrive/push_tube",
+     "kdrive/gland"
+    ]
+   },
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "wiper": {
+   "does": "Strips dirt off the tube.",
+   "without": "Nothing today; dirt on the balls after weeks.",
+   "made": [
+    "bought",
+    "polyurethane",
+    "injection moulded",
+    "sprue cut off",
+    "looked at"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "free: lip 19.5, heel 25.9 across; tube 20.0, seat 25.6. Lip bent back .25 all round (2.5 %), heel pressed .15. Who says so: own sum, analysis/leg2/seals.py; no maker's sheet for such a lip could be opened",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Even satin from the mould, a hair of a parting line, one small cut mark where the sprue was.",
+   "squeezed": {
+    "free": 3.2,
+    "gap": 2.8,
+    "mm": 0.4,
+    "percent": 12.5,
+    "by": "own sum, analysis/leg2/seals.py; no maker's sheet for such a lip could be opened",
+    "between": [
+     "kdrive/push_tube",
+     "kdrive/gland"
+    ]
+   },
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "gland_clip": {
+   "does": "Keeps seal and wiper in the gland.",
+   "without": "The wiper walks out along the tube.",
+   "made": [
+    "bought",
+    "spring steel strip",
+    "punched",
+    "hardened"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "flex": {
+    "how": "springs",
+    "mm": 0.75
+   },
+   "looks": "Rolled faces with a faint grain one way, half bright, half torn edge; corners rounded by the drum.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "gaiter": {
+   "does": "Loose knitted sleeve between the drive's neck and the leg: keeps sawdust off the screw and fingers out of the gap behind the knee. It seals no air; that has a duct of its own.",
+   "without": "Sawdust falls onto the push tube, a finger can get between drive and leg. The leg walks on. The same when it is torn.",
+   "made": [
+    "knitted tube of polyamide with elastane, 0.6 thick, bought by the metre",
+    "cut",
+    "hem sewn round the wire hoop",
+    "second hem sewn round a rubber cord",
+    "seam and stretch looked at by hand"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "0.6 thick, 7 to 15 of cloth between bead and hem, hem 1.5 thick, loose in a slot of 1.7; the knit must give half its length, assumed: analysis/leg2/gaiter.py",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt dark knit, fine ribs running from neck to hem, a stitched hem at both edges, soft shallow folds.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "gaiter_hoop": {
+   "does": "Holds the sleeve's hem open in its slot when the calf shell is off.",
+   "without": "The hem sags out of the slot.",
+   "made": [
+    "bought",
+    "steel wire 1.0",
+    "wound on a frame",
+    "ends butted and welded",
+    "stress relieved"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "flex": {
+    "how": "springs",
+    "mm": 3.0
+   },
+   "looks": "Drawn wire, hidden in the hem: a slight round ridge shows where it lies.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "phase_lead_1": {
+   "does": "Brings phase 1 to the winding.",
+   "without": "The motor jerks and has no force.",
+   "made": [
+    "bought",
+    "tinned copper strands, fine, for bending",
+    "bunched",
+    "silicone pressed round them",
+    "cured in hot air",
+    "cut to length, ends stripped",
+    "pulled and rung through"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt silicone with a dusty touch, soft bends, print none; strands bright tin where bare.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "phase_lead_2": {
+   "does": "Brings phase 2 to the winding.",
+   "without": "The motor jerks and has no force.",
+   "made": [
+    "bought",
+    "tinned copper strands, fine, for bending",
+    "bunched",
+    "silicone pressed round them",
+    "cured in hot air",
+    "cut to length, ends stripped",
+    "pulled and rung through"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt silicone with a dusty touch, soft bends, print none; strands bright tin where bare.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "phase_lead_3": {
+   "does": "Brings phase 3 to the winding.",
+   "without": "The motor jerks and has no force.",
+   "made": [
+    "bought",
+    "tinned copper strands, fine, for bending",
+    "bunched",
+    "silicone pressed round them",
+    "cured in hot air",
+    "cut to length, ends stripped",
+    "pulled and rung through"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt silicone with a dusty touch, soft bends, print none; strands bright tin where bare.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "stator_resin": {
+   "does": "Holds the end turns still and leads their heat into the can.",
+   "without": "Air is left round the wires: the winding gets hotter.",
+   "made": [
+    "bought",
+    "epoxy resin with mineral filler, two parts",
+    "mixed",
+    "air drawn off under vacuum",
+    "poured round a mandrel d 36.3",
+    "cured in the oven",
+    "bore wiped, 500 V test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "conductivity 1 to 2 W/mK assumed, no data sheet could be opened; the maker's drawing marks a burr of the mould on the real stator",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/drawing/drawing_ilm50x14_rev.0101.pdf"
+   },
+   "mass_g": null,
+   "looks": "Dull dark grey, level surface with a thin rim creeping up the wires; smooth where the mandrel was.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "phase_band": {
+   "does": "Numbers the lead.",
+   "without": "Two leads get changed over: the motor locks.",
+   "made": [
+    "bought",
+    "sleeve printed",
+    "cut",
+    "slid on"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Printed sleeve, slightly glossy.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "phase_grommet": {
+   "does": "Guards the leads at the edge of the can.",
+   "without": "The edge cuts the insulation; short circuit.",
+   "made": [
+    "bought",
+    "silicone",
+    "injection moulded",
+    "sprue cut off",
+    "looked at"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "free: body 9.0 x 5.0 in a slot 8.6 x 4.6; squeezed .2 a side, 15 % of the rubber between slot and lead. Who says so: own sum, analysis/leg2/seals.py; no maker's sheet for such a lip could be opened",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Even satin from the mould, a hair of a parting line, one small cut mark where the sprue was.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "motor_plug": {
+   "does": "Lets the drive be unplugged.",
+   "without": "The leads must be soldered inside the leg.",
+   "made": [
+    "bought",
+    "glass filled polyamide",
+    "injection moulded",
+    "sprue cut off",
+    "looked at"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Even satin from the mould, a hair of a parting line, one small cut mark where the sprue was.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "motor_contact": {
+   "does": "Carries the phase current through the plug.",
+   "without": "One phase dead.",
+   "made": [
+    "bought",
+    "copper alloy strip",
+    "punched and folded",
+    "nickel, then gold plated",
+    "crimped on the wire",
+    "pull test on a sample"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Pale gold, sheared edges showing copper colour.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "motor_bracket": {
+   "does": "Holds the motor plug still.",
+   "without": "The plug hangs on its wires; they break.",
+   "made": [
+    "7075-T6 aluminium bar sheet",
+    "milled",
+    "anodised"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Satin black, overlapping arcs of the cutter just visible, edges broken.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "bracket_screw": {
+   "does": "Holds the bracket.",
+   "without": "The plug swings.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Deep black with a touch of brown, slightly oily; rolled thread smooth and shining on its crests, socket with a punched floor.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "brake_bracket_screw": {
+   "does": "Hold the brake plug's bracket.",
+   "without": "The plug swings.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Deep black with a touch of brown, slightly oily; rolled thread smooth and shining on its crests, socket with a punched floor.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "brake_lead_1": {
+   "does": "Feeds the brake's coil.",
+   "without": "The brake stays shut: the knee is locked.",
+   "made": [
+    "bought",
+    "tinned copper strands, fine",
+    "bunched",
+    "silicone pressed round them",
+    "cured in hot air",
+    "cut to length, ends stripped",
+    "pulled and rung through"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt silicone with a dusty touch, soft bends, print none; strands bright tin where bare.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "brake_lead_2": {
+   "does": "Feeds the brake's coil.",
+   "without": "The brake stays shut: the knee is locked.",
+   "made": [
+    "bought",
+    "tinned copper strands, fine",
+    "bunched",
+    "silicone pressed round them",
+    "cured in hot air",
+    "cut to length, ends stripped",
+    "pulled and rung through"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt silicone with a dusty touch, soft bends, print none; strands bright tin where bare.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "brake_grommet": {
+   "does": "Guards the brake leads.",
+   "without": "Cut insulation; the brake drops in mid step.",
+   "made": [
+    "bought",
+    "silicone",
+    "injection moulded",
+    "sprue cut off",
+    "looked at"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "free: body 6.0 x 3.8 in a slot 5.6 x 3.4; squeezed .2 a side, 18 % of the rubber between slot and lead. Who says so: own sum, analysis/leg2/seals.py; no maker's sheet for such a lip could be opened",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Even satin from the mould, a hair of a parting line, one small cut mark where the sprue was.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "brake_plug": {
+   "does": "Lets the brake be unplugged.",
+   "without": "No repair without soldering.",
+   "made": [
+    "bought",
+    "polyamide",
+    "injection moulded",
+    "sprue cut off",
+    "looked at"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Even satin from the mould, a hair of a parting line, one small cut mark where the sprue was.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "brake_contact": {
+   "does": "Carries the brake's current.",
+   "without": "The brake shuts.",
+   "made": [
+    "bought",
+    "copper alloy strip",
+    "punched and folded",
+    "nickel, then gold plated",
+    "crimped on the wire",
+    "pull test on a sample"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Pale gold, sheared edges showing copper colour.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "brake_bracket": {
+   "does": "Holds the brake plug.",
+   "without": "The plug hangs on two thin wires.",
+   "made": [
+    "7075-T6 aluminium bar sheet",
+    "milled",
+    "anodised"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Satin black, overlapping arcs of the cutter just visible, edges broken.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "encoder_lead_1": {
+   "does": "3.3 volts of the angle chip.",
+   "without": "No angle: the motor lets go and the brake shuts.",
+   "made": [
+    "bought",
+    "tinned copper strands, very fine",
+    "bunched",
+    "silicone pressed round them",
+    "cured in hot air",
+    "cut to length, ends stripped",
+    "pulled and rung through"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt silicone with a dusty touch, soft bends, print none; strands bright tin where bare.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "encoder_lead_2": {
+   "does": "Clock of the angle chip.",
+   "without": "No angle: the motor lets go and the brake shuts.",
+   "made": [
+    "bought",
+    "tinned copper strands, very fine",
+    "bunched",
+    "silicone pressed round them",
+    "cured in hot air",
+    "cut to length, ends stripped",
+    "pulled and rung through"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt silicone with a dusty touch, soft bends, print none; strands bright tin where bare.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "encoder_lead_3": {
+   "does": "Carries data from the angle chip to the drive board.",
+   "without": "No angle: the motor lets go and the brake shuts.",
+   "made": [
+    "bought",
+    "tinned copper strands, very fine",
+    "bunched",
+    "silicone pressed round them",
+    "cured in hot air",
+    "cut to length, ends stripped",
+    "pulled and rung through"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt silicone with a dusty touch, soft bends, print none; strands bright tin where bare.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "encoder_lead_4": {
+   "does": "Carries data from the drive board to the angle chip.",
+   "without": "No angle: the motor lets go and the brake shuts.",
+   "made": [
+    "bought",
+    "tinned copper strands, very fine",
+    "bunched",
+    "silicone pressed round them",
+    "cured in hot air",
+    "cut to length, ends stripped",
+    "pulled and rung through"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt silicone with a dusty touch, soft bends, print none; strands bright tin where bare.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "encoder_lead_5": {
+   "does": "Select of the angle chip.",
+   "without": "No angle: the motor lets go and the brake shuts.",
+   "made": [
+    "bought",
+    "tinned copper strands, very fine",
+    "bunched",
+    "silicone pressed round them",
+    "cured in hot air",
+    "cut to length, ends stripped",
+    "pulled and rung through"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt silicone with a dusty touch, soft bends, print none; strands bright tin where bare.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "encoder_lead_6": {
+   "does": "Ground of the angle chip.",
+   "without": "No angle: the motor lets go and the brake shuts.",
+   "made": [
+    "bought",
+    "tinned copper strands, very fine",
+    "bunched",
+    "silicone pressed round them",
+    "cured in hot air",
+    "cut to length, ends stripped",
+    "pulled and rung through"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt silicone with a dusty touch, soft bends, print none; strands bright tin where bare.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "thermistor_lead_1": {
+   "does": "Joins the winding's sensor to the plug.",
+   "without": "The board sees no temperature and must keep the motor weak.",
+   "made": [
+    "bought",
+    "tinned copper strands, very fine",
+    "bunched",
+    "silicone pressed round them",
+    "cured in hot air",
+    "cut to length, ends stripped",
+    "pulled and rung through"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt silicone with a dusty touch, soft bends, print none; strands bright tin where bare.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "thermistor_lead_2": {
+   "does": "Joins the winding's sensor to the plug.",
+   "without": "The board sees no temperature and must keep the motor weak.",
+   "made": [
+    "bought",
+    "tinned copper strands, very fine",
+    "bunched",
+    "silicone pressed round them",
+    "cured in hot air",
+    "cut to length, ends stripped",
+    "pulled and rung through"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt silicone with a dusty touch, soft bends, print none; strands bright tin where bare.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "encoder_plug": {
+   "does": "Lets the encoder be unplugged.",
+   "without": "No repair without soldering.",
+   "made": [
+    "bought",
+    "polyamide",
+    "injection moulded",
+    "sprue cut off",
+    "looked at"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Even satin from the mould, a hair of a parting line, one small cut mark where the sprue was.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "encoder_contact": {
+   "does": "Carries the encoder's signal.",
+   "without": "No angle.",
+   "made": [
+    "bought",
+    "copper alloy strip",
+    "punched and folded",
+    "nickel, then gold plated",
+    "crimped on the wire",
+    "pull test on a sample"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Pale gold, sheared edges showing copper colour.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "label": {
+   "does": "Says what this is.",
+   "without": "Nothing.",
+   "made": [
+    "polyester film",
+    "punched",
+    "looked at"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Satin film, rounded corners.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "label_print": {
+   "does": "The words on the label.",
+   "without": "Nothing.",
+   "made": [
+    "ink",
+    "printed",
+    "cured",
+    "rubbed with a wet cloth"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Even white or black ink, edges sharp.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "grease_screw": {
+   "does": "Closes the hole through which grease reaches the nut.",
+   "without": "Sawdust and sweat get to the screw.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Deep black with a touch of brown, slightly oily; rolled thread smooth and shining on its crests, socket with a punched floor.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "grease_set": {
+   "does": "Closes the hole through which grease reaches the bearings.",
+   "without": "Grease creeps out, dust in.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Deep black with a touch of brown, slightly oily; rolled thread smooth and shining on its crests, socket with a punched floor.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "trunnion_race": {
+   "does": "Outer half of the ball ring, pressed into the side frame; its dry lining carries the ball.",
+   "without": "Steel turns on the frame's aluminium and eats it.",
+   "made": [
+    "bought",
+    "steel strip with a sintered bronze layer, PTFE rolled in",
+    "bent round the ball, joint closed",
+    "ground outside",
+    "play measured"
+   ],
+   "size": {
+    "from": "published",
+    "note": "GE 12 C: 12 x 22 x 10, outer ring 7 wide, dry; read in the maker's catalogue of plain bearings",
+    "link": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf"
+   },
+   "mass_g": null,
+   "looks": "Dull bronze lining with grey smears of PTFE, one fine closed joint across the ring.",
+   "flex": {
+    "how": "stays bent",
+    "mm": 1.2
+   },
+   "supply": {
+    "as": "bought",
+    "maker": "SKF",
+    "number": "GE 12 C",
+    "link": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf"
+   }
+  }
+ },
+ "steps": [
+  {
+   "id": "kdrive.990",
+   "bench": "knee trunnion ring right",
+   "add": [
+    "kdrive/trunnion_sleeve[0]"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "the shell is closed round it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.991",
+   "bench": "knee trunnion ring right",
+   "add": [
+    "kdrive/trunnion_race[0]"
+   ],
+   "way": "bent",
+   "because": "a sleeve bent round the ball by its maker; what gives: the shell, which closes by about 1.2 mm and stays so",
+   "hand": "by its maker; the ring is bought as one piece",
+   "torque_Nm": null,
+   "why": "the frame's owner presses it into the side frame, right way up either way: it is the same from both sides",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "kdrive.992",
+   "bench": "knee trunnion ring left",
+   "add": [
+    "kdrive/trunnion_sleeve[1]"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "the shell is closed round it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.993",
+   "bench": "knee trunnion ring left",
+   "add": [
+    "kdrive/trunnion_race[1]"
+   ],
+   "way": "bent",
+   "because": "a sleeve bent round the ball by its maker; what gives: the shell, which closes by about 1.2 mm and stays so",
+   "hand": "by its maker; the ring is bought as one piece",
+   "torque_Nm": null,
+   "why": "the frame's owner presses it into the side frame, right way up either way: it is the same from both sides",
+   "source": "a workshop could",
+   "along": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "kdrive.010",
+   "bench": "knee stator",
+   "add": [
+    "kdrive/lamination"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "sheet after sheet on a mandrel, glue between them",
+   "torque_Nm": null,
+   "why": "thin sheets keep the iron cool",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.012",
+   "bench": "knee stator",
+   "add": [
+    "kdrive/slot_liner"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, from one end of the slot",
+   "torque_Nm": null,
+   "why": "paper between wire and iron, so it goes in before the wire",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.014",
+   "bench": "knee stator",
+   "add": [
+    "kdrive/coil"
+   ],
+   "way": "wound",
+   "because": "wire is laid turn by turn through the slot's mouth by hand or needle; what gives: wire d .5 bends round each tooth",
+   "hand": "needle and bone spatula",
+   "torque_Nm": null,
+   "why": "each tooth gets its coil on its paper",
+   "source": "the stator is bought wound: https://www.tq-group.com/filedownloads/files/products/robodrive/drawing/drawing_ilm50x14_rev.0101.pdf"
+  },
+  {
+   "id": "kdrive.015",
+   "bench": "knee stator",
+   "add": [
+    "kdrive/lacing",
+    "kdrive/lace_knot"
+   ],
+   "way": "laid",
+   "because": "cord sewn round the coil ends; what gives: cord d .64 bends",
+   "hand": "curved needle",
+   "torque_Nm": null,
+   "why": "ties the coil ends before the joints are laid on them",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.016",
+   "bench": "knee stator",
+   "add": [
+    "kdrive/star_ring"
+   ],
+   "way": "soldered",
+   "because": "flexible sleeved wires bent to lie on the coil ends, ends crimped; what gives: wire bends to r 20",
+   "hand": "crimping pliers",
+   "torque_Nm": null,
+   "why": "star, as the maker offers it (star-parallel in the data sheet). The far ends only: a near end crimped on here turns that phase round, and the motor jerks",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.018",
+   "bench": "knee stator",
+   "add": [
+    "kdrive/splice"
+   ],
+   "way": "soldered",
+   "because": "crimped on the coil's free wires; what gives: the crimp closes on the wire",
+   "hand": "crimping pliers",
+   "torque_Nm": null,
+   "why": "the leads come later, through the wall",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.020",
+   "bench": "knee stator",
+   "add": [
+    "kdrive/thermistor"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers",
+   "torque_Nm": null,
+   "why": "must touch the copper",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.030",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/can"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "the can stands on its front face",
+   "torque_Nm": null,
+   "why": "everything goes in from behind",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.032",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/stator_spacer"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pushed down to the shoulder",
+   "torque_Nm": null,
+   "why": "sets the stator's place",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.034",
+   "bench": "knee drive",
+   "add": [
+    "bench:knee stator"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "can warmed, stator lowered on a mandrel, glue thin on the bore",
+   "torque_Nm": null,
+   "why": "glue carries the motor's torque and heat into the can",
+   "source": "glued stator: a workshop could; the maker's drawing gives d 50 js8 for the seat: https://www.tq-group.com/filedownloads/files/products/robodrive/drawing/drawing_ilm50x14_rev.0101.pdf",
+   "tails": {
+    "pieces": [
+     "kdrive/thermistor_lead_1",
+     "kdrive/thermistor_lead_2"
+    ],
+    "because": "rolled up inside the bore, drawn out through the grommet afterwards"
+   }
+  },
+  {
+   "id": "kdrive.205",
+   "bench": "knee stator",
+   "add": [
+    "kdrive/thermistor_lead_1",
+    "kdrive/thermistor_lead_2"
+   ],
+   "way": "soldered",
+   "because": "fine soft leads soldered to the sensor, rolled up until the stator is in; what gives: the lead, soft, d under 2, bends",
+   "hand": "iron, tweezers",
+   "torque_Nm": null,
+   "why": "before the resin buries the sensor",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.036",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/phase_grommet"
+   ],
+   "way": "bent",
+   "because": "rubber, pressed through its slot from outside; what gives: its lip, .85 a side, folds",
+   "hand": "blunt pliers",
+   "torque_Nm": null,
+   "why": "before the leads",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.037",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/phase_lead_1",
+    "kdrive/phase_lead_2",
+    "kdrive/phase_lead_3"
+   ],
+   "way": "bent",
+   "because": "soft leads threaded through the grommet and crimped to the splices; what gives: the lead, soft, d under 2, bends",
+   "hand": "long tweezers",
+   "torque_Nm": null,
+   "why": "with the can still open behind",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.379",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/stator_resin"
+   ],
+   "way": "poured",
+   "because": "poured from behind under vacuum round a greased mandrel, left to set, mandrel pushed out; what gives: liquid until cured",
+   "tool": {
+    "name": "syringe",
+    "d": 16,
+    "l": 170,
+    "tip": {
+     "d": 1.5,
+     "l": 100
+    },
+    "at": "part"
+   },
+   "hand": "syringe with a long needle",
+   "torque_Nm": null,
+   "why": "after the leads are joined; it also fills the thin gap between stator and can",
+   "source": "the real stator is moulded: burr marked on https://www.tq-group.com/filedownloads/files/products/robodrive/drawing/drawing_ilm50x14_rev.0101.pdf"
+  },
+  {
+   "id": "kdrive.050",
+   "bench": "knee neck",
+   "add": [
+    "kdrive/upper"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "stands on its flange, mouth up",
+   "torque_Nm": null,
+   "why": "bearings come in from the mouth",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.051",
+   "bench": "knee neck",
+   "add": [
+    "kdrive/sight"
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "suction cup",
+    "d": 3.6,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "clear glue on the edge",
+   "torque_Nm": null,
+   "why": "while the neck is empty and can be wiped inside",
+   "source": "a workshop could",
+   "along_own": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "kdrive.052",
+   "bench": "knee neck",
+   "add": [
+    "kdrive/washer_housing"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 25,
+    "l": 190,
+    "at": "head",
+    "bore": 13
+   },
+   "hand": "on a stick through the mouth",
+   "torque_Nm": null,
+   "why": "on the lip",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.053",
+   "bench": "knee neck",
+   "add": [
+    "bench:knee needles"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 25,
+    "l": 190,
+    "at": "part",
+    "bore": 13
+   },
+   "hand": "on a stick, greased",
+   "torque_Nm": null,
+   "why": "carries the push",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.0521",
+   "bench": "knee needles",
+   "add": [
+    "kdrive/needle_cage"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "flat",
+   "torque_Nm": null,
+   "why": "cage first",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.054",
+   "bench": "knee neck",
+   "add": [
+    "kdrive/washer_shaft"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 25,
+    "l": 190,
+    "at": "head",
+    "bore": 13
+   },
+   "hand": "on a stick",
+   "torque_Nm": null,
+   "why": "closes the needle bearing",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.055",
+   "bench": "knee neck",
+   "add": [
+    "kdrive/bearing_shim"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 13.6,
+    "l": 190,
+    "at": "head",
+    "bore": 10.2
+   },
+   "hand": "thickness chosen after measuring",
+   "torque_Nm": null,
+   "why": "sets the play",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.0522",
+   "bench": "knee needles",
+   "add": [
+    "kdrive/needle"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, each into its pocket, grease holds it",
+   "torque_Nm": null,
+   "why": "after the cage, whose pockets space them",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.056",
+   "bench": "knee pull bearing",
+   "add": [
+    "kdrive/pull_inner"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "ring stands on its high shoulder",
+   "torque_Nm": null,
+   "why": "base of the bearing: everything goes round it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.057",
+   "bench": "knee pull bearing",
+   "add": [
+    "kdrive/pull_cage"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "before the balls, its pockets space them",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.058",
+   "bench": "knee pull bearing",
+   "add": [
+    "kdrive/pull_ball"
+   ],
+   "along": [
+    [
+     0.0,
+     -1.0,
+     -0.0
+    ],
+    [
+     0.540531,
+     -0.841254,
+     0.010911
+    ],
+    [
+     0.909447,
+     -0.415415,
+     0.018357
+    ],
+    [
+     0.98962,
+     0.142315,
+     0.019976
+    ],
+    [
+     0.755596,
+     0.654861,
+     0.015252
+    ],
+    [
+     0.281675,
+     0.959493,
+     0.005686
+    ],
+    [
+     -0.281675,
+     0.959493,
+     -0.005686
+    ],
+    [
+     -0.755596,
+     0.654861,
+     -0.015252
+    ],
+    [
+     -0.98962,
+     0.142315,
+     -0.019976
+    ],
+    [
+     -0.909447,
+     -0.415415,
+     -0.018357
+    ],
+    [
+     -0.540531,
+     -0.841254,
+     -0.010911
+    ]
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers; each ball from outside through its pocket, grease holds it",
+   "torque_Nm": null,
+   "why": "before the outer ring closes the pockets",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.059",
+   "bench": "knee pull bearing",
+   "add": [
+    "kdrive/pull_outer"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers; its open side goes over the balls",
+   "torque_Nm": null,
+   "why": "last: it has no shoulder on that side, so it passes the balls without force",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.060",
+   "bench": "knee neck",
+   "add": [
+    "bench:knee pull bearing"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 21.8,
+    "l": 190,
+    "at": "part",
+    "bore": 10.2
+   },
+   "hand": "the open side of the outer ring to the back: arrow on the ring to the knee",
+   "torque_Nm": null,
+   "why": "wrong way round it does not hold the pull",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.061",
+   "bench": "knee neck",
+   "add": [
+    "kdrive/bearing_sleeve"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 25.5,
+    "l": 190,
+    "at": "head",
+    "bore": 22.2
+   },
+   "hand": "pushed over the bearing",
+   "torque_Nm": null,
+   "why": "centres it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.062",
+   "bench": "knee neck",
+   "add": [
+    "kdrive/bearing_nut"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "four tooth socket, long",
+    "d": 26,
+    "l": 200,
+    "at": "head",
+    "bore": 20
+   },
+   "hand": "socket on a straight handle, down the empty neck; a drop of thread locking glue on the last turns",
+   "torque_Nm": 15,
+   "why": "holds the bearing in the neck",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.070",
+   "bench": "knee nut",
+   "add": [
+    "kdrive/nut"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "lies in a V block",
+   "torque_Nm": null,
+   "why": "starts the moving part",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.071",
+   "bench": "knee nut",
+   "add": [
+    "kdrive/nut_wiper"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "into its pocket in the nut",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.072",
+   "bench": "knee screw",
+   "add": [
+    "kdrive/screw"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "stands in a soft vice, thread up",
+   "torque_Nm": null,
+   "why": "nut and balls go on it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.073",
+   "bench": "knee screw",
+   "add": [
+    "bench:knee nut"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "slid over the thread, no balls yet",
+   "torque_Nm": null,
+   "why": "room for the balls between the two grooves",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.074",
+   "bench": "knee screw",
+   "add": [
+    "kdrive/ball"
+   ],
+   "way": "laid",
+   "because": "fed one after another through the hole of the return tube while the screw is turned",
+   "hand": "tweezers, sticky grease",
+   "torque_Nm": null,
+   "why": "fills the track",
+   "source": "https://patents.google.com/patent/US4597305A/en",
+   "track": "18 balls in the closed way of nut, screw and return tube"
+  },
+  {
+   "id": "kdrive.075",
+   "bench": "knee return",
+   "add": [
+    "kdrive/return_tube"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "held mouth up",
+   "torque_Nm": null,
+   "why": "gets its balls first",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.076",
+   "bench": "knee return",
+   "add": [
+    "kdrive/ball_return"
+   ],
+   "way": "laid",
+   "because": "rolled into the tube, grease keeps them",
+   "hand": "tweezers",
+   "torque_Nm": null,
+   "why": "the row must be closed when the tube goes on",
+   "source": "a workshop could",
+   "track": "12 balls in the return tube, open at both ends"
+  },
+  {
+   "id": "kdrive.077",
+   "bench": "knee screw",
+   "add": [
+    "bench:knee return"
+   ],
+   "along": [
+    0.999796,
+    0.0,
+    0.020181
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push stick",
+    "d": 5,
+    "l": 80,
+    "at": "part"
+   },
+   "hand": "a drop of thread glue; its two ends reach into the track",
+   "torque_Nm": null,
+   "why": "closes the ball path",
+   "source": "https://patents.google.com/patent/US2380662A/en"
+  },
+  {
+   "id": "kdrive.080",
+   "bench": "knee screw",
+   "add": [
+    "kdrive/push_tube"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "strap spanner on tube and nut",
+   "torque_Nm": 20,
+   "why": "outside the neck the nut can still be held",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.082",
+   "bench": "knee screw",
+   "add": [
+    "kdrive/tube_set"
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "hex driver 1.3",
+    "d": 2.4,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "driver",
+   "torque_Nm": 0.4,
+   "why": "stops creep",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "kdrive.084",
+   "bench": "knee neck",
+   "add": [
+    "bench:knee screw"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "lowered through bearing and lip",
+   "torque_Nm": null,
+   "why": "shoulder comes to rest on the bearing's inner ring",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.090",
+   "bench": "knee gland",
+   "add": [
+    "kdrive/gland"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "on the bench",
+   "torque_Nm": null,
+   "why": "seals go in from both sides",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.091",
+   "bench": "knee gland",
+   "add": [
+    "kdrive/rod_seal",
+    "kdrive/wiper"
+   ],
+   "way": "bent",
+   "because": "rubber lips folded in; what gives: its lip, .4, folds",
+   "hand": "fingers, grease",
+   "torque_Nm": null,
+   "why": "lips face outwards",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.092",
+   "bench": "knee gland",
+   "add": [
+    "kdrive/gland_clip"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "bent",
+   "because": "spring ring squeezed into its groove; what gives: closes by .5 in radius to pass the edge",
+   "hand": "ring pliers",
+   "torque_Nm": null,
+   "why": "keeps seal and wiper",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.093",
+   "bench": "knee gland",
+   "add": [
+    "kdrive/guide_ring"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers; the ring is slit",
+   "torque_Nm": null,
+   "why": "carries the tube",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.094",
+   "bench": "knee gland",
+   "add": [
+    "kdrive/gland_oring"
+   ],
+   "way": "bent",
+   "because": "rubber, laid in its groove with grease; what gives: squeezed .22 when closed",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "before the cap goes on",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.095",
+   "bench": "knee neck",
+   "add": [
+    "bench:knee gland"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 35,
+    "l": 120,
+    "at": "part",
+    "bore": 23
+   },
+   "hand": "slid over the tube with a thin sleeve over its edge",
+   "torque_Nm": null,
+   "why": "the eye would not pass through it later",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.096",
+   "bench": "knee neck",
+   "add": [
+    "kdrive/gland_screw"
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "hex driver 1.3, long",
+    "d": 3.6,
+    "l": 150,
+    "at": "head"
+   },
+   "hand": "driver, crosswise",
+   "torque_Nm": 0.3,
+   "why": "closes the neck",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "kdrive.097",
+   "bench": "knee rod eye",
+   "add": [
+    "kdrive/eye"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "on the bench",
+   "torque_Nm": null,
+   "why": "takes the knee's pin",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.098",
+   "bench": "knee rod eye",
+   "add": [
+    "kdrive/eye_bush"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "press pin",
+    "d": 12,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "pressed by thumb, slit to slit",
+   "torque_Nm": null,
+   "why": "split, so that the clamp closes it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.099",
+   "bench": "knee rod eye",
+   "add": [
+    "kdrive/eye_clamp"
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "hex driver 1.5",
+    "d": 3.8,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "loose until the knee's pin is in",
+   "torque_Nm": 0.35,
+   "why": "closes the eye",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "kdrive.100",
+   "bench": "knee neck",
+   "add": [
+    "bench:knee rod eye"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "turned until the cross holes meet",
+   "torque_Nm": null,
+   "why": "after the gland",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.101",
+   "bench": "knee neck",
+   "add": [
+    "kdrive/eye_pin"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "drift",
+    "d": 2.8,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "drift and small hammer",
+   "torque_Nm": null,
+   "why": "holds the eye against pull",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.102",
+   "bench": "knee neck",
+   "add": [
+    "kdrive/grease_screw"
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "hex key 2",
+    "d": 5.8,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "first grease: knee eye pulled in 2.3 mm, so that the nut's hole stands behind the neck's; blunt needle 1.5 into the nut's hole, a third of the free room in the nut, nut run twice along its way; then the screw, finger tight and a touch",
+   "torque_Nm": 0.3,
+   "why": "after the first grease; yearly place for the needle, seen from the leg's rear",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "kdrive.103",
+   "bench": "knee neck",
+   "add": [
+    "kdrive/grease_set"
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "hex driver 1.3",
+    "d": 2.4,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "blunt needle against the hole, .1 ml of grease pressed in while the screw is turned; then the set screw",
+   "torque_Nm": 0.4,
+   "why": "after both bearings lie in the neck",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "kdrive.110",
+   "bench": "knee neck",
+   "add": [
+    "kdrive/flange_oring"
+   ],
+   "way": "bent",
+   "because": "rubber, stretched into its groove; what gives: stretches 1.6 %, squeezed .38 by the can",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "before the halves meet",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.111",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/flange_dowel"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed in flush",
+   "torque_Nm": null,
+   "why": "sets the halves true",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.112",
+   "bench": "knee drive",
+   "add": [
+    "bench:knee neck"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "the screw's tail goes through the empty stator",
+   "torque_Nm": null,
+   "why": "the order is our choice",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.113",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/flange_screw"
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "hex key 2.5",
+    "d": 3,
+    "l": 110,
+    "at": "head"
+   },
+   "hand": "long key, crosswise",
+   "torque_Nm": 1.3,
+   "why": "joins the halves",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "kdrive.120",
+   "bench": "knee rotor",
+   "add": [
+    "kdrive/back_iron"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "on a mandrel",
+   "torque_Nm": null,
+   "why": "the magnets sit on it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.121",
+   "bench": "knee rotor",
+   "add": [
+    "kdrive/magnet"
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push strip",
+    "d": 1.1,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "slid along the iron between plastic combs, poles by turns; glue .05",
+   "torque_Nm": null,
+   "why": "they pull and push each other: slid in from the end, never dropped on",
+   "source": "https://patents.google.com/patent/US7116026B2/en",
+   "along_own": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "kdrive.122",
+   "bench": "knee rotor",
+   "add": [
+    "kdrive/hub"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "glued, 0.02 slip",
+   "torque_Nm": null,
+   "why": "its rim at the front is the stop",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.130",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/hub_spacer"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 11.6,
+    "l": 120,
+    "at": "head",
+    "bore": 10.2
+   },
+   "hand": "over the screw's tail",
+   "torque_Nm": null,
+   "why": "through the needles",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.131",
+   "bench": "knee drive",
+   "add": [
+    "bench:knee rotor"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "guide rod with push sleeve",
+    "d": 28,
+    "l": 110,
+    "at": "part",
+    "bore": 17
+   },
+   "hand": "screwed to a guide rod that is longer than the magnets' reach, so that it cannot snap sideways",
+   "torque_Nm": null,
+   "why": "the magnets pull at the iron all the way in",
+   "source": "https://patents.google.com/patent/US6577036B2/en"
+  },
+  {
+   "id": "kdrive.132",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/taper_sleeve"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 16,
+    "l": 110,
+    "at": "head",
+    "bore": 10.2
+   },
+   "hand": "slot to the mark",
+   "torque_Nm": null,
+   "why": "grips when the nut presses",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.133",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/tab_washer"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 20,
+    "l": 110,
+    "at": "part",
+    "bore": 13.2
+   },
+   "hand": "tongue into the slot",
+   "torque_Nm": null,
+   "why": "before the nut",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.134",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/lock_nut"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "four tooth socket, hollow",
+    "d": 16.6,
+    "l": 140,
+    "at": "head",
+    "bore": 11
+   },
+   "hand": "socket on a torque handle over the screw's tail, before the brake is in; screw held by its hollow end",
+   "torque_Nm": 8,
+   "why": "presses the taper, which holds the rotor; no torque runs through the nut itself. Then one tab is bent into a slot",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.140",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/disc_ring"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "bent",
+   "because": "spring ring opened over the shaft; what gives: opens by .3 in radius to pass the shaft",
+   "hand": "ring pliers",
+   "torque_Nm": null,
+   "why": "front stop of the hub",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.141",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/disc_key"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push rod",
+    "d": 1.6,
+    "l": 90,
+    "at": "head"
+   },
+   "hand": "slid along its slot, which is open behind",
+   "torque_Nm": null,
+   "why": "before its hub; the brake's torque goes through this key, not through a nut as in the parent leg",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.142",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/disc_carrier"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 12,
+    "l": 90,
+    "at": "head",
+    "bore": 8.2
+   },
+   "hand": "over the key",
+   "torque_Nm": null,
+   "why": "turns with the shaft",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.143",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/rear_sleeve"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 10,
+    "l": 90,
+    "at": "head",
+    "bore": 8.2
+   },
+   "hand": "on the shaft",
+   "torque_Nm": null,
+   "why": "holds the hub",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.150",
+   "bench": "brake",
+   "add": [
+    "kdrive/brake_plate"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "lies face up",
+   "torque_Nm": null,
+   "why": "the brake is stacked on it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.151",
+   "bench": "brake",
+   "add": [
+    "kdrive/release_washer"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "grease keeps it",
+   "torque_Nm": null,
+   "why": "the ring turns on it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.152",
+   "bench": "brake",
+   "add": [
+    "kdrive/release_ring"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "lobes to the marks",
+   "torque_Nm": null,
+   "why": "before armature and balls",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.153",
+   "bench": "brake",
+   "add": [
+    "kdrive/brake_spacer"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "over a dummy screw",
+   "torque_Nm": null,
+   "why": "set the gap",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.154",
+   "bench": "brake",
+   "add": [
+    "kdrive/friction_disc"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "clean gloves: no grease",
+   "torque_Nm": null,
+   "why": "grease takes three quarters of the grip",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.155",
+   "bench": "brake",
+   "add": [
+    "kdrive/release_ball"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers; when the brake is closed the pin must turn freely over 2 mm of cable: that play is what the lining may wear",
+   "torque_Nm": null,
+   "why": "on the ramps",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.156",
+   "bench": "brake",
+   "add": [
+    "kdrive/armature"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "level",
+   "torque_Nm": null,
+   "why": "closes the ramps",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.157",
+   "bench": "knee brake magnet",
+   "add": [
+    "kdrive/brake_body"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "groove up",
+   "torque_Nm": null,
+   "why": "holds coil and springs",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.158",
+   "bench": "knee brake magnet",
+   "add": [
+    "kdrive/brake_coil"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 38,
+    "l": 60,
+    "at": "head",
+    "bore": 27
+   },
+   "hand": "wound on a former first",
+   "torque_Nm": null,
+   "why": "the pull that opens the brake",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.159",
+   "bench": "knee brake magnet",
+   "add": [
+    "kdrive/brake_potting"
+   ],
+   "way": "poured",
+   "because": "resin poured on the coil; what gives: liquid until cured",
+   "tool": {
+    "name": "syringe",
+    "d": 10,
+    "l": 80,
+    "tip": {
+     "d": 1,
+     "l": 25
+    },
+    "at": "part"
+   },
+   "hand": "syringe",
+   "torque_Nm": null,
+   "why": "holds the coil",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.1595",
+   "bench": "knee brake magnet",
+   "add": [
+    "kdrive/brake_shim"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "a trace of glue on the inner pole, weighed down until it sets",
+   "torque_Nm": null,
+   "why": "sets the holding gap; after the resin, before the springs stand in its holes",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.160",
+   "bench": "knee brake magnet",
+   "add": [
+    "kdrive/brake_spring"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, grease keeps them",
+   "torque_Nm": null,
+   "why": "six",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.1605",
+   "bench": "knee brake magnet",
+   "add": [
+    "kdrive/brake_spring_inner"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, one into each outer spring",
+   "torque_Nm": null,
+   "why": "six, wound the other way",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.161",
+   "bench": "brake",
+   "add": [
+    "bench:knee brake magnet"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed down against the springs by a small press",
+   "torque_Nm": null,
+   "why": "the springs give 330 N",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.162",
+   "bench": "brake",
+   "add": [
+    "kdrive/brake_screw"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "hex key 2.5",
+    "d": 3,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "key, still in the press",
+   "torque_Nm": 0.5,
+   "why": "closes the brake",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.170",
+   "bench": "knee drive",
+   "add": [
+    "bench:brake"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "turned until the hexagons slip into each other; the brake is powered so that the disc is free",
+   "torque_Nm": null,
+   "why": "onto the hub and the shaft",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.171",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/brake_mount"
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "hex driver 1.5",
+    "d": 4.4,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "driver",
+   "torque_Nm": 0.4,
+   "why": "carry the brake's torque",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "kdrive.1721",
+   "bench": "knee rear bearing",
+   "add": [
+    "kdrive/rear_outer ring"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "by its maker, flat on a plate",
+   "torque_Nm": null,
+   "why": "base of the bearing",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.172201",
+   "bench": "knee rear bearing",
+   "add": [
+    "kdrive/rear_inner ring"
+   ],
+   "along": [
+    0.020181,
+    -0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "offset": [
+    0.54713,
+    -1.32115,
+    0.01104
+   ],
+   "held": {
+    "until": "kdrive.172232",
+    "by": "the maker's jig"
+   },
+   "hand": "by its maker, laid in aside until the shoulders touch",
+   "torque_Nm": null,
+   "why": "leaves a crescent as wide as a ball on the other side",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.172202",
+   "bench": "knee rear bearing",
+   "add": [
+    "kdrive/rear_ball[5]"
+   ],
+   "along": [
+    0.020181,
+    -0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "turned": {
+    "pivot": [
+     -29.0979,
+     0.0,
+     263.3091
+    ],
+    "axis": [
+     -0.020181,
+     0.0,
+     0.999796
+    ],
+    "deg": 157.5
+   },
+   "offset": [
+    0.27548,
+    -0.66519,
+    0.00556
+   ],
+   "held": {
+    "until": "kdrive.172232",
+    "by": "the grease in the groove"
+   },
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "through the crescent, the outermost first",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.172203",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_ball[5]",
+   "by": [
+    -0.27548,
+    0.66519,
+    -0.00556
+   ],
+   "hand": "a peg pushes it out",
+   "why": "into the groove"
+  },
+  {
+   "id": "kdrive.172204",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_ball[5]",
+   "pivot": [
+    -29.0979,
+    0.0,
+    263.3091
+   ],
+   "axis": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "deg": -81.55,
+   "hand": "a peg rolls it along the groove",
+   "why": "makes room for the next"
+  },
+  {
+   "id": "kdrive.172205",
+   "bench": "knee rear bearing",
+   "add": [
+    "kdrive/rear_ball[4]"
+   ],
+   "along": [
+    0.020181,
+    -0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "turned": {
+    "pivot": [
+     -29.0979,
+     0.0,
+     263.3091
+    ],
+    "axis": [
+     -0.020181,
+     0.0,
+     0.999796
+    ],
+    "deg": -157.5
+   },
+   "offset": [
+    0.27548,
+    -0.66519,
+    0.00556
+   ],
+   "held": {
+    "until": "kdrive.172232",
+    "by": "the grease in the groove"
+   },
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "next ball",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.172206",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_ball[4]",
+   "by": [
+    -0.27548,
+    0.66519,
+    -0.00556
+   ],
+   "hand": "a peg pushes it out",
+   "why": "into the groove"
+  },
+  {
+   "id": "kdrive.172207",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_ball[4]",
+   "pivot": [
+    -29.0979,
+    0.0,
+    263.3091
+   ],
+   "axis": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "deg": 81.55,
+   "hand": "a peg rolls it along the groove",
+   "why": "makes room for the next"
+  },
+  {
+   "id": "kdrive.172208",
+   "bench": "knee rear bearing",
+   "add": [
+    "kdrive/rear_ball[6]"
+   ],
+   "along": [
+    0.020181,
+    -0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "turned": {
+    "pivot": [
+     -29.0979,
+     0.0,
+     263.3091
+    ],
+    "axis": [
+     -0.020181,
+     0.0,
+     0.999796
+    ],
+    "deg": 112.5
+   },
+   "offset": [
+    0.27548,
+    -0.66519,
+    0.00556
+   ],
+   "held": {
+    "until": "kdrive.172232",
+    "by": "the grease in the groove"
+   },
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "next ball",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.172209",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_ball[6]",
+   "by": [
+    -0.27548,
+    0.66519,
+    -0.00556
+   ],
+   "hand": "a peg pushes it out",
+   "why": "into the groove"
+  },
+  {
+   "id": "kdrive.172210",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_ball[6]",
+   "pivot": [
+    -29.0979,
+    0.0,
+    263.3091
+   ],
+   "axis": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "deg": -58.25,
+   "hand": "a peg rolls it along the groove",
+   "why": "makes room for the next"
+  },
+  {
+   "id": "kdrive.172211",
+   "bench": "knee rear bearing",
+   "add": [
+    "kdrive/rear_ball[3]"
+   ],
+   "along": [
+    0.020181,
+    -0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "turned": {
+    "pivot": [
+     -29.0979,
+     0.0,
+     263.3091
+    ],
+    "axis": [
+     -0.020181,
+     0.0,
+     0.999796
+    ],
+    "deg": -112.5
+   },
+   "offset": [
+    0.27548,
+    -0.66519,
+    0.00556
+   ],
+   "held": {
+    "until": "kdrive.172232",
+    "by": "the grease in the groove"
+   },
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "next ball",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.172212",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_ball[3]",
+   "by": [
+    -0.27548,
+    0.66519,
+    -0.00556
+   ],
+   "hand": "a peg pushes it out",
+   "why": "into the groove"
+  },
+  {
+   "id": "kdrive.172213",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_ball[3]",
+   "pivot": [
+    -29.0979,
+    0.0,
+    263.3091
+   ],
+   "axis": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "deg": 58.25,
+   "hand": "a peg rolls it along the groove",
+   "why": "makes room for the next"
+  },
+  {
+   "id": "kdrive.172214",
+   "bench": "knee rear bearing",
+   "add": [
+    "kdrive/rear_ball[7]"
+   ],
+   "along": [
+    0.020181,
+    -0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "turned": {
+    "pivot": [
+     -29.0979,
+     0.0,
+     263.3091
+    ],
+    "axis": [
+     -0.020181,
+     0.0,
+     0.999796
+    ],
+    "deg": 67.5
+   },
+   "offset": [
+    0.27548,
+    -0.66519,
+    0.00556
+   ],
+   "held": {
+    "until": "kdrive.172232",
+    "by": "the grease in the groove"
+   },
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "next ball",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.172215",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_ball[7]",
+   "by": [
+    -0.27548,
+    0.66519,
+    -0.00556
+   ],
+   "hand": "a peg pushes it out",
+   "why": "into the groove"
+  },
+  {
+   "id": "kdrive.172216",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_ball[7]",
+   "pivot": [
+    -29.0979,
+    0.0,
+    263.3091
+   ],
+   "axis": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "deg": -34.95,
+   "hand": "a peg rolls it along the groove",
+   "why": "makes room for the next"
+  },
+  {
+   "id": "kdrive.172217",
+   "bench": "knee rear bearing",
+   "add": [
+    "kdrive/rear_ball[2]"
+   ],
+   "along": [
+    0.020181,
+    -0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "turned": {
+    "pivot": [
+     -29.0979,
+     0.0,
+     263.3091
+    ],
+    "axis": [
+     -0.020181,
+     0.0,
+     0.999796
+    ],
+    "deg": -67.5
+   },
+   "offset": [
+    0.27548,
+    -0.66519,
+    0.00556
+   ],
+   "held": {
+    "until": "kdrive.172232",
+    "by": "the grease in the groove"
+   },
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "next ball",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.172218",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_ball[2]",
+   "by": [
+    -0.27548,
+    0.66519,
+    -0.00556
+   ],
+   "hand": "a peg pushes it out",
+   "why": "into the groove"
+  },
+  {
+   "id": "kdrive.172219",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_ball[2]",
+   "pivot": [
+    -29.0979,
+    0.0,
+    263.3091
+   ],
+   "axis": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "deg": 34.95,
+   "hand": "a peg rolls it along the groove",
+   "why": "makes room for the next"
+  },
+  {
+   "id": "kdrive.172220",
+   "bench": "knee rear bearing",
+   "add": [
+    "kdrive/rear_ball[0]"
+   ],
+   "along": [
+    0.020181,
+    -0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "turned": {
+    "pivot": [
+     -29.0979,
+     0.0,
+     263.3091
+    ],
+    "axis": [
+     -0.020181,
+     0.0,
+     0.999796
+    ],
+    "deg": 10.85
+   },
+   "offset": [
+    0.1355,
+    -0.70713,
+    0.00274
+   ],
+   "held": {
+    "until": "kdrive.172232",
+    "by": "the grease in the groove"
+   },
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "next ball",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.172221",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_ball[0]",
+   "by": [
+    -0.1355,
+    0.70713,
+    -0.00274
+   ],
+   "hand": "a peg pushes it out",
+   "why": "into the groove"
+  },
+  {
+   "id": "kdrive.172222",
+   "bench": "knee rear bearing",
+   "add": [
+    "kdrive/rear_ball[1]"
+   ],
+   "along": [
+    0.020181,
+    -0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "turned": {
+    "pivot": [
+     -29.0979,
+     0.0,
+     263.3091
+    ],
+    "axis": [
+     -0.020181,
+     0.0,
+     0.999796
+    ],
+    "deg": -10.85
+   },
+   "offset": [
+    0.4041,
+    -0.59585,
+    0.00816
+   ],
+   "held": {
+    "until": "kdrive.172232",
+    "by": "the grease in the groove"
+   },
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "next ball",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.172223",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_ball[1]",
+   "by": [
+    -0.4041,
+    0.59585,
+    -0.00816
+   ],
+   "hand": "a peg pushes it out",
+   "why": "into the groove"
+  },
+  {
+   "id": "kdrive.172224",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_inner ring[0]",
+   "by": [
+    -0.54713,
+    1.32115,
+    -0.01104
+   ],
+   "hand": "pressed to the middle",
+   "why": "the last ball is in; now the ring can no longer leave"
+  },
+  {
+   "id": "kdrive.172225",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_ball[5]",
+   "pivot": [
+    -29.0979,
+    0.0,
+    263.3091
+   ],
+   "axis": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "deg": -75.95,
+   "hand": "a comb with a peg for each ball",
+   "why": "spread evenly, so that the cage fits"
+  },
+  {
+   "id": "kdrive.172226",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_ball[4]",
+   "pivot": [
+    -29.0979,
+    0.0,
+    263.3091
+   ],
+   "axis": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "deg": 75.95,
+   "hand": "a comb with a peg for each ball",
+   "why": "spread evenly, so that the cage fits"
+  },
+  {
+   "id": "kdrive.172227",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_ball[6]",
+   "pivot": [
+    -29.0979,
+    0.0,
+    263.3091
+   ],
+   "axis": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "deg": -54.25,
+   "hand": "a comb with a peg for each ball",
+   "why": "spread evenly, so that the cage fits"
+  },
+  {
+   "id": "kdrive.172228",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_ball[3]",
+   "pivot": [
+    -29.0979,
+    0.0,
+    263.3091
+   ],
+   "axis": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "deg": 54.25,
+   "hand": "a comb with a peg for each ball",
+   "why": "spread evenly, so that the cage fits"
+  },
+  {
+   "id": "kdrive.172229",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_ball[7]",
+   "pivot": [
+    -29.0979,
+    0.0,
+    263.3091
+   ],
+   "axis": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "deg": -32.55,
+   "hand": "a comb with a peg for each ball",
+   "why": "spread evenly, so that the cage fits"
+  },
+  {
+   "id": "kdrive.172230",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_ball[2]",
+   "pivot": [
+    -29.0979,
+    0.0,
+    263.3091
+   ],
+   "axis": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "deg": 32.55,
+   "hand": "a comb with a peg for each ball",
+   "why": "spread evenly, so that the cage fits"
+  },
+  {
+   "id": "kdrive.172231",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_ball[0]",
+   "pivot": [
+    -29.0979,
+    0.0,
+    263.3091
+   ],
+   "axis": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "deg": -10.85,
+   "hand": "a comb with a peg for each ball",
+   "why": "spread evenly, so that the cage fits"
+  },
+  {
+   "id": "kdrive.172232",
+   "bench": "knee rear bearing",
+   "move": "kdrive/rear_ball[1]",
+   "pivot": [
+    -29.0979,
+    0.0,
+    263.3091
+   ],
+   "axis": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "deg": 10.85,
+   "hand": "a comb with a peg for each ball",
+   "why": "spread evenly, so that the cage fits"
+  },
+  {
+   "id": "kdrive.1724",
+   "bench": "knee rear bearing",
+   "add": [
+    "kdrive/rear_cage"
+   ],
+   "along": [
+    [
+     0.020181,
+     0.0,
+     -0.999796
+    ],
+    [
+     -0.020181,
+     0.0,
+     0.999796
+    ]
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "d": 13,
+    "l": 60,
+    "at": "part",
+    "bore": 10.7,
+    "name": "ring punch"
+   },
+   "hand": "by its maker, one half from each side, joined by glue",
+   "torque_Nm": null,
+   "why": "keeps the balls apart, so that the rings can not part again",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.1725",
+   "bench": "knee rear bearing",
+   "add": [
+    "kdrive/rear_shield"
+   ],
+   "along": [
+    [
+     0.020181,
+     0.0,
+     -0.999796
+    ],
+    [
+     -0.020181,
+     0.0,
+     0.999796
+    ]
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "d": 13,
+    "l": 60,
+    "at": "part",
+    "bore": 10.7,
+    "name": "ring punch"
+   },
+   "hand": "by its maker, pressed in, one each side",
+   "torque_Nm": null,
+   "why": "last: keeps dust off",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.172",
+   "bench": "knee drive",
+   "add": [
+    "bench:knee rear bearing"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed on both rings with a tube",
+   "torque_Nm": null,
+   "why": "centres the tail",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.173",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/release_pin"
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "pin spanner",
+    "d": 6,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "through the slot in the can",
+   "torque_Nm": 0.5,
+   "why": "reaches the ring only when the brake is in",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "kdrive.174",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/release_stop"
+   ],
+   "along": [
+    0.776987,
+    -0.62932,
+    0.015684
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "holds the sheath",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.175",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/release_stop_screw"
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "hex driver 1.3",
+    "d": 3.8,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "driver",
+   "torque_Nm": 0.25,
+   "why": "holds the stop",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "kdrive.176",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/release_spring"
+   ],
+   "along": [
+    0.999796,
+    0.0,
+    0.020181
+   ],
+   "way": "bent",
+   "because": "squeezed between stop and pin; what gives: shortens by about 1",
+   "hand": "tweezers",
+   "torque_Nm": null,
+   "why": "brings the ring back",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.180",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/brake_grommet"
+   ],
+   "way": "bent",
+   "because": "rubber, pressed through its slot; what gives: its lip, .85 a side, folds",
+   "hand": "pliers",
+   "torque_Nm": null,
+   "why": "guards the leads",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.181",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/brake_bracket"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "carries the plug",
+   "source": "a workshop could",
+   "along": [
+    -0.653986,
+    0.756391,
+    -0.013201
+   ]
+  },
+  {
+   "id": "kdrive.182",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/brake_bracket_screw"
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "hex driver 1.3",
+    "d": 3.8,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "driver",
+   "torque_Nm": 0.2,
+   "why": "holds the bracket",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "kdrive.183",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/brake_lead_1",
+    "kdrive/brake_lead_2"
+   ],
+   "way": "bent",
+   "because": "soft leads of the coil threaded out through the grommet, then up through the bracket; what gives: the lead, soft, d under 2, bends",
+   "hand": "hook",
+   "torque_Nm": null,
+   "why": "after the stiff bracket, which could not pass them",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.190",
+   "bench": "knee magnet",
+   "add": [
+    "kdrive/magnet_cup"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "on the bench",
+   "torque_Nm": null,
+   "why": "keeps the magnet off the steel shaft",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.191",
+   "bench": "knee magnet",
+   "add": [
+    "kdrive/encoder_magnet"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "glued; its mark set against the rotor's mark in a jig",
+   "torque_Nm": null,
+   "why": "nine degrees out and the motor has no torque",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.192",
+   "bench": "knee drive",
+   "add": [
+    "bench:knee magnet"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "glued into the shaft; the angle is then measured by the board and stored",
+   "torque_Nm": null,
+   "why": "the angle it is glued at gives the torque",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.193",
+   "bench": "knee encoder",
+   "add": [
+    "kdrive/encoder_board"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "carries the chip",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.194",
+   "bench": "knee encoder",
+   "add": [
+    "kdrive/encoder_chip"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "placed by machine",
+   "torque_Nm": null,
+   "why": "it must stand over the middle",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.195",
+   "bench": "knee encoder",
+   "add": [
+    "kdrive/chip_leg"
+   ],
+   "way": "soldered",
+   "because": "solder melted in the oven",
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "joins chip and board",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.196",
+   "bench": "knee encoder",
+   "add": [
+    "kdrive/chip_part"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "placed by machine, soldered",
+   "torque_Nm": null,
+   "why": "the rest of the board",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.197",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/board_post"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers",
+   "torque_Nm": null,
+   "why": "distance of the chip",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.198",
+   "bench": "knee drive",
+   "add": [
+    "bench:knee encoder"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "chip over the magnet",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.199",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/encoder_lead_1",
+    "kdrive/encoder_lead_2",
+    "kdrive/encoder_lead_3",
+    "kdrive/encoder_lead_4",
+    "kdrive/encoder_lead_5",
+    "kdrive/encoder_lead_6"
+   ],
+   "way": "soldered",
+   "because": "six soft leads soldered to the board's back and bent out through the notch; what gives: the lead, soft, d under 2, bends",
+   "hand": "tweezers",
+   "torque_Nm": null,
+   "why": "before the cap shuts",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.200",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/encoder_contact"
+   ],
+   "way": "soldered",
+   "because": "crimped on the leads; what gives: the crimp closes on the lead",
+   "tool": {
+    "name": "crimping pliers",
+    "d": 14,
+    "l": 120,
+    "tip": {
+     "d": 4,
+     "l": 20
+    },
+    "at": "part"
+   },
+   "hand": "crimping pliers",
+   "torque_Nm": null,
+   "why": "they click into the plug",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.201",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/encoder_plug"
+   ],
+   "along": [
+    -0.999796,
+    0.0,
+    -0.020181
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers, pushed over its seven contacts until they click, opening forwards; epoxy on the back, against the seat",
+   "torque_Nm": null,
+   "why": "after the contacts, before the cap closes over the notch",
+   "source": "a workshop could",
+   "tails": {
+    "pieces": [
+     "kdrive/thermistor_lead_1",
+     "kdrive/thermistor_lead_2",
+     "kdrive/brake_lead_1",
+     "kdrive/brake_lead_2"
+    ],
+    "because": "the winding sensor's two soft leads end in the plug's own contacts; the brake's two soft leads hang free beside it, their plug comes next"
+   }
+  },
+  {
+   "id": "kdrive.184",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/brake_contact"
+   ],
+   "way": "soldered",
+   "because": "crimped on the leads; what gives: the crimp closes on the lead",
+   "tool": {
+    "name": "crimping pliers",
+    "d": 14,
+    "l": 120,
+    "tip": {
+     "d": 4,
+     "l": 20
+    },
+    "at": "part"
+   },
+   "hand": "crimping pliers",
+   "torque_Nm": null,
+   "why": "they click into the plug",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.185",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/brake_plug"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "tweezers from outside",
+    "d": 4,
+    "l": 90,
+    "at": "part",
+    "along": [
+     -0.654607,
+     0.755853,
+     -0.013213
+    ]
+   },
+   "hand": "fingers, pushed down over its two contacts until they click",
+   "torque_Nm": null,
+   "why": "after the sensor plug, which slides in from the front where the brake's leads end up; then the brake is tested",
+   "source": "a workshop could",
+   "tails": {
+    "pieces": [
+     "kdrive/phase_lead_1",
+     "kdrive/phase_lead_2",
+     "kdrive/phase_lead_3"
+    ],
+    "because": "the motor's soft leads are held aside; their plug comes next"
+   }
+  },
+  {
+   "id": "kdrive.038",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/phase_band"
+   ],
+   "way": "bent",
+   "because": "sleeves slid along the free leads",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "numbers stop the leads being changed over",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.039",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/motor_bracket"
+   ],
+   "along": [
+    -0.637248,
+    0.770551,
+    -0.012863
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "carries the plug",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.040",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/bracket_screw"
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "hex driver 1.3",
+    "d": 3,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "driver",
+   "torque_Nm": 0.2,
+   "why": "holds the bracket",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "kdrive.041",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/motor_contact"
+   ],
+   "way": "soldered",
+   "because": "crimped on the lead's end; what gives: the crimp closes on the lead",
+   "tool": {
+    "name": "crimping pliers",
+    "d": 14,
+    "l": 120,
+    "tip": {
+     "d": 4,
+     "l": 20
+    },
+    "at": "part"
+   },
+   "hand": "crimping pliers",
+   "torque_Nm": null,
+   "why": "before the plug's body",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.042",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/motor_plug"
+   ],
+   "along": [
+    0.020181,
+    0.0,
+    -0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "tweezers from outside",
+    "d": 4,
+    "l": 90,
+    "at": "part",
+    "along": [
+     -0.661177,
+     0.750111,
+     -0.013346
+    ]
+   },
+   "hand": "pushed down over the three contacts until each clicks; its foot rests on the bracket",
+   "torque_Nm": null,
+   "why": "the drive is tested alone through it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.202",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/cap_post"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers",
+   "torque_Nm": null,
+   "why": "room for the parts of the board",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.203",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/end_cap"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "keeps dirt out",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.204",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/cap_screw"
+   ],
+   "along": [
+    -0.020181,
+    0.0,
+    0.999796
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "hex driver 1.3",
+    "d": 3.6,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "driver",
+   "torque_Nm": 0.2,
+   "why": "closes the drive. Then the drive is tried, lying free, nobody in the leg, its brake held open by the lever: its tube is kept from turning; turned by hand the motor must run smoothly and its angle must count; then a tenth of a newton metre outward is ordered, about 130 newtons at the tube: the tube must go out. If it comes in, the angle chip's magnet sits a whole pole out; turning by hand alone does not show that",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.210",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/trunnion_washer"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "bonded to the can with a film of heat-conducting epoxy, pressed flat until set; plain lithium bearing grease, class 2, on the outer face only: no heat paste, its powder would grind",
+   "torque_Nm": null,
+   "why": "between can and frame",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "kdrive.214",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/label"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "says what it is",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.215",
+   "bench": "knee drive",
+   "add": [
+    "kdrive/label_print"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "printed by its maker, before the label is stuck on",
+   "torque_Nm": null,
+   "why": "readable for whoever repairs it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.9040",
+   "bench": "knee gaiter",
+   "add": [
+    "kdrive/gaiter_hoop"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "on the bench",
+   "torque_Nm": null,
+   "why": "the hem is sewn round it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.9041",
+   "bench": "knee gaiter",
+   "add": [
+    "kdrive/gaiter"
+   ],
+   "way": "bent",
+   "because": "knitted cloth: the hem is folded over the hoop and sewn shut; what gives: the cloth",
+   "hand": "needle and thread, or an overlock machine",
+   "torque_Nm": null,
+   "why": "hoop and cloth are one piece from here on",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.220",
+   "bench": "knee drive",
+   "add": [
+    "bench:knee gaiter"
+   ],
+   "along": [
+    0,
+    0,
+    -1
+   ],
+   "way": "bent",
+   "because": "pulled over the rod end and the gland; only its bead, a hem with a rubber cord, gives: from 32 to 38 across (18 %) over the gland and the ribs, the rim with its hoop stays round and goes past with room",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "last on the bench: the leg's collars come from the sides and take its rim into their slots, the front bar and the calf shell close them. In the leg the knee's head would be in its way",
+   "source": "a workshop could"
+  },
+  {
+   "id": "kdrive.900",
+   "bench": "leg",
+   "add": [
+    "bench:knee drive"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "two hands; plugs already mated; the gaiter's rim is led into the slot of the right collar; a thin film of retaining compound on the stub, none on the ball: it holds the ring's inner half so that only the dry ball moves. The left one gets its film just before the left frame goes on",
+   "torque_Nm": null,
+   "why": "right stub into its ball ring; the leg lies on its side, so nothing pulls the drive round. Its middle of weight lies 33 beside the pin: the ring carries 0.3 Nm and lets the long end hang by about .4, no cradle needed",
+   "source": "a workshop could"
+  }
+ ],
+ "fits": [
+  {
+   "a": "kdrive/can",
+   "b": "kdrive/flange_screw",
+   "kind": "thread",
+   "max_mm3": 3,
+   "why": "M3 cut into the can"
+  },
+  {
+   "a": "kdrive/slot_liner",
+   "b": "kdrive/coil",
+   "kind": "soft",
+   "max_mm3": 2,
+   "why": "wire presses its paper"
+  },
+  {
+   "a": "kdrive/brake_lead_1",
+   "b": "kdrive/brake_grommet",
+   "kind": "soft",
+   "max_mm3": 3,
+   "why": "rubber grips the lead"
+  },
+  {
+   "a": "kdrive/brake_lead_2",
+   "b": "kdrive/brake_grommet",
+   "kind": "soft",
+   "max_mm3": 3,
+   "why": "rubber grips the lead"
+  },
+  {
+   "a": "kdrive/phase_lead_1",
+   "b": "kdrive/phase_grommet",
+   "kind": "soft",
+   "max_mm3": 3,
+   "why": "rubber grips the lead"
+  },
+  {
+   "a": "kdrive/phase_lead_2",
+   "b": "kdrive/phase_grommet",
+   "kind": "soft",
+   "max_mm3": 3,
+   "why": "rubber grips the lead"
+  },
+  {
+   "a": "kdrive/phase_lead_3",
+   "b": "kdrive/phase_grommet",
+   "kind": "soft",
+   "max_mm3": 3,
+   "why": "rubber grips the lead"
+  },
+  {
+   "a": "kdrive/gland",
+   "b": "kdrive/gland_oring",
+   "kind": "soft",
+   "max_mm3": 2,
+   "why": "rubber squeezed"
+  },
+  {
+   "a": "kdrive/can",
+   "b": "kdrive/release_stop_screw",
+   "kind": "thread",
+   "max_mm3": 1.5,
+   "why": "M2 cut into the can"
+  },
+  {
+   "a": "kdrive/can",
+   "b": "kdrive/brake_bracket_screw",
+   "kind": "thread",
+   "max_mm3": 1.5,
+   "why": "M2 cut into the can"
+  },
+  {
+   "a": "kdrive/can",
+   "b": "kdrive/bracket_screw",
+   "kind": "thread",
+   "max_mm3": 1.5,
+   "why": "M2 cut into the can"
+  },
+  {
+   "a": "kdrive/brake_body",
+   "b": "kdrive/cap_screw",
+   "kind": "thread",
+   "max_mm3": 1.5,
+   "why": "M2 cut into the body"
+  },
+  {
+   "a": "kdrive/label",
+   "b": "kdrive/label_print",
+   "kind": "glue",
+   "max_mm3": 1,
+   "why": "ink on film"
+  },
+  {
+   "a": "kdrive/brake_contact",
+   "b": "loom/b2_pin",
+   "kind": "press",
+   "max_mm3": 2,
+   "why": "the pin of the cable's plug spreads the spring contact"
+  },
+  {
+   "a": "kdrive/motor_contact",
+   "b": "loom/m3_pin",
+   "kind": "press",
+   "max_mm3": 4,
+   "why": "the pin of the cable's plug spreads the spring contact"
+  },
+  {
+   "a": "kdrive/encoder_lead_1",
+   "b": "kdrive/thermistor_lead_2",
+   "kind": "press",
+   "max_mm3": 1,
+   "why": "both ends sit in one crimp"
+  },
+  {
+   "a": "kdrive/encoder_plug",
+   "b": "kdrive/can",
+   "kind": "glue",
+   "max_mm3": 0.1,
+   "why": "epoxy between the plug's back and the seat on the can; a plug pulled off by its wires loads the glue, not the leads"
+  },
+  {
+   "a": "kdrive/can",
+   "b": "kdrive/flange_oring",
+   "kind": "soft",
+   "max_mm3": 60,
+   "why": "rubber drawn free, pressed into its gap",
+   "squeeze": {
+    "mm": 0.38,
+    "by": "NASA SP-8119 table V (page 109), static O-rings: 16.5 to 26 % radial, 19 to 32 % between flat faces, for cord 1.78; ring 34.65 x 1.78"
+   }
+  },
+  {
+   "a": "kdrive/upper",
+   "b": "kdrive/gland_oring",
+   "kind": "soft",
+   "max_mm3": 22,
+   "why": "rubber drawn free, pressed into its gap",
+   "squeeze": {
+    "mm": 0.22,
+    "by": "NASA SP-8119 table V (page 109), static O-rings: 16.5 to 26 % radial, 19 to 32 % between flat faces, for cord 1.78, taken over to cord 1"
+   }
+  },
+  {
+   "a": "kdrive/push_tube",
+   "b": "kdrive/rod_seal",
+   "kind": "soft",
+   "max_mm3": 16,
+   "why": "rubber drawn free, pressed into its gap",
+   "squeeze": {
+    "mm": 0.25,
+    "by": "own sum, analysis/leg2/seals.py; no maker's sheet for such a lip could be opened"
+   }
+  },
+  {
+   "a": "kdrive/gland",
+   "b": "kdrive/rod_seal",
+   "kind": "soft",
+   "max_mm3": 16,
+   "why": "rubber drawn free, pressed into its gap",
+   "squeeze": {
+    "mm": 0.15,
+    "by": "own sum, analysis/leg2/seals.py; no maker's sheet for such a lip could be opened"
+   }
+  },
+  {
+   "a": "kdrive/push_tube",
+   "b": "kdrive/wiper",
+   "kind": "soft",
+   "max_mm3": 16,
+   "why": "rubber drawn free, pressed into its gap",
+   "squeeze": {
+    "mm": 0.25,
+    "by": "own sum, analysis/leg2/seals.py; no maker's sheet for such a lip could be opened"
+   }
+  },
+  {
+   "a": "kdrive/gland",
+   "b": "kdrive/wiper",
+   "kind": "soft",
+   "max_mm3": 16,
+   "why": "rubber drawn free, pressed into its gap",
+   "squeeze": {
+    "mm": 0.15,
+    "by": "own sum, analysis/leg2/seals.py; no maker's sheet for such a lip could be opened"
+   }
+  },
+  {
+   "a": "kdrive/can",
+   "b": "kdrive/phase_grommet",
+   "kind": "soft",
+   "max_mm3": 14,
+   "why": "rubber drawn free, pressed into its gap",
+   "squeeze": {
+    "mm": 0.2,
+    "by": "own sum, analysis/leg2/seals.py; no maker's sheet for such a lip could be opened"
+   }
+  },
+  {
+   "a": "kdrive/can",
+   "b": "kdrive/brake_grommet",
+   "kind": "soft",
+   "max_mm3": 14,
+   "why": "rubber drawn free, pressed into its gap",
+   "squeeze": {
+    "mm": 0.2,
+    "by": "own sum, analysis/leg2/seals.py; no maker's sheet for such a lip could be opened"
+   }
+  },
+  {
+   "a": "kdrive/gaiter",
+   "b": "kdrive/gaiter_hoop",
+   "kind": "soft",
+   "max_mm3": 3,
+   "why": "the wire lies in the sewn hem"
+  },
+  {
+   "a": "kdrive/upper",
+   "b": "kdrive/gaiter",
+   "kind": "soft",
+   "max_mm3": 46,
+   "why": "the elastic hem sits in the neck's groove"
+  },
+  {
+   "a": "covers/gaiter_bar",
+   "b": "kdrive/gaiter",
+   "kind": "soft",
+   "max_mm3": 45,
+   "why": "the cloth brushes the slot's lip"
+  },
+  {
+   "a": "covers/fan_collar_left",
+   "b": "kdrive/gaiter",
+   "kind": "soft",
+   "max_mm3": 5,
+   "why": "the cloth brushes the slot's lip"
+  },
+  {
+   "a": "covers/fan_collar_right",
+   "b": "kdrive/gaiter",
+   "kind": "soft",
+   "max_mm3": 5,
+   "why": "the cloth brushes the slot's lip"
+  },
+  {
+   "a": "kdrive/brake_body",
+   "b": "kdrive/brake_shim",
+   "kind": "glue",
+   "max_mm3": 1,
+   "why": "a trace of glue on the pole"
+  },
+  {
+   "a": "kdrive/gland",
+   "b": "kdrive/gland_screw",
+   "kind": "press",
+   "max_mm3": 1,
+   "why": "six flat heads press the gland on the neck; they hold it"
+  },
+  {
+   "a": "kdrive/back_iron",
+   "b": "kdrive/hub",
+   "kind": "glue",
+   "max_mm3": 0.5,
+   "why": "the ring is glued on the hub"
+  },
+  {
+   "a": "kdrive/back_iron",
+   "b": "kdrive/magnet",
+   "kind": "glue",
+   "max_mm3": 0.5,
+   "why": "twenty magnets glued on"
+  },
+  {
+   "a": "kdrive/upper",
+   "b": "kdrive/bearing_nut",
+   "kind": "thread",
+   "max_mm3": 0.5,
+   "why": "M27 x .75, 15 Nm, thread locking glue"
+  },
+  {
+   "a": "kdrive/screw",
+   "b": "kdrive/lock_nut",
+   "kind": "thread",
+   "max_mm3": 0.5,
+   "why": "M10 x .75, 8 Nm, one tab of the washer bent into a slot"
+  },
+  {
+   "a": "kdrive/upper",
+   "b": "kdrive/grease_screw",
+   "kind": "thread",
+   "max_mm3": 7,
+   "why": "M3, 2 mm of thread: it only closes a hole"
+  },
+  {
+   "a": "kdrive/upper",
+   "b": "kdrive/grease_set",
+   "kind": "thread",
+   "max_mm3": 7,
+   "why": "M2.5 in the flange"
+  },
+  {
+   "a": "kdrive/push_tube",
+   "b": "kdrive/eye_pin",
+   "kind": "press",
+   "max_mm3": 0.5,
+   "why": "driven in with a hammer"
+  },
+  {
+   "a": "kdrive/end_cap",
+   "b": "kdrive/cap_screw",
+   "kind": "press",
+   "max_mm3": 0.5,
+   "why": "three flat heads press the cap on its posts"
+  },
+  {
+   "a": "kdrive/brake_body",
+   "b": "kdrive/brake_mount",
+   "kind": "press",
+   "max_mm3": 0.5,
+   "why": "pressed into the magnet's body"
+  },
+  {
+   "a": "kdrive/brake_plate",
+   "b": "kdrive/brake_screw",
+   "kind": "thread",
+   "max_mm3": 3.5,
+   "why": "M3 cut 3 mm deep into the end plate"
+  },
+  {
+   "a": "kdrive/can",
+   "b": "kdrive/trunnion_washer",
+   "kind": "glue",
+   "max_mm3": 0.5,
+   "why": "bonded to the can's flat with .03 of heat-conducting epoxy: the disc stays central and only its outer face turns"
+  },
+  {
+   "a": "kdrive/encoder_board",
+   "b": "kdrive/chip_leg",
+   "kind": "solder",
+   "max_mm3": 0.5,
+   "why": "melted in the oven"
+  },
+  {
+   "a": "kdrive/encoder_board",
+   "b": "kdrive/chip_part",
+   "kind": "solder",
+   "max_mm3": 0.5,
+   "why": "melted in the oven"
+  },
+  {
+   "a": "kdrive/encoder_chip",
+   "b": "kdrive/chip_leg",
+   "kind": "moulded",
+   "max_mm3": 0.5,
+   "why": "the legs come out of the chip's body"
+  },
+  {
+   "a": "kdrive/encoder_lead_1",
+   "b": "kdrive/encoder_contact",
+   "kind": "solder",
+   "max_mm3": 0.5,
+   "why": "crimped on the leads"
+  },
+  {
+   "a": "kdrive/eye",
+   "b": "kdrive/eye_clamp",
+   "kind": "thread",
+   "max_mm3": 1.3,
+   "why": "M2 cut into the eye's far half"
+  },
+  {
+   "a": "kdrive/can",
+   "b": "kdrive/flange_dowel",
+   "kind": "press",
+   "max_mm3": 0.5,
+   "why": "pressed into the can"
+  },
+  {
+   "a": "kdrive/upper",
+   "b": "kdrive/gland_screw",
+   "kind": "thread",
+   "max_mm3": 0.5,
+   "why": "M2 in the neck"
+  },
+  {
+   "a": "kdrive/nut",
+   "b": "kdrive/nut_wiper",
+   "kind": "press",
+   "max_mm3": 0.5,
+   "why": "snapped into the nut's mouth"
+  },
+  {
+   "a": "kdrive/upper",
+   "b": "kdrive/sight",
+   "kind": "glue",
+   "max_mm3": 0.5,
+   "why": "glued into the neck"
+  },
+  {
+   "a": "kdrive/nut",
+   "b": "kdrive/tube_set",
+   "kind": "press",
+   "max_mm3": 0.5,
+   "why": "three points press on the tube's thread"
+  },
+  {
+   "a": "kdrive/brake_bracket",
+   "b": "kdrive/brake_plug",
+   "kind": "press",
+   "max_mm3": 0.5,
+   "why": "snapped into the bracket"
+  },
+  {
+   "a": "kdrive/can",
+   "b": "kdrive/trunnion_sleeve",
+   "kind": "glue",
+   "max_mm3": 0.5,
+   "why": "a film of retaining compound on the stub: only the dry ball moves"
+  },
+  {
+   "a": "kdrive/brake_lead_1",
+   "b": "kdrive/brake_contact",
+   "kind": "solder",
+   "max_mm3": 0.5,
+   "why": "crimped on the lead: the crimp closes on the strands"
+  },
+  {
+   "a": "kdrive/brake_lead_2",
+   "b": "kdrive/brake_contact",
+   "kind": "solder",
+   "max_mm3": 0.5,
+   "why": "crimped on the lead"
+  },
+  {
+   "a": "kdrive/rear_outer ring",
+   "b": "kdrive/rear_shield",
+   "kind": "press",
+   "max_mm3": 0.5,
+   "why": "pressed in by the bearing's maker"
+  },
+  {
+   "a": "kdrive/release_ring",
+   "b": "kdrive/release_pin",
+   "kind": "thread",
+   "max_mm3": 4.5,
+   "why": "M2.5 cut through the ring"
+  },
+  {
+   "a": "kdrive/eye",
+   "b": "kdrive/eye_bush",
+   "kind": "press",
+   "max_mm3": 0.5,
+   "why": "slit bush, closed by the eye's clamp screw"
+  }
+ ],
+ "holds": [
+  {
+   "held": [
+    "kdrive/wiper"
+   ],
+   "by": "kdrive/gland_clip",
+   "how": "circlip",
+   "out": [
+    -0.0201,
+    0,
+    0.9998
+   ],
+   "spring": {
+    "pushes": "outward",
+    "why": "the ring springs open into its groove in the gland"
+   }
+  },
+  {
+   "held": [
+    "kdrive/gland_clip"
+   ],
+   "by": "kdrive/gland",
+   "how": "circlip",
+   "out": [
+    -0.0201,
+    0,
+    0.9998
+   ],
+   "spring": {
+    "pushes": "outward",
+    "why": "the ring springs open into its groove in the gland"
+   }
+  }
+ ],
+ "motions": {
+  "gaiter": {
+   "joint": "knee",
+   "kinds": [
+    "gaiter"
+   ],
+   "bends": true,
+   "shapes": {
+    "file": "analysis/leg2/gaiter_shapes.npz",
+    "at": {
+     "30": "g30",
+     "60": "g60",
+     "90": "g90",
+     "112": "g112"
+    }
+   },
+   "why": "the knit rides with the neck and stands still at its hem; laid by the length of its cloth, not solved: analysis/leg2/gaiter.py"
+  }
+ },
+ "touches": [
+  {
+   "a": "kdrive/armature",
+   "b": "kdrive/brake_shim",
+   "along": [
+    0.0202,
+    0,
+    -0.9998
+   ],
+   "from": 0.2,
+   "by": 0.35,
+   "why": "current on: the armature is pulled back .25 on to the shim, which keeps .05 to the pole"
+  }
+ ]
+}

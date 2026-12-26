@@ -1,0 +1,419 @@
+{
+ "built": false,
+ "whole_travel_how_often": "36,500 a year at the knee (sitting down 100 times a day), the same at the ankle (steep stairs, ramps): assumed; level steps 1.5 million a year: assumed",
+ "level_step": "knee 0 to 62, ankle -20 to 10 degrees, after analysis/gait/gait.json; the foot's stop is at -20",
+ "life": "none given: a bending test comes first; changed every year",
+ "source": "https://ntrs.nasa.gov/citations/20210023847",
+ "knee": {
+  "walking": {
+   "free_length_mm": 65.3,
+   "degrees_round": 202.8,
+   "tightest_bend_mm": 16.6,
+   "change_as_radius_mm": 108,
+   "strain_percent_copper_in_the_middle": 0.0083,
+   "strain_percent_copper_0_005_off": 0.0129,
+   "radii_mm": [
+    16.0,
+    20.5
+   ],
+   "ends_missed_by_mm": 0.0
+  },
+  "whole travel": {
+   "free_length_mm": 65.3,
+   "degrees_round": 202.8,
+   "tightest_bend_mm": 16.6,
+   "change_as_radius_mm": 80,
+   "strain_percent_copper_in_the_middle": 0.0113,
+   "strain_percent_copper_0_005_off": 0.0176,
+   "radii_mm": [
+    16.0,
+    20.5
+   ],
+   "ends_missed_by_mm": 0.0
+  },
+  "tilt": [
+   {
+    "edge_over_flat_stiffness": 400.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 0.0,
+    "case": "each step",
+    "edge_strain_percent": 0.0017,
+    "flat_change_as_radius_mm": 207556,
+    "twist_deg_per_mm": 0.05,
+    "sideways_mm": 0.07,
+    "stretch_by_twist_percent": 0.0004
+   },
+   {
+    "edge_over_flat_stiffness": 400.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 0.0,
+    "case": "once: test load, dead motor",
+    "edge_strain_percent": 0.0036,
+    "flat_change_as_radius_mm": 43267,
+    "twist_deg_per_mm": 0.1,
+    "sideways_mm": 0.15,
+    "stretch_by_twist_percent": 0.0017
+   },
+   {
+    "edge_over_flat_stiffness": 400.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 6.0,
+    "case": "each step",
+    "edge_strain_percent": 0.0018,
+    "flat_change_as_radius_mm": 134,
+    "twist_deg_per_mm": 0.05,
+    "sideways_mm": 0.07,
+    "stretch_by_twist_percent": 0.0004
+   },
+   {
+    "edge_over_flat_stiffness": 400.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 6.0,
+    "case": "once: test load, dead motor",
+    "edge_strain_percent": 0.0039,
+    "flat_change_as_radius_mm": 134,
+    "twist_deg_per_mm": 0.1,
+    "sideways_mm": 0.15,
+    "stretch_by_twist_percent": 0.0017
+   },
+   {
+    "edge_over_flat_stiffness": 1500.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 0.0,
+    "case": "each step",
+    "edge_strain_percent": 0.0005,
+    "flat_change_as_radius_mm": 199790,
+    "twist_deg_per_mm": 0.05,
+    "sideways_mm": 0.07,
+    "stretch_by_twist_percent": 0.0004
+   },
+   {
+    "edge_over_flat_stiffness": 1500.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 0.0,
+    "case": "once: test load, dead motor",
+    "edge_strain_percent": 0.001,
+    "flat_change_as_radius_mm": 41719,
+    "twist_deg_per_mm": 0.1,
+    "sideways_mm": 0.15,
+    "stretch_by_twist_percent": 0.0017
+   },
+   {
+    "edge_over_flat_stiffness": 1500.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 6.0,
+    "case": "each step",
+    "edge_strain_percent": 0.0005,
+    "flat_change_as_radius_mm": 134,
+    "twist_deg_per_mm": 0.05,
+    "sideways_mm": 0.07,
+    "stretch_by_twist_percent": 0.0004
+   },
+   {
+    "edge_over_flat_stiffness": 1500.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 6.0,
+    "case": "once: test load, dead motor",
+    "edge_strain_percent": 0.0011,
+    "flat_change_as_radius_mm": 134,
+    "twist_deg_per_mm": 0.1,
+    "sideways_mm": 0.15,
+    "stretch_by_twist_percent": 0.0017
+   },
+   {
+    "edge_over_flat_stiffness": 6000.0,
+    "twist_over_flat": 0.75,
+    "drive_turned": 0.0,
+    "case": "each step",
+    "edge_strain_percent": 0.0001,
+    "flat_change_as_radius_mm": 381312,
+    "twist_deg_per_mm": 0.05,
+    "sideways_mm": 0.07,
+    "stretch_by_twist_percent": 0.0004
+   },
+   {
+    "edge_over_flat_stiffness": 6000.0,
+    "twist_over_flat": 0.75,
+    "drive_turned": 0.0,
+    "case": "once: test load, dead motor",
+    "edge_strain_percent": 0.0001,
+    "flat_change_as_radius_mm": 82547,
+    "twist_deg_per_mm": 0.1,
+    "sideways_mm": 0.15,
+    "stretch_by_twist_percent": 0.0017
+   },
+   {
+    "edge_over_flat_stiffness": 6000.0,
+    "twist_over_flat": 0.75,
+    "drive_turned": 6.0,
+    "case": "each step",
+    "edge_strain_percent": 0.0001,
+    "flat_change_as_radius_mm": 134,
+    "twist_deg_per_mm": 0.05,
+    "sideways_mm": 0.07,
+    "stretch_by_twist_percent": 0.0004
+   },
+   {
+    "edge_over_flat_stiffness": 6000.0,
+    "twist_over_flat": 0.75,
+    "drive_turned": 6.0,
+    "case": "once: test load, dead motor",
+    "edge_strain_percent": 0.0002,
+    "flat_change_as_radius_mm": 134,
+    "twist_deg_per_mm": 0.1,
+    "sideways_mm": 0.15,
+    "stretch_by_twist_percent": 0.0017
+   },
+   {
+    "edge_over_flat_stiffness": 6000.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 0.0,
+    "case": "each step",
+    "edge_strain_percent": 0.0001,
+    "flat_change_as_radius_mm": 198204,
+    "twist_deg_per_mm": 0.05,
+    "sideways_mm": 0.07,
+    "stretch_by_twist_percent": 0.0004
+   },
+   {
+    "edge_over_flat_stiffness": 6000.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 0.0,
+    "case": "once: test load, dead motor",
+    "edge_strain_percent": 0.0002,
+    "flat_change_as_radius_mm": 41415,
+    "twist_deg_per_mm": 0.1,
+    "sideways_mm": 0.15,
+    "stretch_by_twist_percent": 0.0017
+   },
+   {
+    "edge_over_flat_stiffness": 6000.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 6.0,
+    "case": "each step",
+    "edge_strain_percent": 0.0001,
+    "flat_change_as_radius_mm": 134,
+    "twist_deg_per_mm": 0.05,
+    "sideways_mm": 0.07,
+    "stretch_by_twist_percent": 0.0004
+   },
+   {
+    "edge_over_flat_stiffness": 6000.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 6.0,
+    "case": "once: test load, dead motor",
+    "edge_strain_percent": 0.0003,
+    "flat_change_as_radius_mm": 134,
+    "twist_deg_per_mm": 0.1,
+    "sideways_mm": 0.15,
+    "stretch_by_twist_percent": 0.0017
+   }
+  ]
+ },
+ "ankle": {
+  "walking": {
+   "free_length_mm": 33.3,
+   "degrees_round": 115,
+   "tightest_bend_mm": 13.4,
+   "change_as_radius_mm": 52,
+   "strain_percent_copper_in_the_middle": 0.0173,
+   "strain_percent_copper_0_005_off": 0.0269,
+   "radii_mm": [
+    14.9,
+    18.0
+   ],
+   "ends_missed_by_mm": 0.001
+  },
+  "whole travel": {
+   "free_length_mm": 33.3,
+   "degrees_round": 115,
+   "tightest_bend_mm": 13.4,
+   "change_as_radius_mm": 32,
+   "strain_percent_copper_in_the_middle": 0.0285,
+   "strain_percent_copper_0_005_off": 0.0443,
+   "radii_mm": [
+    14.9,
+    18.0
+   ],
+   "ends_missed_by_mm": 0.001
+  },
+  "tilt": [
+   {
+    "edge_over_flat_stiffness": 400.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 0.0,
+    "case": "each step",
+    "edge_strain_percent": 0.0114,
+    "flat_change_as_radius_mm": 20627,
+    "twist_deg_per_mm": 0.11,
+    "sideways_mm": 0.04,
+    "stretch_by_twist_percent": 0.002
+   },
+   {
+    "edge_over_flat_stiffness": 400.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 0.0,
+    "case": "once: test load",
+    "edge_strain_percent": 0.0289,
+    "flat_change_as_radius_mm": 3265,
+    "twist_deg_per_mm": 0.28,
+    "sideways_mm": 0.11,
+    "stretch_by_twist_percent": 0.013
+   },
+   {
+    "edge_over_flat_stiffness": 400.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 1.3,
+    "case": "each step",
+    "edge_strain_percent": 0.0107,
+    "flat_change_as_radius_mm": 112,
+    "twist_deg_per_mm": 0.11,
+    "sideways_mm": 0.04,
+    "stretch_by_twist_percent": 0.002
+   },
+   {
+    "edge_over_flat_stiffness": 400.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 1.3,
+    "case": "once: test load",
+    "edge_strain_percent": 0.0272,
+    "flat_change_as_radius_mm": 114,
+    "twist_deg_per_mm": 0.29,
+    "sideways_mm": 0.11,
+    "stretch_by_twist_percent": 0.0139
+   },
+   {
+    "edge_over_flat_stiffness": 1500.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 0.0,
+    "case": "each step",
+    "edge_strain_percent": 0.0032,
+    "flat_change_as_radius_mm": 18261,
+    "twist_deg_per_mm": 0.12,
+    "sideways_mm": 0.04,
+    "stretch_by_twist_percent": 0.0024
+   },
+   {
+    "edge_over_flat_stiffness": 1500.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 0.0,
+    "case": "once: test load",
+    "edge_strain_percent": 0.0082,
+    "flat_change_as_radius_mm": 2888,
+    "twist_deg_per_mm": 0.3,
+    "sideways_mm": 0.11,
+    "stretch_by_twist_percent": 0.0149
+   },
+   {
+    "edge_over_flat_stiffness": 1500.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 1.3,
+    "case": "each step",
+    "edge_strain_percent": 0.003,
+    "flat_change_as_radius_mm": 112,
+    "twist_deg_per_mm": 0.12,
+    "sideways_mm": 0.04,
+    "stretch_by_twist_percent": 0.0024
+   },
+   {
+    "edge_over_flat_stiffness": 1500.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 1.3,
+    "case": "once: test load",
+    "edge_strain_percent": 0.0077,
+    "flat_change_as_radius_mm": 114,
+    "twist_deg_per_mm": 0.31,
+    "sideways_mm": 0.11,
+    "stretch_by_twist_percent": 0.0159
+   },
+   {
+    "edge_over_flat_stiffness": 6000.0,
+    "twist_over_flat": 0.75,
+    "drive_turned": 0.0,
+    "case": "each step",
+    "edge_strain_percent": 0.0004,
+    "flat_change_as_radius_mm": 34470,
+    "twist_deg_per_mm": 0.12,
+    "sideways_mm": 0.04,
+    "stretch_by_twist_percent": 0.0024
+   },
+   {
+    "edge_over_flat_stiffness": 6000.0,
+    "twist_over_flat": 0.75,
+    "drive_turned": 0.0,
+    "case": "once: test load",
+    "edge_strain_percent": 0.0011,
+    "flat_change_as_radius_mm": 5473,
+    "twist_deg_per_mm": 0.31,
+    "sideways_mm": 0.11,
+    "stretch_by_twist_percent": 0.0159
+   },
+   {
+    "edge_over_flat_stiffness": 6000.0,
+    "twist_over_flat": 0.75,
+    "drive_turned": 1.3,
+    "case": "each step",
+    "edge_strain_percent": 0.0004,
+    "flat_change_as_radius_mm": 112,
+    "twist_deg_per_mm": 0.12,
+    "sideways_mm": 0.04,
+    "stretch_by_twist_percent": 0.0024
+   },
+   {
+    "edge_over_flat_stiffness": 6000.0,
+    "twist_over_flat": 0.75,
+    "drive_turned": 1.3,
+    "case": "once: test load",
+    "edge_strain_percent": 0.001,
+    "flat_change_as_radius_mm": 113,
+    "twist_deg_per_mm": 0.32,
+    "sideways_mm": 0.11,
+    "stretch_by_twist_percent": 0.017
+   },
+   {
+    "edge_over_flat_stiffness": 6000.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 0.0,
+    "case": "each step",
+    "edge_strain_percent": 0.0008,
+    "flat_change_as_radius_mm": 17630,
+    "twist_deg_per_mm": 0.12,
+    "sideways_mm": 0.04,
+    "stretch_by_twist_percent": 0.0024
+   },
+   {
+    "edge_over_flat_stiffness": 6000.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 0.0,
+    "case": "once: test load",
+    "edge_strain_percent": 0.0021,
+    "flat_change_as_radius_mm": 2789,
+    "twist_deg_per_mm": 0.3,
+    "sideways_mm": 0.11,
+    "stretch_by_twist_percent": 0.0149
+   },
+   {
+    "edge_over_flat_stiffness": 6000.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 1.3,
+    "case": "each step",
+    "edge_strain_percent": 0.0008,
+    "flat_change_as_radius_mm": 112,
+    "twist_deg_per_mm": 0.12,
+    "sideways_mm": 0.04,
+    "stretch_by_twist_percent": 0.0024
+   },
+   {
+    "edge_over_flat_stiffness": 6000.0,
+    "twist_over_flat": 1.5,
+    "drive_turned": 1.3,
+    "case": "once: test load",
+    "edge_strain_percent": 0.002,
+    "flat_change_as_radius_mm": 114,
+    "twist_deg_per_mm": 0.31,
+    "sideways_mm": 0.11,
+    "stretch_by_twist_percent": 0.0159
+   }
+  ]
+ }
+}

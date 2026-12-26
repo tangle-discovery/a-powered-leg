@@ -1,0 +1,156 @@
+[
+{
+"data": "Reznick 2021",
+"case": "level 0.8",
+"joint": "knee",
+"model_pos": 0.03,
+"data_pos": 0.083,
+"data_pos_sd": 0.034,
+"model_neg": -0.132,
+"data_neg": -0.187,
+"data_neg_sd": 0.036
+},
+{
+"data": "Reznick 2021",
+"case": "level 0.8",
+"joint": "ankle",
+"model_pos": 0.301,
+"data_pos": 0.215,
+"data_pos_sd": 0.03,
+"model_neg": -0.124,
+"data_neg": -0.201,
+"data_neg_sd": 0.046
+},
+{
+"data": "Reznick 2021",
+"case": "level 1.0",
+"joint": "knee",
+"model_pos": 0.047,
+"data_pos": 0.112,
+"data_pos_sd": 0.047,
+"model_neg": -0.173,
+"data_neg": -0.253,
+"data_neg_sd": 0.037
+},
+{
+"data": "Reznick 2021",
+"case": "level 1.0",
+"joint": "ankle",
+"model_pos": 0.341,
+"data_pos": 0.27,
+"data_pos_sd": 0.032,
+"model_neg": -0.121,
+"data_neg": -0.188,
+"data_neg_sd": 0.057
+},
+{
+"data": "Reznick 2021",
+"case": "level 1.2",
+"joint": "knee",
+"model_pos": 0.069,
+"data_pos": 0.146,
+"data_pos_sd": 0.046,
+"model_neg": -0.226,
+"data_neg": -0.321,
+"data_neg_sd": 0.033
+},
+{
+"data": "Reznick 2021",
+"case": "level 1.2",
+"joint": "ankle",
+"model_pos": 0.378,
+"data_pos": 0.328,
+"data_pos_sd": 0.042,
+"model_neg": -0.11,
+"data_neg": -0.179,
+"data_neg_sd": 0.053
+},
+{
+"data": "Molinaro 2024",
+"case": "level 0.8",
+"joint": "knee",
+"model_pos": 0.03,
+"data_pos": 0.114,
+"data_pos_sd": 0.034,
+"model_neg": -0.132,
+"data_neg": -0.157,
+"data_neg_sd": 0.036
+},
+{
+"data": "Molinaro 2024",
+"case": "level 0.8",
+"joint": "ankle",
+"model_pos": 0.304,
+"data_pos": 0.174,
+"data_pos_sd": 0.033,
+"model_neg": -0.126,
+"data_neg": -0.195,
+"data_neg_sd": 0.029
+},
+{
+"data": "Molinaro 2024",
+"case": "level 1.25",
+"joint": "knee",
+"model_pos": 0.075,
+"data_pos": 0.174,
+"data_pos_sd": 0.026,
+"model_neg": -0.241,
+"data_neg": -0.325,
+"data_neg_sd": 0.042
+},
+{
+"data": "Molinaro 2024",
+"case": "level 1.25",
+"joint": "ankle",
+"model_pos": 0.392,
+"data_pos": 0.327,
+"data_pos_sd": 0.044,
+"model_neg": -0.108,
+"data_neg": -0.208,
+"data_neg_sd": 0.032
+},
+{
+"data": "Molinaro 2024",
+"case": "level 1.6",
+"joint": "knee",
+"model_pos": 0.126,
+"data_pos": 0.209,
+"data_pos_sd": 0.035,
+"model_neg": -0.363,
+"data_neg": -0.456,
+"data_neg_sd": 0.05
+},
+{
+"data": "Molinaro 2024",
+"case": "level 1.6",
+"joint": "ankle",
+"model_pos": 0.455,
+"data_pos": 0.442,
+"data_pos_sd": 0.041,
+"model_neg": -0.071,
+"data_neg": -0.169,
+"data_neg_sd": 0.047
+},
+{
+"data": "Nuckols 2020",
+"case": "level 1.25",
+"joint": "knee",
+"model_pos": 0.075,
+"data_pos": 0.104,
+"data_pos_sd": 0.02,
+"model_neg": -0.241,
+"data_neg": -0.289,
+"data_neg_sd": 0.094
+},
+{
+"data": "Nuckols 2020",
+"case": "level 1.25",
+"joint": "ankle",
+"model_pos": 0.392,
+"data_pos": 0.246,
+"data_pos_sd": 0.038,
+"model_neg": -0.108,
+"data_neg": -0.213,
+"data_neg_sd": 0.041
+}
+]

@@ -1,0 +1,60 @@
+{
+ "solids_of": "6a0df59",
+ "name": "The same at 20 C in shorts",
+ "unit": "kg",
+ "theirs": 94,
+ "low": 89,
+ "high": 102,
+ "with_middle_figures": 94,
+ "what_ends_it": "battery empty",
+ "what_ends_it_in_percent_of_draws": {
+  "battery empty": 77,
+  "ankle motor's winding": 23
+ },
+ "after_the_hour": {
+  "60": {
+   "frame": 34.95,
+   "around": 20.0,
+   "skin": 26.49,
+   "ankle_winding": 50.47,
+   "knee_winding": 40.12,
+   "knee_housing": 37.38,
+   "cell": 31.19,
+   "hours": 1.98,
+   "heat_W": 36.96,
+   "battery_W": 42.14,
+   "W_per_K": 2.1,
+   "done": 0.85
+  },
+  "80": {
+   "frame": 41.69,
+   "around": 20.0,
+   "skin": 29.42,
+   "ankle_winding": 77.01,
+   "knee_winding": 49.68,
+   "knee_housing": 44.83,
+   "cell": 37.5,
+   "hours": 1.39,
+   "heat_W": 53.62,
+   "battery_W": 59.9,
+   "W_per_K": 2.1,
+   "done": 0.85
+  },
+  "100": {
+   "frame": 57.72,
+   "around": 20.0,
+   "skin": 36.38,
+   "ankle_winding": 145.39,
+   "knee_winding": 69.97,
+   "knee_housing": 61.91,
+   "cell": 54.74,
+   "hours": 0.85,
+   "heat_W": 93.25,
+   "battery_W": 98.42,
+   "W_per_K": 2.1,
+   "done": 0.85
+  }
+ },
+ "would_worry_me_percent": 20,
+ "not_counted": "how hot a hand may find the covers; see skin"
+}

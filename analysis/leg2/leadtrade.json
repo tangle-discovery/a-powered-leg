@@ -1,0 +1,1085 @@
+{
+ "note": "gives/asks at the worst instant, Nm; weakening not counted",
+ "rows": [
+  {
+   "joint": "ankle",
+   "change": "lead 3.6 mm",
+   "level_1.25 80 kg 60 %": {
+    "gives": 120.6,
+    "asks": 120.6,
+    "why": "met",
+    "short_ms": 0
+   },
+   "copper_W": {
+    "level_1.25 80 kg": 24.8,
+    "level_1.25 100 kg": 44.4,
+    "level_1.6 80 kg": 34.5,
+    "level_1.6 100 kg": 43.2
+   },
+   "level_1.25 80 kg 10 %": {
+    "gives": 66.4,
+    "asks": 79.6,
+    "why": "voltage",
+    "short_ms": 23
+   },
+   "level_1.25 100 kg 60 %": {
+    "gives": 82.4,
+    "asks": 99.5,
+    "why": "voltage",
+    "short_ms": 124
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 66.7,
+    "asks": 99.5,
+    "why": "voltage",
+    "short_ms": 158
+   },
+   "level_1.6 80 kg 60 %": {
+    "gives": 75.2,
+    "asks": 94.2,
+    "why": "voltage",
+    "short_ms": 39
+   },
+   "level_1.6 80 kg 10 %": {
+    "gives": 59.1,
+    "asks": 94.2,
+    "why": "voltage",
+    "short_ms": 68
+   },
+   "level_1.6 100 kg 60 %": {
+    "gives": 88.5,
+    "asks": 132.4,
+    "why": "voltage",
+    "short_ms": 145
+   },
+   "level_1.6 100 kg 10 %": {
+    "gives": 73.6,
+    "asks": 132.4,
+    "why": "voltage",
+    "short_ms": 155
+   },
+   "still_Nm": 95.6,
+   "screw_force_factor": 1.0
+  },
+  {
+   "joint": "ankle",
+   "change": "lead 4 mm",
+   "level_1.25 80 kg 60 %": {
+    "gives": 120.6,
+    "asks": 120.6,
+    "why": "met",
+    "short_ms": 0
+   },
+   "copper_W": {
+    "level_1.25 80 kg": 31.5,
+    "level_1.25 100 kg": 47.5,
+    "level_1.6 80 kg": 41.4,
+    "level_1.6 100 kg": 46.5
+   },
+   "level_1.25 80 kg 10 %": {
+    "gives": 67.8,
+    "asks": 79.6,
+    "why": "voltage",
+    "short_ms": 23
+   },
+   "level_1.25 100 kg 60 %": {
+    "gives": 126.7,
+    "asks": 150.3,
+    "why": "motor torque",
+    "short_ms": 147
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 68.1,
+    "asks": 99.5,
+    "why": "voltage",
+    "short_ms": 158
+   },
+   "level_1.6 80 kg 60 %": {
+    "gives": 86.2,
+    "asks": 105.9,
+    "why": "voltage",
+    "short_ms": 97
+   },
+   "level_1.6 80 kg 10 %": {
+    "gives": 73.4,
+    "asks": 105.9,
+    "why": "voltage",
+    "short_ms": 107
+   },
+   "level_1.6 100 kg 60 %": {
+    "gives": 86.4,
+    "asks": 132.4,
+    "why": "voltage",
+    "short_ms": 145
+   },
+   "level_1.6 100 kg 10 %": {
+    "gives": 73.6,
+    "asks": 132.4,
+    "why": "voltage",
+    "short_ms": 145
+   },
+   "still_Nm": 87.4,
+   "screw_force_factor": 1.0
+  },
+  {
+   "joint": "ankle",
+   "change": "lead 4.4 mm",
+   "level_1.25 80 kg 60 %": {
+    "gives": 120.6,
+    "asks": 120.6,
+    "why": "met",
+    "short_ms": 0
+   },
+   "copper_W": {
+    "level_1.25 80 kg": 39.9,
+    "level_1.25 100 kg": 50.4,
+    "level_1.6 80 kg": 44.9,
+    "level_1.6 100 kg": 49.5
+   },
+   "level_1.25 80 kg 10 %": {
+    "gives": 67.7,
+    "asks": 79.6,
+    "why": "voltage",
+    "short_ms": 23
+   },
+   "level_1.25 100 kg 60 %": {
+    "gives": 119.8,
+    "asks": 150.3,
+    "why": "motor torque",
+    "short_ms": 147
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 68.0,
+    "asks": 99.5,
+    "why": "voltage",
+    "short_ms": 158
+   },
+   "level_1.6 80 kg 60 %": {
+    "gives": 80.3,
+    "asks": 105.9,
+    "why": "motor torque",
+    "short_ms": 116
+   },
+   "level_1.6 80 kg 10 %": {
+    "gives": 72.2,
+    "asks": 105.9,
+    "why": "voltage",
+    "short_ms": 126
+   },
+   "level_1.6 100 kg 60 %": {
+    "gives": 80.3,
+    "asks": 132.4,
+    "why": "motor torque",
+    "short_ms": 145
+   },
+   "level_1.6 100 kg 10 %": {
+    "gives": 72.4,
+    "asks": 132.4,
+    "why": "voltage",
+    "short_ms": 145
+   },
+   "still_Nm": 80.5,
+   "screw_force_factor": 1.0
+  },
+  {
+   "joint": "ankle",
+   "change": "lead 4.8 mm",
+   "level_1.25 80 kg 60 %": {
+    "gives": 113.9,
+    "asks": 120.3,
+    "why": "motor torque",
+    "short_ms": 79
+   },
+   "copper_W": {
+    "level_1.25 80 kg": 44.8,
+    "level_1.25 100 kg": 53.2,
+    "level_1.6 80 kg": 47.8,
+    "level_1.6 100 kg": 52.7
+   },
+   "level_1.25 80 kg 10 %": {
+    "gives": 66.7,
+    "asks": 79.6,
+    "why": "voltage",
+    "short_ms": 90
+   },
+   "level_1.25 100 kg 60 %": {
+    "gives": 113.9,
+    "asks": 150.3,
+    "why": "motor torque",
+    "short_ms": 147
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 113.9,
+    "asks": 150.3,
+    "why": "motor torque",
+    "short_ms": 158
+   },
+   "level_1.6 80 kg 60 %": {
+    "gives": 74.2,
+    "asks": 105.9,
+    "why": "motor torque",
+    "short_ms": 126
+   },
+   "level_1.6 80 kg 10 %": {
+    "gives": 70.3,
+    "asks": 105.9,
+    "why": "voltage",
+    "short_ms": 136
+   },
+   "level_1.6 100 kg 60 %": {
+    "gives": 74.2,
+    "asks": 132.4,
+    "why": "motor torque",
+    "short_ms": 136
+   },
+   "level_1.6 100 kg 10 %": {
+    "gives": 70.5,
+    "asks": 132.4,
+    "why": "voltage",
+    "short_ms": 145
+   },
+   "still_Nm": 74.6,
+   "screw_force_factor": 1.0
+  },
+  {
+   "joint": "ankle",
+   "change": "lead 5 mm",
+   "level_1.25 80 kg 60 %": {
+    "gives": 111.3,
+    "asks": 120.3,
+    "why": "motor torque",
+    "short_ms": 90
+   },
+   "copper_W": {
+    "level_1.25 80 kg": 46.4,
+    "level_1.25 100 kg": 54.6,
+    "level_1.6 80 kg": 48.9,
+    "level_1.6 100 kg": 54.2
+   },
+   "level_1.25 80 kg 10 %": {
+    "gives": 66.0,
+    "asks": 79.6,
+    "why": "voltage",
+    "short_ms": 102
+   },
+   "level_1.25 100 kg 60 %": {
+    "gives": 111.3,
+    "asks": 150.3,
+    "why": "motor torque",
+    "short_ms": 147
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 111.3,
+    "asks": 150.3,
+    "why": "motor torque",
+    "short_ms": 158
+   },
+   "level_1.6 80 kg 60 %": {
+    "gives": 71.6,
+    "asks": 105.9,
+    "why": "motor torque",
+    "short_ms": 126
+   },
+   "level_1.6 80 kg 10 %": {
+    "gives": 69.2,
+    "asks": 105.9,
+    "why": "voltage",
+    "short_ms": 126
+   },
+   "level_1.6 100 kg 60 %": {
+    "gives": 71.5,
+    "asks": 132.4,
+    "why": "motor torque",
+    "short_ms": 136
+   },
+   "level_1.6 100 kg 10 %": {
+    "gives": 69.4,
+    "asks": 132.4,
+    "why": "voltage",
+    "short_ms": 145
+   },
+   "still_Nm": 72.0,
+   "screw_force_factor": 1.0
+  },
+  {
+   "joint": "ankle",
+   "change": "lead 5.2 mm",
+   "level_1.25 80 kg 60 %": {
+    "gives": 108.9,
+    "asks": 120.3,
+    "why": "motor torque",
+    "short_ms": 113
+   },
+   "copper_W": {
+    "level_1.25 80 kg": 47.9,
+    "level_1.25 100 kg": 56.1,
+    "level_1.6 80 kg": 49.8,
+    "level_1.6 100 kg": 55.7
+   },
+   "level_1.25 80 kg 10 %": {
+    "gives": 65.1,
+    "asks": 79.6,
+    "why": "voltage",
+    "short_ms": 124
+   },
+   "level_1.25 100 kg 60 %": {
+    "gives": 108.9,
+    "asks": 150.3,
+    "why": "motor torque",
+    "short_ms": 147
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 108.9,
+    "asks": 150.3,
+    "why": "motor torque",
+    "short_ms": 158
+   },
+   "level_1.6 80 kg 60 %": {
+    "gives": 69.0,
+    "asks": 105.9,
+    "why": "motor torque",
+    "short_ms": 136
+   },
+   "level_1.6 80 kg 10 %": {
+    "gives": 67.7,
+    "asks": 105.9,
+    "why": "battery sag",
+    "short_ms": 136
+   },
+   "level_1.6 100 kg 60 %": {
+    "gives": 69.0,
+    "asks": 132.4,
+    "why": "motor torque",
+    "short_ms": 136
+   },
+   "level_1.6 100 kg 10 %": {
+    "gives": 68.0,
+    "asks": 132.4,
+    "why": "battery sag",
+    "short_ms": 145
+   },
+   "still_Nm": 69.5,
+   "screw_force_factor": 1.0
+  },
+  {
+   "joint": "ankle",
+   "change": "lever 1/1.1",
+   "level_1.25 80 kg 60 %": {
+    "gives": 120.6,
+    "asks": 120.6,
+    "why": "met",
+    "short_ms": 0
+   },
+   "copper_W": {
+    "level_1.25 80 kg": 39.8,
+    "level_1.25 100 kg": 49.9,
+    "level_1.6 80 kg": 44.8,
+    "level_1.6 100 kg": 49.1
+   },
+   "level_1.25 80 kg 10 %": {
+    "gives": 67.2,
+    "asks": 79.6,
+    "why": "voltage",
+    "short_ms": 23
+   },
+   "level_1.25 100 kg 60 %": {
+    "gives": 119.8,
+    "asks": 150.3,
+    "why": "motor torque",
+    "short_ms": 147
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 67.5,
+    "asks": 99.5,
+    "why": "voltage",
+    "short_ms": 158
+   },
+   "level_1.6 80 kg 60 %": {
+    "gives": 80.2,
+    "asks": 105.9,
+    "why": "motor torque",
+    "short_ms": 116
+   },
+   "level_1.6 80 kg 10 %": {
+    "gives": 71.7,
+    "asks": 105.9,
+    "why": "voltage",
+    "short_ms": 126
+   },
+   "level_1.6 100 kg 60 %": {
+    "gives": 80.2,
+    "asks": 132.4,
+    "why": "motor torque",
+    "short_ms": 145
+   },
+   "level_1.6 100 kg 10 %": {
+    "gives": 72.0,
+    "asks": 132.4,
+    "why": "voltage",
+    "short_ms": 145
+   },
+   "still_Nm": 80.1,
+   "screw_force_factor": 1.1
+  },
+  {
+   "joint": "ankle",
+   "change": "lever 1/1.2",
+   "level_1.25 80 kg 60 %": {
+    "gives": 113.9,
+    "asks": 120.3,
+    "why": "motor torque",
+    "short_ms": 79
+   },
+   "copper_W": {
+    "level_1.25 80 kg": 44.6,
+    "level_1.25 100 kg": 52.2,
+    "level_1.6 80 kg": 47.4,
+    "level_1.6 100 kg": 51.8
+   },
+   "level_1.25 80 kg 10 %": {
+    "gives": 65.9,
+    "asks": 79.6,
+    "why": "voltage",
+    "short_ms": 90
+   },
+   "level_1.25 100 kg 60 %": {
+    "gives": 113.9,
+    "asks": 150.3,
+    "why": "motor torque",
+    "short_ms": 147
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 113.9,
+    "asks": 150.3,
+    "why": "motor torque",
+    "short_ms": 158
+   },
+   "level_1.6 80 kg 60 %": {
+    "gives": 74.0,
+    "asks": 105.9,
+    "why": "motor torque",
+    "short_ms": 126
+   },
+   "level_1.6 80 kg 10 %": {
+    "gives": 69.5,
+    "asks": 105.9,
+    "why": "voltage",
+    "short_ms": 136
+   },
+   "level_1.6 100 kg 60 %": {
+    "gives": 74.0,
+    "asks": 132.4,
+    "why": "motor torque",
+    "short_ms": 145
+   },
+   "level_1.6 100 kg 10 %": {
+    "gives": 69.7,
+    "asks": 132.4,
+    "why": "voltage",
+    "short_ms": 145
+   },
+   "still_Nm": 73.8,
+   "screw_force_factor": 1.2
+  },
+  {
+   "joint": "ankle",
+   "change": "lever 1/1.3",
+   "level_1.25 80 kg 60 %": {
+    "gives": 108.7,
+    "asks": 120.3,
+    "why": "motor torque",
+    "short_ms": 113
+   },
+   "copper_W": {
+    "level_1.25 80 kg": 47.5,
+    "level_1.25 100 kg": 54.6,
+    "level_1.6 80 kg": 49.3,
+    "level_1.6 100 kg": 54.4
+   },
+   "level_1.25 80 kg 10 %": {
+    "gives": 64.1,
+    "asks": 79.6,
+    "why": "voltage",
+    "short_ms": 124
+   },
+   "level_1.25 100 kg 60 %": {
+    "gives": 108.7,
+    "asks": 150.3,
+    "why": "motor torque",
+    "short_ms": 147
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 108.7,
+    "asks": 150.3,
+    "why": "motor torque",
+    "short_ms": 158
+   },
+   "level_1.6 80 kg 60 %": {
+    "gives": 68.6,
+    "asks": 105.9,
+    "why": "motor torque",
+    "short_ms": 136
+   },
+   "level_1.6 80 kg 10 %": {
+    "gives": 66.9,
+    "asks": 105.9,
+    "why": "battery sag",
+    "short_ms": 136
+   },
+   "level_1.6 100 kg 60 %": {
+    "gives": 68.6,
+    "asks": 132.4,
+    "why": "motor torque",
+    "short_ms": 136
+   },
+   "level_1.6 100 kg 10 %": {
+    "gives": 67.2,
+    "asks": 132.4,
+    "why": "voltage",
+    "short_ms": 145
+   },
+   "still_Nm": 68.4,
+   "screw_force_factor": 1.3
+  },
+  {
+   "joint": "knee",
+   "change": "lead 3.6 mm",
+   "level_1.25 80 kg 60 %": {
+    "gives": 44.6,
+    "asks": 44.6,
+    "why": "met",
+    "short_ms": 0
+   },
+   "copper_W": {
+    "level_1.25 80 kg": 7.3,
+    "level_1.25 100 kg": 11.5,
+    "stair_up 80 kg": 28.6,
+    "stair_up 100 kg": 42.3
+   },
+   "level_1.25 80 kg 10 %": {
+    "gives": 44.6,
+    "asks": 44.6,
+    "why": "met",
+    "short_ms": 0
+   },
+   "level_1.25 100 kg 60 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0
+   },
+   "stair_up 80 kg 60 %": {
+    "gives": 0.0,
+    "asks": 7.5,
+    "why": "voltage",
+    "short_ms": 48
+   },
+   "stair_up 80 kg 10 %": {
+    "gives": 78.6,
+    "asks": 94.7,
+    "why": "voltage",
+    "short_ms": 166
+   },
+   "stair_up 100 kg 60 %": {
+    "gives": 97.6,
+    "asks": 118.3,
+    "why": "voltage",
+    "short_ms": 131
+   },
+   "stair_up 100 kg 10 %": {
+    "gives": 78.6,
+    "asks": 118.3,
+    "why": "voltage",
+    "short_ms": 202
+   },
+   "still_Nm": 114.2,
+   "screw_force_factor": 1.0
+  },
+  {
+   "joint": "knee",
+   "change": "lead 4 mm",
+   "level_1.25 80 kg 60 %": {
+    "gives": 44.6,
+    "asks": 44.6,
+    "why": "met",
+    "short_ms": 0
+   },
+   "copper_W": {
+    "level_1.25 80 kg": 8.8,
+    "level_1.25 100 kg": 14.0,
+    "stair_up 80 kg": 35.7,
+    "stair_up 100 kg": 51.7
+   },
+   "level_1.25 80 kg 10 %": {
+    "gives": 44.6,
+    "asks": 44.6,
+    "why": "met",
+    "short_ms": 0
+   },
+   "level_1.25 100 kg 60 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0
+   },
+   "stair_up 80 kg 60 %": {
+    "gives": 97.3,
+    "asks": 97.3,
+    "why": "met",
+    "short_ms": 0
+   },
+   "stair_up 80 kg 10 %": {
+    "gives": 80.3,
+    "asks": 94.7,
+    "why": "voltage",
+    "short_ms": 143
+   },
+   "stair_up 100 kg 60 %": {
+    "gives": 99.3,
+    "asks": 121.1,
+    "why": "voltage",
+    "short_ms": 107
+   },
+   "stair_up 100 kg 10 %": {
+    "gives": 82.9,
+    "asks": 121.1,
+    "why": "voltage",
+    "short_ms": 190
+   },
+   "still_Nm": 104.5,
+   "screw_force_factor": 1.0
+  },
+  {
+   "joint": "knee",
+   "change": "lead 4.4 mm",
+   "level_1.25 80 kg 60 %": {
+    "gives": 44.6,
+    "asks": 44.6,
+    "why": "met",
+    "short_ms": 0
+   },
+   "copper_W": {
+    "level_1.25 80 kg": 10.5,
+    "level_1.25 100 kg": 16.8,
+    "stair_up 80 kg": 44.4,
+    "stair_up 100 kg": 60.2
+   },
+   "level_1.25 80 kg 10 %": {
+    "gives": 44.6,
+    "asks": 44.6,
+    "why": "met",
+    "short_ms": 0
+   },
+   "level_1.25 100 kg 60 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0
+   },
+   "stair_up 80 kg 60 %": {
+    "gives": 97.3,
+    "asks": 97.3,
+    "why": "met",
+    "short_ms": 0
+   },
+   "stair_up 80 kg 10 %": {
+    "gives": 82.4,
+    "asks": 96.9,
+    "why": "voltage",
+    "short_ms": 95
+   },
+   "stair_up 100 kg 60 %": {
+    "gives": 96.6,
+    "asks": 121.1,
+    "why": "voltage",
+    "short_ms": 119
+   },
+   "stair_up 100 kg 10 %": {
+    "gives": 82.4,
+    "asks": 121.1,
+    "why": "voltage",
+    "short_ms": 166
+   },
+   "still_Nm": 96.4,
+   "screw_force_factor": 1.0
+  },
+  {
+   "joint": "knee",
+   "change": "lead 4.8 mm",
+   "level_1.25 80 kg 60 %": {
+    "gives": 44.6,
+    "asks": 44.6,
+    "why": "met",
+    "short_ms": 0
+   },
+   "copper_W": {
+    "level_1.25 80 kg": 12.4,
+    "level_1.25 100 kg": 20.0,
+    "stair_up 80 kg": 51.6,
+    "stair_up 100 kg": 67.6
+   },
+   "level_1.25 80 kg 10 %": {
+    "gives": 44.6,
+    "asks": 44.6,
+    "why": "met",
+    "short_ms": 0
+   },
+   "level_1.25 100 kg 60 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0
+   },
+   "stair_up 80 kg 60 %": {
+    "gives": 90.2,
+    "asks": 97.3,
+    "why": "motor torque",
+    "short_ms": 59
+   },
+   "stair_up 80 kg 10 %": {
+    "gives": 80.9,
+    "asks": 96.9,
+    "why": "voltage",
+    "short_ms": 95
+   },
+   "stair_up 100 kg 60 %": {
+    "gives": 90.2,
+    "asks": 121.6,
+    "why": "motor torque",
+    "short_ms": 131
+   },
+   "stair_up 100 kg 10 %": {
+    "gives": 81.0,
+    "asks": 121.1,
+    "why": "voltage",
+    "short_ms": 143
+   },
+   "still_Nm": 89.4,
+   "screw_force_factor": 1.0
+  },
+  {
+   "joint": "knee",
+   "change": "lead 5 mm",
+   "level_1.25 80 kg 60 %": {
+    "gives": 44.6,
+    "asks": 44.6,
+    "why": "met",
+    "short_ms": 0
+   },
+   "copper_W": {
+    "level_1.25 80 kg": 13.4,
+    "level_1.25 100 kg": 21.8,
+    "stair_up 80 kg": 54.5,
+    "stair_up 100 kg": 70.2
+   },
+   "level_1.25 80 kg 10 %": {
+    "gives": 44.6,
+    "asks": 44.6,
+    "why": "met",
+    "short_ms": 0
+   },
+   "level_1.25 100 kg 60 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0
+   },
+   "stair_up 80 kg 60 %": {
+    "gives": 86.9,
+    "asks": 97.3,
+    "why": "motor torque",
+    "short_ms": 83
+   },
+   "stair_up 80 kg 10 %": {
+    "gives": 80.0,
+    "asks": 96.9,
+    "why": "voltage",
+    "short_ms": 107
+   },
+   "stair_up 100 kg 60 %": {
+    "gives": 86.9,
+    "asks": 121.6,
+    "why": "motor torque",
+    "short_ms": 143
+   },
+   "stair_up 100 kg 10 %": {
+    "gives": 80.0,
+    "asks": 121.1,
+    "why": "voltage",
+    "short_ms": 155
+   },
+   "still_Nm": 86.2,
+   "screw_force_factor": 1.0
+  },
+  {
+   "joint": "knee",
+   "change": "lead 5.2 mm",
+   "level_1.25 80 kg 60 %": {
+    "gives": 44.6,
+    "asks": 44.6,
+    "why": "met",
+    "short_ms": 0
+   },
+   "copper_W": {
+    "level_1.25 80 kg": 14.4,
+    "level_1.25 100 kg": 23.7,
+    "stair_up 80 kg": 57.2,
+    "stair_up 100 kg": 72.7
+   },
+   "level_1.25 80 kg 10 %": {
+    "gives": 44.6,
+    "asks": 44.6,
+    "why": "met",
+    "short_ms": 0
+   },
+   "level_1.25 100 kg 60 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0
+   },
+   "stair_up 80 kg 60 %": {
+    "gives": 83.8,
+    "asks": 97.3,
+    "why": "motor torque",
+    "short_ms": 95
+   },
+   "stair_up 80 kg 10 %": {
+    "gives": 78.9,
+    "asks": 96.9,
+    "why": "voltage",
+    "short_ms": 107
+   },
+   "stair_up 100 kg 60 %": {
+    "gives": 83.8,
+    "asks": 121.6,
+    "why": "motor torque",
+    "short_ms": 155
+   },
+   "stair_up 100 kg 10 %": {
+    "gives": 78.9,
+    "asks": 121.1,
+    "why": "voltage",
+    "short_ms": 155
+   },
+   "still_Nm": 83.3,
+   "screw_force_factor": 1.0
+  },
+  {
+   "joint": "knee",
+   "change": "lever 1/1.1",
+   "level_1.25 80 kg 60 %": {
+    "gives": 44.6,
+    "asks": 44.6,
+    "why": "met",
+    "short_ms": 0
+   },
+   "copper_W": {
+    "level_1.25 80 kg": 10.4,
+    "level_1.25 100 kg": 16.6,
+    "stair_up 80 kg": 45.0,
+    "stair_up 100 kg": 60.3
+   },
+   "level_1.25 80 kg 10 %": {
+    "gives": 44.6,
+    "asks": 44.6,
+    "why": "met",
+    "short_ms": 0
+   },
+   "level_1.25 100 kg 60 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0
+   },
+   "stair_up 80 kg 60 %": {
+    "gives": 96.6,
+    "asks": 97.3,
+    "why": "met",
+    "short_ms": 0
+   },
+   "stair_up 80 kg 10 %": {
+    "gives": 81.6,
+    "asks": 96.9,
+    "why": "voltage",
+    "short_ms": 107
+   },
+   "stair_up 100 kg 60 %": {
+    "gives": 95.7,
+    "asks": 121.1,
+    "why": "voltage",
+    "short_ms": 119
+   },
+   "stair_up 100 kg 10 %": {
+    "gives": 81.6,
+    "asks": 121.1,
+    "why": "voltage",
+    "short_ms": 166
+   },
+   "still_Nm": 94.8,
+   "screw_force_factor": 1.1
+  },
+  {
+   "joint": "knee",
+   "change": "lever 1/1.2",
+   "level_1.25 80 kg 60 %": {
+    "gives": 44.6,
+    "asks": 44.6,
+    "why": "met",
+    "short_ms": 0
+   },
+   "copper_W": {
+    "level_1.25 80 kg": 12.1,
+    "level_1.25 100 kg": 19.7,
+    "stair_up 80 kg": 52.4,
+    "stair_up 100 kg": 67.8
+   },
+   "level_1.25 80 kg 10 %": {
+    "gives": 44.6,
+    "asks": 44.6,
+    "why": "met",
+    "short_ms": 0
+   },
+   "level_1.25 100 kg 60 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0
+   },
+   "stair_up 80 kg 60 %": {
+    "gives": 88.4,
+    "asks": 97.3,
+    "why": "motor torque",
+    "short_ms": 59
+   },
+   "stair_up 80 kg 10 %": {
+    "gives": 79.5,
+    "asks": 96.9,
+    "why": "voltage",
+    "short_ms": 95
+   },
+   "stair_up 100 kg 60 %": {
+    "gives": 88.4,
+    "asks": 121.6,
+    "why": "motor torque",
+    "short_ms": 143
+   },
+   "stair_up 100 kg 10 %": {
+    "gives": 79.5,
+    "asks": 121.1,
+    "why": "voltage",
+    "short_ms": 155
+   },
+   "still_Nm": 86.7,
+   "screw_force_factor": 1.2
+  },
+  {
+   "joint": "knee",
+   "change": "lever 1/1.3",
+   "level_1.25 80 kg 60 %": {
+    "gives": 44.6,
+    "asks": 44.6,
+    "why": "met",
+    "short_ms": 0
+   },
+   "copper_W": {
+    "level_1.25 80 kg": 14.1,
+    "level_1.25 100 kg": 23.2,
+    "stair_up 80 kg": 58.0,
+    "stair_up 100 kg": 73.0
+   },
+   "level_1.25 80 kg 10 %": {
+    "gives": 44.6,
+    "asks": 44.6,
+    "why": "met",
+    "short_ms": 0
+   },
+   "level_1.25 100 kg 60 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0
+   },
+   "stair_up 80 kg 60 %": {
+    "gives": 81.4,
+    "asks": 97.3,
+    "why": "motor torque",
+    "short_ms": 95
+   },
+   "stair_up 80 kg 10 %": {
+    "gives": 76.8,
+    "asks": 96.9,
+    "why": "voltage",
+    "short_ms": 107
+   },
+   "stair_up 100 kg 60 %": {
+    "gives": 81.4,
+    "asks": 121.6,
+    "why": "motor torque",
+    "short_ms": 155
+   },
+   "stair_up 100 kg 10 %": {
+    "gives": 76.8,
+    "asks": 121.1,
+    "why": "voltage",
+    "short_ms": 166
+   },
+   "still_Nm": 79.8,
+   "screw_force_factor": 1.3
+  }
+ ]
+}

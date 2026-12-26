@@ -1,0 +1,1445 @@
+{
+ "what": "Heel spring: three finalists. Loads: 970 N ordinary strike at 100 kg (walker's practice runs, first estimate), 1380 N hard strike, 4318 N once. Force 60 behind the ankle at the end of the foot blade. Nothing built.",
+ "life_rule": "strides = 100000 / shear strain^5: natural rubber bonded in shear, Gent, Chang and Leung 1993, seen in a search, not opened; used here for polyurethane too, which is an assumption. A guide for comparing shapes, not a proof",
+ "drawn": "spool",
+ "finalists": {
+  "spool": {
+   "what": "polyurethane 80 Shore A, waist 24, 32 at the steel, 29.9 high, steel ends 1.5 with a boss",
+   "grams": 41,
+   "height_mm": 32.9,
+   "spring_shortens_mm": {
+    "970": 4.29,
+    "1380": 5.69,
+    "4318": 11.86
+   },
+   "shear_strain": {
+    "970": [
+     0.412,
+     0.428,
+     0.447
+    ],
+    "1380": [
+     0.581,
+     0.582,
+     0.622
+    ],
+    "4318": [
+     1.666,
+     1.788,
+     1.859
+    ]
+   },
+   "stretch_at_4318": 2.28,
+   "strides_at_970": 5600000.0,
+   "strides_at_1380": 1070000.0,
+   "feels": "soft start, firmer the deeper; silent",
+   "when_the_bond_goes": "it still carries in compression; the lower steel's boss, 6.5 deep in it, keeps it in place; the wearer hears a squeak and feels the heel sink deeper. Without any rubber the foot drops 23 mm at the heel until steel meets steel: a stumble, no fall of the leg"
+  },
+  "soft_spool": {
+   "what": "same place, rubber 60 to 65 Shore A (shear modulus 2.2), waist 27",
+   "grams": 43,
+   "height_mm": 32.9,
+   "spring_shortens_mm": {
+    "1380": 4.8
+   },
+   "shear_strain": {
+    "1380": 0.71
+   },
+   "strides_at_1380": 550000.0,
+   "feels": "as the spool",
+   "note": "solved with the force 48 behind, 27.9 free height, one mesh; more strain for the same travel, so shorter life"
+  },
+  "discs": {
+   "what": "ten disc springs 40 x 12.2 x 1.4, turned in pairs, on a guide, with a ball seat because the blade tilts by 4 to 13 degrees, and a rubber stop",
+   "grams": 125,
+   "height_mm": 30.4,
+   "spring_shortens_mm": {
+    "1380": 5.4
+   },
+   "stress_at_1380_MPa": 538,
+   "flat_at_N": 2325,
+   "feels": "dry; clicks when it closes, hard stop above 2325 N",
+   "note": "hand sum (Almen and Laszlo); the maker's diagram was not reachable; guide, seat and boot against grit not counted: 40 to 60 g more"
+  }
+ },
+ "chosen_because": "lightest, silent, no guide and no boot, takes the tilt by itself, and carries on when a bond fails. It stays a wearing part: the life rule gives 5.6 million ordinary strides but only 1.1 million hard ones",
+ "change": "look every 3 months, change by order/service-heel.json: 60 kg after 12 months, 80 kg after 12 months, 100 kg after 6 months at 1.5 million strides a year",
+ "still_open": [
+  "life rule and polyurethane constants not from an opened sheet",
+  "strain at the bond's corner still grows by 4 % on the finest mesh at 970 N",
+  "creep and heat in the rubber not calculated"
+ ],
+ "solved": {
+  "spool": {
+   "NEO mesh 1.3 970": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 79,
+    "share": 1.0,
+    "spring_shortens": 3.9,
+    "lower_end_moves": [
+     0.24,
+     0.0,
+     3.9
+    ],
+    "tilt_deg": -3.76,
+    "heel_moves": [
+     0.1,
+     0.0,
+     6.16
+    ],
+    "post_carries_N": [
+     77.0,
+     478.0,
+     1151.0
+    ],
+    "shear": 0.412,
+    "at": [
+     14.9,
+     2.0,
+     29.7
+    ],
+    "shear_half_percent": 0.404,
+    "stretch": 1.224,
+    "squeeze": 0.751,
+    "volume": [
+     0.984,
+     1.011
+    ],
+    "inner_r": null,
+    "bulge_r": 16.36,
+    "x_from_to": [
+     -44.0,
+     -11.6
+    ]
+   },
+   "NEO mesh 1.3 1380": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 80,
+    "share": 1.0,
+    "spring_shortens": 5.19,
+    "lower_end_moves": [
+     0.36,
+     0.0,
+     5.19
+    ],
+    "tilt_deg": -5.14,
+    "heel_moves": [
+     0.21,
+     0.0,
+     8.29
+    ],
+    "post_carries_N": [
+     114.0,
+     663.0,
+     1651.0
+    ],
+    "shear": 0.581,
+    "at": [
+     14.9,
+     2.0,
+     29.7
+    ],
+    "shear_half_percent": 0.551,
+    "stretch": 1.327,
+    "squeeze": 0.672,
+    "volume": [
+     0.977,
+     1.014
+    ],
+    "inner_r": null,
+    "bulge_r": 16.51,
+    "x_from_to": [
+     -44.0,
+     -11.5
+    ]
+   },
+   "NEO mesh 1.3 4318": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 113,
+    "share": 1.0,
+    "spring_shortens": 11.07,
+    "lower_end_moves": [
+     1.38,
+     0.0,
+     11.07
+    ],
+    "tilt_deg": -12.9,
+    "heel_moves": [
+     1.6,
+     0.0,
+     19.0
+    ],
+    "post_carries_N": [
+     433.0,
+     1759.0,
+     5336.0
+    ],
+    "shear": 1.666,
+    "at": [
+     14.9,
+     2.0,
+     29.7
+    ],
+    "shear_half_percent": 1.364,
+    "stretch": 2.119,
+    "squeeze": 0.349,
+    "volume": [
+     0.935,
+     1.032
+    ],
+    "inner_r": null,
+    "bulge_r": 19.89,
+    "x_from_to": [
+     -44.0,
+     -8.1
+    ]
+   },
+   "NEO mesh 1.3 970 slant": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 80,
+    "share": 1.0,
+    "spring_shortens": 3.86,
+    "lower_end_moves": [
+     0.23,
+     0.0,
+     3.86
+    ],
+    "tilt_deg": -3.72,
+    "heel_moves": [
+     0.09,
+     0.0,
+     6.09
+    ],
+    "post_carries_N": [
+     76.0,
+     472.0,
+     1136.0
+    ],
+    "shear": 0.407,
+    "at": [
+     14.9,
+     2.0,
+     29.7
+    ],
+    "shear_half_percent": 0.399,
+    "stretch": 1.22,
+    "squeeze": 0.753,
+    "volume": [
+     0.985,
+     1.011
+    ],
+    "inner_r": null,
+    "bulge_r": 16.35,
+    "x_from_to": [
+     -44.0,
+     -11.6
+    ]
+   },
+   "NEO mesh 1.3 4318 slant": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 110,
+    "share": 1.0,
+    "spring_shortens": 10.68,
+    "lower_end_moves": [
+     1.24,
+     0.0,
+     10.68
+    ],
+    "tilt_deg": -12.02,
+    "heel_moves": [
+     1.37,
+     0.0,
+     18.08
+    ],
+    "post_carries_N": [
+     390.0,
+     1669.0,
+     4985.0
+    ],
+    "shear": 1.568,
+    "at": [
+     14.9,
+     2.0,
+     29.7
+    ],
+    "shear_half_percent": 1.295,
+    "stretch": 2.04,
+    "squeeze": 0.368,
+    "volume": [
+     0.939,
+     1.031
+    ],
+    "inner_r": null,
+    "bulge_r": 19.4,
+    "x_from_to": [
+     -44.0,
+     -8.6
+    ]
+   },
+   "NEO mesh 0.9 970": {
+    "ended": true,
+    "nodes": 12159,
+    "seconds": 207,
+    "share": 1.0,
+    "spring_shortens": 4.15,
+    "lower_end_moves": [
+     0.25,
+     0.0,
+     4.15
+    ],
+    "tilt_deg": -3.92,
+    "heel_moves": [
+     0.11,
+     0.0,
+     6.51
+    ],
+    "post_carries_N": [
+     76.0,
+     436.0,
+     1143.0
+    ],
+    "shear": 0.428,
+    "at": [
+     -1.7,
+     0.3,
+     15.2
+    ],
+    "shear_half_percent": 0.423,
+    "stretch": 1.221,
+    "squeeze": 0.739,
+    "volume": [
+     0.984,
+     1.007
+    ],
+    "inner_r": null,
+    "bulge_r": 16.38,
+    "x_from_to": [
+     -44.0,
+     -11.6
+    ]
+   },
+   "NEO mesh 0.9 1380": {
+    "ended": true,
+    "nodes": 12159,
+    "seconds": 217,
+    "share": 1.0,
+    "spring_shortens": 5.51,
+    "lower_end_moves": [
+     0.39,
+     0.0,
+     5.51
+    ],
+    "tilt_deg": -5.34,
+    "heel_moves": [
+     0.24,
+     0.0,
+     8.73
+    ],
+    "post_carries_N": [
+     112.0,
+     605.0,
+     1639.0
+    ],
+    "shear": 0.582,
+    "at": [
+     -1.7,
+     0.3,
+     15.7
+    ],
+    "shear_half_percent": 0.576,
+    "stretch": 1.329,
+    "squeeze": 0.656,
+    "volume": [
+     0.976,
+     1.009
+    ],
+    "inner_r": null,
+    "bulge_r": 16.54,
+    "x_from_to": [
+     -44.0,
+     -11.5
+    ]
+   },
+   "NEO mesh 0.9 4318": {
+    "ended": true,
+    "nodes": 12159,
+    "seconds": 284,
+    "share": 1.0,
+    "spring_shortens": 11.55,
+    "lower_end_moves": [
+     1.45,
+     0.0,
+     11.55
+    ],
+    "tilt_deg": -13.17,
+    "heel_moves": [
+     1.69,
+     0.0,
+     19.67
+    ],
+    "post_carries_N": [
+     407.0,
+     1608.0,
+     5314.0
+    ],
+    "shear": 1.788,
+    "at": [
+     15.3,
+     1.5,
+     29.7
+    ],
+    "shear_half_percent": 1.429,
+    "stretch": 2.222,
+    "squeeze": 0.329,
+    "volume": [
+     0.929,
+     1.012
+    ],
+    "inner_r": null,
+    "bulge_r": 19.98,
+    "x_from_to": [
+     -44.0,
+     -8.0
+    ]
+   },
+   "NEO mesh 0.9 970 slant": {
+    "ended": true,
+    "nodes": 12159,
+    "seconds": 198,
+    "share": 1.0,
+    "spring_shortens": 4.11,
+    "lower_end_moves": [
+     0.25,
+     0.0,
+     4.11
+    ],
+    "tilt_deg": -3.87,
+    "heel_moves": [
+     0.11,
+     0.0,
+     6.43
+    ],
+    "post_carries_N": [
+     75.0,
+     431.0,
+     1127.0
+    ],
+    "shear": 0.423,
+    "at": [
+     -1.7,
+     0.3,
+     15.2
+    ],
+    "shear_half_percent": 0.418,
+    "stretch": 1.218,
+    "squeeze": 0.742,
+    "volume": [
+     0.984,
+     1.007
+    ],
+    "inner_r": null,
+    "bulge_r": 16.37,
+    "x_from_to": [
+     -44.0,
+     -11.6
+    ]
+   },
+   "NEO mesh 0.9 4318 slant": {
+    "ended": true,
+    "nodes": 12159,
+    "seconds": 273,
+    "share": 1.0,
+    "spring_shortens": 11.16,
+    "lower_end_moves": [
+     1.3,
+     0.0,
+     11.16
+    ],
+    "tilt_deg": -12.28,
+    "heel_moves": [
+     1.46,
+     0.0,
+     18.72
+    ],
+    "post_carries_N": [
+     368.0,
+     1524.0,
+     4957.0
+    ],
+    "shear": 1.677,
+    "at": [
+     15.3,
+     1.5,
+     29.7
+    ],
+    "shear_half_percent": 1.354,
+    "stretch": 2.131,
+    "squeeze": 0.348,
+    "volume": [
+     0.933,
+     1.012
+    ],
+    "inner_r": null,
+    "bulge_r": 19.49,
+    "x_from_to": [
+     -44.0,
+     -8.5
+    ]
+   },
+   "NEO mesh 0.65 970": {
+    "ended": true,
+    "nodes": 29978,
+    "seconds": 1292,
+    "share": 1.0,
+    "spring_shortens": 4.29,
+    "lower_end_moves": [
+     0.26,
+     0.0,
+     4.29
+    ],
+    "tilt_deg": -4.01,
+    "heel_moves": [
+     0.12,
+     0.0,
+     6.7
+    ],
+    "post_carries_N": [
+     75.0,
+     410.0,
+     1138.0
+    ],
+    "shear": 0.447,
+    "at": [
+     -11.9,
+     0.8,
+     6.2
+    ],
+    "shear_half_percent": 0.44,
+    "stretch": 1.212,
+    "squeeze": 0.729,
+    "volume": [
+     0.978,
+     1.008
+    ],
+    "inner_r": null,
+    "bulge_r": 16.39,
+    "x_from_to": [
+     -44.0,
+     -11.6
+    ]
+   },
+   "NEO mesh 0.65 1380": {
+    "ended": true,
+    "nodes": 29978,
+    "seconds": 1304,
+    "share": 1.0,
+    "spring_shortens": 5.69,
+    "lower_end_moves": [
+     0.4,
+     0.0,
+     5.69
+    ],
+    "tilt_deg": -5.45,
+    "heel_moves": [
+     0.25,
+     0.0,
+     8.98
+    ],
+    "post_carries_N": [
+     110.0,
+     568.0,
+     1634.0
+    ],
+    "shear": 0.622,
+    "at": [
+     -12.0,
+     0.8,
+     5.7
+    ],
+    "shear_half_percent": 0.6,
+    "stretch": 1.315,
+    "squeeze": 0.644,
+    "volume": [
+     0.968,
+     1.009
+    ],
+    "inner_r": null,
+    "bulge_r": 16.56,
+    "x_from_to": [
+     -44.0,
+     -11.4
+    ]
+   },
+   "NEO mesh 0.65 4318": {
+    "ended": true,
+    "nodes": 29978,
+    "seconds": 1790,
+    "share": 1.0,
+    "spring_shortens": 11.86,
+    "lower_end_moves": [
+     1.49,
+     0.0,
+     11.86
+    ],
+    "tilt_deg": -13.36,
+    "heel_moves": [
+     1.75,
+     0.0,
+     20.11
+    ],
+    "post_carries_N": [
+     379.0,
+     1501.0,
+     5303.0
+    ],
+    "shear": 1.859,
+    "at": [
+     15.6,
+     1.0,
+     29.8
+    ],
+    "shear_half_percent": 1.469,
+    "stretch": 2.284,
+    "squeeze": 0.313,
+    "volume": [
+     0.91,
+     1.013
+    ],
+    "inner_r": null,
+    "bulge_r": 19.95,
+    "x_from_to": [
+     -44.0,
+     -8.1
+    ]
+   }
+  },
+  "stiffer_law_yeoh": {
+   "YEOH mesh 1.3 970": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 82,
+    "share": 1.0,
+    "spring_shortens": 3.93,
+    "lower_end_moves": [
+     0.24,
+     0.0,
+     3.93
+    ],
+    "tilt_deg": -3.78,
+    "heel_moves": [
+     0.1,
+     0.0,
+     6.2
+    ],
+    "post_carries_N": [
+     77.0,
+     478.0,
+     1150.0
+    ],
+    "shear": 0.418,
+    "at": [
+     14.9,
+     2.0,
+     29.7
+    ],
+    "shear_half_percent": 0.409,
+    "stretch": 1.227,
+    "squeeze": 0.748,
+    "volume": [
+     0.984,
+     1.011
+    ],
+    "inner_r": null,
+    "bulge_r": 16.36,
+    "x_from_to": [
+     -44.0,
+     -11.6
+    ]
+   },
+   "YEOH mesh 1.3 1380": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 90,
+    "share": 1.0,
+    "spring_shortens": 5.26,
+    "lower_end_moves": [
+     0.37,
+     0.0,
+     5.26
+    ],
+    "tilt_deg": -5.19,
+    "heel_moves": [
+     0.22,
+     0.0,
+     8.39
+    ],
+    "post_carries_N": [
+     113.0,
+     662.0,
+     1649.0
+    ],
+    "shear": 0.596,
+    "at": [
+     14.9,
+     2.0,
+     29.7
+    ],
+    "shear_half_percent": 0.562,
+    "stretch": 1.337,
+    "squeeze": 0.666,
+    "volume": [
+     0.977,
+     1.015
+    ],
+    "inner_r": null,
+    "bulge_r": 16.52,
+    "x_from_to": [
+     -44.0,
+     -11.5
+    ]
+   },
+   "YEOH mesh 1.3 4318": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 96,
+    "share": 1.0,
+    "spring_shortens": 11.68,
+    "lower_end_moves": [
+     1.48,
+     0.0,
+     11.68
+    ],
+    "tilt_deg": -13.32,
+    "heel_moves": [
+     1.73,
+     0.0,
+     19.86
+    ],
+    "post_carries_N": [
+     412.0,
+     1729.0,
+     5327.0
+    ],
+    "shear": 1.922,
+    "at": [
+     14.9,
+     2.0,
+     29.7
+    ],
+    "shear_half_percent": 1.517,
+    "stretch": 2.331,
+    "squeeze": 0.309,
+    "volume": [
+     0.936,
+     1.035
+    ],
+    "inner_r": null,
+    "bulge_r": 20.58,
+    "x_from_to": [
+     -44.0,
+     -7.4
+    ]
+   },
+   "YEOH mesh 1.3 970 slant": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 75,
+    "share": 1.0,
+    "spring_shortens": 3.89,
+    "lower_end_moves": [
+     0.23,
+     0.0,
+     3.89
+    ],
+    "tilt_deg": -3.74,
+    "heel_moves": [
+     0.1,
+     0.0,
+     6.13
+    ],
+    "post_carries_N": [
+     76.0,
+     472.0,
+     1135.0
+    ],
+    "shear": 0.412,
+    "at": [
+     14.9,
+     2.0,
+     29.7
+    ],
+    "shear_half_percent": 0.404,
+    "stretch": 1.224,
+    "squeeze": 0.751,
+    "volume": [
+     0.985,
+     1.011
+    ],
+    "inner_r": null,
+    "bulge_r": 16.36,
+    "x_from_to": [
+     -44.0,
+     -11.6
+    ]
+   },
+   "YEOH mesh 1.3 4318 slant": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 109,
+    "share": 1.0,
+    "spring_shortens": 11.23,
+    "lower_end_moves": [
+     1.31,
+     0.0,
+     11.23
+    ],
+    "tilt_deg": -12.38,
+    "heel_moves": [
+     1.48,
+     0.0,
+     18.84
+    ],
+    "post_carries_N": [
+     371.0,
+     1642.0,
+     4969.0
+    ],
+    "shear": 1.794,
+    "at": [
+     14.9,
+     2.0,
+     29.7
+    ],
+    "shear_half_percent": 1.434,
+    "stretch": 2.224,
+    "squeeze": 0.33,
+    "volume": [
+     0.939,
+     1.033
+    ],
+    "inner_r": null,
+    "bulge_r": 20.0,
+    "x_from_to": [
+     -44.0,
+     -8.0
+    ]
+   }
+  },
+  "with_upper_boss": {
+   "NEO mesh 1.3 970": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 80,
+    "share": 1.0,
+    "spring_shortens": 3.66,
+    "lower_end_moves": [
+     0.22,
+     0.0,
+     3.66
+    ],
+    "tilt_deg": -3.62,
+    "heel_moves": [
+     0.09,
+     0.0,
+     5.84
+    ],
+    "post_carries_N": [
+     77.0,
+     262.0,
+     1159.0
+    ],
+    "shear": 0.449,
+    "at": [
+     -1.4,
+     0.5,
+     16.0
+    ],
+    "shear_half_percent": 0.443,
+    "stretch": 1.176,
+    "squeeze": 0.727,
+    "volume": [
+     0.984,
+     1.011
+    ],
+    "inner_r": null,
+    "bulge_r": 16.34,
+    "x_from_to": [
+     -44.0,
+     -11.7
+    ]
+   },
+   "NEO mesh 1.3 1380": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 87,
+    "share": 1.0,
+    "spring_shortens": 4.88,
+    "lower_end_moves": [
+     0.34,
+     0.0,
+     4.88
+    ],
+    "tilt_deg": -4.95,
+    "heel_moves": [
+     0.19,
+     0.0,
+     7.87
+    ],
+    "post_carries_N": [
+     113.0,
+     361.0,
+     1662.0
+    ],
+    "shear": 0.614,
+    "at": [
+     -1.4,
+     0.5,
+     16.0
+    ],
+    "shear_half_percent": 0.605,
+    "stretch": 1.254,
+    "squeeze": 0.641,
+    "volume": [
+     0.976,
+     1.015
+    ],
+    "inner_r": null,
+    "bulge_r": 16.49,
+    "x_from_to": [
+     -44.0,
+     -11.5
+    ]
+   },
+   "NEO mesh 1.3 4318": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 95,
+    "share": 1.0,
+    "spring_shortens": 10.42,
+    "lower_end_moves": [
+     1.3,
+     0.0,
+     10.42
+    ],
+    "tilt_deg": -12.51,
+    "heel_moves": [
+     1.48,
+     0.0,
+     18.13
+    ],
+    "post_carries_N": [
+     408.0,
+     894.0,
+     5362.0
+    ],
+    "shear": 1.55,
+    "at": [
+     -0.5,
+     0.5,
+     16.8
+    ],
+    "shear_half_percent": 1.526,
+    "stretch": 1.855,
+    "squeeze": 0.299,
+    "volume": [
+     0.924,
+     1.036
+    ],
+    "inner_r": null,
+    "bulge_r": 19.47,
+    "x_from_to": [
+     -44.0,
+     -8.5
+    ]
+   },
+   "NEO mesh 1.3 970 slant": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 75,
+    "share": 1.0,
+    "spring_shortens": 3.62,
+    "lower_end_moves": [
+     0.22,
+     0.0,
+     3.62
+    ],
+    "tilt_deg": -3.58,
+    "heel_moves": [
+     0.08,
+     0.0,
+     5.78
+    ],
+    "post_carries_N": [
+     75.0,
+     259.0,
+     1144.0
+    ],
+    "shear": 0.444,
+    "at": [
+     -1.4,
+     0.5,
+     16.0
+    ],
+    "shear_half_percent": 0.438,
+    "stretch": 1.174,
+    "squeeze": 0.73,
+    "volume": [
+     0.984,
+     1.011
+    ],
+    "inner_r": null,
+    "bulge_r": 16.34,
+    "x_from_to": [
+     -44.0,
+     -11.7
+    ]
+   },
+   "NEO mesh 1.3 4318 slant": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 104,
+    "share": 1.0,
+    "spring_shortens": 10.06,
+    "lower_end_moves": [
+     1.16,
+     0.0,
+     10.06
+    ],
+    "tilt_deg": -11.66,
+    "heel_moves": [
+     1.27,
+     0.0,
+     17.26
+    ],
+    "post_carries_N": [
+     370.0,
+     856.0,
+     5018.0
+    ],
+    "shear": 1.475,
+    "at": [
+     -0.5,
+     0.5,
+     16.8
+    ],
+    "shear_half_percent": 1.452,
+    "stretch": 1.798,
+    "squeeze": 0.317,
+    "volume": [
+     0.929,
+     1.034
+    ],
+    "inner_r": null,
+    "bulge_r": 19.02,
+    "x_from_to": [
+     -44.0,
+     -9.0
+    ]
+   }
+  },
+  "force_at_44": {
+   "NEO mesh 1.3 970": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 80,
+    "share": 1.0,
+    "spring_shortens": 3.47,
+    "lower_end_moves": [
+     0.17,
+     0.0,
+     3.47
+    ],
+    "tilt_deg": -2.76,
+    "heel_moves": [
+     0.04,
+     0.0,
+     4.25
+    ],
+    "post_carries_N": [
+     55.0,
+     419.0,
+     1000.0
+    ],
+    "shear": 0.356,
+    "at": [
+     -1.4,
+     0.5,
+     16.0
+    ],
+    "shear_half_percent": 0.353,
+    "stretch": 1.19,
+    "squeeze": 0.779,
+    "volume": [
+     0.987,
+     1.01
+    ],
+    "inner_r": null,
+    "bulge_r": 16.27,
+    "x_from_to": [
+     -44.0,
+     -11.7
+    ]
+   },
+   "NEO mesh 1.3 1380": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 89,
+    "share": 1.0,
+    "spring_shortens": 4.65,
+    "lower_end_moves": [
+     0.26,
+     0.0,
+     4.65
+    ],
+    "tilt_deg": -3.76,
+    "heel_moves": [
+     0.08,
+     0.0,
+     5.72
+    ],
+    "post_carries_N": [
+     81.0,
+     583.0,
+     1433.0
+    ],
+    "shear": 0.499,
+    "at": [
+     14.9,
+     2.0,
+     29.7
+    ],
+    "shear_half_percent": 0.483,
+    "stretch": 1.276,
+    "squeeze": 0.706,
+    "volume": [
+     0.981,
+     1.013
+    ],
+    "inner_r": null,
+    "bulge_r": 16.38,
+    "x_from_to": [
+     -44.0,
+     -11.6
+    ]
+   },
+   "NEO mesh 1.3 4318": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 90,
+    "share": 1.0,
+    "spring_shortens": 10.27,
+    "lower_end_moves": [
+     0.94,
+     0.0,
+     10.27
+    ],
+    "tilt_deg": -9.25,
+    "heel_moves": [
+     0.64,
+     0.0,
+     12.93
+    ],
+    "post_carries_N": [
+     289.0,
+     1581.0,
+     4644.0
+    ],
+    "shear": 1.432,
+    "at": [
+     14.9,
+     2.0,
+     29.7
+    ],
+    "shear_half_percent": 1.221,
+    "stretch": 1.933,
+    "squeeze": 0.389,
+    "volume": [
+     0.941,
+     1.027
+    ],
+    "inner_r": null,
+    "bulge_r": 18.54,
+    "x_from_to": [
+     -44.0,
+     -9.5
+    ]
+   },
+   "NEO mesh 1.3 970 slant": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 76,
+    "share": 1.0,
+    "spring_shortens": 3.43,
+    "lower_end_moves": [
+     0.17,
+     0.0,
+     3.43
+    ],
+    "tilt_deg": -2.74,
+    "heel_moves": [
+     0.03,
+     0.0,
+     4.21
+    ],
+    "post_carries_N": [
+     55.0,
+     415.0,
+     988.0
+    ],
+    "shear": 0.352,
+    "at": [
+     -1.4,
+     0.5,
+     16.0
+    ],
+    "shear_half_percent": 0.35,
+    "stretch": 1.188,
+    "squeeze": 0.781,
+    "volume": [
+     0.987,
+     1.01
+    ],
+    "inner_r": null,
+    "bulge_r": 16.26,
+    "x_from_to": [
+     -44.0,
+     -11.7
+    ]
+   },
+   "NEO mesh 1.3 4318 slant": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 101,
+    "share": 1.0,
+    "spring_shortens": 9.94,
+    "lower_end_moves": [
+     0.87,
+     0.0,
+     9.94
+    ],
+    "tilt_deg": -8.82,
+    "heel_moves": [
+     0.57,
+     0.0,
+     12.48
+    ],
+    "post_carries_N": [
+     268.0,
+     1510.0,
+     4383.0
+    ],
+    "shear": 1.362,
+    "at": [
+     14.9,
+     2.0,
+     29.7
+    ],
+    "shear_half_percent": 1.169,
+    "stretch": 1.878,
+    "squeeze": 0.405,
+    "volume": [
+     0.944,
+     1.026
+    ],
+    "inner_r": null,
+    "bulge_r": 18.22,
+    "x_from_to": [
+     -44.0,
+     -9.8
+    ]
+   }
+  },
+  "force_at_70": {
+   "NEO mesh 1.3 970": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 78,
+    "share": 1.0,
+    "spring_shortens": 4.06,
+    "lower_end_moves": [
+     0.26,
+     0.0,
+     4.06
+    ],
+    "tilt_deg": -4.14,
+    "post_carries_N": [
+     86.0,
+     499.0,
+     1208.0
+    ],
+    "shear": 0.434,
+    "at": [
+     14.9,
+     2.0,
+     29.7
+    ],
+    "shear_half_percent": 0.423,
+    "stretch": 1.237,
+    "squeeze": 0.74,
+    "volume": [
+     0.984,
+     1.012
+    ],
+    "inner_r": null,
+    "bulge_r": 16.39,
+    "x_from_to": [
+     -44.0,
+     -11.6
+    ]
+   },
+   "NEO mesh 1.3 1380": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 88,
+    "share": 1.0,
+    "spring_shortens": 5.39,
+    "lower_end_moves": [
+     0.41,
+     0.0,
+     5.39
+    ],
+    "tilt_deg": -5.65,
+    "post_carries_N": [
+     127.0,
+     692.0,
+     1732.0
+    ],
+    "shear": 0.612,
+    "at": [
+     14.9,
+     2.0,
+     29.7
+    ],
+    "shear_half_percent": 0.575,
+    "stretch": 1.346,
+    "squeeze": 0.659,
+    "volume": [
+     0.976,
+     1.015
+    ],
+    "inner_r": null,
+    "bulge_r": 16.56,
+    "x_from_to": [
+     -44.0,
+     -11.4
+    ]
+   },
+   "NEO mesh 1.3 4318": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 97,
+    "share": 1.0,
+    "spring_shortens": 11.33,
+    "lower_end_moves": [
+     1.57,
+     0.0,
+     11.33
+    ],
+    "tilt_deg": -14.19,
+    "post_carries_N": [
+     488.0,
+     1820.0,
+     5586.0
+    ],
+    "shear": 1.75,
+    "at": [
+     14.9,
+     2.0,
+     29.7
+    ],
+    "shear_half_percent": 1.416,
+    "stretch": 2.187,
+    "squeeze": 0.336,
+    "volume": [
+     0.934,
+     1.034
+    ],
+    "inner_r": null,
+    "bulge_r": 20.38,
+    "x_from_to": [
+     -44.0,
+     -7.6
+    ]
+   },
+   "NEO mesh 1.3 970 slant": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 77,
+    "share": 1.0,
+    "spring_shortens": 4.01,
+    "lower_end_moves": [
+     0.26,
+     0.0,
+     4.01
+    ],
+    "tilt_deg": -4.08,
+    "post_carries_N": [
+     84.0,
+     493.0,
+     1191.0
+    ],
+    "shear": 0.428,
+    "at": [
+     14.9,
+     2.0,
+     29.7
+    ],
+    "shear_half_percent": 0.417,
+    "stretch": 1.233,
+    "squeeze": 0.743,
+    "volume": [
+     0.984,
+     1.012
+    ],
+    "inner_r": null,
+    "bulge_r": 16.39,
+    "x_from_to": [
+     -44.0,
+     -11.6
+    ]
+   },
+   "NEO mesh 1.3 4318 slant": {
+    "ended": true,
+    "nodes": 6649,
+    "seconds": 108,
+    "share": 1.0,
+    "spring_shortens": 10.92,
+    "lower_end_moves": [
+     1.38,
+     0.0,
+     10.92
+    ],
+    "tilt_deg": -13.12,
+    "post_carries_N": [
+     435.0,
+     1723.0,
+     5196.0
+    ],
+    "shear": 1.639,
+    "at": [
+     14.9,
+     2.0,
+     29.7
+    ],
+    "shear_half_percent": 1.342,
+    "stretch": 2.097,
+    "squeeze": 0.356,
+    "volume": [
+     0.937,
+     1.032
+    ],
+    "inner_r": null,
+    "bulge_r": 19.81,
+    "x_from_to": [
+     -44.0,
+     -8.2
+    ]
+   }
+  }
+ }
+}

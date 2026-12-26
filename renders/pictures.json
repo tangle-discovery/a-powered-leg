@@ -1,0 +1,48 @@
+{
+ "apart.jpg": {
+  "says": "The leg taken apart into its main groups. Each hangs where it is easy to see, not where it goes; the cables are laid out straight.",
+  "commit": "02b5671",
+  "full": "full/apart.jpg",
+  "size": [
+   3840,
+   4800
+  ]
+ },
+ "hero.jpg": {
+  "says": "A man walking on the leg. The man is invented, the workshop is made up, the leg is our own drawing.",
+  "commit": "02b5671",
+  "full": "full/hero.jpg",
+  "person": "4e7d656",
+  "size": [
+   3840,
+   4363
+  ]
+ },
+ "leg.jpg": {
+  "says": "The leg alone, held by a stand.",
+  "commit": "02b5671",
+  "full": "full/leg.jpg",
+  "size": [
+   3840,
+   5120
+  ]
+ },
+ "open.jpg": {
+  "says": "The leg cut open along its middle: battery and knee motor above, ankle motor and helper spring below, the carbon blades of the foot at the bottom.",
+  "commit": "02b5671",
+  "full": "full/open.jpg",
+  "size": [
+   3840,
+   5120
+  ]
+ },
+ "walk.mp4": {
+  "says": "A computed walk on this leg: with its motors, its weight and its brake, but learned with a lighter shin. It has passed no test. First the whole man, then the leg close up. The man is invented, the workshop is made up.",
+  "commit": "02b5671",
+  "person": "4e7d656",
+  "size": [
+   1920,
+   1080
+  ]
+ }
+}

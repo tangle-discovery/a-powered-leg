@@ -1,0 +1,3637 @@
+{
+ "kinds": {
+  "block": {
+   "does": "Joins foot, ankle shaft, drive and helper spring in one piece.",
+   "without": "Nothing holds the foot; the wearer falls.",
+   "made": [
+    "7075-T6 aluminium block, 90 x 60 x 60",
+    "five-axis milling from two clampings, bores of shaft, spring pin and fork pin in the same clamping",
+    "deburred; number, side, screw torque and angle marks engraved 0.2 deep",
+    "bead blast, clear anodise, bores masked",
+    "coordinate measuring machine: distance and parallelism of the three bores; plug gauges"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "computed",
+    "note": "analysis/leg2/foot.py sums the clamp, the seats of the pin and the shaft; the block itself has no finite element solve",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "flange_screw": {
+   "does": "Four of them pull block and foot together.",
+   "without": "One loose: the other three still hold a stumble. All loose: the foot tips and falls off.",
+   "made": [
+    "bought",
+    "cold headed from alloy steel wire, thread rolled",
+    "hardened and tempered",
+    "black oxide, oiled",
+    "thread gauge; torque wrench at assembly"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "computed",
+    "note": "M6 x 25, class 12.9, 8 Nm on threads greased with anti-seize paste (friction figure 0.13 assumed). Dry, steel seizes in titanium: the screw jams half way, feels tight and does not clamp, or breaks when the foot is to come off. New screws after the tenth change of the foot (assumed): analysis/leg2/foot.py, with prying and with one screw loose",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "flange_washer": {
+   "does": "Spreads the pressure of the screw head on aluminium.",
+   "without": "The head digs in, the clamp slackens over months.",
+   "made": [
+    "bought",
+    "punched from steel strip",
+    "hardened",
+    "zinc flake coated",
+    "caliper"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "foot_dowel": {
+   "does": "Two pins take the sliding force and set the foot straight.",
+   "without": "Screws would have to locate the foot; it could sit a little turned and the wearer walks toes-out.",
+   "made": [
+    "bought",
+    "hardened steel bar, centreless ground to 5 m6",
+    "ends rounded",
+    "none: ground",
+    "micrometer"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "shaft": {
+   "does": "The axis the ankle turns on; it also ties the two side frames together at the bottom.",
+   "without": "The foot falls off; the frames spread.",
+   "made": [
+    "bearing steel bar 100Cr6, 16 mm",
+    "turned to 61 long, both ends tapped M6, dimple for the dog screw",
+    "hardened through to 58 to 64 HRC, after the threads are cut",
+    "ground to 15 h5",
+    "micrometer; hardness test at one end"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "computed",
+    "note": "15 x 61: bending and needles in analysis/leg2/foot.py",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "dog_screw": {
+   "does": "Turns the shaft with the block.",
+   "without": "The shaft turns in the aluminium and wears its bore oval: the ankle starts to click.",
+   "made": [
+    "bought",
+    "cold headed from alloy steel wire, thread rolled",
+    "hardened and tempered",
+    "black oxide, oiled",
+    "thread gauge; torque wrench at assembly"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "needle_cup": {
+   "does": "Outer shell of the bearing, pressed into the frame's ear.",
+   "without": "Needles would run on aluminium and dig in.",
+   "made": [
+    "bought: drawn cup needle bearing HN 1516, whole, full of needles, no cage",
+    "deep drawn from steel strip",
+    "case hardened, lips rolled over the needles",
+    "none",
+    "plug gauge after pressing in"
+   ],
+   "supply": {
+    "as": "bought",
+    "maker": "SKF",
+    "number": "HN 1516",
+    "link": "https://cdn.skfmediahub.skf.com/api/public/0901d196803e7d9e/pdf_preview_medium/0901d196803e7d9e_pdf_preview_medium.pdf"
+   },
+   "size": {
+    "from": "published",
+    "note": "15 x 21 x 16, static rating 28 kN, counted here as 21 with fewer needles drawn; the worst side carries 13.1 kN at the ISO ultimate load with a dead motor: margin 1.6, where the maker asks for 3. 3.2 at proof load, 5.4 in a stumble. At ultimate the needles may leave dents; they do not let the foot go. The catalogue asks for a shaft of 58 to 64 HRC",
+    "link": "https://cdn.skfmediahub.skf.com/api/public/0901d196803e7d9e/pdf_preview_medium/0901d196803e7d9e_pdf_preview_medium.pdf"
+   },
+   "mass_g": null
+  },
+  "needle": {
+   "does": "Twenty-six rollers a side carry the leg on the ankle.",
+   "without": "Steel slides on steel: the ankle turns stiffly and wears.",
+   "made": [
+    "bought with the bearing",
+    "cut from wire",
+    "hardened, ends rounded",
+    "ground and lapped",
+    "sorted by diameter"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "number and size of the rollers are drawn, only the bearing's outside is published",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "thrust_in": {
+   "does": "Takes side load between block and ear.",
+   "without": "The block rubs on the aluminium frame and the needles are pushed sideways, which they cannot take.",
+   "made": [
+    "bronze strip 1 mm",
+    "punched or turned to 23.2 x 15.2",
+    "deburred, greased",
+    "none",
+    "micrometer: thickness sets the end play"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "computed",
+    "note": "about 1 MPa in walking: analysis/leg2/foot.py",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "spacer_l": {
+   "does": "Fills the gap on the left and sets the end play to about 0.1 mm.",
+   "without": "The foot slides sideways on its shaft with every step.",
+   "made": [
+    "6061 aluminium bar",
+    "turned, faced to the measured length",
+    "groove turned for grease",
+    "black anodise",
+    "depth gauge on the leg, feeler gauge 0.1"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "thrust_out": {
+   "does": "Lets the pivot cap turn on the outside of the ear.",
+   "without": "Steel cap rubs the anodised frame bright.",
+   "made": [
+    "bronze strip 0.7 mm",
+    "punched",
+    "deburred, greased",
+    "none",
+    "micrometer"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "end_cap": {
+   "does": "Holds the frames together through the shaft; the bright pivot one sees.",
+   "without": "The frames can spread and the shaft can walk out sideways.",
+   "made": [
+    "stainless steel bar",
+    "turned, countersunk, number and screw torque engraved 0.2 deep",
+    "none",
+    "polished",
+    "caliper, by eye against light"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "end_screw": {
+   "does": "Clamps the cap on the shaft's end.",
+   "without": "The cap falls off.",
+   "made": [
+    "bought",
+    "cold headed from alloy steel wire, thread rolled",
+    "hardened and tempered; head turned down to 10.0 across, the hole is sunk for that (the standard head has at least 11.34)",
+    "black oxide, oiled",
+    "thread gauge; caliper on the head; torque wrench at assembly"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "fork_pin": {
+   "does": "Joins the rod of the ankle drive to the block.",
+   "without": "The motor turns and the foot does not follow.",
+   "made": [
+    "bar of 42CrMo4 steel",
+    "turned, bored for grease, cross drilled, grooves cut",
+    "hardened and tempered",
+    "ground to 9 h6",
+    "micrometer"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "fork_washer": {
+   "does": "Hard face under the retaining ring.",
+   "without": "The ring cuts into the bush.",
+   "made": [
+    "bought",
+    "punched from spring steel",
+    "hardened",
+    "none",
+    "caliper"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "fork_clip": {
+   "does": "Keeps the pin from walking out.",
+   "without": "The pin works out sideways; the drive lets go.",
+   "made": [
+    "bought",
+    "punched from spring steel",
+    "hardened and tempered",
+    "black oxide",
+    "snaps into the groove, must turn by hand"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "flex": {
+    "how": "springs",
+    "mm": 0.6
+   }
+  },
+  "fork_bush": {
+   "does": "Bearing of the fork pin; its inner end guides the rod eye.",
+   "without": "The pin wears the aluminium oval and the ankle knocks at every step.",
+   "made": [
+    "bronze tube",
+    "turned",
+    "none",
+    "none",
+    "pressed in, reamed to 9 H7, plug gauge"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "grease_nipple": {
+   "does": "Lets grease into the pin without taking it apart.",
+   "without": "The bushes run dry within months.",
+   "made": [
+    "bought",
+    "turned from brass, ball and spring put in",
+    "none",
+    "none",
+    "a grease gun must find no leak"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "magnet_carrier": {
+   "does": "Holds the ring of magnets and stands off the right washer.",
+   "without": "The angle sensor has nothing to read.",
+   "made": [
+    "6061 aluminium bar",
+    "turned, upper half milled away for the helper spring",
+    "pockets milled for the magnets",
+    "black anodise",
+    "runout on a mandrel, dial gauge"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "magnet_pole": {
+   "does": "Twelve magnets show the sensor how far the ankle has turned.",
+   "without": "The leg does not know the ankle's angle and must stop helping.",
+   "made": [
+    "neodymium block, bought to size",
+    "ground to the wedge",
+    "nickel plated, then magnetised",
+    "none",
+    "pole order with a second magnet"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "sensor_cup": {
+   "does": "Carries the angle sensor and shields it from dirt.",
+   "without": "The board hangs loose; dirt gets on the magnets.",
+   "made": [
+    "6061 aluminium bar",
+    "turned, window for plug and spring milled",
+    "tapped M1.6",
+    "black anodise",
+    "caliper"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "sensor_board": {
+   "does": "Carries the sensor chips and the plug.",
+   "without": "Nothing to solder the chips to.",
+   "made": [
+    "glass fibre laminate with copper",
+    "etched, drilled, routed to a ring",
+    "solder mask, gold on the pads",
+    "none",
+    "electrical test of every net"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "hall_chip": {
+   "does": "Three chips read the magnets; two can outvote one.",
+   "without": "No ankle angle; the motor would push at the wrong moment.",
+   "made": [
+    "bought",
+    "silicon die bonded in its package",
+    "none",
+    "none",
+    "electrical test by the maker"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "sensor_mcu": {
+   "does": "Reads the three chips, lets them vote and sends the voted angle, the three single ones, a counter and a check sum.",
+   "without": "Three chips do not fit on six wires: the ankle's angle never reaches the main board.",
+   "made": [
+    "bought, 20 pads, 3 x 3 x 0.6",
+    "silicon die bonded in its package",
+    "reflow soldered",
+    "none",
+    "electrical test by the maker; program loaded and read back"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "STM32C011F6 in its 20-pad case of 3 x 3, chosen by the owner of the boards, who opened the maker's sheet; that the program fits in 32 KB and that the case is 0.6 high is not checked. Plug: 1 and 6 are 3.3 V, 2 and 5 ground, 3 from the sensor, 4 to the sensor; a lost supply contact is not noticed yet. With it dead the main board falls back on the motor's angle times the gear, finishes the step and leaves the ankle a spring",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "chip_leg": {
+   "does": "Joins the chip to the board.",
+   "without": "No signal.",
+   "made": [
+    "bought as part of the chip",
+    "stamped copper, tinned",
+    "reflow soldered",
+    "none",
+    "by eye under a lens"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "mass is part of the chip",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "board_part": {
+   "does": "Capacitors keep the chips' supply steady.",
+   "without": "The angle jumps when the motor pulls hard.",
+   "made": [
+    "bought",
+    "ceramic layers fired",
+    "reflow soldered",
+    "none",
+    "by eye under a lens"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "sensor_socket": {
+   "does": "Plug of the ankle angle cable.",
+   "without": "The cable would have to be soldered: no exchange.",
+   "made": [
+    "bought",
+    "injection moulded",
+    "soldered",
+    "none",
+    "pull test on a sample"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "sensor_contact": {
+   "does": "Six contacts in that plug.",
+   "without": "No signal.",
+   "made": [
+    "bought with the socket",
+    "stamped",
+    "gold plated",
+    "none",
+    "electrical test"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "cup_screw": {
+   "does": "Holds the sensor cup on the right frame.",
+   "without": "The cup turns and the angle reads wrong.",
+   "made": [
+    "bought",
+    "cold headed from alloy steel wire, thread rolled",
+    "hardened and tempered",
+    "black oxide, oiled",
+    "thread gauge; torque wrench at assembly"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "board_screw": {
+   "does": "Holds the board in its cup.",
+   "without": "The board shakes, the angle jitters.",
+   "made": [
+    "bought",
+    "cold headed from alloy steel wire, thread rolled",
+    "hardened and tempered",
+    "black oxide, oiled",
+    "thread gauge; torque wrench at assembly"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "spring_pin": {
+   "does": "The block pushes the helper spring through this pin.",
+   "without": "The spring gives no help and there is no front stop; what then follows with a dead motor has not been checked.",
+   "made": [
+    "bearing steel bar 100Cr6",
+    "ground bar cut to 25, ends chamfered",
+    "hardened through",
+    "ground to 12 h6",
+    "micrometer; pressed in with bonding fluid"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "computed",
+    "note": "12 x 25: analysis/leg2/foot.py",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "spring_shoe": {
+   "does": "Spreads the spring's push over the turning pin.",
+   "without": "Steel on steel: squeak and wear on every step.",
+   "made": [
+    "bronze bar",
+    "bored 12, milled to a half shell",
+    "hole for the key drilled",
+    "greased",
+    "blue on the pin shows the contact"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "spring_sleeve": {
+   "does": "Guides the discs, carries them, and is the front stop at 20 degrees.",
+   "without": "The discs slide out of line; the shin has no end to lean on.",
+   "made": [
+    "steel bar 42CrMo4",
+    "turned, foot milled, bored",
+    "hardened to about 50 HRC",
+    "guide face ground",
+    "micrometer; length sets the stop angle"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "computed",
+    "note": "length from the stack in v2/ankle.py, pressure on the stop in analysis/leg2/foot.py",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "disc_up": {
+   "does": "Ten of the 20 discs, exchanged every two years or 4 million strides, that carry much of the standing load instead of the motor.",
+   "without": "The motor carries it all and grows warmer: its copper stands at 99 degrees after 15 minutes on the level for 100 kg, against 63 with the spring, and at 68 against 53 for 80 kg (computed walker, which has not passed its gate).",
+   "made": [
+    "bought",
+    "punched from 51CrV4 spring steel strip",
+    "hardened and tempered, pressed flat once, edges rounded",
+    "phosphated and oiled, shot peened if the maker offers it",
+    "force at two heights, one stack in ten"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "computed",
+    "note": "curve and life: analysis/leg2/foot.py. Estimated life 11 to 17 years at 2000 strides a day (basis: plain bars, assumed day, untested), so exchanged every two years, also by the busiest twentieth of users (4 to 6 years at 5350 strides a day); the size 34 x 16.3 x 2 is from memory, no size table was opened",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "disc_down": {
+   "does": "The other ten, turned over, so that each pair opens like a bellows. The guide sleeve inside them centres all twenty.",
+   "without": "Discs all one way round would nest and give almost no travel.",
+   "made": [
+    "bought",
+    "as the other discs",
+    "hardened and tempered",
+    "phosphated and oiled",
+    "force at two heights, one stack in ten"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "computed",
+    "note": "as disc_up",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "stop_washer": {
+   "does": "Hard seat for the discs and the face the front stop meets.",
+   "without": "The top disc and the stop dig into the aluminium bridge.",
+   "made": [
+    "steel bar 42CrMo4",
+    "turned to 32.4 x 8.4 x 2",
+    "hardened to about 50 HRC",
+    "ground flat",
+    "micrometer"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "stop_bridge": {
+   "does": "Takes the push of spring and front stop and hands it to the cross bar above it.",
+   "without": "The spring has nothing to push against.",
+   "made": [
+    "42CrMo4 steel plate, 40 x 36 x 20",
+    "milled; narrow enough to come out forwards between the frames; ends tapped M5",
+    "hardened and tempered to about 45 HRC, flat top ground afterwards",
+    "phosphated and oiled",
+    "thread gauge; hardness; blue shows that its flat top bears on the cross bar"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "computed",
+    "note": "bridge, bar, steel seat and leaning wall solved in contact: analysis/leg2/bar_fe.py. In titanium the same shape reached what five million steps allow and stood only 1.3 times below yield in a stumble, so it is steel, some 28 g more. Yield 1300 N/mm2 at this hardness assumed, no sheet opened",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "cross_bar": {
+   "does": "Passes the push of helper spring and front stop from the bridge into both side frames, through a window in each.",
+   "without": "The bridge hangs on its four M5 screws alone. Whether they bear the push of a dead motor, 27 kN under the heaviest load of the strength test, has not been checked.",
+   "made": [
+    "42CrMo4 steel bar, 20 x 12",
+    "milled 15 x 8.5, long edges rounded 3, ends slanted, upper faces of the ends crowned with radius 60",
+    "hardened and tempered to about 45 HRC before the finish cut",
+    "phosphated and oiled; ends greased",
+    "crown and height with a dial gauge"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "computed",
+    "note": "solved in contact with bridge, steel seat and leaning wall: analysis/leg2/bar_fe.py. Yield 1300 N/mm2 at this hardness assumed, no sheet opened",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "spring_bolt": {
+   "does": "Holds the stack together at its first load when the ankle points down; the length to its shoulder sets that load.",
+   "without": "The stack falls apart each time the toes drop.",
+   "made": [
+    "alloy steel bar",
+    "turned: head, shank 8 to the shoulder, thread M6 with run-out groove",
+    "hardened and tempered",
+    "black oxide, oiled",
+    "length to the shoulder within 0.1 mm: that is 4 % of the first load"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "quiet_ring": {
+   "does": "The sleeve sits down on it when the pin leaves, once every step.",
+   "without": "A click at every step.",
+   "made": [
+    "polyurethane plate 1 mm, about 60 Shore D",
+    "punched",
+    "none",
+    "none",
+    "thickness gauge; exchanged with the discs"
+   ],
+   "supply": {
+    "as": "made"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "spring_nut": {
+   "does": "Pulls the bolt's shoulder against the washer and lets the stack out again before it comes apart.",
+   "without": "The stack cannot be closed or opened safely.",
+   "made": [
+    "bought",
+    "cold formed, tapped, turned thin",
+    "none",
+    "zinc plated",
+    "thread gauge"
+   ],
+   "supply": {
+    "as": "bought"
+   },
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  }
+ },
+ "steps": [
+  {
+   "id": "ankle.010",
+   "bench": "needle bearing right",
+   "add": [
+    "ankle/needle_cup[1]"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "the cup lies in a die, one lip still open",
+   "torque_Nm": null,
+   "why": "bearings are bought whole; these steps say how their maker builds one",
+   "source": "its maker does this, not a workshop"
+  },
+  {
+   "id": "ankle.011",
+   "bench": "needle bearing right",
+   "add": [
+    "ankle/needle[26]",
+    "ankle/needle[28]",
+    "ankle/needle[30]",
+    "ankle/needle[32]",
+    "ankle/needle[34]",
+    "ankle/needle[36]",
+    "ankle/needle[38]",
+    "ankle/needle[40]",
+    "ankle/needle[42]",
+    "ankle/needle[44]",
+    "ankle/needle[46]",
+    "ankle/needle[48]",
+    "ankle/needle[50]"
+   ],
+   "along": [
+    0,
+    1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "vacuum pick, stiff grease",
+   "torque_Nm": null,
+   "why": "every second one first, then the ones between; nearer to the axis than the lips",
+   "source": "its maker does this, not a workshop",
+   "tool": {
+    "name": "vacuum pick 1.2",
+    "d": 1.2,
+    "l": 40,
+    "at": "head"
+   },
+   "offset": [
+    [
+     -1.2,
+     0,
+     -0.0
+    ],
+    [
+     -1.0625,
+     0,
+     -0.5577
+    ],
+    [
+     -0.6817,
+     0,
+     -0.9876
+    ],
+    [
+     -0.1446,
+     0,
+     -1.1913
+    ],
+    [
+     0.4255,
+     0,
+     -1.122
+    ],
+    [
+     0.8982,
+     0,
+     -0.7957
+    ],
+    [
+     1.1651,
+     0,
+     -0.2872
+    ],
+    [
+     1.1651,
+     0,
+     0.2872
+    ],
+    [
+     0.8982,
+     0,
+     0.7957
+    ],
+    [
+     0.4255,
+     0,
+     1.122
+    ],
+    [
+     -0.1446,
+     0,
+     1.1913
+    ],
+    [
+     -0.6817,
+     0,
+     0.9876
+    ],
+    [
+     -1.0625,
+     0,
+     0.5577
+    ]
+   ],
+   "held": {
+    "until": "ankle.012",
+    "by": "stiff grease in the cup"
+   }
+  },
+  {
+   "id": "ankle.012",
+   "bench": "needle bearing right",
+   "way": "straight",
+   "because": "",
+   "hand": "each pressed outwards into the cup",
+   "torque_Nm": null,
+   "why": "under the two lips; the ring holds itself once it is full",
+   "source": "its maker does this, not a workshop",
+   "move": [
+    "ankle/needle[26]",
+    "ankle/needle[28]",
+    "ankle/needle[30]",
+    "ankle/needle[32]",
+    "ankle/needle[34]",
+    "ankle/needle[36]",
+    "ankle/needle[38]",
+    "ankle/needle[40]",
+    "ankle/needle[42]",
+    "ankle/needle[44]",
+    "ankle/needle[46]",
+    "ankle/needle[48]",
+    "ankle/needle[50]"
+   ],
+   "by": [
+    [
+     1.2,
+     0,
+     0.0
+    ],
+    [
+     1.0625,
+     0,
+     0.5577
+    ],
+    [
+     0.6817,
+     0,
+     0.9876
+    ],
+    [
+     0.1446,
+     0,
+     1.1913
+    ],
+    [
+     -0.4255,
+     0,
+     1.122
+    ],
+    [
+     -0.8982,
+     0,
+     0.7957
+    ],
+    [
+     -1.1651,
+     0,
+     0.2872
+    ],
+    [
+     -1.1651,
+     0,
+     -0.2872
+    ],
+    [
+     -0.8982,
+     0,
+     -0.7957
+    ],
+    [
+     -0.4255,
+     0,
+     -1.122
+    ],
+    [
+     0.1446,
+     0,
+     -1.1913
+    ],
+    [
+     0.6817,
+     0,
+     -0.9876
+    ],
+    [
+     1.0625,
+     0,
+     -0.5577
+    ]
+   ]
+  },
+  {
+   "id": "ankle.013",
+   "bench": "needle bearing right",
+   "add": [
+    "ankle/needle[27]",
+    "ankle/needle[29]",
+    "ankle/needle[31]",
+    "ankle/needle[33]",
+    "ankle/needle[35]",
+    "ankle/needle[37]",
+    "ankle/needle[39]",
+    "ankle/needle[41]",
+    "ankle/needle[43]",
+    "ankle/needle[45]",
+    "ankle/needle[47]",
+    "ankle/needle[49]",
+    "ankle/needle[51]"
+   ],
+   "along": [
+    0,
+    1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "vacuum pick, stiff grease",
+   "torque_Nm": null,
+   "why": "every second one first, then the ones between; nearer to the axis than the lips",
+   "source": "its maker does this, not a workshop",
+   "tool": {
+    "name": "vacuum pick 1.2",
+    "d": 1.2,
+    "l": 40,
+    "at": "head"
+   },
+   "offset": [
+    [
+     -1.1651,
+     0,
+     -0.2872
+    ],
+    [
+     -0.8982,
+     0,
+     -0.7957
+    ],
+    [
+     -0.4255,
+     0,
+     -1.122
+    ],
+    [
+     0.1446,
+     0,
+     -1.1913
+    ],
+    [
+     0.6817,
+     0,
+     -0.9876
+    ],
+    [
+     1.0625,
+     0,
+     -0.5577
+    ],
+    [
+     1.2,
+     0,
+     -0.0
+    ],
+    [
+     1.0625,
+     0,
+     0.5577
+    ],
+    [
+     0.6817,
+     0,
+     0.9876
+    ],
+    [
+     0.1446,
+     0,
+     1.1913
+    ],
+    [
+     -0.4255,
+     0,
+     1.122
+    ],
+    [
+     -0.8982,
+     0,
+     0.7957
+    ],
+    [
+     -1.1651,
+     0,
+     0.2872
+    ]
+   ],
+   "held": {
+    "until": "ankle.014",
+    "by": "stiff grease in the cup"
+   }
+  },
+  {
+   "id": "ankle.014",
+   "bench": "needle bearing right",
+   "way": "straight",
+   "because": "",
+   "hand": "each pressed outwards into the cup",
+   "torque_Nm": null,
+   "why": "under the two lips; the ring holds itself once it is full",
+   "source": "its maker does this, not a workshop",
+   "move": [
+    "ankle/needle[27]",
+    "ankle/needle[29]",
+    "ankle/needle[31]",
+    "ankle/needle[33]",
+    "ankle/needle[35]",
+    "ankle/needle[37]",
+    "ankle/needle[39]",
+    "ankle/needle[41]",
+    "ankle/needle[43]",
+    "ankle/needle[45]",
+    "ankle/needle[47]",
+    "ankle/needle[49]",
+    "ankle/needle[51]"
+   ],
+   "by": [
+    [
+     1.1651,
+     0,
+     0.2872
+    ],
+    [
+     0.8982,
+     0,
+     0.7957
+    ],
+    [
+     0.4255,
+     0,
+     1.122
+    ],
+    [
+     -0.1446,
+     0,
+     1.1913
+    ],
+    [
+     -0.6817,
+     0,
+     0.9876
+    ],
+    [
+     -1.0625,
+     0,
+     0.5577
+    ],
+    [
+     -1.2,
+     0,
+     0.0
+    ],
+    [
+     -1.0625,
+     0,
+     -0.5577
+    ],
+    [
+     -0.6817,
+     0,
+     -0.9876
+    ],
+    [
+     -0.1446,
+     0,
+     -1.1913
+    ],
+    [
+     0.4255,
+     0,
+     -1.122
+    ],
+    [
+     0.8982,
+     0,
+     -0.7957
+    ],
+    [
+     1.1651,
+     0,
+     -0.2872
+    ]
+   ]
+  },
+  {
+   "id": "ankle.020",
+   "bench": "needle bearing left",
+   "add": [
+    "ankle/needle_cup[0]"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "the cup lies in a die, one lip still open",
+   "torque_Nm": null,
+   "why": "bearings are bought whole; these steps say how their maker builds one",
+   "source": "its maker does this, not a workshop"
+  },
+  {
+   "id": "ankle.021",
+   "bench": "needle bearing left",
+   "add": [
+    "ankle/needle[0]",
+    "ankle/needle[2]",
+    "ankle/needle[4]",
+    "ankle/needle[6]",
+    "ankle/needle[8]",
+    "ankle/needle[10]",
+    "ankle/needle[12]",
+    "ankle/needle[14]",
+    "ankle/needle[16]",
+    "ankle/needle[18]",
+    "ankle/needle[20]",
+    "ankle/needle[22]",
+    "ankle/needle[24]"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "vacuum pick, stiff grease",
+   "torque_Nm": null,
+   "why": "every second one first, then the ones between; nearer to the axis than the lips",
+   "source": "its maker does this, not a workshop",
+   "tool": {
+    "name": "vacuum pick 1.2",
+    "d": 1.2,
+    "l": 40,
+    "at": "head"
+   },
+   "offset": [
+    [
+     -1.2,
+     0,
+     -0.0
+    ],
+    [
+     -1.0625,
+     0,
+     0.5577
+    ],
+    [
+     -0.6817,
+     0,
+     0.9876
+    ],
+    [
+     -0.1446,
+     0,
+     1.1913
+    ],
+    [
+     0.4255,
+     0,
+     1.122
+    ],
+    [
+     0.8982,
+     0,
+     0.7957
+    ],
+    [
+     1.1651,
+     0,
+     0.2872
+    ],
+    [
+     1.1651,
+     0,
+     -0.2872
+    ],
+    [
+     0.8982,
+     0,
+     -0.7957
+    ],
+    [
+     0.4255,
+     0,
+     -1.122
+    ],
+    [
+     -0.1446,
+     0,
+     -1.1913
+    ],
+    [
+     -0.6817,
+     0,
+     -0.9876
+    ],
+    [
+     -1.0625,
+     0,
+     -0.5577
+    ]
+   ],
+   "held": {
+    "until": "ankle.022",
+    "by": "stiff grease in the cup"
+   }
+  },
+  {
+   "id": "ankle.022",
+   "bench": "needle bearing left",
+   "way": "straight",
+   "because": "",
+   "hand": "each pressed outwards into the cup",
+   "torque_Nm": null,
+   "why": "under the two lips; the ring holds itself once it is full",
+   "source": "its maker does this, not a workshop",
+   "move": [
+    "ankle/needle[0]",
+    "ankle/needle[2]",
+    "ankle/needle[4]",
+    "ankle/needle[6]",
+    "ankle/needle[8]",
+    "ankle/needle[10]",
+    "ankle/needle[12]",
+    "ankle/needle[14]",
+    "ankle/needle[16]",
+    "ankle/needle[18]",
+    "ankle/needle[20]",
+    "ankle/needle[22]",
+    "ankle/needle[24]"
+   ],
+   "by": [
+    [
+     1.2,
+     0,
+     0.0
+    ],
+    [
+     1.0625,
+     0,
+     -0.5577
+    ],
+    [
+     0.6817,
+     0,
+     -0.9876
+    ],
+    [
+     0.1446,
+     0,
+     -1.1913
+    ],
+    [
+     -0.4255,
+     0,
+     -1.122
+    ],
+    [
+     -0.8982,
+     0,
+     -0.7957
+    ],
+    [
+     -1.1651,
+     0,
+     -0.2872
+    ],
+    [
+     -1.1651,
+     0,
+     0.2872
+    ],
+    [
+     -0.8982,
+     0,
+     0.7957
+    ],
+    [
+     -0.4255,
+     0,
+     1.122
+    ],
+    [
+     0.1446,
+     0,
+     1.1913
+    ],
+    [
+     0.6817,
+     0,
+     0.9876
+    ],
+    [
+     1.0625,
+     0,
+     0.5577
+    ]
+   ]
+  },
+  {
+   "id": "ankle.023",
+   "bench": "needle bearing left",
+   "add": [
+    "ankle/needle[1]",
+    "ankle/needle[3]",
+    "ankle/needle[5]",
+    "ankle/needle[7]",
+    "ankle/needle[9]",
+    "ankle/needle[11]",
+    "ankle/needle[13]",
+    "ankle/needle[15]",
+    "ankle/needle[17]",
+    "ankle/needle[19]",
+    "ankle/needle[21]",
+    "ankle/needle[23]",
+    "ankle/needle[25]"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "vacuum pick, stiff grease",
+   "torque_Nm": null,
+   "why": "every second one first, then the ones between; nearer to the axis than the lips",
+   "source": "its maker does this, not a workshop",
+   "tool": {
+    "name": "vacuum pick 1.2",
+    "d": 1.2,
+    "l": 40,
+    "at": "head"
+   },
+   "offset": [
+    [
+     -1.1651,
+     0,
+     0.2872
+    ],
+    [
+     -0.8982,
+     0,
+     0.7957
+    ],
+    [
+     -0.4255,
+     0,
+     1.122
+    ],
+    [
+     0.1446,
+     0,
+     1.1913
+    ],
+    [
+     0.6817,
+     0,
+     0.9876
+    ],
+    [
+     1.0625,
+     0,
+     0.5577
+    ],
+    [
+     1.2,
+     0,
+     -0.0
+    ],
+    [
+     1.0625,
+     0,
+     -0.5577
+    ],
+    [
+     0.6817,
+     0,
+     -0.9876
+    ],
+    [
+     0.1446,
+     0,
+     -1.1913
+    ],
+    [
+     -0.4255,
+     0,
+     -1.122
+    ],
+    [
+     -0.8982,
+     0,
+     -0.7957
+    ],
+    [
+     -1.1651,
+     0,
+     -0.2872
+    ]
+   ],
+   "held": {
+    "until": "ankle.024",
+    "by": "stiff grease in the cup"
+   }
+  },
+  {
+   "id": "ankle.024",
+   "bench": "needle bearing left",
+   "way": "straight",
+   "because": "",
+   "hand": "each pressed outwards into the cup",
+   "torque_Nm": null,
+   "why": "under the two lips; the ring holds itself once it is full",
+   "source": "its maker does this, not a workshop",
+   "move": [
+    "ankle/needle[1]",
+    "ankle/needle[3]",
+    "ankle/needle[5]",
+    "ankle/needle[7]",
+    "ankle/needle[9]",
+    "ankle/needle[11]",
+    "ankle/needle[13]",
+    "ankle/needle[15]",
+    "ankle/needle[17]",
+    "ankle/needle[19]",
+    "ankle/needle[21]",
+    "ankle/needle[23]",
+    "ankle/needle[25]"
+   ],
+   "by": [
+    [
+     1.1651,
+     0,
+     -0.2872
+    ],
+    [
+     0.8982,
+     0,
+     -0.7957
+    ],
+    [
+     0.4255,
+     0,
+     -1.122
+    ],
+    [
+     -0.1446,
+     0,
+     -1.1913
+    ],
+    [
+     -0.6817,
+     0,
+     -0.9876
+    ],
+    [
+     -1.0625,
+     0,
+     -0.5577
+    ],
+    [
+     -1.2,
+     0,
+     0.0
+    ],
+    [
+     -1.0625,
+     0,
+     0.5577
+    ],
+    [
+     -0.6817,
+     0,
+     0.9876
+    ],
+    [
+     -0.1446,
+     0,
+     1.1913
+    ],
+    [
+     0.4255,
+     0,
+     1.122
+    ],
+    [
+     0.8982,
+     0,
+     0.7957
+    ],
+    [
+     1.1651,
+     0,
+     0.2872
+    ]
+   ]
+  },
+  {
+   "id": "ankle.030",
+   "bench": "ankle sensor board",
+   "add": [
+    "ankle/sensor_board"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "board in a solder frame",
+   "torque_Nm": null,
+   "why": "everything is soldered to it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.031",
+   "bench": "ankle sensor board",
+   "add": [
+    "ankle/hall_chip"
+   ],
+   "way": "soldered",
+   "because": "set down on solder paste from the free side of the board, then through the oven",
+   "hand": "vacuum tweezers",
+   "torque_Nm": null,
+   "why": "all in one pass through the oven",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.032",
+   "bench": "ankle sensor board",
+   "add": [
+    "ankle/chip_leg"
+   ],
+   "way": "soldered",
+   "because": "set down on solder paste from the free side of the board, then through the oven",
+   "hand": "vacuum tweezers",
+   "torque_Nm": null,
+   "why": "all in one pass through the oven",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.033",
+   "bench": "ankle sensor board",
+   "add": [
+    "ankle/board_part"
+   ],
+   "way": "soldered",
+   "because": "set down on solder paste from the free side of the board, then through the oven",
+   "hand": "vacuum tweezers",
+   "torque_Nm": null,
+   "why": "all in one pass through the oven",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.034",
+   "bench": "ankle sensor board",
+   "add": [
+    "ankle/sensor_socket"
+   ],
+   "way": "soldered",
+   "because": "set down on solder paste from the free side of the board, then through the oven",
+   "hand": "vacuum tweezers",
+   "torque_Nm": null,
+   "why": "all in one pass through the oven",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.035",
+   "bench": "ankle sensor board",
+   "add": [
+    "ankle/sensor_contact"
+   ],
+   "way": "soldered",
+   "because": "set down on solder paste from the free side of the board, then through the oven",
+   "hand": "vacuum tweezers",
+   "torque_Nm": null,
+   "why": "all in one pass through the oven",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.036",
+   "bench": "ankle sensor board",
+   "add": [
+    "ankle/sensor_mcu"
+   ],
+   "way": "soldered",
+   "because": "set down on solder paste from the free side of the board, then through the oven",
+   "hand": "vacuum tweezers",
+   "torque_Nm": null,
+   "why": "all in one pass through the oven",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.040",
+   "bench": "ankle sensor",
+   "add": [
+    "ankle/sensor_cup"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "cup lies open side up",
+   "torque_Nm": null,
+   "why": "the board goes into it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.041",
+   "bench": "ankle sensor",
+   "add": [
+    "bench:ankle sensor board"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "board held by its rim",
+   "torque_Nm": null,
+   "why": "before the magnets cover it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.042",
+   "bench": "ankle sensor",
+   "add": [
+    "ankle/board_screw"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "driver from the open side",
+   "torque_Nm": 0.15,
+   "why": "holds the board",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex driver 0.9",
+    "d": 1.6,
+    "l": 40,
+    "at": "head"
+   }
+  },
+  {
+   "id": "ankle.050",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/spring_sleeve"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "sleeve stands in a vice with soft jaws",
+   "torque_Nm": null,
+   "why": "everything threads over it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.051",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/quiet_ring"
+   ],
+   "along": [
+    -0.20791,
+    0,
+    0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "ring lies on the head of the bolt, both go in together from below",
+   "torque_Nm": null,
+   "why": "under the shoulder, so before the bolt",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve 12",
+    "d": 12,
+    "l": 80,
+    "at": "head",
+    "bore": 8.6
+   }
+  },
+  {
+   "id": "ankle.052",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/spring_bolt"
+   ],
+   "along": [
+    -0.20791,
+    0,
+    0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "from below with a long key",
+   "torque_Nm": null,
+   "why": "the shoe closes this end later",
+   "source": "a workshop could",
+   "tool": {
+    "name": "stick 8",
+    "d": 8,
+    "l": 80,
+    "at": "head"
+   }
+  },
+  {
+   "id": "ankle.053",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/disc_up[0]"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "greased, over the sleeve, each the other way round than the last",
+   "torque_Nm": null,
+   "why": "the first with its inner edge down, on the sleeve's foot",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve 30",
+    "d": 30,
+    "l": 70,
+    "at": "head",
+    "bore": 17
+   }
+  },
+  {
+   "id": "ankle.054",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/disc_down[0]"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "greased, over the sleeve, each the other way round than the last",
+   "torque_Nm": null,
+   "why": "one by one: a disc the wrong way round loses travel",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve 30",
+    "d": 30,
+    "l": 70,
+    "at": "head",
+    "bore": 17
+   }
+  },
+  {
+   "id": "ankle.055",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/disc_up[1]"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "greased, over the sleeve, each the other way round than the last",
+   "torque_Nm": null,
+   "why": "one by one: a disc the wrong way round loses travel",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve 30",
+    "d": 30,
+    "l": 70,
+    "at": "head",
+    "bore": 17
+   }
+  },
+  {
+   "id": "ankle.056",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/disc_down[1]"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "greased, over the sleeve, each the other way round than the last",
+   "torque_Nm": null,
+   "why": "one by one: a disc the wrong way round loses travel",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve 30",
+    "d": 30,
+    "l": 70,
+    "at": "head",
+    "bore": 17
+   }
+  },
+  {
+   "id": "ankle.057",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/disc_up[2]"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "greased, over the sleeve, each the other way round than the last",
+   "torque_Nm": null,
+   "why": "one by one: a disc the wrong way round loses travel",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve 30",
+    "d": 30,
+    "l": 70,
+    "at": "head",
+    "bore": 17
+   }
+  },
+  {
+   "id": "ankle.058",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/disc_down[2]"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "greased, over the sleeve, each the other way round than the last",
+   "torque_Nm": null,
+   "why": "one by one: a disc the wrong way round loses travel",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve 30",
+    "d": 30,
+    "l": 70,
+    "at": "head",
+    "bore": 17
+   }
+  },
+  {
+   "id": "ankle.059",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/disc_up[3]"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "greased, over the sleeve, each the other way round than the last",
+   "torque_Nm": null,
+   "why": "one by one: a disc the wrong way round loses travel",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve 30",
+    "d": 30,
+    "l": 70,
+    "at": "head",
+    "bore": 17
+   }
+  },
+  {
+   "id": "ankle.060",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/disc_down[3]"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "greased, over the sleeve, each the other way round than the last",
+   "torque_Nm": null,
+   "why": "one by one: a disc the wrong way round loses travel",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve 30",
+    "d": 30,
+    "l": 70,
+    "at": "head",
+    "bore": 17
+   }
+  },
+  {
+   "id": "ankle.061",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/disc_up[4]"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "greased, over the sleeve, each the other way round than the last",
+   "torque_Nm": null,
+   "why": "one by one: a disc the wrong way round loses travel",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve 30",
+    "d": 30,
+    "l": 70,
+    "at": "head",
+    "bore": 17
+   }
+  },
+  {
+   "id": "ankle.062",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/disc_down[4]"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "greased, over the sleeve, each the other way round than the last",
+   "torque_Nm": null,
+   "why": "one by one: a disc the wrong way round loses travel",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve 30",
+    "d": 30,
+    "l": 70,
+    "at": "head",
+    "bore": 17
+   }
+  },
+  {
+   "id": "ankle.063",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/disc_up[5]"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "greased, over the sleeve, each the other way round than the last",
+   "torque_Nm": null,
+   "why": "one by one: a disc the wrong way round loses travel",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve 30",
+    "d": 30,
+    "l": 70,
+    "at": "head",
+    "bore": 17
+   }
+  },
+  {
+   "id": "ankle.064",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/disc_down[5]"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "greased, over the sleeve, each the other way round than the last",
+   "torque_Nm": null,
+   "why": "one by one: a disc the wrong way round loses travel",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve 30",
+    "d": 30,
+    "l": 70,
+    "at": "head",
+    "bore": 17
+   }
+  },
+  {
+   "id": "ankle.065",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/disc_up[6]"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "greased, over the sleeve, each the other way round than the last",
+   "torque_Nm": null,
+   "why": "one by one: a disc the wrong way round loses travel",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve 30",
+    "d": 30,
+    "l": 70,
+    "at": "head",
+    "bore": 17
+   }
+  },
+  {
+   "id": "ankle.066",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/disc_down[6]"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "greased, over the sleeve, each the other way round than the last",
+   "torque_Nm": null,
+   "why": "one by one: a disc the wrong way round loses travel",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve 30",
+    "d": 30,
+    "l": 70,
+    "at": "head",
+    "bore": 17
+   }
+  },
+  {
+   "id": "ankle.067",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/disc_up[7]"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "greased, over the sleeve, each the other way round than the last",
+   "torque_Nm": null,
+   "why": "one by one: a disc the wrong way round loses travel",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve 30",
+    "d": 30,
+    "l": 70,
+    "at": "head",
+    "bore": 17
+   }
+  },
+  {
+   "id": "ankle.068",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/disc_down[7]"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "greased, over the sleeve, each the other way round than the last",
+   "torque_Nm": null,
+   "why": "one by one: a disc the wrong way round loses travel",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve 30",
+    "d": 30,
+    "l": 70,
+    "at": "head",
+    "bore": 17
+   }
+  },
+  {
+   "id": "ankle.069",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/disc_up[8]"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "greased, over the sleeve, each the other way round than the last",
+   "torque_Nm": null,
+   "why": "one by one: a disc the wrong way round loses travel",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve 30",
+    "d": 30,
+    "l": 70,
+    "at": "head",
+    "bore": 17
+   }
+  },
+  {
+   "id": "ankle.070",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/disc_down[8]"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "greased, over the sleeve, each the other way round than the last",
+   "torque_Nm": null,
+   "why": "one by one: a disc the wrong way round loses travel",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve 30",
+    "d": 30,
+    "l": 70,
+    "at": "head",
+    "bore": 17
+   }
+  },
+  {
+   "id": "ankle.071",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/disc_up[9]"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "greased, over the sleeve, each the other way round than the last",
+   "torque_Nm": null,
+   "why": "one by one: a disc the wrong way round loses travel",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve 30",
+    "d": 30,
+    "l": 70,
+    "at": "head",
+    "bore": 17
+   }
+  },
+  {
+   "id": "ankle.072",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/disc_down[9]"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "greased, over the sleeve, each the other way round than the last",
+   "torque_Nm": null,
+   "why": "one by one: a disc the wrong way round loses travel",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve 30",
+    "d": 30,
+    "l": 70,
+    "at": "head",
+    "bore": 17
+   }
+  },
+  {
+   "id": "ankle.080",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/stop_washer"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "lies on the last disc",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.081",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/stop_bridge"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "over the bolt; the stack is still loose and about 2 mm taller than drawn",
+   "torque_Nm": null,
+   "why": "the discs push on it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.082",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/spring_nut"
+   ],
+   "along": [
+    0.20791,
+    0,
+    -0.97815
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "a printed ring 34.2 wide stands round the top four discs and keeps them on the middle, for the sleeve ends below them; it comes off when the nut is tight, from then on the 1.3 kN hold each disc by friction (about 130 N against a disc of 9 g); tube socket on the nut, key 5 in the bolt's head from below, thread lock; the nut pulls the stack down until the bolt's shoulder meets the washer: that is the first load of about 1.3 kN, nothing is adjusted. The nut has about one turn before the discs push; a hand on the bridge helps it to bite. To take it apart the nut is backed off until the discs rattle",
+   "torque_Nm": null,
+   "why": "from now on the stack holds itself together; the nut lets it out fully before it leaves the thread",
+   "source": "a workshop could",
+   "tool": {
+    "name": "tube socket 10",
+    "d": 12.6,
+    "l": 40,
+    "at": "head",
+    "bore": 6.6
+   }
+  },
+  {
+   "id": "ankle.083",
+   "bench": "stop bridge",
+   "add": [
+    "ankle/spring_shoe"
+   ],
+   "along": [
+    -0.20791,
+    0,
+    0.97815
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "glued into the sleeve's foot; its hole leaves room for the key",
+   "torque_Nm": null,
+   "why": "after the nut, so that nothing is in the way of the key",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.090",
+   "bench": "ankle magnets",
+   "add": [
+    "ankle/magnet_carrier"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "carrier on a mandrel",
+   "torque_Nm": null,
+   "why": "the magnets go into it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.091",
+   "bench": "ankle magnets",
+   "add": [
+    "ankle/magnet_pole"
+   ],
+   "along": [
+    0,
+    1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "glued in with a plastic jig, north and south in turn",
+   "torque_Nm": null,
+   "why": "outside the leg, away from steel chips",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.100",
+   "bench": "ankle block",
+   "add": [
+    "ankle/block"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "in a vice with soft jaws",
+   "torque_Nm": null,
+   "why": "everything else goes onto it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.101",
+   "bench": "ankle block",
+   "add": [
+    "ankle/foot_dowel"
+   ],
+   "along": [
+    0,
+    0,
+    1
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed in from below up to the shoulder of a depth ring",
+   "torque_Nm": null,
+   "why": "the foot slides onto them later",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.102",
+   "bench": "ankle block",
+   "add": [
+    "ankle/fork_bush[0]"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "arbor press, from outside",
+   "torque_Nm": null,
+   "why": "reamed in one pass with the other",
+   "source": "a workshop could",
+   "tool": {
+    "name": "press mandrel",
+    "d": 10.8,
+    "l": 50,
+    "at": "head"
+   }
+  },
+  {
+   "id": "ankle.103",
+   "bench": "ankle block",
+   "add": [
+    "ankle/fork_bush[1]"
+   ],
+   "along": [
+    0,
+    1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "arbor press, from outside",
+   "torque_Nm": null,
+   "why": "reamed in one pass with the first",
+   "source": "a workshop could",
+   "tool": {
+    "name": "press mandrel",
+    "d": 10.8,
+    "l": 50,
+    "at": "head"
+   }
+  },
+  {
+   "id": "ankle.104",
+   "bench": "ankle block",
+   "add": [
+    "ankle/spring_pin"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pushed through both ears with bonding fluid",
+   "torque_Nm": null,
+   "why": "before spacer and magnets, which cover its ends",
+   "source": "a workshop could",
+   "tool": {
+    "name": "drift 11",
+    "d": 11,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "ankle.105",
+   "bench": "ankle block",
+   "add": [
+    "bench:ankle magnets"
+   ],
+   "along": [
+    0,
+    1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "glued on the right side, mark on mark",
+   "torque_Nm": null,
+   "why": "the thrust washer lies on it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.106",
+   "bench": "ankle block",
+   "add": [
+    "ankle/thrust_in[1]"
+   ],
+   "along": [
+    0,
+    1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "stuck on with grease",
+   "torque_Nm": null,
+   "why": "between block and right ear",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.107",
+   "bench": "ankle block",
+   "add": [
+    "ankle/spacer_l"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "stuck on with grease",
+   "torque_Nm": null,
+   "why": "its length is chosen after a trial fit",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.108",
+   "bench": "ankle block",
+   "add": [
+    "ankle/thrust_in[0]"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "stuck on with grease",
+   "torque_Nm": null,
+   "why": "between block and left ear",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.110",
+   "bench": "ankle block",
+   "add": [
+    "ankle/flange_washer[0]",
+    "ankle/flange_washer[1]",
+    "ankle/flange_washer[2]",
+    "ankle/flange_washer[3]"
+   ],
+   "along": [
+    0,
+    0,
+    -1
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers, a spot of grease",
+   "torque_Nm": null,
+   "why": "they stay in the block from now on",
+   "source": "a workshop could",
+   "tool": {
+    "name": "greased stick 8",
+    "d": 8,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "ankle.111",
+   "bench": "ankle block",
+   "add": [
+    "ankle/flange_screw[0]",
+    "ankle/flange_screw[1]",
+    "ankle/flange_screw[2]",
+    "ankle/flange_screw[3]"
+   ],
+   "along": [
+    0,
+    0,
+    -1
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "dropped in from above, a strip of tape across each pair of heads",
+   "torque_Nm": null,
+   "why": "on the bench, because in the leg both motors stand above them",
+   "source": "a workshop could",
+   "tool": {
+    "name": "magnet rod 8",
+    "d": 8,
+    "l": 80,
+    "at": "head"
+   }
+  },
+  {
+   "id": "ankle.120",
+   "bench": "ankle shaft",
+   "add": [
+    "ankle/shaft"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "in a V block",
+   "torque_Nm": null,
+   "why": "the right cap goes on outside the leg",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.122",
+   "bench": "ankle shaft",
+   "add": [
+    "ankle/end_cap[1]"
+   ],
+   "along": [
+    0,
+    1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "outside the leg one can hold the shaft",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.123",
+   "bench": "ankle shaft",
+   "add": [
+    "ankle/end_screw[1]"
+   ],
+   "along": [
+    0,
+    1,
+    0
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key in the screw, shaft held by a second screw in its other end; thread lock",
+   "torque_Nm": 8,
+   "why": "tight before the shaft goes in",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex key 4",
+    "d": 4.6,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "ankle.124",
+   "bench": "ankle shaft",
+   "add": [
+    "ankle/thrust_out[1]"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "over the free end, greased",
+   "torque_Nm": null,
+   "why": "between cap and ear",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve 22",
+    "d": 22,
+    "l": 100,
+    "at": "head",
+    "bore": 15.6
+   }
+  },
+  {
+   "id": "ankle.130",
+   "bench": "ankle fork pin",
+   "add": [
+    "ankle/fork_pin"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "in a vice with soft jaws",
+   "torque_Nm": null,
+   "why": "the nipple goes into its end",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.131",
+   "bench": "ankle fork pin",
+   "add": [
+    "ankle/grease_nipple"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "spanner",
+   "torque_Nm": 1,
+   "why": "smaller than the pin, so it passes the bushes",
+   "source": "a workshop could",
+   "tool": {
+    "name": "socket 5",
+    "d": 8.5,
+    "l": 40,
+    "at": "head"
+   }
+  },
+  {
+   "id": "ankle.200",
+   "bench": "leg",
+   "add": [
+    "bench:needle bearing right"
+   ],
+   "along": [
+    0,
+    1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "arbor press from outside, right frame alone",
+   "torque_Nm": null,
+   "why": "pressed before anything hangs on the frame",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.201",
+   "bench": "leg",
+   "add": [
+    "bench:ankle sensor"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "from inside, onto the right ear",
+   "torque_Nm": null,
+   "why": "only while the left frame is off",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.202",
+   "bench": "leg",
+   "add": [
+    "ankle/cup_screw"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "driver from inside",
+   "torque_Nm": 0.3,
+   "why": "the magnets cover them next",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex driver 1.5",
+    "d": 2.4,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "ankle.210",
+   "bench": "leg",
+   "add": [
+    "bench:ankle block"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "block held at the fork; a pin through the ear carries the block until the shaft comes",
+   "torque_Nm": null,
+   "why": "before the drive and the left frame",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.220",
+   "bench": "leg",
+   "add": [
+    "bench:needle bearing left"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed into the left ear with a sleeve; done on the left frame before it closes, or from outside after",
+   "torque_Nm": null,
+   "why": "its ear must be there",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.230",
+   "bench": "leg",
+   "add": [
+    "bench:ankle shaft"
+   ],
+   "along": [
+    0,
+    1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pushed through from the right by hand while the foot end is moved until it slides",
+   "torque_Nm": null,
+   "why": "both ears stand now; the right cap stops it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.232",
+   "bench": "leg",
+   "add": [
+    "ankle/thrust_out[0]"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "greased",
+   "torque_Nm": null,
+   "why": "between cap and ear",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.233",
+   "bench": "leg",
+   "add": [
+    "ankle/end_cap[0]"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "closes the tie",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.234",
+   "bench": "leg",
+   "add": [
+    "ankle/end_screw[0]"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key; end play checked with a feeler gauge, 0.1 mm",
+   "torque_Nm": 8,
+   "why": "now shaft, caps and washers tie the two frames",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex key 4",
+    "d": 4.6,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "ankle.235",
+   "bench": "leg",
+   "way": "straight",
+   "because": "",
+   "hand": "fork end lifted by hand to the mark 20 under the 0 on the left cheek; the shaft stays, the dog screw is not in yet",
+   "torque_Nm": null,
+   "why": "the pin sinks away under the spring's foot",
+   "source": "a workshop could",
+   "move": "bench:ankle block",
+   "pivot": [
+    0,
+    0,
+    92
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "deg": 20
+  },
+  {
+   "id": "ankle.236",
+   "bench": "leg",
+   "add": [
+    "bench:stop bridge"
+   ],
+   "along": [
+    -1,
+    0,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "spring and bridge as one piece, from the front, held at the bridge's ends; held almost level and 4 low, so that nut and rise pass under the edge of the motor board, until the bridge is 14 in front of its place; the block still hangs toes-down",
+   "torque_Nm": null,
+   "why": "both frames are closed and carry the pads; the same way out is how worn discs are changed, every two years (assumed): leg switched off; both side guards 8 mm down and off; filter strip pulled out downwards; the 8 screws of the shin cover and the cover with the front of the ankle boot; toes 20 down; the four M5 of the bridge from the sides; the cross bar pushed out to the left with a finger through the right window; then steps 236c, b, a and 236 backwards. No battery piece, board or plug is touched, and nothing is adjusted afterwards: the bolt's shoulder sets the first load",
+   "source": "a workshop could",
+   "turned": {
+    "pivot": [
+     1,
+     0,
+     163
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "deg": -1.5
+   },
+   "offset": [
+    19.077,
+    0,
+    -4.301
+   ]
+  },
+  {
+   "id": "ankle.236a",
+   "bench": "leg",
+   "way": "straight",
+   "because": "",
+   "hand": "the spring's foot swung out to the front",
+   "torque_Nm": null,
+   "why": "so that it passes over the pin and the block",
+   "source": "a workshop could",
+   "move": "bench:stop bridge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "pivot": [
+    20.077,
+    0,
+    158.699
+   ],
+   "deg": -10.5
+  },
+  {
+   "id": "ankle.236b",
+   "bench": "leg",
+   "way": "straight",
+   "because": "",
+   "hand": "pushed 14 back, foot still in front",
+   "torque_Nm": null,
+   "why": "under the board and between the pads",
+   "source": "a workshop could",
+   "move": "bench:stop bridge",
+   "by": [
+    -14,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "ankle.236c",
+   "bench": "leg",
+   "way": "straight",
+   "because": "",
+   "hand": "foot swung home: the bridge rises between the two frames by itself, its flat top just under the two windows",
+   "torque_Nm": null,
+   "why": "it now stands ready for the cross bar and its four screws",
+   "source": "a workshop could",
+   "move": "bench:stop bridge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "pivot": [
+    24,
+    0,
+    185
+   ],
+   "deg": 12
+  },
+  {
+   "id": "ankle.236d",
+   "bench": "leg",
+   "add": [
+    "ankle/cross_bar"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "slid in from the left through both windows with the side guards off, ends greased, the slant of the end faces to the front as the outline runs; the last bit pushed with a wooden stick of 6; home when an end face shows in each window, 0.8 inside the outline",
+   "torque_Nm": null,
+   "why": "the bridge pushes against it. It lies loose until the side guards are on: they cover both windows and keep it from walking out",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push stick 6",
+    "d": 6,
+    "l": 60,
+    "at": "part"
+   }
+  },
+  {
+   "id": "ankle.237",
+   "bench": "leg",
+   "way": "straight",
+   "because": "",
+   "hand": "block let down by hand to 0 degrees: there pin and shoe meet, the spring pushes only when the toes go higher",
+   "torque_Nm": null,
+   "why": "the pin meets the shoe",
+   "source": "a workshop could",
+   "move": "bench:ankle block",
+   "pivot": [
+    0,
+    0,
+    92
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "deg": -20
+  },
+  {
+   "id": "ankle.238",
+   "bench": "leg",
+   "add": [
+    "ankle/dog_screw"
+   ],
+   "along": [
+    0,
+    0,
+    1
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from below through the clamp face; thread lock",
+   "torque_Nm": 4,
+   "why": "the foot covers it later",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex key 2.5",
+    "d": 3.0,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "ankle.240",
+   "bench": "leg",
+   "add": [
+    "bench:ankle fork pin"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "through bush, rod eye and bush, the foot end moved by hand until it slides",
+   "torque_Nm": null,
+   "why": "joins the ankle drive to the block",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.241",
+   "bench": "leg",
+   "add": [
+    "ankle/fork_washer[0]"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "under the ring",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.242",
+   "bench": "leg",
+   "add": [
+    "ankle/fork_washer[1]"
+   ],
+   "along": [
+    0,
+    1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "under the ring",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.243",
+   "bench": "leg",
+   "add": [
+    "ankle/fork_clip"
+   ],
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "way": "bent",
+   "because": "opened with ring pliers, passed over the end of the pin and let go in the groove",
+   "hand": "ring pliers from both sides",
+   "torque_Nm": null,
+   "why": "last: they hold the pin",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.259",
+   "bench": "leg",
+   "way": "straight",
+   "because": "",
+   "hand": "the four screws pulled up 7.8 by their tape and taped to the block: the tips then end above the threads of the foot's plate and lead into the blade's holes",
+   "torque_Nm": null,
+   "why": "so that the foot's dowels find their holes first",
+   "source": "a workshop could",
+   "move": [
+    "ankle/flange_screw[0]",
+    "ankle/flange_screw[1]",
+    "ankle/flange_screw[2]",
+    "ankle/flange_screw[3]"
+   ],
+   "by": [
+    0,
+    0,
+    7.8
+   ],
+   "held": {
+    "until": "ankle.263",
+    "by": "tape across the heads"
+   }
+  },
+  {
+   "id": "ankle.260",
+   "bench": "leg",
+   "add": [
+    "bench:foot"
+   ],
+   "along": [
+    0,
+    0,
+    1
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "foot held from below, dowels first; the screws stand lifted",
+   "torque_Nm": null,
+   "why": "after the dog screw, which it covers; before the boot, which clips to the cowl",
+   "source": "a workshop could"
+  },
+  {
+   "id": "ankle.261",
+   "bench": "leg",
+   "way": "turns",
+   "because": "",
+   "hand": "threads and tips brushed with anti-seize paste, tape off; ordinary hexagon key 5 (28 x 75) from the front, foot level. 4 Nm, later 8 Nm, all four in turn. Measured with a luggage scale: hooked 70 mm out from the screw's middle on the key's long arm (mark it with a file); the arm lies level and the scale is pulled level and square to it, slowly, 11.6 kg (114 N x 0.07 m). Hook 2 mm off, 10 degrees off square and a 2 % scale together: 7.5 to 8.4 Nm; the grease spreads the preload far more, 8.3 to 12.1 kN about 10.3 (computed from assumed friction); no torque wrench fits over these heads",
+   "torque_Nm": 8,
+   "why": "the front pair lies open to a key and holds the foot for the rear pair",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex key 5",
+    "d": 5.8,
+    "l": 28,
+    "at": "head",
+    "arm": 20,
+    "along": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "move": [
+    "ankle/flange_screw[2]",
+    "ankle/flange_screw[3]"
+   ],
+   "by": [
+    0,
+    0,
+    -7.8
+   ]
+  },
+  {
+   "id": "ankle.262",
+   "bench": "leg",
+   "way": "turns",
+   "because": "",
+   "hand": "foot on the bench, power off, the leg leaned forwards to 17 on the left cheek's scale and strapped (67 Nm against the spring at that angle: 170 N at 400 mm up). Screw caught in its thread and run down with the ball end of the key's long arm, leaned 25 degrees to the rear; then tightened with the short arm, long arm to the rear, which swings 75 degrees there, level only 5. 4 Nm, later 8 Nm, all four in turn. Measured with a luggage scale: hooked 70 mm out from the screw's middle on the key's long arm (mark it with a file); the arm lies level and the scale is pulled level and square to it, slowly, 11.6 kg (114 N x 0.07 m). Hook 2 mm off, 10 degrees off square and a 2 % scale together: 7.5 to 8.4 Nm; the grease spreads the preload far more, 8.3 to 12.1 kN about 10.3 (computed from assumed friction); no torque wrench fits over these heads",
+   "torque_Nm": 8,
+   "why": "after the front pair, which holds the foot while the leg is leaned; the foot is changed the same way. Proven here level and with the ball end; the lean is measured apart, for every degree from 12 to 20",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex key 5 with ball end",
+    "d": 5.8,
+    "l": 80,
+    "at": "head",
+    "along": [
+     0.4162,
+     -0.0734,
+     -0.9063
+    ]
+   },
+   "move": [
+    "ankle/flange_screw[0]"
+   ],
+   "by": [
+    0,
+    0,
+    -7.8
+   ]
+  },
+  {
+   "id": "ankle.263",
+   "bench": "leg",
+   "way": "turns",
+   "because": "",
+   "hand": "foot on the bench, power off, the leg leaned forwards to 17 on the left cheek's scale and strapped (67 Nm against the spring at that angle: 170 N at 400 mm up). Screw caught in its thread and run down with the ball end of the key's long arm, leaned 25 degrees to the rear; then tightened with the short arm, long arm to the rear, which swings 75 degrees there, level only 5. 4 Nm, later 8 Nm, all four in turn. Measured with a luggage scale: hooked 70 mm out from the screw's middle on the key's long arm (mark it with a file); the arm lies level and the scale is pulled level and square to it, slowly, 11.6 kg (114 N x 0.07 m). Hook 2 mm off, 10 degrees off square and a 2 % scale together: 7.5 to 8.4 Nm; the grease spreads the preload far more, 8.3 to 12.1 kN about 10.3 (computed from assumed friction); no torque wrench fits over these heads",
+   "torque_Nm": 8,
+   "why": "after the front pair, which holds the foot while the leg is leaned; the foot is changed the same way. Proven here level and with the ball end; the lean is measured apart, for every degree from 12 to 20",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex key 5 with ball end",
+    "d": 5.8,
+    "l": 80,
+    "at": "head",
+    "along": [
+     0.4162,
+     0.0734,
+     -0.9063
+    ]
+   },
+   "move": [
+    "ankle/flange_screw[1]"
+   ],
+   "by": [
+    0,
+    0,
+    -7.8
+   ]
+  }
+ ],
+ "fits": [
+  {
+   "a": "ankle/board_screw",
+   "b": "ankle/sensor_cup",
+   "kind": "thread",
+   "max_mm3": 0.8,
+   "why": "M1.6 thread cut into the cup's posts"
+  },
+  {
+   "a": "ankle/flange_screw",
+   "b": "foot/clamp_plate",
+   "kind": "thread",
+   "max_mm3": 20,
+   "why": "M6 in the titanium plate"
+  },
+  {
+   "a": "ankle/spring_nut",
+   "b": "ankle/spring_bolt",
+   "kind": "thread",
+   "max_mm3": 0.5,
+   "why": "M6 thread, thread lock; the stack's first load of 1.3 kN pulls on it all the time"
+  },
+  {
+   "a": "ankle/dog_screw",
+   "b": "ankle/block",
+   "kind": "thread",
+   "max_mm3": 0.5,
+   "why": "M5 thread in the block, 4 Nm, thread lock; the clamped foot covers it"
+  },
+  {
+   "a": "ankle/end_screw",
+   "b": "ankle/shaft",
+   "kind": "thread",
+   "max_mm3": 0.5,
+   "why": "M6 thread in the shaft's end, thread lock"
+  },
+  {
+   "a": "ankle/foot_dowel",
+   "b": "ankle/block",
+   "kind": "press",
+   "max_mm3": 0.5,
+   "why": "5 m6 pressed into H7"
+  },
+  {
+   "a": "ankle/magnet_pole",
+   "b": "ankle/magnet_carrier",
+   "kind": "glue",
+   "max_mm3": 0.5,
+   "why": "glued in with a plastic jig"
+  },
+  {
+   "a": "ankle/spring_pin",
+   "b": "ankle/block",
+   "kind": "glue",
+   "max_mm3": 0.5,
+   "why": "bonding fluid in both ears"
+  },
+  {
+   "a": "ankle/hall_chip",
+   "b": "ankle/sensor_board",
+   "kind": "solder",
+   "max_mm3": 0.5,
+   "why": "soldered by its legs"
+  },
+  {
+   "a": "ankle/chip_leg",
+   "b": "ankle/sensor_board",
+   "kind": "solder",
+   "max_mm3": 0.5,
+   "why": "soldered"
+  },
+  {
+   "a": "ankle/chip_leg",
+   "b": "ankle/hall_chip",
+   "kind": "moulded",
+   "max_mm3": 0.5,
+   "why": "legs moulded into the chip"
+  },
+  {
+   "a": "ankle/board_part",
+   "b": "ankle/sensor_board",
+   "kind": "solder",
+   "max_mm3": 0.5,
+   "why": "soldered"
+  },
+  {
+   "a": "ankle/sensor_socket",
+   "b": "ankle/sensor_board",
+   "kind": "solder",
+   "max_mm3": 0.5,
+   "why": "held by its soldered contacts"
+  },
+  {
+   "a": "ankle/sensor_contact",
+   "b": "ankle/sensor_socket",
+   "kind": "press",
+   "max_mm3": 0.5,
+   "why": "pressed into the housing, soldered to the board"
+  }
+ ],
+ "service": [
+  {
+   "part": "ankle/disc_up and disc_down (helper spring, all 20)",
+   "interval": "2 years or 4 million strides, whichever comes first",
+   "sign": "a click; support comes 2 degrees later; ankle motor warmer",
+   "tool": "keys 5, 3 and 2.5",
+   "minutes": 60,
+   "reason": "computed: half of plain bars of this steel break after 79 million strides of the assumed day; a tenth of that is planned, 7.9 million, 4.1 years for the busiest twentieth of wearers; halved, because discs are not bars and nothing was tested. Discs are not looked at, they are changed"
+  },
+  {
+   "part": "ankle/flange_screw (four M6)",
+   "interval": "after 1 week, then every 6 months: check 8 Nm; new screws whenever the foot has been off three times",
+   "sign": "click at push-off, paint mark broken",
+   "tool": "torque key 5",
+   "minutes": 10,
+   "reason": "assumed; preload computed from an assumed friction"
+  },
+  {
+   "part": "foot/outsole with midsole (whole sole)",
+   "interval": "6 months, or when the tread is under 1 mm at heel or ball",
+   "sign": "tread gone, foam creased, foot rolls sideways",
+   "tool": "key 2.5",
+   "minutes": 3,
+   "reason": "assumed: work soles wear by ground and weight; no source opened"
+  },
+  {
+   "part": "foot/heel_bar_screw",
+   "interval": "every time the sole goes on; weekly by finger",
+   "sign": "sole gapes at the heel",
+   "tool": "key 2.5",
+   "minutes": 1,
+   "reason": "assumed"
+  },
+  {
+   "part": "foot/heel_spring",
+   "interval": "a wearing part: look every 3 months; change after 12 months at 60 kg, 12 months at 80 kg, 6 months at 100 kg, never later than 12 (1.5 million strides a year)",
+   "sign": "a gap at the rim of a steel end that a sheet of paper goes into; cracks; a heel that sinks deeper and squeaks",
+   "tool": "key 4",
+   "minutes": 20,
+   "reason": "sum of damage over assumed shares of 970, 1150 and 1380 N, divided by 5 for scatter: order/service-heel.json. The life rule is one for natural rubber seen only in a search"
+  },
+  {
+   "part": "foot blades",
+   "interval": "look every 6 months; change after 3 years or at any white line, splinter or crackle",
+   "sign": "white line at the clamp's front edge, crackling",
+   "tool": "none; then keys 5 and 4",
+   "minutes": 5,
+   "reason": "computed 1.7 below the fatigue strength at every ISO load cycle for a million strides, with plies of another maker; 3 years is 2.2 million strides, assumed safe because walking loads are lower"
+  },
+  {
+   "part": "ankle rubber boot, both halves",
+   "interval": "1 year, or at the first tear",
+   "sign": "tear at a fold, grit inside",
+   "tool": "fingers, key 2",
+   "minutes": 15,
+   "reason": "assumed; folding under study in analysis/leg2/boot.py, no fatigue figure for the rubber found"
+  },
+  {
+   "part": "ankle needle bearings, thrust washers",
+   "interval": "2 years, with the discs: feel for play, new grease",
+   "sign": "play over 0.3 mm at the toes, squeak",
+   "tool": "keys 5 and 3",
+   "minutes": 20,
+   "reason": "assumed interval"
+  },
+  {
+   "part": "foot/heel_skirt, foot/ball_liner",
+   "interval": "look with the discs",
+   "sign": "torn or loose edge; creaking blades",
+   "tool": "key 5 for the liner",
+   "minutes": 10,
+   "reason": "assumed"
+  }
+ ],
+ "service_strides_a_year": 730000,
+ "service_counter": "the main board counts strides and asks for service at 4 million; it has no clock, so the 2 years are kept by the wearer or the workshop",
+ "touches": [
+  {
+   "a": "ankle/spring_sleeve",
+   "b": "ankle/stop_washer",
+   "joint": "ankle",
+   "from": 20.0,
+   "by": 21.0,
+   "why": "toes-up stop, steel on steel"
+  }
+ ],
+ "holds": [
+  {
+   "held": [
+    "ankle/fork_pin"
+   ],
+   "by": "ankle/fork_clip",
+   "how": "circlip",
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "spring": {
+    "pushes": "inward",
+    "why": "the ring springs shut into its groove in the pin"
+   }
+  },
+  {
+   "held": [
+    "ankle/fork_pin"
+   ],
+   "by": "ankle/fork_clip",
+   "how": "circlip",
+   "out": [
+    0,
+    -1,
+    0
+   ],
+   "spring": {
+    "pushes": "inward",
+    "why": "the ring springs shut into its groove in the pin"
+   }
+  },
+  {
+   "held": [
+    "ankle/fork_clip[0]"
+   ],
+   "by": "ankle/fork_pin",
+   "how": "circlip",
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "spring": {
+    "pushes": "inward",
+    "why": "the ring springs shut into its groove in the pin"
+   }
+  },
+  {
+   "held": [
+    "ankle/fork_clip[1]"
+   ],
+   "by": "ankle/fork_pin",
+   "how": "circlip",
+   "out": [
+    0,
+    -1,
+    0
+   ],
+   "spring": {
+    "pushes": "inward",
+    "why": "the ring springs shut into its groove in the pin"
+   }
+  }
+ ]
+}

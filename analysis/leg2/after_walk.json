@@ -1,0 +1,100 @@
+{
+ "about": "which warmth of the side frame's bead tells that the guard is cool enough to rest on, and what the fans' run after a walk costs. Writes after_walk.json, three minutes; states.py reads it. The sums are those of sit.py; computed, nothing built.",
+ "rows": {
+  "80 kg, trousers, fans at full while sitting": {
+   "48": {
+    "frame_C": 59.1,
+    "minutes": 15.0
+   },
+   "43": {
+    "frame_C": 50.1,
+    "minutes": 28.0
+   }
+  },
+  "80 kg, trousers, fans off while sitting": {
+   "48": {
+    "frame_C": 56.4,
+    "minutes": 38.5
+   },
+   "43": {
+    "frame_C": 49.0,
+    "minutes": 65.5
+   }
+  },
+  "69 kg, trousers, fans at full while sitting": {
+   "48": {
+    "frame_C": 59.2,
+    "minutes": 9.0
+   },
+   "43": {
+    "frame_C": 50.1,
+    "minutes": 21.5
+   }
+  },
+  "69 kg, trousers, fans off while sitting": {
+   "48": {
+    "frame_C": 56.4,
+    "minutes": 24.5
+   },
+   "43": {
+    "frame_C": 49.1,
+    "minutes": 49.5
+   }
+  },
+  "80 kg, shorts, fans at full while sitting": {
+   "48": {
+    "frame_C": 66.6,
+    "minutes": 4.5
+   },
+   "43": {
+    "frame_C": 56.2,
+    "minutes": 13.0
+   }
+  },
+  "80 kg, shorts, fans off while sitting": {
+   "48": {
+    "frame_C": 62.5,
+    "minutes": 14.0
+   },
+   "43": {
+    "frame_C": 53.3,
+    "minutes": 32.0
+   }
+  },
+  "69 kg, shorts, fans at full while sitting": {
+   "48": {
+    "frame_C": 63.5,
+    "minutes": 0.0
+   },
+   "43": {
+    "frame_C": 56.1,
+    "minutes": 7.5
+   }
+  },
+  "69 kg, shorts, fans off while sitting": {
+   "48": {
+    "frame_C": 62.7,
+    "minutes": 3.0
+   },
+   "43": {
+    "frame_C": 53.4,
+    "minutes": 20.0
+   }
+  }
+ },
+ "frame_bead_C_when_the_guard_is_surely_under": {
+  "48": 56.4,
+  "43": 49.0
+ },
+ "longest_with_fans_full_min": 28.0,
+ "fans_full_W": 4.08,
+ "energy_Wh": 1.9,
+ "percent_of_a_pack": 2.2,
+ "minutes_of_walking_it_costs": 2.1,
+ "walking_W": 54.0,
+ "half_speed": {
+  "W": 0.51,
+  "dB_less": 15,
+  "why": "laws of similar fans, fans.py: watts with the cube, noise 50 log of the speed"
+ }
+}

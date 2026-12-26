@@ -1,0 +1,218 @@
+{
+ "solids_of_commit": "184fca7+",
+ "board_fit": {
+  "A": [
+   4.7,
+   5,
+   10,
+   15
+  ],
+  "makers_fit_W": [
+   2.3,
+   2.4,
+   4.0,
+   6.5
+  ],
+  "ours_W": [
+   3.3,
+   3.4,
+   5.4,
+   8.0
+  ],
+  "source": "https://github.com/mjbots/moteus/blob/main/docs/mpat.html"
+ },
+ "checks": [
+  {
+   "what": "Open Source Leg, seconds from cold to 125 C at 10 A",
+   "ours": 651.2,
+   "published": 513.0,
+   "unit": "s",
+   "miss_pct": 26.9,
+   "kind": "published, their simulation fitted to their test",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7581510/",
+   "note": "their 3.9 K/W from winding to air, split by the 19 K they measured between winding and housing; heat stores from our own weighing"
+  },
+  {
+   "what": "same motor in a ball screw knee: torque the motor must have given on the stair",
+   "ours": 86.5463,
+   "published": 115.0,
+   "unit": "Nm at the knee",
+   "miss_pct": -24.7,
+   "kind": "measured",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13015942/",
+   "note": "ratio at most 35, raised 57 % by the load; our motor stops at the sheet's peak of 1.75 Nm. Theirs gave more, or the handrail and the body's own weight are in the 115"
+  },
+  {
+   "what": "U8 motor in Dephy's housing, winding",
+   "ours": 88.5161,
+   "published": 71.9,
+   "unit": "K above the room",
+   "miss_pct": 23.1,
+   "kind": "measured",
+   "source": "https://par.nsf.gov/servlets/purl/10297861",
+   "note": "predicted 4.34 K/W from the 87 x 17 mm disc alone, they fitted 3.5: their aluminium carries heat into parts we do not know"
+  },
+  {
+   "what": "Open Source Leg, winding to housing",
+   "ours": 1.2793,
+   "published": 1.1,
+   "unit": "K/W",
+   "miss_pct": 16.3,
+   "kind": "measured",
+   "source": "https://par.nsf.gov/servlets/purl/10297861",
+   "note": "19 K between winding and housing with the plate on, against the 1.1 fitted on the same motor by the same laboratory"
+  },
+  {
+   "what": "U8 motor bare, winding after an hour at 8 A",
+   "ours": 68.0423,
+   "published": 77.7,
+   "unit": "K above the room",
+   "miss_pct": -12.4,
+   "kind": "measured",
+   "source": "https://par.nsf.gov/servlets/purl/10297861",
+   "note": "housing to air predicted from its size alone: 3.94 K/W, they fitted 4.2; winding to housing 0.5 is theirs"
+  },
+  {
+   "what": "torque at 12400 rpm, 48 V, delta-parallel",
+   "ours": 0.5198,
+   "published": 0.54,
+   "unit": "Nm",
+   "miss_pct": -3.7,
+   "kind": "published",
+   "source": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf",
+   "note": "plot read by eye; field weakening off, as the plot falls to nothing at no-load speed"
+  },
+  {
+   "what": "Open Source Leg, seconds from cold to 125 C at 30 A",
+   "ours": 16.45,
+   "published": 17.0,
+   "unit": "s",
+   "miss_pct": -3.2,
+   "kind": "published, their simulation fitted to their test",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7581510/",
+   "note": "their 3.9 K/W from winding to air, split by the 19 K they measured between winding and housing; heat stores from our own weighing"
+  },
+  {
+   "what": "torque constant against back-EMF constant, U8 motor",
+   "ours": 0.141,
+   "published": 0.137,
+   "unit": "Nm/A",
+   "miss_pct": 2.9,
+   "kind": "measured",
+   "source": "https://par.nsf.gov/servlets/purl/10297861",
+   "note": "our model takes the two as equal; they measured this far apart"
+  },
+  {
+   "what": "torque at 7030 rpm, 48 V, star-parallel",
+   "ours": 0.529,
+   "published": 0.54,
+   "unit": "Nm",
+   "miss_pct": -2.0,
+   "kind": "published",
+   "source": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf",
+   "note": "plot read by eye; field weakening off, as the plot falls to nothing at no-load speed"
+  },
+  {
+   "what": "copper loss at 0.54 Nm, 20 C",
+   "ours": 16.222,
+   "published": 16.0,
+   "unit": "W",
+   "miss_pct": 1.4,
+   "kind": "published",
+   "source": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf",
+   "note": ""
+  },
+  {
+   "what": "torque at 6000 rpm, 48 V, star-parallel",
+   "ours": 1.0312,
+   "published": 1.04,
+   "unit": "Nm",
+   "miss_pct": -0.8,
+   "kind": "published",
+   "source": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf",
+   "note": "plot read by eye; field weakening off, as the plot falls to nothing at no-load speed"
+  },
+  {
+   "what": "torque at 48.0 A, delta-parallel",
+   "ours": 1.2985,
+   "published": 1.29,
+   "unit": "Nm",
+   "miss_pct": 0.7,
+   "kind": "published",
+   "source": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf",
+   "note": "plot read by eye; the one shape number (1.7) was fitted to these four"
+  },
+  {
+   "what": "torque at 62.0 A, delta-parallel",
+   "ours": 1.5776,
+   "published": 1.57,
+   "unit": "Nm",
+   "miss_pct": 0.5,
+   "kind": "published",
+   "source": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf",
+   "note": "plot read by eye; the one shape number (1.7) was fitted to these four"
+  },
+  {
+   "what": "torque at 73.5 A, delta-parallel",
+   "ours": 1.758,
+   "published": 1.75,
+   "unit": "Nm",
+   "miss_pct": 0.5,
+   "kind": "published",
+   "source": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf",
+   "note": "plot read by eye; the one shape number (1.7) was fitted to these four"
+  },
+  {
+   "what": "torque at 28.0 A, delta-parallel",
+   "ours": 0.807,
+   "published": 0.81,
+   "unit": "Nm",
+   "miss_pct": -0.4,
+   "kind": "published",
+   "source": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf",
+   "note": "plot read by eye; the one shape number (1.7) was fitted to these four"
+  },
+  {
+   "what": "motor constant",
+   "ours": 0.1355,
+   "published": 0.136,
+   "unit": "Nm/sqrt W",
+   "miss_pct": -0.3,
+   "kind": "published",
+   "source": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf",
+   "note": "from the sheet's own torque constant and resistance"
+  },
+  {
+   "what": "torque at 4200 rpm, 48 V, star-parallel",
+   "ours": 1.7462,
+   "published": 1.75,
+   "unit": "Nm",
+   "miss_pct": -0.2,
+   "kind": "published",
+   "source": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf",
+   "note": "plot read by eye; field weakening off, as the plot falls to nothing at no-load speed"
+  },
+  {
+   "what": "torque at 7600 rpm, 48 V, delta-parallel",
+   "ours": 1.7462,
+   "published": 1.75,
+   "unit": "Nm",
+   "miss_pct": -0.2,
+   "kind": "published",
+   "source": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf",
+   "note": "plot read by eye; field weakening off, as the plot falls to nothing at no-load speed"
+  },
+  {
+   "what": "torque at 10000 rpm, 48 V, delta-parallel",
+   "ours": 1.2083,
+   "published": 1.21,
+   "unit": "Nm",
+   "miss_pct": -0.1,
+   "kind": "published",
+   "source": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf",
+   "note": "plot read by eye; field weakening off, as the plot falls to nothing at no-load speed"
+  }
+ ],
+ "worst": "Open Source Leg, seconds from cold to 125 C at 10 A",
+ "motor_g": 135.0
+}

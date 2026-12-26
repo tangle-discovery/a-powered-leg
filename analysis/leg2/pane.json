@@ -1,0 +1,131 @@
+{
+ "what": "python analysis/leg2/pane.py     the guard's long clear pane, 45 x 187, pressed by a bench edge or a knee: 200 N on a patch 30 x 30 in the middle, edges bonded all round.\nCalculiX, 20-node bricks, large deflections; flat (the real one is slightly curved, which makes it stiffer). Polycarbonate, assumed: 2300 MPa at room temperature, 1900 at 70 C, yield about 60 and 45. Edge taken as fully clamped, and as only held against sinking (the truth of an elastic bond lies between). Writes pane.json",
+ "rows": [
+  {
+   "thick": 1.2,
+   "E": 2300.0,
+   "edge": "clamped",
+   "elements": 720,
+   "pressed_mm2": 842,
+   "sinks_mm": 1.84,
+   "stress_MPa": 37.3
+  },
+  {
+   "thick": 1.2,
+   "E": 2300.0,
+   "edge": "held up only",
+   "elements": 720,
+   "pressed_mm2": 842,
+   "sinks_mm": 6.45,
+   "stress_MPa": 40.1
+  },
+  {
+   "thick": 1.2,
+   "E": 1900.0,
+   "edge": "clamped",
+   "elements": 720,
+   "pressed_mm2": 842,
+   "sinks_mm": 2.01,
+   "stress_MPa": 35.3
+  },
+  {
+   "thick": 1.2,
+   "E": 1900.0,
+   "edge": "held up only",
+   "elements": 720,
+   "pressed_mm2": 842,
+   "sinks_mm": 7.27,
+   "stress_MPa": 37.3
+  },
+  {
+   "thick": 1.5,
+   "E": 2300.0,
+   "edge": "clamped",
+   "elements": 720,
+   "pressed_mm2": 842,
+   "sinks_mm": 1.44,
+   "stress_MPa": 30.2
+  },
+  {
+   "thick": 1.5,
+   "E": 2300.0,
+   "edge": "held up only",
+   "elements": 720,
+   "pressed_mm2": 842,
+   "sinks_mm": 4.43,
+   "stress_MPa": 35.6
+  },
+  {
+   "thick": 1.5,
+   "E": 1900.0,
+   "edge": "clamped",
+   "elements": 720,
+   "pressed_mm2": 842,
+   "sinks_mm": 1.61,
+   "stress_MPa": 28.8
+  },
+  {
+   "thick": 1.5,
+   "E": 1900.0,
+   "edge": "held up only",
+   "elements": 720,
+   "pressed_mm2": 842,
+   "sinks_mm": 5.04,
+   "stress_MPa": 33.3
+  },
+  {
+   "thick": 2.0,
+   "E": 2300.0,
+   "edge": "clamped",
+   "elements": 720,
+   "pressed_mm2": 842,
+   "sinks_mm": 0.84,
+   "stress_MPa": 20.0
+  },
+  {
+   "thick": 2.0,
+   "E": 2300.0,
+   "edge": "held up only",
+   "elements": 720,
+   "pressed_mm2": 842,
+   "sinks_mm": 2.49,
+   "stress_MPa": 27.4
+  },
+  {
+   "thick": 2.0,
+   "E": 1900.0,
+   "edge": "clamped",
+   "elements": 720,
+   "pressed_mm2": 842,
+   "sinks_mm": 0.98,
+   "stress_MPa": 19.8
+  },
+  {
+   "thick": 2.0,
+   "E": 1900.0,
+   "edge": "held up only",
+   "elements": 720,
+   "pressed_mm2": 842,
+   "sinks_mm": 2.91,
+   "stress_MPa": 26.4
+  },
+  {
+   "thick": 2.0,
+   "E": 2300.0,
+   "edge": "clamped",
+   "elements": 144,
+   "pressed_mm2": 584,
+   "sinks_mm": 0.9,
+   "stress_MPa": 14.5
+  },
+  {
+   "thick": 2.0,
+   "E": 2300.0,
+   "edge": "clamped",
+   "elements": 2520,
+   "pressed_mm2": 781,
+   "sinks_mm": 0.86,
+   "stress_MPa": 24.6
+  }
+ ]
+}

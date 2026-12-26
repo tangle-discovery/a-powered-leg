@@ -1,0 +1,3 @@
+GATE able, try 1, candidate 5a6f452d9731: 37 of 40, by sixths 3/4 4/4 9/10 6/6 8/9 7/7, worst sixth no. 1: 75 %; thrown out and counted as lost: 2 (2 x guard: hit at # of the foot's path, asked #) (needs 36): PASSED
+  190 more: 181 of 190, by sixths 23/23 37/38 23/27 36/39 25/26 37/37, worst sixth no. 3: 85 %; thrown out and counted as lost: 1 (1 x guard: hit at # of the foot's path, asked #)
+  lost: [[25,0.21,"sound","guard: hit at 0.184 of the foot's path, asked 0.215"],[27,0.43,"sound","fell after 0.60 s"],[33,0.59,"sound","guard: hit at 0.557 of the foot's path, asked 0.589"]]

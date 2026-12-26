@@ -1,0 +1,515 @@
+{
+ "about": "The one order of the leg. Each line runs a section's own step. A gap is a section whose record is not written yet: the leg is not proven while one stands here.",
+ "steps": [
+  {
+   "do": "frame.290"
+  },
+  {
+   "do": "ankle.200"
+  },
+  {
+   "do": "ankle.201"
+  },
+  {
+   "do": "ankle.202"
+  },
+  {
+   "do": "knee.300"
+  },
+  {
+   "do": "knee.301"
+  },
+  {
+   "do": "knee.305"
+  },
+  {
+   "do": "frame.298"
+  },
+  {
+   "do": "frame.298b"
+  },
+  {
+   "do": "ankle.210"
+  },
+  {
+   "do": "adrive.900"
+  },
+  {
+   "do": "kdrive.900"
+  },
+  {
+   "do": "knee.320"
+  },
+  {
+   "do": "knee.325"
+  },
+  {
+   "do": "knee.330"
+  },
+  {
+   "do": "knee.331"
+  },
+  {
+   "do": "covers.280"
+  },
+  {
+   "do": "loom.100"
+  },
+  {
+   "do": "loom.104"
+  },
+  {
+   "do": "loom.105"
+  },
+  {
+   "do": "frame.308"
+  },
+  {
+   "do": "frame.310"
+  },
+  {
+   "do": "frame.320"
+  },
+  {
+   "do": "frame.322"
+  },
+  {
+   "do": "frame.323"
+  },
+  {
+   "do": "frame.323b"
+  },
+  {
+   "do": "covers.287"
+  },
+  {
+   "do": "adrive.9002"
+  },
+  {
+   "do": "knee.402"
+  },
+  {
+   "do": "knee.403"
+  },
+  {
+   "do": "frame.350"
+  },
+  {
+   "do": "knee.404"
+  },
+  {
+   "do": "knee.405"
+  },
+  {
+   "do": "knee.406"
+  },
+  {
+   "do": "knee.407"
+  },
+  {
+   "do": "frame.351"
+  },
+  {
+   "do": "frame.352"
+  },
+  {
+   "do": "frame.354"
+  },
+  {
+   "do": "frame.361"
+  },
+  {
+   "do": "frame.362"
+  },
+  {
+   "do": "frame.364"
+  },
+  {
+   "do": "loom.112"
+  },
+  {
+   "do": "knee.420"
+  },
+  {
+   "do": "knee.421"
+  },
+  {
+   "do": "ankle.220"
+  },
+  {
+   "do": "ankle.230"
+  },
+  {
+   "do": "ankle.235"
+  },
+  {
+   "do": "ankle.236"
+  },
+  {
+   "do": "ankle.236a"
+  },
+  {
+   "do": "ankle.236b"
+  },
+  {
+   "do": "ankle.236c"
+  },
+  {
+   "do": "ankle.236d"
+  },
+  {
+   "do": "frame.330"
+  },
+  {
+   "do": "ankle.237"
+  },
+  {
+   "do": "ankle.238"
+  },
+  {
+   "do": "ankle.232"
+  },
+  {
+   "do": "ankle.233"
+  },
+  {
+   "do": "ankle.234"
+  },
+  {
+   "do": "adrive.9008"
+  },
+  {
+   "do": "adrive.901"
+  },
+  {
+   "do": "ankle.240"
+  },
+  {
+   "do": "ankle.241"
+  },
+  {
+   "do": "ankle.242"
+  },
+  {
+   "do": "ankle.243"
+  },
+  {
+   "do": "frame.304"
+  },
+  {
+   "do": "frame.306"
+  },
+  {
+   "do": "knee.440"
+  },
+  {
+   "do": "knee.441"
+  },
+  {
+   "do": "knee.442"
+  },
+  {
+   "do": "knee.443"
+  },
+  {
+   "do": "knee.444"
+  },
+  {
+   "do": "frame.370"
+  },
+  {
+   "do": "frame.371"
+  },
+  {
+   "do": "frame.376"
+  },
+  {
+   "do": "frame.377"
+  },
+  {
+   "do": "covers.286"
+  },
+  {
+   "do": "boards.525"
+  },
+  {
+   "do": "boards.530"
+  },
+  {
+   "do": "loom.1524"
+  },
+  {
+   "do": "loom.2004"
+  },
+  {
+   "do": "loom.2006"
+  },
+  {
+   "do": "loom.2014"
+  },
+  {
+   "do": "loom.2016"
+  },
+  {
+   "do": "loom.2024"
+  },
+  {
+   "do": "loom.2026"
+  },
+  {
+   "do": "loom.2034"
+  },
+  {
+   "do": "loom.2036"
+  },
+  {
+   "do": "loom.2044"
+  },
+  {
+   "do": "loom.2046"
+  },
+  {
+   "do": "loom.106"
+  },
+  {
+   "do": "boards.535"
+  },
+  {
+   "do": "boards.540"
+  },
+  {
+   "do": "loom.2204"
+  },
+  {
+   "do": "loom.2206"
+  },
+  {
+   "do": "loom.2214"
+  },
+  {
+   "do": "loom.2216"
+  },
+  {
+   "do": "loom.2306"
+  },
+  {
+   "do": "loom.2316"
+  },
+  {
+   "do": "loom.2326"
+  },
+  {
+   "do": "loom.2334"
+  },
+  {
+   "do": "loom.2344"
+  },
+  {
+   "do": "loom.2354"
+  },
+  {
+   "do": "covers.285"
+  },
+  {
+   "do": "boards.543"
+  },
+  {
+   "do": "boards.545"
+  },
+  {
+   "do": "boards.547"
+  },
+  {
+   "do": "boards.550"
+  },
+  {
+   "do": "boards.553"
+  },
+  {
+   "do": "loom.2360"
+  },
+  {
+   "do": "loom.110"
+  },
+  {
+   "do": "loom.111"
+  },
+  {
+   "do": "ankle.259"
+  },
+  {
+   "do": "ankle.260"
+  },
+  {
+   "do": "ankle.261"
+  },
+  {
+   "do": "ankle.262"
+  },
+  {
+   "do": "ankle.263"
+  },
+  {
+   "do": "foot.060"
+  },
+  {
+   "do": "foot.061"
+  },
+  {
+   "do": "frame.380"
+  },
+  {
+   "do": "frame.381"
+  },
+  {
+   "do": "frame.382"
+  },
+  {
+   "do": "covers.310"
+  },
+  {
+   "do": "covers.312"
+  },
+  {
+   "do": "covers.329"
+  },
+  {
+   "do": "covers.330"
+  },
+  {
+   "do": "covers.331"
+  },
+  {
+   "do": "covers.332"
+  },
+  {
+   "do": "covers.333"
+  },
+  {
+   "do": "covers.333b"
+  },
+  {
+   "do": "covers.333c"
+  },
+  {
+   "do": "covers.334"
+  },
+  {
+   "do": "covers.335"
+  },
+  {
+   "do": "covers.336"
+  },
+  {
+   "do": "covers.337"
+  },
+  {
+   "do": "covers.337b"
+  },
+  {
+   "do": "covers.300"
+  },
+  {
+   "do": "covers.320"
+  },
+  {
+   "do": "covers.322"
+  },
+  {
+   "do": "covers.323"
+  },
+  {
+   "do": "covers.323b"
+  },
+  {
+   "do": "covers.324"
+  },
+  {
+   "do": "covers.326"
+  },
+  {
+   "do": "covers.288"
+  },
+  {
+   "do": "battery.1400"
+  },
+  {
+   "do": "battery.1402"
+  },
+  {
+   "do": "battery.1404"
+  },
+  {
+   "do": "battery.1406"
+  },
+  {
+   "do": "battery.1410"
+  },
+  {
+   "do": "battery.1412"
+  },
+  {
+   "do": "covers.339"
+  },
+  {
+   "do": "covers.340"
+  },
+  {
+   "do": "covers.341"
+  },
+  {
+   "do": "covers.342"
+  },
+  {
+   "do": "covers.343"
+  },
+  {
+   "do": "covers.352"
+  },
+  {
+   "do": "covers.353"
+  },
+  {
+   "do": "loom.114"
+  },
+  {
+   "do": "socket.300"
+  },
+  {
+   "do": "socket.301"
+  },
+  {
+   "do": "socket.302"
+  },
+  {
+   "do": "loom.180"
+  },
+  {
+   "do": "socket.310"
+  },
+  {
+   "do": "foot.070"
+  },
+  {
+   "do": "foot.071"
+  },
+  {
+   "do": "foot.071a"
+  },
+  {
+   "do": "foot.072"
+  },
+  {
+   "do": "foot.072a"
+  },
+  {
+   "do": "foot.073"
+  },
+  {
+   "do": "foot.073a"
+  },
+  {
+   "do": "foot.073b"
+  }
+ ]
+}

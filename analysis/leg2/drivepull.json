@@ -1,0 +1,136 @@
+{
+ "about": "node analysis/leg2/drivepull.mjs [trips 50] [seed 504] : what the knee drive's small ball bearing is pulled with in the computed walk, the rotor's own inertia included; writes drivepull.json The walker (walker/src, unchanged) gives knee angle, speed and motor torque every millisecond. Its own force leaves out what rotor and screw add when the knee's speed changes. Here they are a mass on the spring that the drive is (stiffness from drivejoints.json, assumed there, and half of it for what stands round the drive; damping 5, 10 and 20 % of critical, assumed: nobody measured it). Pull = the tube draws the screw towards the knee. Block 75 mm and 275 mm high, trips drawn as in walker/fair.mjs. The walk is taken as it is committed: the motor's pull held at 1,850 N by a program that is not written. With leads joined or a dead board only the stiff drive is counted, by the walk's owner: there the brake shuts, and the walk's brake already has the drive's give in it. Speed runs in a straight line inside each millisecond; smoothing it over 3 ms changes the picture little. ort fs from 'fs'; import { draw } from '../../walker/rig.mjs'; import { createWalker } from '../../walker/src/index.js';",
+ "seed": 504,
+ "bearing_N": 2789,
+ "wanted_at_most_N": 1859,
+ "rows": [
+  {
+   "event": "block before the sound foot",
+   "block_mm": 75,
+   "trips": 50,
+   "fell": 0,
+   "motor_pull_most_N": 1859,
+   "bearing_pull_most_N_soft_to_hard_damped": [
+    2237,
+    2988
+   ],
+   "if_the_drive_were_rigid_N": 2088,
+   "rotor_alone_most_N": 703,
+   "trips_over_1859": [
+    26,
+    28
+   ],
+   "trips_over_2789": [
+    0,
+    1
+   ],
+   "the_highest": {
+    "s_after_the_hit": 0.175,
+    "knee_deg": -1,
+    "bending_deg_s": 17,
+    "kg": 100
+   },
+   "most_bend_deg": 60,
+   "level_walk_before_it_most_N": [
+    932,
+    959
+   ]
+  },
+  {
+   "event": "block before the sound foot",
+   "block_mm": 275,
+   "trips": 50,
+   "fell": 12,
+   "motor_pull_most_N": 1859,
+   "bearing_pull_most_N_soft_to_hard_damped": [
+    2258,
+    2988
+   ],
+   "if_the_drive_were_rigid_N": 2149,
+   "rotor_alone_most_N": 703,
+   "trips_over_1859": [
+    33,
+    33
+   ],
+   "trips_over_2789": [
+    0,
+    1
+   ],
+   "the_highest": {
+    "s_after_the_hit": 0.175,
+    "knee_deg": -1,
+    "bending_deg_s": 17,
+    "kg": 100
+   },
+   "most_bend_deg": 81,
+   "level_walk_before_it_most_N": [
+    932,
+    959
+   ]
+  },
+  {
+   "event": "block before the leg",
+   "block_mm": 75,
+   "trips": 50,
+   "fell": 0,
+   "motor_pull_most_N": 1853,
+   "bearing_pull_most_N_soft_to_hard_damped": [
+    2062,
+    3984
+   ],
+   "if_the_drive_were_rigid_N": 1825,
+   "rotor_alone_most_N": 647,
+   "trips_over_1859": [
+    3,
+    29
+   ],
+   "trips_over_2789": [
+    0,
+    8
+   ],
+   "the_highest": {
+    "s_after_the_hit": 0.019,
+    "knee_deg": 44,
+    "bending_deg_s": 83,
+    "kg": 82
+   },
+   "most_bend_deg": 91,
+   "level_walk_before_it_most_N": [
+    892,
+    1191
+   ]
+  },
+  {
+   "event": "block before the leg",
+   "block_mm": 275,
+   "trips": 50,
+   "fell": 3,
+   "motor_pull_most_N": 1859,
+   "bearing_pull_most_N_soft_to_hard_damped": [
+    2708,
+    3984
+   ],
+   "if_the_drive_were_rigid_N": 1988,
+   "rotor_alone_most_N": 629,
+   "trips_over_1859": [
+    7,
+    30
+   ],
+   "trips_over_2789": [
+    0,
+    10
+   ],
+   "the_highest": {
+    "s_after_the_hit": 0.019,
+    "knee_deg": 44,
+    "bending_deg_s": 83,
+    "kg": 82
+   },
+   "most_bend_deg": 107,
+   "level_walk_before_it_most_N": [
+    892,
+    1191
+   ]
+  }
+ ]
+}

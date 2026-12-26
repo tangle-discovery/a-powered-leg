@@ -1,0 +1,3263 @@
+{
+ "solids_of_commit": "6a0df59",
+ "condition": "with the space behind the knee closed; that part is drawn, its leak not yet measured; limits count the air behind the guards as in the leg with its knee top shut, which is decided but not drawn; the leg as drawn today (open there) carries less, 4 to 13 kg by a quick sum",
+ "made_from": "f74634b0b088",
+ "wiring_used": "star-parallel",
+ "wiring_in_the_solids": "star-parallel",
+ "room_C": 30.0,
+ "limit_C": 120.0,
+ "lumps": [
+  "knee_winding",
+  "knee_housing",
+  "ankle_winding",
+  "ankle_housing",
+  "frame",
+  "cells",
+  "stage",
+  "inside_air",
+  "covers",
+  "calf_shell",
+  "foot"
+ ],
+ "shape": {
+  "A_knee_housing": 0.017609146592299504,
+  "r_knee": 26.999902477914578,
+  "A_ankle_housing": 0.012388343327750587,
+  "r_ankle": 27.49980902979535,
+  "A_frame_out": 0.039398764956502304,
+  "A_frame_in": 0.04931094864859043,
+  "A_calf": 0.02779593246540406,
+  "A_foot": 0.045,
+  "A_covers": 0.03444978204964237,
+  "R_winding_knee": 1.2943109278130156,
+  "R_winding_knee_parts": {
+   "varnish_and_copper": 0.1372315153838884,
+   "slot_liner": 0.4653679774123193,
+   "iron": 0.42104482299443213,
+   "glue": 0.2706666120223758
+  },
+  "R_trunnions_knee": 1.4738775660429093,
+  "R_winding_ankle": 1.294310036411657,
+  "R_winding_ankle_parts": {
+   "varnish_and_copper": 0.1372313123827895,
+   "slot_liner": 0.4653672890120597,
+   "iron": 0.42104482299443213,
+   "glue": 0.2706666120223758
+  },
+  "R_trunnions_ankle": 1.4862101778373025,
+  "heat_pads_drawn": 0,
+  "G_pads_ankle": 0.0,
+  "C": {
+   "knee_winding": 42.3,
+   "knee_housing": 276.4848,
+   "ankle_winding": 42.3,
+   "ankle_housing": 156.2754,
+   "frame": 739.28117,
+   "cells": 589.9576,
+   "stage": 189.36450000000002,
+   "inside_air": 8.0,
+   "covers": 437.386,
+   "calf_shell": 75.47,
+   "foot": 803.5451999999999
+  }
+ },
+ "conductivity_W_mK": {
+  "kapton": 0.12,
+  "bundle": 0.5,
+  "glue": 0.2,
+  "pad": 3.0,
+  "al": 130.0,
+  "steel": 45.0,
+  "grease": 0.15,
+  "carbon": 0.6
+ },
+ "assumed": "films by textbook fits; contact gaps, pad and bundle conductivity; how housings see frame and covers; half a clo for trousers",
+ "walkers": {
+  "60": {
+   "after_1h_walk_C": {
+    "knee_winding": 98.4,
+    "knee_housing": 87.9,
+    "ankle_winding": 111.4,
+    "ankle_housing": 93.6,
+    "frame": 73.0,
+    "cells": 44.2,
+    "stage": 78.5,
+    "inside_air": 62.8,
+    "covers": 38.9,
+    "calf_shell": 44.2,
+    "foot": 37.1
+   },
+   "with_trousers_C": {
+    "knee_winding": 107.9,
+    "knee_housing": 97.3,
+    "ankle_winding": 122.7,
+    "ankle_housing": 104.1,
+    "frame": 83.8,
+    "cells": 49.7,
+    "stage": 87.9,
+    "inside_air": 72.9,
+    "covers": 48.9,
+    "calf_shell": 57.0,
+    "foot": 38.5
+   },
+   "with_solved_air_C": null,
+   "watts": {
+    "knee_winding": 8.41,
+    "knee_housing": 9.17,
+    "ankle_winding": 14.1,
+    "ankle_housing": 5.86,
+    "frame": 0.0,
+    "cells": 2.07,
+    "stage": 4.61,
+    "inside_air": 1.5,
+    "covers": 0.0,
+    "calf_shell": 0.0,
+    "foot": 0.0
+   },
+   "minutes_of_walking_to_limit": 85.4,
+   "stairs_then_minutes_to_limit": 0.17,
+   "stairs_then_steps": 16
+  },
+  "80": {
+   "after_1h_walk_C": {
+    "knee_winding": 161.2,
+    "knee_housing": 141.1,
+    "ankle_winding": 267.4,
+    "ankle_housing": 191.7,
+    "frame": 124.2,
+    "cells": 80.0,
+    "stage": 130.1,
+    "inside_air": 103.8,
+    "covers": 56.0,
+    "calf_shell": 66.9,
+    "foot": 45.4
+   },
+   "with_trousers_C": {
+    "knee_winding": 184.0,
+    "knee_housing": 162.4,
+    "ankle_winding": 287.1,
+    "ankle_housing": 211.8,
+    "frame": 147.8,
+    "cells": 94.6,
+    "stage": 150.5,
+    "inside_air": 127.8,
+    "covers": 82.4,
+    "calf_shell": 97.7,
+    "foot": 48.2
+   },
+   "with_solved_air_C": null,
+   "watts": {
+    "knee_winding": 16.21,
+    "knee_housing": 10.33,
+    "ankle_winding": 59.06,
+    "ankle_housing": 7.72,
+    "frame": 0.0,
+    "cells": 12.54,
+    "stage": 6.78,
+    "inside_air": 1.5,
+    "covers": 0.0,
+    "calf_shell": 0.0,
+    "foot": 0.0
+   },
+   "minutes_of_walking_to_limit": 8.2,
+   "stairs_then_minutes_to_limit": 0.03,
+   "stairs_then_steps": 3
+  },
+  "100": {
+   "after_1h_walk_C": {
+    "knee_winding": 211.3,
+    "knee_housing": 174.8,
+    "ankle_winding": 311.2,
+    "ankle_housing": 222.5,
+    "frame": 146.6,
+    "cells": 100.0,
+    "stage": 153.6,
+    "inside_air": 123.0,
+    "covers": 65.4,
+    "calf_shell": 78.7,
+    "foot": 49.5
+   },
+   "with_trousers_C": {
+    "knee_winding": 237.0,
+    "knee_housing": 200.9,
+    "ankle_winding": 336.5,
+    "ankle_housing": 248.4,
+    "frame": 177.2,
+    "cells": 119.4,
+    "stage": 180.5,
+    "inside_air": 154.7,
+    "covers": 101.4,
+    "calf_shell": 119.6,
+    "foot": 53.3
+   },
+   "with_solved_air_C": null,
+   "watts": {
+    "knee_winding": 28.88,
+    "knee_housing": 11.5,
+    "ankle_winding": 69.06,
+    "ankle_housing": 8.65,
+    "frame": 0.0,
+    "cells": 17.18,
+    "stage": 7.94,
+    "inside_air": 1.5,
+    "covers": 0.0,
+    "calf_shell": 0.0,
+    "foot": 0.0
+   },
+   "minutes_of_walking_to_limit": 3.6,
+   "stairs_then_minutes_to_limit": 0.03,
+   "stairs_then_steps": 3
+  }
+ },
+ "links": {
+  "kg": 63,
+  "ankle_C": 124,
+  "knee_C": 104,
+  "links": {
+   "can to calf shell, ankle (sheet)": {
+    "now_W_K": 0.03,
+    "plus_0.1": {
+     "ankle": 8.9,
+     "knee": 2.1,
+     "frame": 3.0,
+     "calf": -6.2
+    },
+    "plus_0.5": {
+     "ankle": 22.3,
+     "knee": 5.5,
+     "frame": 7.7,
+     "calf": -15.5
+    },
+    "plus_2.0": {
+     "ankle": 30.5,
+     "knee": 7.7,
+     "frame": 10.7,
+     "calf": -21.4
+    }
+   },
+   "can to inside air, ankle (fins, moving air)": {
+    "now_W_K": 0.07,
+    "plus_0.1": {
+     "ankle": 5.0,
+     "knee": 0.6,
+     "frame": 1.2,
+     "calf": -0.5
+    },
+    "plus_0.5": {
+     "ankle": 14.0,
+     "knee": 1.7,
+     "frame": 3.6,
+     "calf": -1.4
+    },
+    "plus_2.0": {
+     "ankle": 20.8,
+     "knee": 2.6,
+     "frame": 5.4,
+     "calf": -2.2
+    }
+   },
+   "frame to room (area, fins, or on through the foot)": {
+    "now_W_K": 0.43,
+    "plus_0.1": {
+     "ankle": 4.0,
+     "knee": 3.2,
+     "frame": 3.9,
+     "calf": 0.9
+    },
+    "plus_0.5": {
+     "ankle": 15.7,
+     "knee": 12.6,
+     "frame": 15.2,
+     "calf": 3.7
+    },
+    "plus_2.0": {
+     "ankle": 33.6,
+     "knee": 27.3,
+     "frame": 32.0,
+     "calf": 7.6
+    }
+   },
+   "winding to can, ankle": {
+    "now_W_K": 0.77,
+    "plus_0.1": {
+     "ankle": 3.4,
+     "knee": 0.2,
+     "frame": 0.2,
+     "calf": 0.1
+    },
+    "plus_0.5": {
+     "ankle": 11.2,
+     "knee": 0.6,
+     "frame": 0.7,
+     "calf": 0.3
+    },
+    "plus_2.0": {
+     "ankle": 19.7,
+     "knee": 1.0,
+     "frame": 1.2,
+     "calf": 0.5
+    }
+   },
+   "can to frame, ankle": {
+    "now_W_K": 0.71,
+    "plus_0.1": {
+     "ankle": 3.2,
+     "knee": -0.0,
+     "frame": -0.1,
+     "calf": 0.2
+    },
+    "plus_0.5": {
+     "ankle": 10.8,
+     "knee": -0.1,
+     "frame": -0.2,
+     "calf": 0.8
+    },
+    "plus_2.0": {
+     "ankle": 19.7,
+     "knee": -0.1,
+     "frame": -0.3,
+     "calf": 1.4
+    }
+   },
+   "frame to foot": {
+    "now_W_K": 0.1,
+    "plus_0.1": {
+     "ankle": 2.7,
+     "knee": 2.2,
+     "frame": 2.6,
+     "calf": 0.7
+    },
+    "plus_0.5": {
+     "ankle": 8.1,
+     "knee": 6.5,
+     "frame": 7.4,
+     "calf": 1.9
+    },
+    "plus_2.0": {
+     "ankle": 12.0,
+     "knee": 9.8,
+     "frame": 10.8,
+     "calf": 2.9
+    }
+   },
+   "frame to front and top covers": {
+    "now_W_K": 0.0,
+    "plus_0.1": {
+     "ankle": 2.6,
+     "knee": 2.1,
+     "frame": 2.6,
+     "calf": 0.3
+    },
+    "plus_0.5": {
+     "ankle": 8.8,
+     "knee": 6.9,
+     "frame": 8.8,
+     "calf": 1.1
+    },
+    "plus_2.0": {
+     "ankle": 15.5,
+     "knee": 12.2,
+     "frame": 15.3,
+     "calf": 2.0
+    }
+   },
+   "inside air to room (vents)": {
+    "now_W_K": 0.0,
+    "plus_0.1": {
+     "ankle": 2.1,
+     "knee": 1.8,
+     "frame": 1.5,
+     "calf": 1.5
+    },
+    "plus_0.5": {
+     "ankle": 7.0,
+     "knee": 6.0,
+     "frame": 5.1,
+     "calf": 4.8
+    },
+    "plus_2.0": {
+     "ankle": 12.7,
+     "knee": 10.9,
+     "frame": 9.2,
+     "calf": 7.8
+    }
+   },
+   "frame to calf shell": {
+    "now_W_K": 0.0,
+    "plus_0.1": {
+     "ankle": 1.5,
+     "knee": 1.2,
+     "frame": 1.8,
+     "calf": -4.1
+    },
+    "plus_0.5": {
+     "ankle": 4.6,
+     "knee": 3.5,
+     "frame": 5.2,
+     "calf": -11.6
+    },
+    "plus_2.0": {
+     "ankle": 7.1,
+     "knee": 5.4,
+     "frame": 8.0,
+     "calf": -17.8
+    }
+   },
+   "inside air to covers": {
+    "now_W_K": 0.17,
+    "plus_0.1": {
+     "ankle": 1.2,
+     "knee": 1.1,
+     "frame": 0.9,
+     "calf": 0.8
+    },
+    "plus_0.5": {
+     "ankle": 3.9,
+     "knee": 3.4,
+     "frame": 2.8,
+     "calf": 2.6
+    },
+    "plus_2.0": {
+     "ankle": 6.6,
+     "knee": 5.6,
+     "frame": 4.8,
+     "calf": 4.2
+    }
+   },
+   "covers to room": {
+    "now_W_K": 0.75,
+    "plus_0.1": {
+     "ankle": 0.1,
+     "knee": 0.1,
+     "frame": 0.1,
+     "calf": 0.1
+    },
+    "plus_0.5": {
+     "ankle": 0.4,
+     "knee": 0.4,
+     "frame": 0.3,
+     "calf": 0.4
+    },
+    "plus_2.0": {
+     "ankle": 0.9,
+     "knee": 0.8,
+     "frame": 0.7,
+     "calf": 0.8
+    }
+   },
+   "winding to can, knee": {
+    "now_W_K": 0.77,
+    "plus_0.1": {
+     "ankle": 0.0,
+     "knee": 1.4,
+     "frame": 0.0,
+     "calf": 0.0
+    },
+    "plus_0.5": {
+     "ankle": 0.1,
+     "knee": 4.8,
+     "frame": 0.1,
+     "calf": 0.0
+    },
+    "plus_2.0": {
+     "ankle": 0.2,
+     "knee": 8.7,
+     "frame": 0.2,
+     "calf": 0.1
+    }
+   },
+   "can to frame, knee": {
+    "now_W_K": 0.72,
+    "plus_0.1": {
+     "ankle": -0.2,
+     "knee": 1.4,
+     "frame": -0.2,
+     "calf": 0.1
+    },
+    "plus_0.5": {
+     "ankle": -0.7,
+     "knee": 5.0,
+     "frame": -0.7,
+     "calf": 0.4
+    },
+    "plus_2.0": {
+     "ankle": -1.4,
+     "knee": 9.6,
+     "frame": -1.4,
+     "calf": 0.8
+    }
+   }
+  }
+ },
+ "hour_rating_kg": {
+  "without resin and grease": {
+   "gains_W_K": {},
+   "1.51": 59,
+   "1.2": 74,
+   "at_rated_kg_C": {
+    "ankle_winding": 124,
+    "knee_winding": 104,
+    "frame": 77,
+    "covers": 40,
+    "calf_shell": 46
+   }
+  },
+  "drawn: resin and greased discs": {
+   "gains_W_K": {
+    "knee_winding > knee_housing": 0.85,
+    "ankle_winding > ankle_housing": 0.85,
+    "knee_housing > frame": 2.29,
+    "ankle_housing > frame": 1.51
+   },
+   "1.51": 71,
+   "1.2": 86,
+   "at_rated_kg_C": {
+    "ankle_winding": 95,
+    "knee_winding": 87,
+    "frame": 78,
+    "covers": 39,
+    "calf_shell": 43
+   }
+  },
+  "drawn, but discs put in dry": {
+   "gains_W_K": {
+    "knee_winding > knee_housing": 0.85,
+    "ankle_winding > ankle_housing": 0.85,
+    "knee_housing > frame": 0.11,
+    "ankle_housing > frame": 0.07
+   },
+   "1.51": 65,
+   "1.2": 81,
+   "at_rated_kg_C": {
+    "ankle_winding": 107,
+    "knee_winding": 95,
+    "frame": 76,
+    "covers": 40,
+    "calf_shell": 45
+   }
+  },
+  "drawn, second aluminium ring": {
+   "gains_W_K": {
+    "knee_winding > knee_housing": 0.95,
+    "ankle_winding > ankle_housing": 0.95,
+    "knee_housing > frame": 2.29,
+    "ankle_housing > frame": 1.51
+   },
+   "1.51": 71,
+   "1.2": 86,
+   "at_rated_kg_C": {
+    "ankle_winding": 94,
+    "knee_winding": 87,
+    "frame": 78,
+    "covers": 39,
+    "calf_shell": 43
+   }
+  },
+  "+ sheet, ankle can to calf shell, 0.5 W/K": {
+   "gains_W_K": {
+    "knee_winding > knee_housing": 0.85,
+    "ankle_winding > ankle_housing": 0.85,
+    "knee_housing > frame": 2.29,
+    "ankle_housing > frame": 1.51,
+    "ankle_housing > calf_shell": 0.5
+   },
+   "1.51": 74,
+   "1.2": 91,
+   "at_rated_kg_C": {
+    "ankle_winding": 84,
+    "knee_winding": 81,
+    "frame": 71,
+    "covers": 38,
+    "calf_shell": 58
+   }
+  },
+  "+ that sheet, frame to room 0.3 W/K more": {
+   "gains_W_K": {
+    "knee_winding > knee_housing": 0.85,
+    "ankle_winding > ankle_housing": 0.85,
+    "knee_housing > frame": 2.29,
+    "ankle_housing > frame": 1.51,
+    "ankle_housing > calf_shell": 0.5,
+    "frame > room": 0.3
+   },
+   "1.51": 77,
+   "1.2": 96,
+   "at_rated_kg_C": {
+    "ankle_winding": 76,
+    "knee_winding": 73,
+    "frame": 63,
+    "covers": 37,
+    "calf_shell": 53
+   }
+  },
+  "+ ankle to calf shell and knee to front shells, 0.5 W/K each": {
+   "gains_W_K": {
+    "knee_winding > knee_housing": 0.85,
+    "ankle_winding > ankle_housing": 0.85,
+    "knee_housing > frame": 2.29,
+    "ankle_housing > frame": 1.51,
+    "ankle_housing > calf_shell": 0.5,
+    "knee_housing > covers": 0.5
+   },
+   "1.51": 77,
+   "1.2": 95,
+   "at_rated_kg_C": {
+    "ankle_winding": 77,
+    "knee_winding": 71,
+    "frame": 64,
+    "covers": 46,
+    "calf_shell": 54
+   }
+  },
+  "held off in today's room, nothing else": {
+   "gains_W_K": {
+    "knee_winding > knee_housing": 0.85,
+    "ankle_winding > ankle_housing": 0.85,
+    "knee_housing > frame": 0.22,
+    "ankle_housing > frame": -0.25
+   },
+   "1.51": 60,
+   "1.2": 76,
+   "at_rated_kg_C": {
+    "ankle_winding": 121,
+    "knee_winding": 93,
+    "frame": 76,
+    "covers": 40,
+    "calf_shell": 46
+   }
+  },
+  "held off by 1 mm, nothing else": {
+   "gains_W_K": {
+    "knee_winding > knee_housing": 0.85,
+    "ankle_winding > ankle_housing": 0.85,
+    "knee_housing > frame": -0.32,
+    "ankle_housing > frame": -0.4
+   },
+   "1.51": 58,
+   "1.2": 72,
+   "at_rated_kg_C": {
+    "ankle_winding": 134,
+    "knee_winding": 104,
+    "frame": 74,
+    "covers": 41,
+    "calf_shell": 48
+   }
+  },
+  "held off by 1 mm, stages on the calf shell": {
+   "gains_W_K": {
+    "knee_winding > knee_housing": 0.85,
+    "ankle_winding > ankle_housing": 0.85,
+    "knee_housing > frame": -0.32,
+    "ankle_housing > frame": -0.4,
+    "stage > frame": 0.0,
+    "stage > calf_shell": 0.47
+   },
+   "1.51": 58,
+   "1.2": 73,
+   "at_rated_kg_C": {
+    "ankle_winding": 132,
+    "knee_winding": 103,
+    "frame": 71,
+    "covers": 41,
+    "calf_shell": 56
+   }
+  },
+  "held off by 1 mm, ankle to calf shell 0.5, stages on the front shells": {
+   "gains_W_K": {
+    "knee_winding > knee_housing": 0.85,
+    "ankle_winding > ankle_housing": 0.85,
+    "knee_housing > frame": -0.32,
+    "ankle_housing > frame": -0.4,
+    "ankle_housing > calf_shell": 0.5,
+    "stage > frame": 0.0,
+    "stage > covers": 0.47
+   },
+   "1.51": 70,
+   "1.2": 84,
+   "at_rated_kg_C": {
+    "ankle_winding": 94,
+    "knee_winding": 97,
+    "frame": 62,
+    "covers": 44,
+    "calf_shell": 63
+   }
+  },
+  "held off by 1 mm, ankle to calf shell, knee to front shells, 1 W/K each": {
+   "gains_W_K": {
+    "knee_winding > knee_housing": 0.85,
+    "ankle_winding > ankle_housing": 0.85,
+    "knee_housing > frame": -0.32,
+    "ankle_housing > frame": -0.4,
+    "ankle_housing > calf_shell": 1.0,
+    "knee_housing > covers": 1.0
+   },
+   "1.51": 72,
+   "1.2": 89,
+   "at_rated_kg_C": {
+    "ankle_winding": 84,
+    "knee_winding": 67,
+    "frame": 54,
+    "covers": 49,
+    "calf_shell": 63
+   }
+  },
+  "held off by 1 mm, both drives to the front shells, 1 W/K each": {
+   "gains_W_K": {
+    "knee_winding > knee_housing": 0.85,
+    "ankle_winding > ankle_housing": 0.85,
+    "knee_housing > frame": -0.32,
+    "ankle_housing > frame": -0.4,
+    "ankle_housing > covers": 1.0,
+    "knee_housing > covers": 1.0
+   },
+   "1.51": 75,
+   "1.2": 92,
+   "at_rated_kg_C": {
+    "ankle_winding": 79,
+    "knee_winding": 73,
+    "frame": 55,
+    "covers": 58,
+    "calf_shell": 41
+   }
+  },
+  "held off by 1 mm, both drives to the front shells, ankle to calf shell too, stages on a plate in the wind, 0.4 W/K": {
+   "gains_W_K": {
+    "knee_winding > knee_housing": 0.85,
+    "ankle_winding > ankle_housing": 0.85,
+    "knee_housing > frame": -0.32,
+    "ankle_housing > frame": -0.4,
+    "ankle_housing > covers": 1.0,
+    "knee_housing > covers": 1.0,
+    "ankle_housing > calf_shell": 0.5,
+    "stage > frame": 0.0,
+    "stage > room": 0.4
+   },
+   "1.51": 79,
+   "1.2": 99,
+   "at_rated_kg_C": {
+    "ankle_winding": 70,
+    "knee_winding": 68,
+    "frame": 49,
+    "covers": 53,
+    "calf_shell": 50
+   }
+  },
+  "drawn, with a small blower: 1 litre a second through the leg (assumed)": {
+   "gains_W_K": {
+    "knee_winding > knee_housing": 0.85,
+    "ankle_winding > ankle_housing": 0.85,
+    "knee_housing > frame": 2.29,
+    "ankle_housing > frame": 1.51,
+    "inside_air > room": 1.1,
+    "knee_housing > inside_air": 0.0,
+    "ankle_housing > inside_air": 0.0,
+    "frame > inside_air": 0.0,
+    "covers > inside_air": 0.0,
+    "calf_shell > inside_air": 0.0
+   },
+   "1.51": 78,
+   "1.2": 96,
+   "at_rated_kg_C": {
+    "ankle_winding": 76,
+    "knee_winding": 70,
+    "frame": 62,
+    "covers": 36,
+    "calf_shell": 38
+   }
+  }
+ },
+ "touch": {
+  "iso": {
+   "metal_no_coating_C": {
+    "1 min or longer": 44,
+    "4 s to under 1 min": 51,
+    "1 to 4 s": 58,
+    "under 1 s": 64
+   },
+   "plastics_general_C": {
+    "1 min or longer": 44,
+    "4 s to under 1 min": 60,
+    "1 to 4 s": 76,
+    "under 1 s": 85
+   },
+   "kind": "published, second hand",
+   "source": "US Consumer Product Safety Commission, notice on ATVs, 2023, table quoting ISO 13732-1: https://www.cpsc.gov/s3fs-public/Federal-Register-Notice-Amendment-to-Standard-for-All-Terrain-Vehicles-Notice-of-Proposed-Rulemaking.pdf",
+   "rubber_and_carbon": "not named in this table: only 'metal, no coatings' and 'plastics, general'"
+  },
+  "iec": {
+   "moulded_material_plastic_or_rubber_C": {
+    "under 1 min": 60,
+    "1 to under 10 min": 48,
+    "10 min or longer": 43
+   },
+   "kind": "published, second hand",
+   "source": "IEC 60601-1 as quoted in https://pmc.ncbi.nlm.nih.gov/articles/PMC9677811/",
+   "carbon": "not named"
+  },
+  "layers": {
+   "1 mm rubber on the frame": {
+    "as_safe_as_metal_at_51_for_10_s_C": 75.1,
+    "as_safe_as_metal_at_51_for_60_s_C": 60.4,
+    "skin_after_10_min_if_60_C": 56.5
+   },
+   "2 mm rubber on the frame": {
+    "as_safe_as_metal_at_51_for_10_s_C": 81.9,
+    "as_safe_as_metal_at_51_for_60_s_C": 70.5,
+    "skin_after_10_min_if_60_C": 53.7
+   },
+   "carbon 1.2 mm, warm sheet that stays warm behind": {
+    "as_safe_as_metal_at_51_for_10_s_C": 59.3,
+    "as_safe_as_metal_at_51_for_60_s_C": 53.8,
+    "skin_after_10_min_if_60_C": 58.6
+   },
+   "carbon 1.2 mm on aluminium 0.8 mm, only the heat they hold": {
+    "as_safe_as_metal_at_51_for_10_s_C": 74.5,
+    "as_safe_as_metal_at_51_for_60_s_C": 110.0,
+    "skin_after_10_min_if_60_C": 37.3
+   },
+   "thick plastic": {
+    "as_safe_as_metal_at_51_for_10_s_C": 85.4,
+    "as_safe_as_metal_at_51_for_60_s_C": 84.3,
+    "skin_after_10_min_if_60_C": 43.2
+   }
+  }
+ },
+ "may_C": {
+  "winding": 120.0,
+  "frame": 51.0,
+  "covers": 53.0
+ },
+ "day": {
+  "what": "a carpenter's working day of 8.5 hours on this leg: every 10 minutes 2.25 minutes of walking at 1.25 m/s, the rest standing; a flight of stairs every hour; one unbroken walk of 10 minutes in the third hour; half an hour of lunch",
+  "steps": "about 12,000 at work",
+  "kind": "made up by us from published totals",
+  "sources": "construction workers walked about 15,700 steps a day: https://pmc.ncbi.nlm.nih.gov/articles/PMC10959276/ ; 55 US construction workers had 3 (median 2) bouts of 10 minutes of moderate work a WEEK: https://stacks.cdc.gov/view/cdc/200901 ; people with a below-knee prosthesis: median 4,295 steps a day, the most active twentieth about 10,700: https://pmc.ncbi.nlm.nih.gov/articles/PMC13554556/ . Bout lengths of carpenters on powered legs: nobody has published them that we found"
+ },
+ "brake_coil": {
+  "W": 2.0,
+  "A": 2.1,
+  "span_W": [
+   1.5,
+   4.5
+  ],
+  "kind": "assumed",
+  "why": "holds the knee's brake open on every walk; the drives' owner by hand from the solids: held gap 0.05 mm assumed, 4.4 W at 0.1 mm; the current must be chopped after pull-in"
+ },
+ "board": {
+  "stop_C": 75.0,
+  "margin_K": 7.0,
+  "imax_A": 100.0,
+  "iderate_A": -20.0,
+  "maker_margin_K": 25.0,
+  "kind": "rule published (github.com/mjbots/moteus at 5d9c669, fw/bldc_servo_control.h and bldc_servo_structs.h, read by the boards' owner); margin 7 is the lead's setting, the maker's is 25",
+  "note": "the drive board's own thermistor; the allowed current falls from imax at stop - margin towards iderate at the stop; at the stop all torque goes",
+  "minutes": {
+   "60 kg, 1.51 Nm/kg, shorts, on the frame": {
+    "cuts_from_min": 26,
+    "too_little_for_this_walk_min": 28,
+    "stops_min": 32
+   },
+   "60 kg, 1.51 Nm/kg, shorts, own plate": {
+    "cuts_from_min": null,
+    "too_little_for_this_walk_min": null,
+    "stops_min": null
+   },
+   "60 kg, 1.51 Nm/kg, trousers, on the frame": {
+    "cuts_from_min": 24,
+    "too_little_for_this_walk_min": 24,
+    "stops_min": 28
+   },
+   "60 kg, 1.51 Nm/kg, trousers, own plate": {
+    "cuts_from_min": null,
+    "too_little_for_this_walk_min": null,
+    "stops_min": null
+   },
+   "60 kg, 1.2 Nm/kg, shorts, on the frame": {
+    "cuts_from_min": 34,
+    "too_little_for_this_walk_min": 38,
+    "stops_min": 44
+   },
+   "60 kg, 1.2 Nm/kg, shorts, own plate": {
+    "cuts_from_min": null,
+    "too_little_for_this_walk_min": null,
+    "stops_min": null
+   },
+   "60 kg, 1.2 Nm/kg, trousers, on the frame": {
+    "cuts_from_min": 28,
+    "too_little_for_this_walk_min": 32,
+    "stops_min": 34
+   },
+   "60 kg, 1.2 Nm/kg, trousers, own plate": {
+    "cuts_from_min": null,
+    "too_little_for_this_walk_min": null,
+    "stops_min": null
+   },
+   "80 kg, 1.51 Nm/kg, shorts, on the frame": {
+    "cuts_from_min": 10,
+    "too_little_for_this_walk_min": 10,
+    "stops_min": 12
+   },
+   "80 kg, 1.51 Nm/kg, shorts, own plate": {
+    "cuts_from_min": 38,
+    "too_little_for_this_walk_min": 40,
+    "stops_min": 50
+   },
+   "80 kg, 1.51 Nm/kg, trousers, on the frame": {
+    "cuts_from_min": 10,
+    "too_little_for_this_walk_min": 10,
+    "stops_min": 12
+   },
+   "80 kg, 1.51 Nm/kg, trousers, own plate": {
+    "cuts_from_min": 32,
+    "too_little_for_this_walk_min": 32,
+    "stops_min": 38
+   },
+   "80 kg, 1.2 Nm/kg, shorts, on the frame": {
+    "cuts_from_min": 18,
+    "too_little_for_this_walk_min": 20,
+    "stops_min": 22
+   },
+   "80 kg, 1.2 Nm/kg, shorts, own plate": {
+    "cuts_from_min": null,
+    "too_little_for_this_walk_min": null,
+    "stops_min": null
+   },
+   "80 kg, 1.2 Nm/kg, trousers, on the frame": {
+    "cuts_from_min": 16,
+    "too_little_for_this_walk_min": 18,
+    "stops_min": 20
+   },
+   "80 kg, 1.2 Nm/kg, trousers, own plate": {
+    "cuts_from_min": 90,
+    "too_little_for_this_walk_min": 96,
+    "stops_min": 126
+   },
+   "100 kg, 1.51 Nm/kg, shorts, on the frame": {
+    "cuts_from_min": 4,
+    "too_little_for_this_walk_min": 4,
+    "stops_min": 6
+   },
+   "100 kg, 1.51 Nm/kg, shorts, own plate": {
+    "cuts_from_min": 18,
+    "too_little_for_this_walk_min": 18,
+    "stops_min": 22
+   },
+   "100 kg, 1.51 Nm/kg, trousers, on the frame": {
+    "cuts_from_min": 4,
+    "too_little_for_this_walk_min": 4,
+    "stops_min": 6
+   },
+   "100 kg, 1.51 Nm/kg, trousers, own plate": {
+    "cuts_from_min": 16,
+    "too_little_for_this_walk_min": 16,
+    "stops_min": 20
+   },
+   "100 kg, 1.2 Nm/kg, shorts, on the frame": {
+    "cuts_from_min": 10,
+    "too_little_for_this_walk_min": 10,
+    "stops_min": 12
+   },
+   "100 kg, 1.2 Nm/kg, shorts, own plate": {
+    "cuts_from_min": 34,
+    "too_little_for_this_walk_min": 36,
+    "stops_min": 44
+   },
+   "100 kg, 1.2 Nm/kg, trousers, on the frame": {
+    "cuts_from_min": 10,
+    "too_little_for_this_walk_min": 10,
+    "stops_min": 10
+   },
+   "100 kg, 1.2 Nm/kg, trousers, own plate": {
+    "cuts_from_min": 30,
+    "too_little_for_this_walk_min": 30,
+    "stops_min": 34
+   }
+  }
+ },
+ "budget": {
+  "1.51": {
+   "kg": 80,
+   "room_C": 30.0,
+   "made_W": {
+    "ankle_motor_and_screw": 59.6,
+    "knee_motor_and_screw": 22.5,
+    "knee_brake_coil": 2.0,
+    "ankle_stage": 4.1,
+    "knee_stage": 2.5,
+    "main_board": 1.5,
+    "battery": 10.4,
+    "all": 102.5
+   },
+   "into_frame_W": {
+    "ankle_drive": 48.5,
+    "knee_drive_without_brake": 11.4,
+    "knee_brake_coil": 1.0,
+    "ankle_stage": 1.3,
+    "knee_stage": 0.8,
+    "inside_air_with_board_battery_and_cans": -5.1
+   },
+   "out_to_room_W": {
+    "frame": 40.3,
+    "calf_shell": 9.9,
+    "front_shells": 12.7,
+    "cowl": 2.1,
+    "foot": 3.2,
+    "stages_direct": 0.0
+   },
+   "still_warming_W": 34.3,
+   "lumps_C": {
+    "knee_winding": 130,
+    "knee_housing": 122,
+    "ankle_winding": 171,
+    "ankle_housing": 139,
+    "frame": 117,
+    "cells": 68,
+    "stage": 122,
+    "inside_air": 90,
+    "covers": 49,
+    "calf_shell": 57,
+    "foot": 44
+   },
+   "frame_would_shed_at_51_C_W": 9.7,
+   "shells_would_shed_at_limit_W": 25.9
+  },
+  "1.2": {
+   "kg": 80,
+   "room_C": 30.0,
+   "made_W": {
+    "ankle_motor_and_screw": 22.2,
+    "knee_motor_and_screw": 20.6,
+    "knee_brake_coil": 2.0,
+    "ankle_stage": 2.6,
+    "knee_stage": 2.5,
+    "main_board": 1.5,
+    "battery": 2.6,
+    "all": 54.0
+   },
+   "into_frame_W": {
+    "ankle_drive": 17.3,
+    "knee_drive_without_brake": 14.5,
+    "knee_brake_coil": 1.4,
+    "ankle_stage": 1.3,
+    "knee_stage": 1.2,
+    "inside_air_with_board_battery_and_cans": -3.0
+   },
+   "out_to_room_W": {
+    "frame": 23.4,
+    "calf_shell": 5.3,
+    "front_shells": 6.3,
+    "cowl": 1.1,
+    "foot": 2.1,
+    "stages_direct": 0.0
+   },
+   "still_warming_W": 15.8,
+   "lumps_C": {
+    "knee_winding": 96,
+    "knee_housing": 89,
+    "ankle_winding": 101,
+    "ankle_housing": 91,
+    "frame": 83,
+    "cells": 46,
+    "stage": 89,
+    "inside_air": 66,
+    "covers": 40,
+    "calf_shell": 45,
+    "foot": 39
+   },
+   "frame_would_shed_at_51_C_W": 9.2,
+   "shells_would_shed_at_limit_W": 25.4
+  }
+ },
+ "what_a_day_allows_kg": {
+  "drawn: resin and greased discs": {
+   "hour, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 73,
+    "board": 55,
+    "touch_minute": 42,
+    "touch_longer": 0,
+    "all_minute": 42,
+    "all_longer": 0
+   },
+   "hour, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 70,
+    "board": 45,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 89,
+    "board": 63,
+    "touch_minute": 48,
+    "touch_longer": 0,
+    "all_minute": 48,
+    "all_longer": 0
+   },
+   "hour, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 85,
+    "board": 52,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 71,
+    "board": 42,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 66,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 86,
+    "board": 46,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 81,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "day, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 89,
+    "board": 70,
+    "touch_minute": 67,
+    "touch_longer": 54,
+    "all_minute": 67,
+    "all_longer": 54
+   },
+   "day, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 82,
+    "board": 63,
+    "touch_minute": 55,
+    "touch_longer": 0,
+    "all_minute": 55,
+    "all_longer": 0
+   },
+   "day, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 111,
+    "board": 86,
+    "touch_minute": 79,
+    "touch_longer": 62,
+    "all_minute": 79,
+    "all_longer": 62
+   },
+   "day, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 104,
+    "board": 74,
+    "touch_minute": 65,
+    "touch_longer": 41,
+    "all_minute": 65,
+    "all_longer": 41
+   },
+   "day, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 82,
+    "board": 59,
+    "touch_minute": 45,
+    "touch_longer": 0,
+    "all_minute": 45,
+    "all_longer": 0
+   },
+   "day, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 77,
+    "board": 50,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "day, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 104,
+    "board": 70,
+    "touch_minute": 53,
+    "touch_longer": 0,
+    "all_minute": 53,
+    "all_longer": 0
+   },
+   "day, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 97,
+    "board": 57,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film film, 1.51 Nm/kg": {
+    "copper": 71,
+    "board": 44,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film more, 1.51 Nm/kg": {
+    "copper": 72,
+    "board": 46,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film film, 1.2 Nm/kg": {
+    "copper": 87,
+    "board": 49,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film more, 1.2 Nm/kg": {
+    "copper": 88,
+    "board": 53,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   }
+  },
+  "drawn: resin and greased discs, motors in delta": {
+   "hour, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 72,
+    "board": 45,
+    "touch_minute": 40,
+    "touch_longer": 0,
+    "all_minute": 40,
+    "all_longer": 0
+   },
+   "hour, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 69,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 88,
+    "board": 51,
+    "touch_minute": 45,
+    "touch_longer": 0,
+    "all_minute": 45,
+    "all_longer": 0
+   },
+   "hour, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 84,
+    "board": 41,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 70,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 64,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 85,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 79,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "day, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 87,
+    "board": 58,
+    "touch_minute": 64,
+    "touch_longer": 51,
+    "all_minute": 58,
+    "all_longer": 51
+   },
+   "day, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 81,
+    "board": 52,
+    "touch_minute": 53,
+    "touch_longer": 0,
+    "all_minute": 51,
+    "all_longer": 0
+   },
+   "day, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 110,
+    "board": 69,
+    "touch_minute": 77,
+    "touch_longer": 60,
+    "all_minute": 69,
+    "all_longer": 60
+   },
+   "day, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 102,
+    "board": 59,
+    "touch_minute": 62,
+    "touch_longer": 0,
+    "all_minute": 59,
+    "all_longer": 0
+   },
+   "day, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 81,
+    "board": 47,
+    "touch_minute": 43,
+    "touch_longer": 0,
+    "all_minute": 42,
+    "all_longer": 0
+   },
+   "day, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 76,
+    "board": 40,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "day, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 103,
+    "board": 53,
+    "touch_minute": 49,
+    "touch_longer": 0,
+    "all_minute": 49,
+    "all_longer": 0
+   },
+   "day, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 95,
+    "board": 42,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film film, 1.51 Nm/kg": {
+    "copper": 70,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film more, 1.51 Nm/kg": {
+    "copper": 71,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film film, 1.2 Nm/kg": {
+    "copper": 86,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film more, 1.2 Nm/kg": {
+    "copper": 87,
+    "board": 40,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   }
+  },
+  "drawn: resin and greased discs, stage losses 1.45 times higher": {
+   "hour, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 72,
+    "board": 44,
+    "touch_minute": 40,
+    "touch_longer": 0,
+    "all_minute": 40,
+    "all_longer": 0
+   },
+   "hour, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 69,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 89,
+    "board": 49,
+    "touch_minute": 43,
+    "touch_longer": 0,
+    "all_minute": 43,
+    "all_longer": 0
+   },
+   "hour, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 85,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 70,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 64,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 86,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 79,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "day, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 88,
+    "board": 61,
+    "touch_minute": 65,
+    "touch_longer": 51,
+    "all_minute": 60,
+    "all_longer": 51
+   },
+   "day, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 81,
+    "board": 54,
+    "touch_minute": 53,
+    "touch_longer": 0,
+    "all_minute": 53,
+    "all_longer": 0
+   },
+   "day, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 110,
+    "board": 71,
+    "touch_minute": 77,
+    "touch_longer": 59,
+    "all_minute": 71,
+    "all_longer": 59
+   },
+   "day, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 103,
+    "board": 59,
+    "touch_minute": 62,
+    "touch_longer": 0,
+    "all_minute": 59,
+    "all_longer": 0
+   },
+   "day, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 81,
+    "board": 46,
+    "touch_minute": 42,
+    "touch_longer": 0,
+    "all_minute": 42,
+    "all_longer": 0
+   },
+   "day, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 77,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "day, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 104,
+    "board": 51,
+    "touch_minute": 48,
+    "touch_longer": 0,
+    "all_minute": 48,
+    "all_longer": 0
+   },
+   "day, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 96,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film film, 1.51 Nm/kg": {
+    "copper": 71,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film more, 1.51 Nm/kg": {
+    "copper": 71,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film film, 1.2 Nm/kg": {
+    "copper": 86,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film more, 1.2 Nm/kg": {
+    "copper": 87,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   }
+  },
+  "drawn, stages on their own plate in the air": {
+   "hour, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 74,
+    "board": 73,
+    "touch_minute": 48,
+    "touch_longer": 0,
+    "all_minute": 48,
+    "all_longer": 0
+   },
+   "hour, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 71,
+    "board": 71,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 91,
+    "board": 89,
+    "touch_minute": 56,
+    "touch_longer": 0,
+    "all_minute": 56,
+    "all_longer": 0
+   },
+   "hour, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 86,
+    "board": 86,
+    "touch_minute": 40,
+    "touch_longer": 0,
+    "all_minute": 40,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 72,
+    "board": 71,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 68,
+    "board": 65,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 87,
+    "board": 86,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 83,
+    "board": 81,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "day, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 94,
+    "board": 94,
+    "touch_minute": 73,
+    "touch_longer": 63,
+    "all_minute": 73,
+    "all_longer": 63
+   },
+   "day, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 86,
+    "board": 86,
+    "touch_minute": 65,
+    "touch_longer": 54,
+    "all_minute": 65,
+    "all_longer": 54
+   },
+   "day, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 115,
+    "board": 113,
+    "touch_minute": 88,
+    "touch_longer": 75,
+    "all_minute": 88,
+    "all_longer": 75
+   },
+   "day, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 109,
+    "board": 107,
+    "touch_minute": 77,
+    "touch_longer": 63,
+    "all_minute": 77,
+    "all_longer": 63
+   },
+   "day, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 85,
+    "board": 85,
+    "touch_minute": 57,
+    "touch_longer": 0,
+    "all_minute": 57,
+    "all_longer": 0
+   },
+   "day, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 81,
+    "board": 77,
+    "touch_minute": 46,
+    "touch_longer": 0,
+    "all_minute": 46,
+    "all_longer": 0
+   },
+   "day, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 108,
+    "board": 105,
+    "touch_minute": 67,
+    "touch_longer": 0,
+    "all_minute": 67,
+    "all_longer": 0
+   },
+   "day, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 102,
+    "board": 101,
+    "touch_minute": 54,
+    "touch_longer": 0,
+    "all_minute": 54,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film film, 1.51 Nm/kg": {
+    "copper": 72,
+    "board": 71,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film more, 1.51 Nm/kg": {
+    "copper": 73,
+    "board": 71,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film film, 1.2 Nm/kg": {
+    "copper": 88,
+    "board": 87,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film more, 1.2 Nm/kg": {
+    "copper": 89,
+    "board": 87,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   }
+  },
+  "drawn, guard 3.5 mm off, open windows": {
+   "hour, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 71,
+    "board": 50,
+    "touch_minute": 71,
+    "touch_longer": 57,
+    "all_minute": 50,
+    "all_longer": 49
+   },
+   "hour, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 70,
+    "board": 44,
+    "touch_minute": 60,
+    "touch_longer": 0,
+    "all_minute": 44,
+    "all_longer": 0
+   },
+   "hour, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 87,
+    "board": 57,
+    "touch_minute": 86,
+    "touch_longer": 69,
+    "all_minute": 57,
+    "all_longer": 57
+   },
+   "hour, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 85,
+    "board": 50,
+    "touch_minute": 72,
+    "touch_longer": 0,
+    "all_minute": 50,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 68,
+    "board": 0,
+    "touch_minute": 64,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 65,
+    "board": 0,
+    "touch_minute": 47,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 84,
+    "board": 0,
+    "touch_minute": 77,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 80,
+    "board": 0,
+    "touch_minute": 56,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "day, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 84,
+    "board": 66,
+    "touch_minute": 83,
+    "touch_longer": 78,
+    "all_minute": 66,
+    "all_longer": 66
+   },
+   "day, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 81,
+    "board": 61,
+    "touch_minute": 77,
+    "touch_longer": 59,
+    "all_minute": 61,
+    "all_longer": 58
+   },
+   "day, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 107,
+    "board": 79,
+    "touch_minute": 106,
+    "touch_longer": 96,
+    "all_minute": 79,
+    "all_longer": 79
+   },
+   "day, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 103,
+    "board": 72,
+    "touch_minute": 99,
+    "touch_longer": 71,
+    "all_minute": 72,
+    "all_longer": 70
+   },
+   "day, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 79,
+    "board": 55,
+    "touch_minute": 76,
+    "touch_longer": 55,
+    "all_minute": 55,
+    "all_longer": 55
+   },
+   "day, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 77,
+    "board": 48,
+    "touch_minute": 70,
+    "touch_longer": 0,
+    "all_minute": 48,
+    "all_longer": 0
+   },
+   "day, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 100,
+    "board": 62,
+    "touch_minute": 100,
+    "touch_longer": 65,
+    "all_minute": 62,
+    "all_longer": 60
+   },
+   "day, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 96,
+    "board": 54,
+    "touch_minute": 83,
+    "touch_longer": 0,
+    "all_minute": 54,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film film, 1.51 Nm/kg": {
+    "copper": 69,
+    "board": 0,
+    "touch_minute": 67,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film more, 1.51 Nm/kg": {
+    "copper": 69,
+    "board": 0,
+    "touch_minute": 69,
+    "touch_longer": 42,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film film, 1.2 Nm/kg": {
+    "copper": 84,
+    "board": 0,
+    "touch_minute": 80,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film more, 1.2 Nm/kg": {
+    "copper": 85,
+    "board": 41,
+    "touch_minute": 85,
+    "touch_longer": 48,
+    "all_minute": 41,
+    "all_longer": 41
+   }
+  },
+  "drawn, guard 3.5 mm off, panes": {
+   "hour, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 71,
+    "board": 49,
+    "touch_minute": 71,
+    "touch_longer": 56,
+    "all_minute": 49,
+    "all_longer": 49
+   },
+   "hour, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 69,
+    "board": 44,
+    "touch_minute": 59,
+    "touch_longer": 0,
+    "all_minute": 44,
+    "all_longer": 0
+   },
+   "hour, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 87,
+    "board": 56,
+    "touch_minute": 86,
+    "touch_longer": 67,
+    "all_minute": 56,
+    "all_longer": 56
+   },
+   "hour, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 85,
+    "board": 49,
+    "touch_minute": 71,
+    "touch_longer": 0,
+    "all_minute": 49,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 68,
+    "board": 0,
+    "touch_minute": 63,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 65,
+    "board": 0,
+    "touch_minute": 45,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 83,
+    "board": 0,
+    "touch_minute": 76,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 79,
+    "board": 0,
+    "touch_minute": 53,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "day, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 83,
+    "board": 66,
+    "touch_minute": 83,
+    "touch_longer": 77,
+    "all_minute": 66,
+    "all_longer": 66
+   },
+   "day, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 80,
+    "board": 60,
+    "touch_minute": 76,
+    "touch_longer": 57,
+    "all_minute": 60,
+    "all_longer": 57
+   },
+   "day, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 106,
+    "board": 78,
+    "touch_minute": 106,
+    "touch_longer": 94,
+    "all_minute": 78,
+    "all_longer": 78
+   },
+   "day, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 102,
+    "board": 71,
+    "touch_minute": 96,
+    "touch_longer": 68,
+    "all_minute": 71,
+    "all_longer": 68
+   },
+   "day, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 79,
+    "board": 55,
+    "touch_minute": 75,
+    "touch_longer": 55,
+    "all_minute": 55,
+    "all_longer": 55
+   },
+   "day, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 76,
+    "board": 47,
+    "touch_minute": 67,
+    "touch_longer": 0,
+    "all_minute": 47,
+    "all_longer": 0
+   },
+   "day, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 100,
+    "board": 61,
+    "touch_minute": 100,
+    "touch_longer": 63,
+    "all_minute": 61,
+    "all_longer": 59
+   },
+   "day, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 95,
+    "board": 53,
+    "touch_minute": 80,
+    "touch_longer": 0,
+    "all_minute": 53,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film film, 1.51 Nm/kg": {
+    "copper": 68,
+    "board": 0,
+    "touch_minute": 66,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film more, 1.51 Nm/kg": {
+    "copper": 69,
+    "board": 0,
+    "touch_minute": 68,
+    "touch_longer": 42,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film film, 1.2 Nm/kg": {
+    "copper": 84,
+    "board": 0,
+    "touch_minute": 79,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film more, 1.2 Nm/kg": {
+    "copper": 85,
+    "board": 40,
+    "touch_minute": 85,
+    "touch_longer": 47,
+    "all_minute": 40,
+    "all_longer": 40
+   }
+  },
+  "guard with panes, stages on their own plate": {
+   "hour, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 72,
+    "board": 72,
+    "touch_minute": 71,
+    "touch_longer": 59,
+    "all_minute": 71,
+    "all_longer": 59
+   },
+   "hour, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 70,
+    "board": 70,
+    "touch_minute": 61,
+    "touch_longer": 40,
+    "all_minute": 61,
+    "all_longer": 40
+   },
+   "hour, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 88,
+    "board": 88,
+    "touch_minute": 86,
+    "touch_longer": 71,
+    "all_minute": 86,
+    "all_longer": 71
+   },
+   "hour, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 86,
+    "board": 86,
+    "touch_minute": 74,
+    "touch_longer": 45,
+    "all_minute": 74,
+    "all_longer": 45
+   },
+   "hour, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 70,
+    "board": 70,
+    "touch_minute": 66,
+    "touch_longer": 0,
+    "all_minute": 66,
+    "all_longer": 0
+   },
+   "hour, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 66,
+    "board": 64,
+    "touch_minute": 50,
+    "touch_longer": 0,
+    "all_minute": 50,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 85,
+    "board": 85,
+    "touch_minute": 79,
+    "touch_longer": 0,
+    "all_minute": 79,
+    "all_longer": 0
+   },
+   "hour, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 81,
+    "board": 79,
+    "touch_minute": 58,
+    "touch_longer": 0,
+    "all_minute": 58,
+    "all_longer": 0
+   },
+   "day, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 89,
+    "board": 89,
+    "touch_minute": 89,
+    "touch_longer": 83,
+    "all_minute": 89,
+    "all_longer": 83
+   },
+   "day, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 84,
+    "board": 84,
+    "touch_minute": 83,
+    "touch_longer": 67,
+    "all_minute": 83,
+    "all_longer": 67
+   },
+   "day, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 111,
+    "board": 109,
+    "touch_minute": 109,
+    "touch_longer": 101,
+    "all_minute": 109,
+    "all_longer": 101
+   },
+   "day, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 107,
+    "board": 106,
+    "touch_minute": 102,
+    "touch_longer": 80,
+    "all_minute": 102,
+    "all_longer": 80
+   },
+   "day, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 82,
+    "board": 79,
+    "touch_minute": 79,
+    "touch_longer": 63,
+    "all_minute": 79,
+    "all_longer": 63
+   },
+   "day, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 79,
+    "board": 76,
+    "touch_minute": 73,
+    "touch_longer": 40,
+    "all_minute": 73,
+    "all_longer": 40
+   },
+   "day, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 104,
+    "board": 103,
+    "touch_minute": 103,
+    "touch_longer": 75,
+    "all_minute": 103,
+    "all_longer": 75
+   },
+   "day, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 100,
+    "board": 100,
+    "touch_minute": 89,
+    "touch_longer": 44,
+    "all_minute": 89,
+    "all_longer": 44
+   },
+   "hour, room 30, shorts, film film, 1.51 Nm/kg": {
+    "copper": 70,
+    "board": 70,
+    "touch_minute": 69,
+    "touch_longer": 40,
+    "all_minute": 69,
+    "all_longer": 40
+   },
+   "hour, room 30, shorts, film more, 1.51 Nm/kg": {
+    "copper": 70,
+    "board": 70,
+    "touch_minute": 70,
+    "touch_longer": 46,
+    "all_minute": 70,
+    "all_longer": 46
+   },
+   "hour, room 30, shorts, film film, 1.2 Nm/kg": {
+    "copper": 85,
+    "board": 85,
+    "touch_minute": 83,
+    "touch_longer": 44,
+    "all_minute": 83,
+    "all_longer": 44
+   },
+   "hour, room 30, shorts, film more, 1.2 Nm/kg": {
+    "copper": 86,
+    "board": 86,
+    "touch_minute": 85,
+    "touch_longer": 55,
+    "all_minute": 85,
+    "all_longer": 55
+   }
+  },
+  "+ sheet, ankle can to calf shell, 0.5 W/K": {
+   "hour, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 77,
+    "board": 58,
+    "touch_minute": 49,
+    "touch_longer": 0,
+    "all_minute": 49,
+    "all_longer": 0
+   },
+   "hour, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 72,
+    "board": 48,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 95,
+    "board": 69,
+    "touch_minute": 58,
+    "touch_longer": 0,
+    "all_minute": 58,
+    "all_longer": 0
+   },
+   "hour, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 88,
+    "board": 56,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 74,
+    "board": 47,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 70,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 91,
+    "board": 53,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 85,
+    "board": 0,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "day, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 100,
+    "board": 73,
+    "touch_minute": 73,
+    "touch_longer": 60,
+    "all_minute": 72,
+    "all_longer": 60
+   },
+   "day, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 87,
+    "board": 66,
+    "touch_minute": 60,
+    "touch_longer": 44,
+    "all_minute": 60,
+    "all_longer": 44
+   },
+   "day, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 119,
+    "board": 89,
+    "touch_minute": 87,
+    "touch_longer": 72,
+    "all_minute": 87,
+    "all_longer": 72
+   },
+   "day, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 109,
+    "board": 78,
+    "touch_minute": 72,
+    "touch_longer": 52,
+    "all_minute": 72,
+    "all_longer": 52
+   },
+   "day, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 90,
+    "board": 63,
+    "touch_minute": 54,
+    "touch_longer": 0,
+    "all_minute": 54,
+    "all_longer": 0
+   },
+   "day, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 81,
+    "board": 55,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "day, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 112,
+    "board": 74,
+    "touch_minute": 63,
+    "touch_longer": 0,
+    "all_minute": 63,
+    "all_longer": 0
+   },
+   "day, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 102,
+    "board": 61,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film film, 1.51 Nm/kg": {
+    "copper": 75,
+    "board": 49,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film more, 1.51 Nm/kg": {
+    "copper": 76,
+    "board": 52,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film film, 1.2 Nm/kg": {
+    "copper": 92,
+    "board": 55,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film more, 1.2 Nm/kg": {
+    "copper": 94,
+    "board": 58,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   }
+  },
+  "+ ankle to calf shell and knee to front shells, 0.5 W/K each": {
+   "hour, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 80,
+    "board": 63,
+    "touch_minute": 59,
+    "touch_longer": 47,
+    "all_minute": 59,
+    "all_longer": 47
+   },
+   "hour, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 74,
+    "board": 54,
+    "touch_minute": 43,
+    "touch_longer": 0,
+    "all_minute": 43,
+    "all_longer": 0
+   },
+   "hour, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 100,
+    "board": 75,
+    "touch_minute": 70,
+    "touch_longer": 55,
+    "all_minute": 70,
+    "all_longer": 55
+   },
+   "hour, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 91,
+    "board": 61,
+    "touch_minute": 50,
+    "touch_longer": 0,
+    "all_minute": 50,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 77,
+    "board": 54,
+    "touch_minute": 40,
+    "touch_longer": 0,
+    "all_minute": 40,
+    "all_longer": 0
+   },
+   "hour, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 71,
+    "board": 40,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 95,
+    "board": 61,
+    "touch_minute": 45,
+    "touch_longer": 0,
+    "all_minute": 45,
+    "all_longer": 0
+   },
+   "hour, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 87,
+    "board": 43,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "day, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 107,
+    "board": 75,
+    "touch_minute": 78,
+    "touch_longer": 69,
+    "all_minute": 75,
+    "all_longer": 69
+   },
+   "day, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 91,
+    "board": 68,
+    "touch_minute": 66,
+    "touch_longer": 53,
+    "all_minute": 66,
+    "all_longer": 53
+   },
+   "day, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 120,
+    "board": 93,
+    "touch_minute": 95,
+    "touch_longer": 82,
+    "all_minute": 92,
+    "all_longer": 82
+   },
+   "day, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 112,
+    "board": 82,
+    "touch_minute": 79,
+    "touch_longer": 62,
+    "all_minute": 79,
+    "all_longer": 62
+   },
+   "day, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 94,
+    "board": 66,
+    "touch_minute": 61,
+    "touch_longer": 0,
+    "all_minute": 61,
+    "all_longer": 0
+   },
+   "day, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 83,
+    "board": 57,
+    "touch_minute": 44,
+    "touch_longer": 0,
+    "all_minute": 44,
+    "all_longer": 0
+   },
+   "day, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 115,
+    "board": 80,
+    "touch_minute": 73,
+    "touch_longer": 41,
+    "all_minute": 73,
+    "all_longer": 41
+   },
+   "day, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 105,
+    "board": 65,
+    "touch_minute": 51,
+    "touch_longer": 0,
+    "all_minute": 51,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film film, 1.51 Nm/kg": {
+    "copper": 78,
+    "board": 56,
+    "touch_minute": 43,
+    "touch_longer": 0,
+    "all_minute": 43,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film more, 1.51 Nm/kg": {
+    "copper": 79,
+    "board": 58,
+    "touch_minute": 46,
+    "touch_longer": 0,
+    "all_minute": 46,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film film, 1.2 Nm/kg": {
+    "copper": 96,
+    "board": 64,
+    "touch_minute": 49,
+    "touch_longer": 0,
+    "all_minute": 49,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film more, 1.2 Nm/kg": {
+    "copper": 98,
+    "board": 67,
+    "touch_minute": 55,
+    "touch_longer": 0,
+    "all_minute": 55,
+    "all_longer": 0
+   }
+  },
+  "guard with panes, stages on their own plate, ankle to calf shell, knee to front shells": {
+   "hour, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 79,
+    "board": 76,
+    "touch_minute": 72,
+    "touch_longer": 62,
+    "all_minute": 72,
+    "all_longer": 62
+   },
+   "hour, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 75,
+    "board": 73,
+    "touch_minute": 57,
+    "touch_longer": 44,
+    "all_minute": 57,
+    "all_longer": 44
+   },
+   "hour, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 99,
+    "board": 99,
+    "touch_minute": 88,
+    "touch_longer": 75,
+    "all_minute": 88,
+    "all_longer": 75
+   },
+   "hour, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 92,
+    "board": 89,
+    "touch_minute": 70,
+    "touch_longer": 52,
+    "all_minute": 70,
+    "all_longer": 52
+   },
+   "hour, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 76,
+    "board": 72,
+    "touch_minute": 60,
+    "touch_longer": 41,
+    "all_minute": 60,
+    "all_longer": 41
+   },
+   "hour, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 72,
+    "board": 70,
+    "touch_minute": 42,
+    "touch_longer": 0,
+    "all_minute": 42,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 94,
+    "board": 89,
+    "touch_minute": 73,
+    "touch_longer": 46,
+    "all_minute": 73,
+    "all_longer": 46
+   },
+   "hour, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 88,
+    "board": 85,
+    "touch_minute": 48,
+    "touch_longer": 0,
+    "all_minute": 48,
+    "all_longer": 0
+   },
+   "day, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 108,
+    "board": 108,
+    "touch_minute": 94,
+    "touch_longer": 78,
+    "all_minute": 94,
+    "all_longer": 78
+   },
+   "day, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 95,
+    "board": 94,
+    "touch_minute": 76,
+    "touch_longer": 66,
+    "all_minute": 76,
+    "all_longer": 66
+   },
+   "day, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 120,
+    "board": 120,
+    "touch_minute": 113,
+    "touch_longer": 97,
+    "all_minute": 113,
+    "all_longer": 97
+   },
+   "day, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 115,
+    "board": 112,
+    "touch_minute": 94,
+    "touch_longer": 81,
+    "all_minute": 94,
+    "all_longer": 81
+   },
+   "day, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 95,
+    "board": 90,
+    "touch_minute": 76,
+    "touch_longer": 60,
+    "all_minute": 76,
+    "all_longer": 60
+   },
+   "day, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 85,
+    "board": 84,
+    "touch_minute": 64,
+    "touch_longer": 42,
+    "all_minute": 64,
+    "all_longer": 42
+   },
+   "day, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 116,
+    "board": 110,
+    "touch_minute": 95,
+    "touch_longer": 73,
+    "all_minute": 95,
+    "all_longer": 73
+   },
+   "day, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 109,
+    "board": 103,
+    "touch_minute": 78,
+    "touch_longer": 48,
+    "all_minute": 78,
+    "all_longer": 48
+   },
+   "hour, room 30, shorts, film film, 1.51 Nm/kg": {
+    "copper": 77,
+    "board": 73,
+    "touch_minute": 63,
+    "touch_longer": 44,
+    "all_minute": 63,
+    "all_longer": 44
+   },
+   "hour, room 30, shorts, film more, 1.51 Nm/kg": {
+    "copper": 78,
+    "board": 73,
+    "touch_minute": 66,
+    "touch_longer": 48,
+    "all_minute": 66,
+    "all_longer": 48
+   },
+   "hour, room 30, shorts, film film, 1.2 Nm/kg": {
+    "copper": 95,
+    "board": 90,
+    "touch_minute": 76,
+    "touch_longer": 53,
+    "all_minute": 76,
+    "all_longer": 53
+   },
+   "hour, room 30, shorts, film more, 1.2 Nm/kg": {
+    "copper": 96,
+    "board": 92,
+    "touch_minute": 80,
+    "touch_longer": 58,
+    "all_minute": 80,
+    "all_longer": 58
+   }
+  },
+  "held off by 1 mm, both drives to the front shells, ankle to calf shell too, stages on a plate in the wind, 0.4 W/K": {
+   "hour, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 82,
+    "board": 80,
+    "touch_minute": 73,
+    "touch_longer": 63,
+    "all_minute": 73,
+    "all_longer": 63
+   },
+   "hour, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 74,
+    "board": 73,
+    "touch_minute": 53,
+    "touch_longer": 0,
+    "all_minute": 53,
+    "all_longer": 0
+   },
+   "hour, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 106,
+    "board": 104,
+    "touch_minute": 88,
+    "touch_longer": 75,
+    "all_minute": 88,
+    "all_longer": 75
+   },
+   "hour, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 92,
+    "board": 89,
+    "touch_minute": 62,
+    "touch_longer": 41,
+    "all_minute": 62,
+    "all_longer": 41
+   },
+   "hour, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 79,
+    "board": 74,
+    "touch_minute": 61,
+    "touch_longer": 40,
+    "all_minute": 61,
+    "all_longer": 40
+   },
+   "hour, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 72,
+    "board": 70,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 99,
+    "board": 98,
+    "touch_minute": 73,
+    "touch_longer": 44,
+    "all_minute": 73,
+    "all_longer": 44
+   },
+   "hour, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 88,
+    "board": 85,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "day, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 106,
+    "board": 106,
+    "touch_minute": 92,
+    "touch_longer": 77,
+    "all_minute": 92,
+    "all_longer": 77
+   },
+   "day, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 90,
+    "board": 90,
+    "touch_minute": 74,
+    "touch_longer": 61,
+    "all_minute": 74,
+    "all_longer": 61
+   },
+   "day, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 120,
+    "board": 120,
+    "touch_minute": 110,
+    "touch_longer": 94,
+    "all_minute": 110,
+    "all_longer": 94
+   },
+   "day, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 112,
+    "board": 109,
+    "touch_minute": 90,
+    "touch_longer": 74,
+    "all_minute": 90,
+    "all_longer": 74
+   },
+   "day, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 94,
+    "board": 91,
+    "touch_minute": 75,
+    "touch_longer": 56,
+    "all_minute": 75,
+    "all_longer": 56
+   },
+   "day, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 83,
+    "board": 80,
+    "touch_minute": 59,
+    "touch_longer": 0,
+    "all_minute": 59,
+    "all_longer": 0
+   },
+   "day, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 116,
+    "board": 111,
+    "touch_minute": 91,
+    "touch_longer": 66,
+    "all_minute": 91,
+    "all_longer": 66
+   },
+   "day, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 106,
+    "board": 102,
+    "touch_minute": 71,
+    "touch_longer": 0,
+    "all_minute": 71,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film film, 1.51 Nm/kg": {
+    "copper": 80,
+    "board": 76,
+    "touch_minute": 65,
+    "touch_longer": 45,
+    "all_minute": 65,
+    "all_longer": 45
+   },
+   "hour, room 30, shorts, film more, 1.51 Nm/kg": {
+    "copper": 82,
+    "board": 78,
+    "touch_minute": 69,
+    "touch_longer": 50,
+    "all_minute": 69,
+    "all_longer": 50
+   },
+   "hour, room 30, shorts, film film, 1.2 Nm/kg": {
+    "copper": 102,
+    "board": 100,
+    "touch_minute": 78,
+    "touch_longer": 53,
+    "all_minute": 78,
+    "all_longer": 53
+   },
+   "hour, room 30, shorts, film more, 1.2 Nm/kg": {
+    "copper": 105,
+    "board": 101,
+    "touch_minute": 83,
+    "touch_longer": 59,
+    "all_minute": 83,
+    "all_longer": 59
+   }
+  },
+  "drawn, with a small blower: 1 litre a second through the leg (assumed)": {
+   "hour, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 81,
+    "board": 69,
+    "touch_minute": 61,
+    "touch_longer": 50,
+    "all_minute": 61,
+    "all_longer": 50
+   },
+   "hour, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 78,
+    "board": 63,
+    "touch_minute": 55,
+    "touch_longer": 41,
+    "all_minute": 55,
+    "all_longer": 41
+   },
+   "hour, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 103,
+    "board": 82,
+    "touch_minute": 73,
+    "touch_longer": 58,
+    "all_minute": 73,
+    "all_longer": 58
+   },
+   "hour, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 97,
+    "board": 75,
+    "touch_minute": 64,
+    "touch_longer": 45,
+    "all_minute": 64,
+    "all_longer": 45
+   },
+   "hour, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 78,
+    "board": 58,
+    "touch_minute": 42,
+    "touch_longer": 0,
+    "all_minute": 42,
+    "all_longer": 0
+   },
+   "hour, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 75,
+    "board": 54,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 96,
+    "board": 68,
+    "touch_minute": 48,
+    "touch_longer": 0,
+    "all_minute": 48,
+    "all_longer": 0
+   },
+   "hour, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 92,
+    "board": 60,
+    "touch_minute": 0,
+    "touch_longer": 0,
+    "all_minute": 0,
+    "all_longer": 0
+   },
+   "day, room 20, shorts, film less, 1.51 Nm/kg": {
+    "copper": 113,
+    "board": 80,
+    "touch_minute": 83,
+    "touch_longer": 73,
+    "all_minute": 79,
+    "all_longer": 73
+   },
+   "day, room 20, trousers, film less, 1.51 Nm/kg": {
+    "copper": 105,
+    "board": 78,
+    "touch_minute": 78,
+    "touch_longer": 68,
+    "all_minute": 76,
+    "all_longer": 68
+   },
+   "day, room 20, shorts, film less, 1.2 Nm/kg": {
+    "copper": 120,
+    "board": 101,
+    "touch_minute": 102,
+    "touch_longer": 88,
+    "all_minute": 101,
+    "all_longer": 88
+   },
+   "day, room 20, trousers, film less, 1.2 Nm/kg": {
+    "copper": 120,
+    "board": 96,
+    "touch_minute": 95,
+    "touch_longer": 81,
+    "all_minute": 95,
+    "all_longer": 81
+   },
+   "day, room 30, shorts, film less, 1.51 Nm/kg": {
+    "copper": 97,
+    "board": 72,
+    "touch_minute": 67,
+    "touch_longer": 45,
+    "all_minute": 67,
+    "all_longer": 45
+   },
+   "day, room 30, trousers, film less, 1.51 Nm/kg": {
+    "copper": 93,
+    "board": 69,
+    "touch_minute": 60,
+    "touch_longer": 0,
+    "all_minute": 60,
+    "all_longer": 0
+   },
+   "day, room 30, shorts, film less, 1.2 Nm/kg": {
+    "copper": 118,
+    "board": 87,
+    "touch_minute": 80,
+    "touch_longer": 53,
+    "all_minute": 80,
+    "all_longer": 53
+   },
+   "day, room 30, trousers, film less, 1.2 Nm/kg": {
+    "copper": 114,
+    "board": 84,
+    "touch_minute": 72,
+    "touch_longer": 0,
+    "all_minute": 72,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film film, 1.51 Nm/kg": {
+    "copper": 78,
+    "board": 59,
+    "touch_minute": 44,
+    "touch_longer": 0,
+    "all_minute": 44,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film more, 1.51 Nm/kg": {
+    "copper": 79,
+    "board": 60,
+    "touch_minute": 47,
+    "touch_longer": 0,
+    "all_minute": 47,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film film, 1.2 Nm/kg": {
+    "copper": 97,
+    "board": 70,
+    "touch_minute": 51,
+    "touch_longer": 0,
+    "all_minute": 51,
+    "all_longer": 0
+   },
+   "hour, room 30, shorts, film more, 1.2 Nm/kg": {
+    "copper": 98,
+    "board": 71,
+    "touch_minute": 55,
+    "touch_longer": 0,
+    "all_minute": 55,
+    "all_longer": 0
+   }
+  }
+ },
+ "walls_at_the_hour_C": {
+  "knee_winding": 104,
+  "knee_housing": 92,
+  "ankle_winding": 124,
+  "ankle_housing": 102,
+  "frame": 77,
+  "cells": 46,
+  "stage": 83,
+  "inside_air": 66,
+  "covers": 40,
+  "calf_shell": 46,
+  "foot": 38
+ },
+ "fade_C": [
+  105.0,
+  125.0
+ ],
+ "fade_frame_C": [
+  46.0,
+  51.0
+ ],
+ "fading": {
+  "60": {
+   "push-off asked 1.51 Nm/kg": {
+    "10": {
+     "ankle_winding_C": 66,
+     "knee_winding_C": 57,
+     "frame_C": 39,
+     "push_off_asked_Nm": 90,
+     "push_off_given_Nm": 90,
+     "of_it_helper_Nm": 44,
+     "Nm_per_kg": 1.51,
+     "motor_current_left_pct": 100,
+     "knee_met": true
+    },
+    "20": {
+     "ankle_winding_C": 81,
+     "knee_winding_C": 70,
+     "frame_C": 49,
+     "push_off_asked_Nm": 90,
+     "push_off_given_Nm": 87,
+     "of_it_helper_Nm": 44,
+     "Nm_per_kg": 1.45,
+     "motor_current_left_pct": 44,
+     "knee_met": true
+    },
+    "60": {
+     "ankle_winding_C": 61,
+     "knee_winding_C": 86,
+     "frame_C": 58,
+     "push_off_asked_Nm": 90,
+     "push_off_given_Nm": 44,
+     "of_it_helper_Nm": 44,
+     "Nm_per_kg": 0.74,
+     "motor_current_left_pct": 2,
+     "knee_met": true
+    }
+   },
+   "push-off asked 1.2 Nm/kg": {
+    "10": {
+     "ankle_winding_C": 52,
+     "knee_winding_C": 57,
+     "frame_C": 37,
+     "push_off_asked_Nm": 72,
+     "push_off_given_Nm": 72,
+     "of_it_helper_Nm": 44,
+     "Nm_per_kg": 1.2,
+     "motor_current_left_pct": 100,
+     "knee_met": true
+    },
+    "20": {
+     "ankle_winding_C": 62,
+     "knee_winding_C": 68,
+     "frame_C": 46,
+     "push_off_asked_Nm": 72,
+     "push_off_given_Nm": 72,
+     "of_it_helper_Nm": 44,
+     "Nm_per_kg": 1.2,
+     "motor_current_left_pct": 100,
+     "knee_met": true
+    },
+    "60": {
+     "ankle_winding_C": 60,
+     "knee_winding_C": 85,
+     "frame_C": 57,
+     "push_off_asked_Nm": 72,
+     "push_off_given_Nm": 44,
+     "of_it_helper_Nm": 44,
+     "Nm_per_kg": 0.74,
+     "motor_current_left_pct": 2,
+     "knee_met": true
+    }
+   }
+  },
+  "80": {
+   "push-off asked 1.51 Nm/kg": {
+    "10": {
+     "ankle_winding_C": 112,
+     "knee_winding_C": 68,
+     "frame_C": 46,
+     "push_off_asked_Nm": 121,
+     "push_off_given_Nm": 104,
+     "of_it_helper_Nm": 44,
+     "Nm_per_kg": 1.3,
+     "motor_current_left_pct": 66,
+     "knee_met": true
+    },
+    "20": {
+     "ankle_winding_C": 66,
+     "knee_winding_C": 88,
+     "frame_C": 56,
+     "push_off_asked_Nm": 121,
+     "push_off_given_Nm": 44,
+     "of_it_helper_Nm": 44,
+     "Nm_per_kg": 0.55,
+     "motor_current_left_pct": 2,
+     "knee_met": true
+    },
+    "60": {
+     "ankle_winding_C": 67,
+     "knee_winding_C": 103,
+     "frame_C": 64,
+     "push_off_asked_Nm": 121,
+     "push_off_given_Nm": 44,
+     "of_it_helper_Nm": 44,
+     "Nm_per_kg": 0.55,
+     "motor_current_left_pct": 2,
+     "knee_met": true
+    }
+   },
+   "push-off asked 1.2 Nm/kg": {
+    "10": {
+     "ankle_winding_C": 73,
+     "knee_winding_C": 66,
+     "frame_C": 41,
+     "push_off_asked_Nm": 96,
+     "push_off_given_Nm": 96,
+     "of_it_helper_Nm": 44,
+     "Nm_per_kg": 1.2,
+     "motor_current_left_pct": 100,
+     "knee_met": true
+    },
+    "20": {
+     "ankle_winding_C": 70,
+     "knee_winding_C": 83,
+     "frame_C": 53,
+     "push_off_asked_Nm": 96,
+     "push_off_given_Nm": 44,
+     "of_it_helper_Nm": 44,
+     "Nm_per_kg": 0.55,
+     "motor_current_left_pct": 2,
+     "knee_met": true
+    },
+    "60": {
+     "ankle_winding_C": 66,
+     "knee_winding_C": 102,
+     "frame_C": 63,
+     "push_off_asked_Nm": 96,
+     "push_off_given_Nm": 44,
+     "of_it_helper_Nm": 44,
+     "Nm_per_kg": 0.55,
+     "motor_current_left_pct": 2,
+     "knee_met": true
+    }
+   }
+  },
+  "100": {
+   "push-off asked 1.51 Nm/kg": {
+    "10": {
+     "ankle_winding_C": 114,
+     "knee_winding_C": 81,
+     "frame_C": 49,
+     "push_off_asked_Nm": 151,
+     "push_off_given_Nm": 93,
+     "of_it_helper_Nm": 44,
+     "Nm_per_kg": 0.93,
+     "motor_current_left_pct": 53,
+     "knee_met": true
+    },
+    "20": {
+     "ankle_winding_C": 65,
+     "knee_winding_C": 106,
+     "frame_C": 59,
+     "push_off_asked_Nm": 151,
+     "push_off_given_Nm": 44,
+     "of_it_helper_Nm": 44,
+     "Nm_per_kg": 0.44,
+     "motor_current_left_pct": 2,
+     "knee_met": true
+    },
+    "60": {
+     "ankle_winding_C": 72,
+     "knee_winding_C": 116,
+     "frame_C": 70,
+     "push_off_asked_Nm": 151,
+     "push_off_given_Nm": 44,
+     "of_it_helper_Nm": 44,
+     "Nm_per_kg": 0.44,
+     "motor_current_left_pct": 2,
+     "knee_met": false
+    }
+   },
+   "push-off asked 1.2 Nm/kg": {
+    "10": {
+     "ankle_winding_C": 112,
+     "knee_winding_C": 80,
+     "frame_C": 47,
+     "push_off_asked_Nm": 120,
+     "push_off_given_Nm": 104,
+     "of_it_helper_Nm": 44,
+     "Nm_per_kg": 1.04,
+     "motor_current_left_pct": 66,
+     "knee_met": true
+    },
+    "20": {
+     "ankle_winding_C": 66,
+     "knee_winding_C": 105,
+     "frame_C": 58,
+     "push_off_asked_Nm": 120,
+     "push_off_given_Nm": 44,
+     "of_it_helper_Nm": 44,
+     "Nm_per_kg": 0.44,
+     "motor_current_left_pct": 2,
+     "knee_met": true
+    },
+    "60": {
+     "ankle_winding_C": 72,
+     "knee_winding_C": 116,
+     "frame_C": 69,
+     "push_off_asked_Nm": 120,
+     "push_off_given_Nm": 44,
+     "of_it_helper_Nm": 44,
+     "Nm_per_kg": 0.44,
+     "motor_current_left_pct": 2,
+     "knee_met": false
+    }
+   }
+  }
+ },
+ "model_error_seen": {
+  "what": "the same way of reckoning on two published motors, motor.json",
+  "winding rise, pct": [
+   23.1,
+   -12.4
+  ]
+ }
+}

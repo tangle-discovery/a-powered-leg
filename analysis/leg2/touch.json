@@ -1,0 +1,156 @@
+{
+ "solids_of_commit": "184fca7+",
+ "iso": {
+  "metal_no_coating_C": {
+   "1 min or longer": 44,
+   "4 s to under 1 min": 51,
+   "1 to 4 s": 58,
+   "under 1 s": 64
+  },
+  "plastics_general_C": {
+   "1 min or longer": 44,
+   "4 s to under 1 min": 60,
+   "1 to 4 s": 76,
+   "under 1 s": 85
+  },
+  "kind": "published, second hand",
+  "source": "US Consumer Product Safety Commission, notice on ATVs, 2023, table quoting ISO 13732-1: https://www.cpsc.gov/s3fs-public/Federal-Register-Notice-Amendment-to-Standard-for-All-Terrain-Vehicles-Notice-of-Proposed-Rulemaking.pdf",
+  "rubber_and_carbon": "not named in this table: only 'metal, no coatings' and 'plastics, general'"
+ },
+ "iec": {
+  "moulded_material_plastic_or_rubber_C": {
+   "under 1 min": 60,
+   "1 to under 10 min": 48,
+   "10 min or longer": 43
+  },
+  "kind": "published, second hand",
+  "source": "IEC 60601-1 as quoted in https://pmc.ncbi.nlm.nih.gov/articles/PMC9677811/",
+  "carbon": "not named"
+ },
+ "nasa": {
+  "what": "hottest face [C] that keeps skin at 49 C: a X + b, X = 1/sqrt(k rho c)",
+  "a_b": {
+   "1": [
+    23600,
+    68.2
+   ],
+   "10": [
+    24400,
+    54.3
+   ],
+   "30": [
+    24400,
+    51.9
+   ],
+   "60": [
+    24400,
+    51.0
+   ]
+  },
+  "X": {
+   "aluminium": 5.24e-05,
+   "steel_316": 0.000142,
+   "glass": 0.000661,
+   "teflon": 0.00143
+  },
+  "kind": "published",
+  "source": "NASA OCHMO-TB-009, tables 9.3-7 and inverse thermal inertia"
+ },
+ "against_nasa": {
+  "aluminium, 10 s": {
+   "published_C": 55.6,
+   "ours_C": 50.8,
+   "miss_K": -4.8
+  },
+  "aluminium, 60 s": {
+   "published_C": 52.3,
+   "ours_C": 51.1,
+   "miss_K": -1.1
+  },
+  "steel_316, 10 s": {
+   "published_C": 57.8,
+   "ours_C": 52.4,
+   "miss_K": -5.3
+  },
+  "steel_316, 60 s": {
+   "published_C": 54.5,
+   "ours_C": 51.8,
+   "miss_K": -2.6
+  },
+  "glass, 10 s": {
+   "published_C": 70.4,
+   "ours_C": 62.4,
+   "miss_K": -8.0
+  },
+  "glass, 60 s": {
+   "published_C": 67.1,
+   "ours_C": 61.2,
+   "miss_K": -6.0
+  },
+  "teflon, 10 s": {
+   "published_C": 89.2,
+   "ours_C": 77.1,
+   "miss_K": -12.1
+  },
+  "teflon, 60 s": {
+   "published_C": 85.9,
+   "ours_C": 75.0,
+   "miss_K": -10.9
+  }
+ },
+ "materials": {
+  "aluminium": [
+   160.0,
+   2400000.0
+  ],
+  "al1050": [
+   229.0,
+   2400000.0
+  ],
+  "carbon": [
+   0.7,
+   1550000.0
+  ],
+  "rubber": [
+   0.2,
+   2200000.0
+  ],
+  "plastic": [
+   0.2,
+   1800000.0
+  ],
+  "skin": [
+   0.37,
+   3700000.0
+  ],
+  "kind": "assumed"
+ },
+ "skin_on_metal_at_51_after_60_s_C": 50.7,
+ "layers": {
+  "1 mm rubber on the frame": {
+   "as_safe_as_metal_at_51_for_10_s_C": 75.1,
+   "as_safe_as_metal_at_51_for_60_s_C": 60.4,
+   "skin_after_10_min_if_60_C": 56.5
+  },
+  "2 mm rubber on the frame": {
+   "as_safe_as_metal_at_51_for_10_s_C": 81.9,
+   "as_safe_as_metal_at_51_for_60_s_C": 70.5,
+   "skin_after_10_min_if_60_C": 53.7
+  },
+  "carbon 1.2 mm, warm sheet that stays warm behind": {
+   "as_safe_as_metal_at_51_for_10_s_C": 59.3,
+   "as_safe_as_metal_at_51_for_60_s_C": 53.8,
+   "skin_after_10_min_if_60_C": 58.6
+  },
+  "carbon 1.2 mm on aluminium 0.8 mm, only the heat they hold": {
+   "as_safe_as_metal_at_51_for_10_s_C": 74.5,
+   "as_safe_as_metal_at_51_for_60_s_C": 110.0,
+   "skin_after_10_min_if_60_C": 37.3
+  },
+  "thick plastic": {
+   "as_safe_as_metal_at_51_for_10_s_C": 85.4,
+   "as_safe_as_metal_at_51_for_60_s_C": 84.3,
+   "skin_after_10_min_if_60_C": 43.2
+  }
+ }
+}

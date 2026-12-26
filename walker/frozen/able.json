@@ -1,0 +1,41 @@
+{
+ "id": "5a6f452d9731",
+ "limb": "able",
+ "seed": 9101,
+ "speed_mps": 1.1,
+ "n": 1000,
+ "survived": 961,
+ "by_sixth_of_swing": [
+  [
+   163,
+   163
+  ],
+  [
+   180,
+   183
+  ],
+  [
+   145,
+   165
+  ],
+  [
+   170,
+   183
+  ],
+  [
+   145,
+   147
+  ],
+  [
+   158,
+   159
+  ]
+ ],
+ "worst_sixth": {
+  "which": 3,
+  "share": 0.879
+ },
+ "thrown_out": {
+  "guard: hit at # of the foot's path, asked #": 6
+ }
+}

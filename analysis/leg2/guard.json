@@ -1,0 +1,3302 @@
+{
+ "solids_of_commit": "6a0df59",
+ "condition": "with the space behind the knee closed; that part is drawn, its leak not yet measured; limits count the air behind the guards as in the leg with its knee top shut, which is decided but not drawn; the leg as drawn today (open there) carries less, 4 to 13 kg by a quick sum",
+ "made_from": "f74634b0b088",
+ "kind": "computed",
+ "frame_width_mm": 104.0,
+ "gap_that_fits_115_mm": 4.0,
+ "shed": {
+  "shorts, walking, room 20": {
+   "bare, frame 51 C": 12.8,
+   "open windows, gap 2": {
+    "frame 51": {
+     "guard_C": 38.1,
+     "shed_W": 8.9
+    },
+    "frame 60": {
+     "guard_C": 43.6,
+     "shed_W": 11.6
+    },
+    "frame 75": {
+     "guard_C": 52.9,
+     "shed_W": 16.5
+    }
+   },
+   "open windows, gap 3.5": {
+    "frame 51": {
+     "guard_C": 35.0,
+     "shed_W": 8.2
+    },
+    "frame 60": {
+     "guard_C": 39.6,
+     "shed_W": 10.9
+    },
+    "frame 75": {
+     "guard_C": 47.4,
+     "shed_W": 15.7
+    }
+   },
+   "open windows, gap 5": {
+    "frame 51": {
+     "guard_C": 33.0,
+     "shed_W": 8.5
+    },
+    "frame 60": {
+     "guard_C": 36.9,
+     "shed_W": 11.5
+    },
+    "frame 75": {
+     "guard_C": 43.6,
+     "shed_W": 16.9
+    }
+   },
+   "open windows, gap 6.5": {
+    "frame 51": {
+     "guard_C": 31.5,
+     "shed_W": 9.2
+    },
+    "frame 60": {
+     "guard_C": 35.0,
+     "shed_W": 12.5
+    },
+    "frame 75": {
+     "guard_C": 41.0,
+     "shed_W": 18.4
+    }
+   },
+   "open windows, gap 8": {
+    "frame 51": {
+     "guard_C": 30.5,
+     "shed_W": 9.8
+    },
+    "frame 60": {
+     "guard_C": 33.7,
+     "shed_W": 13.2
+    },
+    "frame 75": {
+     "guard_C": 39.2,
+     "shed_W": 19.3
+    }
+   },
+   "open windows, gap 10": {
+    "frame 51": {
+     "guard_C": 29.6,
+     "shed_W": 10.1
+    },
+    "frame 60": {
+     "guard_C": 32.6,
+     "shed_W": 13.7
+    },
+    "frame 75": {
+     "guard_C": 37.8,
+     "shed_W": 19.9
+    }
+   },
+   "open windows, gap 15": {
+    "frame 51": {
+     "guard_C": 28.6,
+     "shed_W": 10.2
+    },
+    "frame 60": {
+     "guard_C": 31.3,
+     "shed_W": 13.7
+    },
+    "frame 75": {
+     "guard_C": 36.1,
+     "shed_W": 19.9
+    }
+   },
+   "panes, gap 2": {
+    "frame 51": {
+     "guard_C": 38.2,
+     "shed_W": 8.8
+    },
+    "frame 60": {
+     "guard_C": 43.6,
+     "shed_W": 11.5
+    },
+    "frame 75": {
+     "guard_C": 52.9,
+     "shed_W": 16.3
+    }
+   },
+   "panes, gap 3.5": {
+    "frame 51": {
+     "guard_C": 35.2,
+     "shed_W": 7.8
+    },
+    "frame 60": {
+     "guard_C": 39.9,
+     "shed_W": 10.4
+    },
+    "frame 75": {
+     "guard_C": 47.9,
+     "shed_W": 14.8
+    }
+   },
+   "panes, gap 5": {
+    "frame 51": {
+     "guard_C": 33.5,
+     "shed_W": 7.6
+    },
+    "frame 60": {
+     "guard_C": 37.6,
+     "shed_W": 10.2
+    },
+    "frame 75": {
+     "guard_C": 44.7,
+     "shed_W": 14.8
+    }
+   },
+   "panes, gap 6.5": {
+    "frame 51": {
+     "guard_C": 32.2,
+     "shed_W": 7.9
+    },
+    "frame 60": {
+     "guard_C": 35.8,
+     "shed_W": 10.8
+    },
+    "frame 75": {
+     "guard_C": 42.2,
+     "shed_W": 15.8
+    }
+   },
+   "panes, gap 8": {
+    "frame 51": {
+     "guard_C": 31.1,
+     "shed_W": 8.5
+    },
+    "frame 60": {
+     "guard_C": 34.4,
+     "shed_W": 11.6
+    },
+    "frame 75": {
+     "guard_C": 40.3,
+     "shed_W": 17.1
+    }
+   },
+   "panes, gap 10": {
+    "frame 51": {
+     "guard_C": 30.1,
+     "shed_W": 9.1
+    },
+    "frame 60": {
+     "guard_C": 33.2,
+     "shed_W": 12.3
+    },
+    "frame 75": {
+     "guard_C": 38.6,
+     "shed_W": 18.0
+    }
+   },
+   "panes, gap 15": {
+    "frame 51": {
+     "guard_C": 29.0,
+     "shed_W": 9.4
+    },
+    "frame 60": {
+     "guard_C": 31.8,
+     "shed_W": 12.7
+    },
+    "frame 75": {
+     "guard_C": 36.7,
+     "shed_W": 18.4
+    }
+   }
+  },
+  "shorts, walking, room 30": {
+   "bare, frame 51 C": 8.8,
+   "open windows, gap 2": {
+    "frame 51": {
+     "guard_C": 42.2,
+     "shed_W": 6.1
+    },
+    "frame 60": {
+     "guard_C": 47.6,
+     "shed_W": 8.8
+    },
+    "frame 75": {
+     "guard_C": 56.7,
+     "shed_W": 13.6
+    }
+   },
+   "open windows, gap 3.5": {
+    "frame 51": {
+     "guard_C": 40.2,
+     "shed_W": 5.5
+    },
+    "frame 60": {
+     "guard_C": 44.7,
+     "shed_W": 8.1
+    },
+    "frame 75": {
+     "guard_C": 52.4,
+     "shed_W": 12.8
+    }
+   },
+   "open windows, gap 5": {
+    "frame 51": {
+     "guard_C": 38.9,
+     "shed_W": 5.5
+    },
+    "frame 60": {
+     "guard_C": 42.8,
+     "shed_W": 8.3
+    },
+    "frame 75": {
+     "guard_C": 49.5,
+     "shed_W": 13.5
+    }
+   },
+   "open windows, gap 6.5": {
+    "frame 51": {
+     "guard_C": 38.0,
+     "shed_W": 5.9
+    },
+    "frame 60": {
+     "guard_C": 41.4,
+     "shed_W": 9.0
+    },
+    "frame 75": {
+     "guard_C": 47.4,
+     "shed_W": 14.6
+    }
+   },
+   "open windows, gap 8": {
+    "frame 51": {
+     "guard_C": 37.3,
+     "shed_W": 6.2
+    },
+    "frame 60": {
+     "guard_C": 40.5,
+     "shed_W": 9.5
+    },
+    "frame 75": {
+     "guard_C": 45.9,
+     "shed_W": 15.4
+    }
+   },
+   "open windows, gap 10": {
+    "frame 51": {
+     "guard_C": 36.7,
+     "shed_W": 6.5
+    },
+    "frame 60": {
+     "guard_C": 39.6,
+     "shed_W": 9.9
+    },
+    "frame 75": {
+     "guard_C": 44.7,
+     "shed_W": 15.9
+    }
+   },
+   "open windows, gap 15": {
+    "frame 51": {
+     "guard_C": 36.0,
+     "shed_W": 6.7
+    },
+    "frame 60": {
+     "guard_C": 38.6,
+     "shed_W": 10.1
+    },
+    "frame 75": {
+     "guard_C": 43.3,
+     "shed_W": 16.1
+    }
+   },
+   "panes, gap 2": {
+    "frame 51": {
+     "guard_C": 42.2,
+     "shed_W": 6.0
+    },
+    "frame 60": {
+     "guard_C": 47.6,
+     "shed_W": 8.8
+    },
+    "frame 75": {
+     "guard_C": 56.7,
+     "shed_W": 13.5
+    }
+   },
+   "panes, gap 3.5": {
+    "frame 51": {
+     "guard_C": 40.3,
+     "shed_W": 5.3
+    },
+    "frame 60": {
+     "guard_C": 44.8,
+     "shed_W": 7.8
+    },
+    "frame 75": {
+     "guard_C": 52.7,
+     "shed_W": 12.2
+    }
+   },
+   "panes, gap 5": {
+    "frame 51": {
+     "guard_C": 39.1,
+     "shed_W": 5.1
+    },
+    "frame 60": {
+     "guard_C": 43.2,
+     "shed_W": 7.6
+    },
+    "frame 75": {
+     "guard_C": 50.2,
+     "shed_W": 12.0
+    }
+   },
+   "panes, gap 6.5": {
+    "frame 51": {
+     "guard_C": 38.3,
+     "shed_W": 5.1
+    },
+    "frame 60": {
+     "guard_C": 42.0,
+     "shed_W": 7.8
+    },
+    "frame 75": {
+     "guard_C": 48.3,
+     "shed_W": 12.6
+    }
+   },
+   "panes, gap 8": {
+    "frame 51": {
+     "guard_C": 37.7,
+     "shed_W": 5.4
+    },
+    "frame 60": {
+     "guard_C": 41.0,
+     "shed_W": 8.3
+    },
+    "frame 75": {
+     "guard_C": 46.8,
+     "shed_W": 13.6
+    }
+   },
+   "panes, gap 10": {
+    "frame 51": {
+     "guard_C": 37.0,
+     "shed_W": 5.8
+    },
+    "frame 60": {
+     "guard_C": 40.1,
+     "shed_W": 8.9
+    },
+    "frame 75": {
+     "guard_C": 45.4,
+     "shed_W": 14.4
+    }
+   },
+   "panes, gap 15": {
+    "frame 51": {
+     "guard_C": 36.2,
+     "shed_W": 6.2
+    },
+    "frame 60": {
+     "guard_C": 39.0,
+     "shed_W": 9.3
+    },
+    "frame 75": {
+     "guard_C": 43.8,
+     "shed_W": 14.9
+    }
+   }
+  },
+  "shorts, standing, room 20": {
+   "bare, frame 51 C": 10.7,
+   "open windows, gap 2": {
+    "frame 51": {
+     "guard_C": 40.3,
+     "shed_W": 7.7
+    },
+    "frame 60": {
+     "guard_C": 46.0,
+     "shed_W": 10.3
+    },
+    "frame 75": {
+     "guard_C": 55.6,
+     "shed_W": 14.9
+    }
+   },
+   "open windows, gap 3.5": {
+    "frame 51": {
+     "guard_C": 37.4,
+     "shed_W": 7.3
+    },
+    "frame 60": {
+     "guard_C": 42.3,
+     "shed_W": 9.9
+    },
+    "frame 75": {
+     "guard_C": 50.5,
+     "shed_W": 14.5
+    }
+   },
+   "open windows, gap 5": {
+    "frame 51": {
+     "guard_C": 35.3,
+     "shed_W": 7.9
+    },
+    "frame 60": {
+     "guard_C": 39.5,
+     "shed_W": 10.8
+    },
+    "frame 75": {
+     "guard_C": 46.6,
+     "shed_W": 16.1
+    }
+   },
+   "open windows, gap 6.5": {
+    "frame 51": {
+     "guard_C": 33.6,
+     "shed_W": 8.8
+    },
+    "frame 60": {
+     "guard_C": 37.4,
+     "shed_W": 12.0
+    },
+    "frame 75": {
+     "guard_C": 43.8,
+     "shed_W": 17.8
+    }
+   },
+   "open windows, gap 8": {
+    "frame 51": {
+     "guard_C": 32.5,
+     "shed_W": 9.4
+    },
+    "frame 60": {
+     "guard_C": 35.9,
+     "shed_W": 12.8
+    },
+    "frame 75": {
+     "guard_C": 41.9,
+     "shed_W": 18.8
+    }
+   },
+   "open windows, gap 10": {
+    "frame 51": {
+     "guard_C": 31.5,
+     "shed_W": 9.8
+    },
+    "frame 60": {
+     "guard_C": 34.8,
+     "shed_W": 13.3
+    },
+    "frame 75": {
+     "guard_C": 40.3,
+     "shed_W": 19.4
+    }
+   },
+   "open windows, gap 15": {
+    "frame 51": {
+     "guard_C": 30.4,
+     "shed_W": 10.0
+    },
+    "frame 60": {
+     "guard_C": 33.4,
+     "shed_W": 13.5
+    },
+    "frame 75": {
+     "guard_C": 38.6,
+     "shed_W": 19.6
+    }
+   },
+   "panes, gap 2": {
+    "frame 51": {
+     "guard_C": 40.3,
+     "shed_W": 7.6
+    },
+    "frame 60": {
+     "guard_C": 46.1,
+     "shed_W": 10.2
+    },
+    "frame 75": {
+     "guard_C": 55.7,
+     "shed_W": 14.7
+    }
+   },
+   "panes, gap 3.5": {
+    "frame 51": {
+     "guard_C": 37.6,
+     "shed_W": 6.9
+    },
+    "frame 60": {
+     "guard_C": 42.6,
+     "shed_W": 9.3
+    },
+    "frame 75": {
+     "guard_C": 51.0,
+     "shed_W": 13.5
+    }
+   },
+   "panes, gap 5": {
+    "frame 51": {
+     "guard_C": 35.9,
+     "shed_W": 6.9
+    },
+    "frame 60": {
+     "guard_C": 40.4,
+     "shed_W": 9.4
+    },
+    "frame 75": {
+     "guard_C": 47.9,
+     "shed_W": 13.8
+    }
+   },
+   "panes, gap 6.5": {
+    "frame 51": {
+     "guard_C": 34.5,
+     "shed_W": 7.4
+    },
+    "frame 60": {
+     "guard_C": 38.5,
+     "shed_W": 10.1
+    },
+    "frame 75": {
+     "guard_C": 45.3,
+     "shed_W": 15.1
+    }
+   },
+   "panes, gap 8": {
+    "frame 51": {
+     "guard_C": 33.2,
+     "shed_W": 8.1
+    },
+    "frame 60": {
+     "guard_C": 36.9,
+     "shed_W": 11.1
+    },
+    "frame 75": {
+     "guard_C": 43.2,
+     "shed_W": 16.5
+    }
+   },
+   "panes, gap 10": {
+    "frame 51": {
+     "guard_C": 32.1,
+     "shed_W": 8.7
+    },
+    "frame 60": {
+     "guard_C": 35.5,
+     "shed_W": 11.9
+    },
+    "frame 75": {
+     "guard_C": 41.4,
+     "shed_W": 17.5
+    }
+   },
+   "panes, gap 15": {
+    "frame 51": {
+     "guard_C": 30.8,
+     "shed_W": 9.2
+    },
+    "frame 60": {
+     "guard_C": 34.0,
+     "shed_W": 12.4
+    },
+    "frame 75": {
+     "guard_C": 39.4,
+     "shed_W": 18.0
+    }
+   }
+  },
+  "shorts, standing, room 30": {
+   "bare, frame 51 C": 7.1,
+   "open windows, gap 2": {
+    "frame 51": {
+     "guard_C": 43.8,
+     "shed_W": 5.2
+    },
+    "frame 60": {
+     "guard_C": 49.6,
+     "shed_W": 7.7
+    },
+    "frame 75": {
+     "guard_C": 59.2,
+     "shed_W": 12.2
+    }
+   },
+   "open windows, gap 3.5": {
+    "frame 51": {
+     "guard_C": 42.0,
+     "shed_W": 4.8
+    },
+    "frame 60": {
+     "guard_C": 46.9,
+     "shed_W": 7.3
+    },
+    "frame 75": {
+     "guard_C": 55.1,
+     "shed_W": 11.7
+    }
+   },
+   "open windows, gap 5": {
+    "frame 51": {
+     "guard_C": 40.7,
+     "shed_W": 5.0
+    },
+    "frame 60": {
+     "guard_C": 45.0,
+     "shed_W": 7.7
+    },
+    "frame 75": {
+     "guard_C": 52.2,
+     "shed_W": 12.7
+    }
+   },
+   "open windows, gap 6.5": {
+    "frame 51": {
+     "guard_C": 39.6,
+     "shed_W": 5.5
+    },
+    "frame 60": {
+     "guard_C": 43.4,
+     "shed_W": 8.5
+    },
+    "frame 75": {
+     "guard_C": 49.9,
+     "shed_W": 14.0
+    }
+   },
+   "open windows, gap 8": {
+    "frame 51": {
+     "guard_C": 38.8,
+     "shed_W": 5.9
+    },
+    "frame 60": {
+     "guard_C": 42.4,
+     "shed_W": 9.1
+    },
+    "frame 75": {
+     "guard_C": 48.3,
+     "shed_W": 14.9
+    }
+   },
+   "open windows, gap 10": {
+    "frame 51": {
+     "guard_C": 38.1,
+     "shed_W": 6.3
+    },
+    "frame 60": {
+     "guard_C": 41.4,
+     "shed_W": 9.6
+    },
+    "frame 75": {
+     "guard_C": 47.0,
+     "shed_W": 15.5
+    }
+   },
+   "open windows, gap 15": {
+    "frame 51": {
+     "guard_C": 37.3,
+     "shed_W": 6.5
+    },
+    "frame 60": {
+     "guard_C": 40.3,
+     "shed_W": 9.8
+    },
+    "frame 75": {
+     "guard_C": 45.5,
+     "shed_W": 15.7
+    }
+   },
+   "panes, gap 2": {
+    "frame 51": {
+     "guard_C": 43.9,
+     "shed_W": 5.1
+    },
+    "frame 60": {
+     "guard_C": 49.6,
+     "shed_W": 7.6
+    },
+    "frame 75": {
+     "guard_C": 59.3,
+     "shed_W": 12.1
+    }
+   },
+   "panes, gap 3.5": {
+    "frame 51": {
+     "guard_C": 42.1,
+     "shed_W": 4.6
+    },
+    "frame 60": {
+     "guard_C": 47.1,
+     "shed_W": 6.9
+    },
+    "frame 75": {
+     "guard_C": 55.5,
+     "shed_W": 11.1
+    }
+   },
+   "panes, gap 5": {
+    "frame 51": {
+     "guard_C": 41.0,
+     "shed_W": 4.5
+    },
+    "frame 60": {
+     "guard_C": 45.5,
+     "shed_W": 6.8
+    },
+    "frame 75": {
+     "guard_C": 53.1,
+     "shed_W": 11.1
+    }
+   },
+   "panes, gap 6.5": {
+    "frame 51": {
+     "guard_C": 40.1,
+     "shed_W": 4.7
+    },
+    "frame 60": {
+     "guard_C": 44.2,
+     "shed_W": 7.2
+    },
+    "frame 75": {
+     "guard_C": 51.1,
+     "shed_W": 11.9
+    }
+   },
+   "panes, gap 8": {
+    "frame 51": {
+     "guard_C": 39.4,
+     "shed_W": 5.0
+    },
+    "frame 60": {
+     "guard_C": 43.1,
+     "shed_W": 7.8
+    },
+    "frame 75": {
+     "guard_C": 49.4,
+     "shed_W": 13.0
+    }
+   },
+   "panes, gap 10": {
+    "frame 51": {
+     "guard_C": 38.6,
+     "shed_W": 5.5
+    },
+    "frame 60": {
+     "guard_C": 42.0,
+     "shed_W": 8.5
+    },
+    "frame 75": {
+     "guard_C": 47.9,
+     "shed_W": 13.9
+    }
+   },
+   "panes, gap 15": {
+    "frame 51": {
+     "guard_C": 37.6,
+     "shed_W": 6.0
+    },
+    "frame 60": {
+     "guard_C": 40.8,
+     "shed_W": 9.0
+    },
+    "frame 75": {
+     "guard_C": 46.2,
+     "shed_W": 14.5
+    }
+   }
+  },
+  "trousers, walking, room 20": {
+   "bare, frame 51 C": 6.7,
+   "open windows, gap 2": {
+    "frame 51": {
+     "guard_C": 43.8,
+     "shed_W": 5.6
+    },
+    "frame 60": {
+     "guard_C": 50.8,
+     "shed_W": 7.5
+    },
+    "frame 75": {
+     "guard_C": 62.5,
+     "shed_W": 10.7
+    }
+   },
+   "open windows, gap 3.5": {
+    "frame 51": {
+     "guard_C": 41.1,
+     "shed_W": 5.8
+    },
+    "frame 60": {
+     "guard_C": 47.2,
+     "shed_W": 7.9
+    },
+    "frame 75": {
+     "guard_C": 57.6,
+     "shed_W": 11.6
+    }
+   },
+   "open windows, gap 5": {
+    "frame 51": {
+     "guard_C": 38.7,
+     "shed_W": 6.9
+    },
+    "frame 60": {
+     "guard_C": 44.0,
+     "shed_W": 9.5
+    },
+    "frame 75": {
+     "guard_C": 52.9,
+     "shed_W": 14.2
+    }
+   },
+   "open windows, gap 6.5": {
+    "frame 51": {
+     "guard_C": 36.6,
+     "shed_W": 8.1
+    },
+    "frame 60": {
+     "guard_C": 41.3,
+     "shed_W": 11.1
+    },
+    "frame 75": {
+     "guard_C": 49.3,
+     "shed_W": 16.5
+    }
+   },
+   "open windows, gap 8": {
+    "frame 51": {
+     "guard_C": 35.1,
+     "shed_W": 8.9
+    },
+    "frame 60": {
+     "guard_C": 39.4,
+     "shed_W": 12.1
+    },
+    "frame 75": {
+     "guard_C": 46.8,
+     "shed_W": 17.9
+    }
+   },
+   "open windows, gap 10": {
+    "frame 51": {
+     "guard_C": 33.9,
+     "shed_W": 9.4
+    },
+    "frame 60": {
+     "guard_C": 38.0,
+     "shed_W": 12.8
+    },
+    "frame 75": {
+     "guard_C": 44.9,
+     "shed_W": 18.7
+    }
+   },
+   "open windows, gap 15": {
+    "frame 51": {
+     "guard_C": 32.6,
+     "shed_W": 9.7
+    },
+    "frame 60": {
+     "guard_C": 36.3,
+     "shed_W": 13.0
+    },
+    "frame 75": {
+     "guard_C": 42.8,
+     "shed_W": 18.9
+    }
+   },
+   "panes, gap 2": {
+    "frame 51": {
+     "guard_C": 43.9,
+     "shed_W": 5.5
+    },
+    "frame 60": {
+     "guard_C": 50.9,
+     "shed_W": 7.3
+    },
+    "frame 75": {
+     "guard_C": 62.6,
+     "shed_W": 10.4
+    }
+   },
+   "panes, gap 3.5": {
+    "frame 51": {
+     "guard_C": 41.5,
+     "shed_W": 5.3
+    },
+    "frame 60": {
+     "guard_C": 47.8,
+     "shed_W": 7.1
+    },
+    "frame 75": {
+     "guard_C": 58.5,
+     "shed_W": 10.3
+    }
+   },
+   "panes, gap 5": {
+    "frame 51": {
+     "guard_C": 39.7,
+     "shed_W": 5.7
+    },
+    "frame 60": {
+     "guard_C": 45.4,
+     "shed_W": 7.7
+    },
+    "frame 75": {
+     "guard_C": 55.1,
+     "shed_W": 11.4
+    }
+   },
+   "panes, gap 6.5": {
+    "frame 51": {
+     "guard_C": 37.9,
+     "shed_W": 6.5
+    },
+    "frame 60": {
+     "guard_C": 43.0,
+     "shed_W": 8.9
+    },
+    "frame 75": {
+     "guard_C": 51.7,
+     "shed_W": 13.3
+    }
+   },
+   "panes, gap 8": {
+    "frame 51": {
+     "guard_C": 36.4,
+     "shed_W": 7.4
+    },
+    "frame 60": {
+     "guard_C": 41.0,
+     "shed_W": 10.2
+    },
+    "frame 75": {
+     "guard_C": 48.9,
+     "shed_W": 15.2
+    }
+   },
+   "panes, gap 10": {
+    "frame 51": {
+     "guard_C": 34.9,
+     "shed_W": 8.2
+    },
+    "frame 60": {
+     "guard_C": 39.2,
+     "shed_W": 11.2
+    },
+    "frame 75": {
+     "guard_C": 46.6,
+     "shed_W": 16.5
+    }
+   },
+   "panes, gap 15": {
+    "frame 51": {
+     "guard_C": 33.3,
+     "shed_W": 8.8
+    },
+    "frame 60": {
+     "guard_C": 37.3,
+     "shed_W": 11.8
+    },
+    "frame 75": {
+     "guard_C": 44.1,
+     "shed_W": 17.3
+    }
+   }
+  },
+  "trousers, walking, room 30": {
+   "bare, frame 51 C": 4.5,
+   "open windows, gap 2": {
+    "frame 51": {
+     "guard_C": 46.2,
+     "shed_W": 3.7
+    },
+    "frame 60": {
+     "guard_C": 53.1,
+     "shed_W": 5.5
+    },
+    "frame 75": {
+     "guard_C": 64.8,
+     "shed_W": 8.7
+    }
+   },
+   "open windows, gap 3.5": {
+    "frame 51": {
+     "guard_C": 44.5,
+     "shed_W": 3.8
+    },
+    "frame 60": {
+     "guard_C": 50.7,
+     "shed_W": 5.7
+    },
+    "frame 75": {
+     "guard_C": 61.0,
+     "shed_W": 9.2
+    }
+   },
+   "open windows, gap 5": {
+    "frame 51": {
+     "guard_C": 43.1,
+     "shed_W": 4.2
+    },
+    "frame 60": {
+     "guard_C": 48.5,
+     "shed_W": 6.6
+    },
+    "frame 75": {
+     "guard_C": 57.6,
+     "shed_W": 11.0
+    }
+   },
+   "open windows, gap 6.5": {
+    "frame 51": {
+     "guard_C": 41.8,
+     "shed_W": 4.9
+    },
+    "frame 60": {
+     "guard_C": 46.6,
+     "shed_W": 7.7
+    },
+    "frame 75": {
+     "guard_C": 54.6,
+     "shed_W": 12.9
+    }
+   },
+   "open windows, gap 8": {
+    "frame 51": {
+     "guard_C": 40.8,
+     "shed_W": 5.5
+    },
+    "frame 60": {
+     "guard_C": 45.2,
+     "shed_W": 8.5
+    },
+    "frame 75": {
+     "guard_C": 52.6,
+     "shed_W": 14.0
+    }
+   },
+   "open windows, gap 10": {
+    "frame 51": {
+     "guard_C": 39.9,
+     "shed_W": 5.9
+    },
+    "frame 60": {
+     "guard_C": 44.0,
+     "shed_W": 9.1
+    },
+    "frame 75": {
+     "guard_C": 51.0,
+     "shed_W": 14.8
+    }
+   },
+   "open windows, gap 15": {
+    "frame 51": {
+     "guard_C": 38.9,
+     "shed_W": 6.2
+    },
+    "frame 60": {
+     "guard_C": 42.7,
+     "shed_W": 9.5
+    },
+    "frame 75": {
+     "guard_C": 49.2,
+     "shed_W": 15.2
+    }
+   },
+   "panes, gap 2": {
+    "frame 51": {
+     "guard_C": 46.2,
+     "shed_W": 3.7
+    },
+    "frame 60": {
+     "guard_C": 53.2,
+     "shed_W": 5.4
+    },
+    "frame 75": {
+     "guard_C": 64.9,
+     "shed_W": 8.5
+    }
+   },
+   "panes, gap 3.5": {
+    "frame 51": {
+     "guard_C": 44.7,
+     "shed_W": 3.5
+    },
+    "frame 60": {
+     "guard_C": 51.0,
+     "shed_W": 5.2
+    },
+    "frame 75": {
+     "guard_C": 61.6,
+     "shed_W": 8.3
+    }
+   },
+   "panes, gap 5": {
+    "frame 51": {
+     "guard_C": 43.6,
+     "shed_W": 3.6
+    },
+    "frame 60": {
+     "guard_C": 49.3,
+     "shed_W": 5.5
+    },
+    "frame 75": {
+     "guard_C": 59.1,
+     "shed_W": 9.0
+    }
+   },
+   "panes, gap 6.5": {
+    "frame 51": {
+     "guard_C": 42.6,
+     "shed_W": 4.0
+    },
+    "frame 60": {
+     "guard_C": 47.8,
+     "shed_W": 6.2
+    },
+    "frame 75": {
+     "guard_C": 56.6,
+     "shed_W": 10.3
+    }
+   },
+   "panes, gap 8": {
+    "frame 51": {
+     "guard_C": 41.6,
+     "shed_W": 4.5
+    },
+    "frame 60": {
+     "guard_C": 46.3,
+     "shed_W": 7.1
+    },
+    "frame 75": {
+     "guard_C": 54.3,
+     "shed_W": 11.8
+    }
+   },
+   "panes, gap 10": {
+    "frame 51": {
+     "guard_C": 40.6,
+     "shed_W": 5.1
+    },
+    "frame 60": {
+     "guard_C": 44.9,
+     "shed_W": 7.9
+    },
+    "frame 75": {
+     "guard_C": 52.3,
+     "shed_W": 13.0
+    }
+   },
+   "panes, gap 15": {
+    "frame 51": {
+     "guard_C": 39.4,
+     "shed_W": 5.6
+    },
+    "frame 60": {
+     "guard_C": 43.4,
+     "shed_W": 8.6
+    },
+    "frame 75": {
+     "guard_C": 50.2,
+     "shed_W": 13.8
+    }
+   }
+  },
+  "trousers, standing, room 20": {
+   "bare, frame 51 C": 6.7,
+   "open windows, gap 2": {
+    "frame 51": {
+     "guard_C": 43.8,
+     "shed_W": 5.6
+    },
+    "frame 60": {
+     "guard_C": 50.8,
+     "shed_W": 7.5
+    },
+    "frame 75": {
+     "guard_C": 62.5,
+     "shed_W": 10.7
+    }
+   },
+   "open windows, gap 3.5": {
+    "frame 51": {
+     "guard_C": 41.1,
+     "shed_W": 5.8
+    },
+    "frame 60": {
+     "guard_C": 47.2,
+     "shed_W": 7.9
+    },
+    "frame 75": {
+     "guard_C": 57.6,
+     "shed_W": 11.6
+    }
+   },
+   "open windows, gap 5": {
+    "frame 51": {
+     "guard_C": 38.7,
+     "shed_W": 6.9
+    },
+    "frame 60": {
+     "guard_C": 44.0,
+     "shed_W": 9.5
+    },
+    "frame 75": {
+     "guard_C": 52.9,
+     "shed_W": 14.2
+    }
+   },
+   "open windows, gap 6.5": {
+    "frame 51": {
+     "guard_C": 36.6,
+     "shed_W": 8.1
+    },
+    "frame 60": {
+     "guard_C": 41.3,
+     "shed_W": 11.1
+    },
+    "frame 75": {
+     "guard_C": 49.3,
+     "shed_W": 16.5
+    }
+   },
+   "open windows, gap 8": {
+    "frame 51": {
+     "guard_C": 35.1,
+     "shed_W": 8.9
+    },
+    "frame 60": {
+     "guard_C": 39.4,
+     "shed_W": 12.1
+    },
+    "frame 75": {
+     "guard_C": 46.8,
+     "shed_W": 17.9
+    }
+   },
+   "open windows, gap 10": {
+    "frame 51": {
+     "guard_C": 33.9,
+     "shed_W": 9.4
+    },
+    "frame 60": {
+     "guard_C": 38.0,
+     "shed_W": 12.8
+    },
+    "frame 75": {
+     "guard_C": 44.9,
+     "shed_W": 18.7
+    }
+   },
+   "open windows, gap 15": {
+    "frame 51": {
+     "guard_C": 32.6,
+     "shed_W": 9.7
+    },
+    "frame 60": {
+     "guard_C": 36.3,
+     "shed_W": 13.0
+    },
+    "frame 75": {
+     "guard_C": 42.8,
+     "shed_W": 18.9
+    }
+   },
+   "panes, gap 2": {
+    "frame 51": {
+     "guard_C": 43.9,
+     "shed_W": 5.5
+    },
+    "frame 60": {
+     "guard_C": 50.9,
+     "shed_W": 7.3
+    },
+    "frame 75": {
+     "guard_C": 62.6,
+     "shed_W": 10.4
+    }
+   },
+   "panes, gap 3.5": {
+    "frame 51": {
+     "guard_C": 41.5,
+     "shed_W": 5.3
+    },
+    "frame 60": {
+     "guard_C": 47.8,
+     "shed_W": 7.1
+    },
+    "frame 75": {
+     "guard_C": 58.5,
+     "shed_W": 10.3
+    }
+   },
+   "panes, gap 5": {
+    "frame 51": {
+     "guard_C": 39.7,
+     "shed_W": 5.7
+    },
+    "frame 60": {
+     "guard_C": 45.4,
+     "shed_W": 7.7
+    },
+    "frame 75": {
+     "guard_C": 55.1,
+     "shed_W": 11.4
+    }
+   },
+   "panes, gap 6.5": {
+    "frame 51": {
+     "guard_C": 37.9,
+     "shed_W": 6.5
+    },
+    "frame 60": {
+     "guard_C": 43.0,
+     "shed_W": 8.9
+    },
+    "frame 75": {
+     "guard_C": 51.7,
+     "shed_W": 13.3
+    }
+   },
+   "panes, gap 8": {
+    "frame 51": {
+     "guard_C": 36.4,
+     "shed_W": 7.4
+    },
+    "frame 60": {
+     "guard_C": 41.0,
+     "shed_W": 10.2
+    },
+    "frame 75": {
+     "guard_C": 48.9,
+     "shed_W": 15.2
+    }
+   },
+   "panes, gap 10": {
+    "frame 51": {
+     "guard_C": 34.9,
+     "shed_W": 8.2
+    },
+    "frame 60": {
+     "guard_C": 39.2,
+     "shed_W": 11.2
+    },
+    "frame 75": {
+     "guard_C": 46.6,
+     "shed_W": 16.5
+    }
+   },
+   "panes, gap 15": {
+    "frame 51": {
+     "guard_C": 33.3,
+     "shed_W": 8.8
+    },
+    "frame 60": {
+     "guard_C": 37.3,
+     "shed_W": 11.8
+    },
+    "frame 75": {
+     "guard_C": 44.1,
+     "shed_W": 17.3
+    }
+   }
+  },
+  "trousers, standing, room 30": {
+   "bare, frame 51 C": 4.5,
+   "open windows, gap 2": {
+    "frame 51": {
+     "guard_C": 46.2,
+     "shed_W": 3.7
+    },
+    "frame 60": {
+     "guard_C": 53.1,
+     "shed_W": 5.5
+    },
+    "frame 75": {
+     "guard_C": 64.8,
+     "shed_W": 8.7
+    }
+   },
+   "open windows, gap 3.5": {
+    "frame 51": {
+     "guard_C": 44.5,
+     "shed_W": 3.8
+    },
+    "frame 60": {
+     "guard_C": 50.7,
+     "shed_W": 5.7
+    },
+    "frame 75": {
+     "guard_C": 61.0,
+     "shed_W": 9.2
+    }
+   },
+   "open windows, gap 5": {
+    "frame 51": {
+     "guard_C": 43.1,
+     "shed_W": 4.2
+    },
+    "frame 60": {
+     "guard_C": 48.5,
+     "shed_W": 6.6
+    },
+    "frame 75": {
+     "guard_C": 57.6,
+     "shed_W": 11.0
+    }
+   },
+   "open windows, gap 6.5": {
+    "frame 51": {
+     "guard_C": 41.8,
+     "shed_W": 4.9
+    },
+    "frame 60": {
+     "guard_C": 46.6,
+     "shed_W": 7.7
+    },
+    "frame 75": {
+     "guard_C": 54.6,
+     "shed_W": 12.9
+    }
+   },
+   "open windows, gap 8": {
+    "frame 51": {
+     "guard_C": 40.8,
+     "shed_W": 5.5
+    },
+    "frame 60": {
+     "guard_C": 45.2,
+     "shed_W": 8.5
+    },
+    "frame 75": {
+     "guard_C": 52.6,
+     "shed_W": 14.0
+    }
+   },
+   "open windows, gap 10": {
+    "frame 51": {
+     "guard_C": 39.9,
+     "shed_W": 5.9
+    },
+    "frame 60": {
+     "guard_C": 44.0,
+     "shed_W": 9.1
+    },
+    "frame 75": {
+     "guard_C": 51.0,
+     "shed_W": 14.8
+    }
+   },
+   "open windows, gap 15": {
+    "frame 51": {
+     "guard_C": 38.9,
+     "shed_W": 6.2
+    },
+    "frame 60": {
+     "guard_C": 42.7,
+     "shed_W": 9.5
+    },
+    "frame 75": {
+     "guard_C": 49.2,
+     "shed_W": 15.2
+    }
+   },
+   "panes, gap 2": {
+    "frame 51": {
+     "guard_C": 46.2,
+     "shed_W": 3.7
+    },
+    "frame 60": {
+     "guard_C": 53.2,
+     "shed_W": 5.4
+    },
+    "frame 75": {
+     "guard_C": 64.9,
+     "shed_W": 8.5
+    }
+   },
+   "panes, gap 3.5": {
+    "frame 51": {
+     "guard_C": 44.7,
+     "shed_W": 3.5
+    },
+    "frame 60": {
+     "guard_C": 51.0,
+     "shed_W": 5.2
+    },
+    "frame 75": {
+     "guard_C": 61.6,
+     "shed_W": 8.3
+    }
+   },
+   "panes, gap 5": {
+    "frame 51": {
+     "guard_C": 43.6,
+     "shed_W": 3.6
+    },
+    "frame 60": {
+     "guard_C": 49.3,
+     "shed_W": 5.5
+    },
+    "frame 75": {
+     "guard_C": 59.1,
+     "shed_W": 9.0
+    }
+   },
+   "panes, gap 6.5": {
+    "frame 51": {
+     "guard_C": 42.6,
+     "shed_W": 4.0
+    },
+    "frame 60": {
+     "guard_C": 47.8,
+     "shed_W": 6.2
+    },
+    "frame 75": {
+     "guard_C": 56.6,
+     "shed_W": 10.3
+    }
+   },
+   "panes, gap 8": {
+    "frame 51": {
+     "guard_C": 41.6,
+     "shed_W": 4.5
+    },
+    "frame 60": {
+     "guard_C": 46.3,
+     "shed_W": 7.1
+    },
+    "frame 75": {
+     "guard_C": 54.3,
+     "shed_W": 11.8
+    }
+   },
+   "panes, gap 10": {
+    "frame 51": {
+     "guard_C": 40.6,
+     "shed_W": 5.1
+    },
+    "frame 60": {
+     "guard_C": 44.9,
+     "shed_W": 7.9
+    },
+    "frame 75": {
+     "guard_C": 52.3,
+     "shed_W": 13.0
+    }
+   },
+   "panes, gap 15": {
+    "frame 51": {
+     "guard_C": 39.4,
+     "shed_W": 5.6
+    },
+    "frame 60": {
+     "guard_C": 43.4,
+     "shed_W": 8.6
+    },
+    "frame 75": {
+     "guard_C": 50.2,
+     "shed_W": 13.8
+    }
+   }
+  }
+ },
+ "limits": {
+  "shorts, walking, room 20": {
+   "open windows, gap 2": {
+    "frame_C_when_guard_60": 86.2,
+    "frame_C_when_guard_44": 60.6,
+    "shed_W_when_guard_60": 20.2,
+    "shed_W_when_guard_44": 11.8
+   },
+   "open windows, gap 3.5": {
+    "frame_C_when_guard_60": 97.9,
+    "frame_C_when_guard_44": 68.4,
+    "shed_W_when_guard_60": 23.6,
+    "shed_W_when_guard_44": 13.5
+   },
+   "open windows, gap 5": {
+    "frame_C_when_guard_60": 108.7,
+    "frame_C_when_guard_44": 75.7,
+    "shed_W_when_guard_60": 30.2,
+    "shed_W_when_guard_44": 17.2
+   },
+   "open windows, gap 6.5": {
+    "frame_C_when_guard_60": 117.9,
+    "frame_C_when_guard_44": 82.2,
+    "shed_W_when_guard_60": 37.0,
+    "shed_W_when_guard_44": 21.3
+   },
+   "open windows, gap 8": {
+    "frame_C_when_guard_60": 124.6,
+    "frame_C_when_guard_44": 87.2,
+    "shed_W_when_guard_60": 42.0,
+    "shed_W_when_guard_44": 24.6
+   },
+   "open windows, gap 10": {
+    "frame_C_when_guard_60": 130.3,
+    "frame_C_when_guard_44": 91.8,
+    "shed_W_when_guard_60": 45.8,
+    "shed_W_when_guard_44": 27.3
+   },
+   "open windows, gap 15": {
+    "frame_C_when_guard_60": 137.4,
+    "frame_C_when_guard_44": 97.6,
+    "shed_W_when_guard_60": 49.4,
+    "shed_W_when_guard_44": 29.9
+   },
+   "panes, gap 2": {
+    "frame_C_when_guard_60": 86.1,
+    "frame_C_when_guard_44": 60.5,
+    "shed_W_when_guard_60": 20.0,
+    "shed_W_when_guard_44": 11.7
+   },
+   "panes, gap 3.5": {
+    "frame_C_when_guard_60": 96.6,
+    "frame_C_when_guard_44": 67.7,
+    "shed_W_when_guard_60": 21.6,
+    "shed_W_when_guard_44": 12.6
+   },
+   "panes, gap 5": {
+    "frame_C_when_guard_60": 104.9,
+    "frame_C_when_guard_44": 73.4,
+    "shed_W_when_guard_60": 24.8,
+    "shed_W_when_guard_44": 14.3
+   },
+   "panes, gap 6.5": {
+    "frame_C_when_guard_60": 113.0,
+    "frame_C_when_guard_44": 78.9,
+    "shed_W_when_guard_60": 30.2,
+    "shed_W_when_guard_44": 17.2
+   },
+   "panes, gap 8": {
+    "frame_C_when_guard_60": 119.9,
+    "frame_C_when_guard_44": 84.0,
+    "shed_W_when_guard_60": 35.5,
+    "shed_W_when_guard_44": 20.5
+   },
+   "panes, gap 10": {
+    "frame_C_when_guard_60": 126.2,
+    "frame_C_when_guard_44": 88.9,
+    "shed_W_when_guard_60": 40.0,
+    "shed_W_when_guard_44": 23.6
+   },
+   "panes, gap 15": {
+    "frame_C_when_guard_60": 133.7,
+    "frame_C_when_guard_44": 95.0,
+    "shed_W_when_guard_60": 44.2,
+    "shed_W_when_guard_44": 26.6
+   }
+  },
+  "shorts, walking, room 30": {
+   "open windows, gap 2": {
+    "frame_C_when_guard_60": 80.3,
+    "frame_C_when_guard_44": 54.0,
+    "shed_W_when_guard_60": 15.4,
+    "shed_W_when_guard_44": 7.0
+   },
+   "open windows, gap 3.5": {
+    "frame_C_when_guard_60": 89.2,
+    "frame_C_when_guard_44": 58.6,
+    "shed_W_when_guard_60": 17.5,
+    "shed_W_when_guard_44": 7.7
+   },
+   "open windows, gap 5": {
+    "frame_C_when_guard_60": 97.4,
+    "frame_C_when_guard_44": 62.6,
+    "shed_W_when_guard_60": 21.9,
+    "shed_W_when_guard_44": 9.2
+   },
+   "open windows, gap 6.5": {
+    "frame_C_when_guard_60": 104.6,
+    "frame_C_when_guard_44": 66.5,
+    "shed_W_when_guard_60": 26.9,
+    "shed_W_when_guard_44": 11.4
+   },
+   "open windows, gap 8": {
+    "frame_C_when_guard_60": 110.1,
+    "frame_C_when_guard_44": 69.7,
+    "shed_W_when_guard_60": 30.8,
+    "shed_W_when_guard_44": 13.3
+   },
+   "open windows, gap 10": {
+    "frame_C_when_guard_60": 114.9,
+    "frame_C_when_guard_44": 72.8,
+    "shed_W_when_guard_60": 33.9,
+    "shed_W_when_guard_44": 15.0
+   },
+   "open windows, gap 15": {
+    "frame_C_when_guard_60": 121.1,
+    "frame_C_when_guard_44": 76.9,
+    "shed_W_when_guard_60": 37.0,
+    "shed_W_when_guard_44": 16.9
+   },
+   "panes, gap 2": {
+    "frame_C_when_guard_60": 80.2,
+    "frame_C_when_guard_44": 53.9,
+    "shed_W_when_guard_60": 15.2,
+    "shed_W_when_guard_44": 6.9
+   },
+   "panes, gap 3.5": {
+    "frame_C_when_guard_60": 88.4,
+    "frame_C_when_guard_44": 58.3,
+    "shed_W_when_guard_60": 16.3,
+    "shed_W_when_guard_44": 7.3
+   },
+   "panes, gap 5": {
+    "frame_C_when_guard_60": 94.8,
+    "frame_C_when_guard_44": 61.6,
+    "shed_W_when_guard_60": 18.4,
+    "shed_W_when_guard_44": 8.0
+   },
+   "panes, gap 6.5": {
+    "frame_C_when_guard_60": 100.9,
+    "frame_C_when_guard_44": 64.7,
+    "shed_W_when_guard_60": 21.9,
+    "shed_W_when_guard_44": 9.2
+   },
+   "panes, gap 8": {
+    "frame_C_when_guard_60": 106.4,
+    "frame_C_when_guard_44": 67.7,
+    "shed_W_when_guard_60": 25.9,
+    "shed_W_when_guard_44": 10.9
+   },
+   "panes, gap 10": {
+    "frame_C_when_guard_60": 111.7,
+    "frame_C_when_guard_44": 71.0,
+    "shed_W_when_guard_60": 29.5,
+    "shed_W_when_guard_44": 12.9
+   },
+   "panes, gap 15": {
+    "frame_C_when_guard_60": 118.2,
+    "frame_C_when_guard_44": 75.3,
+    "shed_W_when_guard_60": 33.1,
+    "shed_W_when_guard_44": 15.0
+   }
+  },
+  "shorts, standing, room 20": {
+   "open windows, gap 2": {
+    "frame_C_when_guard_60": 81.7,
+    "frame_C_when_guard_44": 56.8,
+    "shed_W_when_guard_60": 17.1,
+    "shed_W_when_guard_44": 9.4
+   },
+   "open windows, gap 3.5": {
+    "frame_C_when_guard_60": 91.9,
+    "frame_C_when_guard_44": 63.1,
+    "shed_W_when_guard_60": 20.1,
+    "shed_W_when_guard_44": 10.8
+   },
+   "open windows, gap 5": {
+    "frame_C_when_guard_60": 101.9,
+    "frame_C_when_guard_44": 69.4,
+    "shed_W_when_guard_60": 26.4,
+    "shed_W_when_guard_44": 14.1
+   },
+   "open windows, gap 6.5": {
+    "frame_C_when_guard_60": 110.7,
+    "frame_C_when_guard_44": 75.4,
+    "shed_W_when_guard_60": 33.0,
+    "shed_W_when_guard_44": 17.9
+   },
+   "open windows, gap 8": {
+    "frame_C_when_guard_60": 117.1,
+    "frame_C_when_guard_44": 80.1,
+    "shed_W_when_guard_60": 37.7,
+    "shed_W_when_guard_44": 21.0
+   },
+   "open windows, gap 10": {
+    "frame_C_when_guard_60": 122.6,
+    "frame_C_when_guard_44": 84.3,
+    "shed_W_when_guard_60": 41.3,
+    "shed_W_when_guard_44": 23.4
+   },
+   "open windows, gap 15": {
+    "frame_C_when_guard_60": 129.4,
+    "frame_C_when_guard_44": 89.7,
+    "shed_W_when_guard_60": 44.8,
+    "shed_W_when_guard_44": 25.9
+   },
+   "panes, gap 2": {
+    "frame_C_when_guard_60": 81.6,
+    "frame_C_when_guard_44": 56.7,
+    "shed_W_when_guard_60": 16.8,
+    "shed_W_when_guard_44": 9.2
+   },
+   "panes, gap 3.5": {
+    "frame_C_when_guard_60": 90.6,
+    "frame_C_when_guard_44": 62.4,
+    "shed_W_when_guard_60": 18.3,
+    "shed_W_when_guard_44": 10.0
+   },
+   "panes, gap 5": {
+    "frame_C_when_guard_60": 98.0,
+    "frame_C_when_guard_44": 67.1,
+    "shed_W_when_guard_60": 21.2,
+    "shed_W_when_guard_44": 11.4
+   },
+   "panes, gap 6.5": {
+    "frame_C_when_guard_60": 105.6,
+    "frame_C_when_guard_44": 72.0,
+    "shed_W_when_guard_60": 26.3,
+    "shed_W_when_guard_44": 14.0
+   },
+   "panes, gap 8": {
+    "frame_C_when_guard_60": 112.3,
+    "frame_C_when_guard_44": 76.7,
+    "shed_W_when_guard_60": 31.4,
+    "shed_W_when_guard_44": 17.1
+   },
+   "panes, gap 10": {
+    "frame_C_when_guard_60": 118.4,
+    "frame_C_when_guard_44": 81.3,
+    "shed_W_when_guard_60": 35.8,
+    "shed_W_when_guard_44": 20.0
+   },
+   "panes, gap 15": {
+    "frame_C_when_guard_60": 125.6,
+    "frame_C_when_guard_44": 87.0,
+    "shed_W_when_guard_60": 39.8,
+    "shed_W_when_guard_44": 22.8
+   }
+  },
+  "shorts, standing, room 30": {
+   "open windows, gap 2": {
+    "frame_C_when_guard_60": 76.2,
+    "frame_C_when_guard_44": 51.2,
+    "shed_W_when_guard_60": 12.6,
+    "shed_W_when_guard_44": 5.2
+   },
+   "open windows, gap 3.5": {
+    "frame_C_when_guard_60": 83.7,
+    "frame_C_when_guard_44": 54.6,
+    "shed_W_when_guard_60": 14.5,
+    "shed_W_when_guard_44": 5.8
+   },
+   "open windows, gap 5": {
+    "frame_C_when_guard_60": 90.9,
+    "frame_C_when_guard_44": 57.9,
+    "shed_W_when_guard_60": 18.5,
+    "shed_W_when_guard_44": 7.1
+   },
+   "open windows, gap 6.5": {
+    "frame_C_when_guard_60": 97.7,
+    "frame_C_when_guard_44": 61.2,
+    "shed_W_when_guard_60": 23.2,
+    "shed_W_when_guard_44": 8.9
+   },
+   "open windows, gap 8": {
+    "frame_C_when_guard_60": 102.9,
+    "frame_C_when_guard_44": 64.0,
+    "shed_W_when_guard_60": 26.9,
+    "shed_W_when_guard_44": 10.6
+   },
+   "open windows, gap 10": {
+    "frame_C_when_guard_60": 107.5,
+    "frame_C_when_guard_44": 66.8,
+    "shed_W_when_guard_60": 29.8,
+    "shed_W_when_guard_44": 12.2
+   },
+   "open windows, gap 15": {
+    "frame_C_when_guard_60": 113.2,
+    "frame_C_when_guard_44": 70.5,
+    "shed_W_when_guard_60": 32.7,
+    "shed_W_when_guard_44": 13.9
+   },
+   "panes, gap 2": {
+    "frame_C_when_guard_60": 76.1,
+    "frame_C_when_guard_44": 51.1,
+    "shed_W_when_guard_60": 12.4,
+    "shed_W_when_guard_44": 5.2
+   },
+   "panes, gap 3.5": {
+    "frame_C_when_guard_60": 82.9,
+    "frame_C_when_guard_44": 54.4,
+    "shed_W_when_guard_60": 13.4,
+    "shed_W_when_guard_44": 5.5
+   },
+   "panes, gap 5": {
+    "frame_C_when_guard_60": 88.3,
+    "frame_C_when_guard_44": 56.9,
+    "shed_W_when_guard_60": 15.2,
+    "shed_W_when_guard_44": 6.0
+   },
+   "panes, gap 6.5": {
+    "frame_C_when_guard_60": 93.8,
+    "frame_C_when_guard_44": 59.4,
+    "shed_W_when_guard_60": 18.4,
+    "shed_W_when_guard_44": 7.0
+   },
+   "panes, gap 8": {
+    "frame_C_when_guard_60": 99.1,
+    "frame_C_when_guard_44": 62.0,
+    "shed_W_when_guard_60": 22.1,
+    "shed_W_when_guard_44": 8.5
+   },
+   "panes, gap 10": {
+    "frame_C_when_guard_60": 104.1,
+    "frame_C_when_guard_44": 65.0,
+    "shed_W_when_guard_60": 25.6,
+    "shed_W_when_guard_44": 10.3
+   },
+   "panes, gap 15": {
+    "frame_C_when_guard_60": 110.2,
+    "frame_C_when_guard_44": 68.8,
+    "shed_W_when_guard_60": 28.9,
+    "shed_W_when_guard_44": 12.2
+   }
+  },
+  "trousers, walking, room 20": {
+   "open windows, gap 2": {
+    "frame_C_when_guard_60": 71.8,
+    "frame_C_when_guard_44": 51.2,
+    "shed_W_when_guard_60": 10.0,
+    "shed_W_when_guard_44": 5.6
+   },
+   "open windows, gap 3.5": {
+    "frame_C_when_guard_60": 78.4,
+    "frame_C_when_guard_44": 55.2,
+    "shed_W_when_guard_60": 12.5,
+    "shed_W_when_guard_44": 6.8
+   },
+   "open windows, gap 5": {
+    "frame_C_when_guard_60": 86.4,
+    "frame_C_when_guard_44": 60.0,
+    "shed_W_when_guard_60": 18.0,
+    "shed_W_when_guard_44": 9.5
+   },
+   "open windows, gap 6.5": {
+    "frame_C_when_guard_60": 94.1,
+    "frame_C_when_guard_44": 65.1,
+    "shed_W_when_guard_60": 23.8,
+    "shed_W_when_guard_44": 12.9
+   },
+   "open windows, gap 8": {
+    "frame_C_when_guard_60": 100.0,
+    "frame_C_when_guard_44": 69.2,
+    "shed_W_when_guard_60": 28.2,
+    "shed_W_when_guard_44": 15.6
+   },
+   "open windows, gap 10": {
+    "frame_C_when_guard_60": 104.9,
+    "frame_C_when_guard_44": 73.0,
+    "shed_W_when_guard_60": 31.4,
+    "shed_W_when_guard_44": 17.8
+   },
+   "open windows, gap 15": {
+    "frame_C_when_guard_60": 110.8,
+    "frame_C_when_guard_44": 77.6,
+    "shed_W_when_guard_60": 34.4,
+    "shed_W_when_guard_44": 20.0
+   },
+   "panes, gap 2": {
+    "frame_C_when_guard_60": 71.6,
+    "frame_C_when_guard_44": 51.1,
+    "shed_W_when_guard_60": 9.7,
+    "shed_W_when_guard_44": 5.5
+   },
+   "panes, gap 3.5": {
+    "frame_C_when_guard_60": 77.0,
+    "frame_C_when_guard_44": 54.5,
+    "shed_W_when_guard_60": 10.8,
+    "shed_W_when_guard_44": 6.0
+   },
+   "panes, gap 5": {
+    "frame_C_when_guard_60": 82.3,
+    "frame_C_when_guard_44": 57.8,
+    "shed_W_when_guard_60": 13.2,
+    "shed_W_when_guard_44": 7.2
+   },
+   "panes, gap 6.5": {
+    "frame_C_when_guard_60": 88.6,
+    "frame_C_when_guard_44": 61.6,
+    "shed_W_when_guard_60": 17.6,
+    "shed_W_when_guard_44": 9.4
+   },
+   "panes, gap 8": {
+    "frame_C_when_guard_60": 94.7,
+    "frame_C_when_guard_44": 65.7,
+    "shed_W_when_guard_60": 22.2,
+    "shed_W_when_guard_44": 12.1
+   },
+   "panes, gap 10": {
+    "frame_C_when_guard_60": 100.3,
+    "frame_C_when_guard_44": 69.8,
+    "shed_W_when_guard_60": 26.2,
+    "shed_W_when_guard_44": 14.7
+   },
+   "panes, gap 15": {
+    "frame_C_when_guard_60": 106.6,
+    "frame_C_when_guard_44": 74.7,
+    "shed_W_when_guard_60": 29.7,
+    "shed_W_when_guard_44": 17.1
+   }
+  },
+  "trousers, walking, room 30": {
+   "open windows, gap 2": {
+    "frame_C_when_guard_60": 68.8,
+    "frame_C_when_guard_44": 48.1,
+    "shed_W_when_guard_60": 7.4,
+    "shed_W_when_guard_44": 3.2
+   },
+   "open windows, gap 3.5": {
+    "frame_C_when_guard_60": 73.4,
+    "frame_C_when_guard_44": 50.2,
+    "shed_W_when_guard_60": 8.8,
+    "shed_W_when_guard_44": 3.6
+   },
+   "open windows, gap 5": {
+    "frame_C_when_guard_60": 78.9,
+    "frame_C_when_guard_44": 52.4,
+    "shed_W_when_guard_60": 12.2,
+    "shed_W_when_guard_44": 4.6
+   },
+   "open windows, gap 6.5": {
+    "frame_C_when_guard_60": 84.7,
+    "frame_C_when_guard_44": 55.1,
+    "shed_W_when_guard_60": 16.4,
+    "shed_W_when_guard_44": 6.2
+   },
+   "open windows, gap 8": {
+    "frame_C_when_guard_60": 89.3,
+    "frame_C_when_guard_44": 57.5,
+    "shed_W_when_guard_60": 19.7,
+    "shed_W_when_guard_44": 7.7
+   },
+   "open windows, gap 10": {
+    "frame_C_when_guard_60": 93.4,
+    "frame_C_when_guard_44": 59.9,
+    "shed_W_when_guard_60": 22.3,
+    "shed_W_when_guard_44": 9.1
+   },
+   "open windows, gap 15": {
+    "frame_C_when_guard_60": 98.3,
+    "frame_C_when_guard_44": 63.0,
+    "shed_W_when_guard_60": 24.8,
+    "shed_W_when_guard_44": 10.6
+   },
+   "panes, gap 2": {
+    "frame_C_when_guard_60": 68.7,
+    "frame_C_when_guard_44": 48.0,
+    "shed_W_when_guard_60": 7.2,
+    "shed_W_when_guard_44": 3.1
+   },
+   "panes, gap 3.5": {
+    "frame_C_when_guard_60": 72.7,
+    "frame_C_when_guard_44": 50.0,
+    "shed_W_when_guard_60": 7.8,
+    "shed_W_when_guard_44": 3.3
+   },
+   "panes, gap 5": {
+    "frame_C_when_guard_60": 76.3,
+    "frame_C_when_guard_44": 51.6,
+    "shed_W_when_guard_60": 9.3,
+    "shed_W_when_guard_44": 3.7
+   },
+   "panes, gap 6.5": {
+    "frame_C_when_guard_60": 80.6,
+    "frame_C_when_guard_44": 53.4,
+    "shed_W_when_guard_60": 12.0,
+    "shed_W_when_guard_44": 4.5
+   },
+   "panes, gap 8": {
+    "frame_C_when_guard_60": 85.2,
+    "frame_C_when_guard_44": 55.4,
+    "shed_W_when_guard_60": 15.3,
+    "shed_W_when_guard_44": 5.7
+   },
+   "panes, gap 10": {
+    "frame_C_when_guard_60": 89.7,
+    "frame_C_when_guard_44": 58.0,
+    "shed_W_when_guard_60": 18.4,
+    "shed_W_when_guard_44": 7.3
+   },
+   "panes, gap 15": {
+    "frame_C_when_guard_60": 95.0,
+    "frame_C_when_guard_44": 61.3,
+    "shed_W_when_guard_60": 21.4,
+    "shed_W_when_guard_44": 9.0
+   }
+  },
+  "trousers, standing, room 20": {
+   "open windows, gap 2": {
+    "frame_C_when_guard_60": 71.8,
+    "frame_C_when_guard_44": 51.2,
+    "shed_W_when_guard_60": 10.0,
+    "shed_W_when_guard_44": 5.6
+   },
+   "open windows, gap 3.5": {
+    "frame_C_when_guard_60": 78.4,
+    "frame_C_when_guard_44": 55.2,
+    "shed_W_when_guard_60": 12.5,
+    "shed_W_when_guard_44": 6.8
+   },
+   "open windows, gap 5": {
+    "frame_C_when_guard_60": 86.4,
+    "frame_C_when_guard_44": 60.0,
+    "shed_W_when_guard_60": 18.0,
+    "shed_W_when_guard_44": 9.5
+   },
+   "open windows, gap 6.5": {
+    "frame_C_when_guard_60": 94.1,
+    "frame_C_when_guard_44": 65.1,
+    "shed_W_when_guard_60": 23.8,
+    "shed_W_when_guard_44": 12.9
+   },
+   "open windows, gap 8": {
+    "frame_C_when_guard_60": 100.0,
+    "frame_C_when_guard_44": 69.2,
+    "shed_W_when_guard_60": 28.2,
+    "shed_W_when_guard_44": 15.6
+   },
+   "open windows, gap 10": {
+    "frame_C_when_guard_60": 104.9,
+    "frame_C_when_guard_44": 73.0,
+    "shed_W_when_guard_60": 31.4,
+    "shed_W_when_guard_44": 17.8
+   },
+   "open windows, gap 15": {
+    "frame_C_when_guard_60": 110.8,
+    "frame_C_when_guard_44": 77.6,
+    "shed_W_when_guard_60": 34.4,
+    "shed_W_when_guard_44": 20.0
+   },
+   "panes, gap 2": {
+    "frame_C_when_guard_60": 71.6,
+    "frame_C_when_guard_44": 51.1,
+    "shed_W_when_guard_60": 9.7,
+    "shed_W_when_guard_44": 5.5
+   },
+   "panes, gap 3.5": {
+    "frame_C_when_guard_60": 77.0,
+    "frame_C_when_guard_44": 54.5,
+    "shed_W_when_guard_60": 10.8,
+    "shed_W_when_guard_44": 6.0
+   },
+   "panes, gap 5": {
+    "frame_C_when_guard_60": 82.3,
+    "frame_C_when_guard_44": 57.8,
+    "shed_W_when_guard_60": 13.2,
+    "shed_W_when_guard_44": 7.2
+   },
+   "panes, gap 6.5": {
+    "frame_C_when_guard_60": 88.6,
+    "frame_C_when_guard_44": 61.6,
+    "shed_W_when_guard_60": 17.6,
+    "shed_W_when_guard_44": 9.4
+   },
+   "panes, gap 8": {
+    "frame_C_when_guard_60": 94.7,
+    "frame_C_when_guard_44": 65.7,
+    "shed_W_when_guard_60": 22.2,
+    "shed_W_when_guard_44": 12.1
+   },
+   "panes, gap 10": {
+    "frame_C_when_guard_60": 100.3,
+    "frame_C_when_guard_44": 69.8,
+    "shed_W_when_guard_60": 26.2,
+    "shed_W_when_guard_44": 14.7
+   },
+   "panes, gap 15": {
+    "frame_C_when_guard_60": 106.6,
+    "frame_C_when_guard_44": 74.7,
+    "shed_W_when_guard_60": 29.7,
+    "shed_W_when_guard_44": 17.1
+   }
+  },
+  "trousers, standing, room 30": {
+   "open windows, gap 2": {
+    "frame_C_when_guard_60": 68.8,
+    "frame_C_when_guard_44": 48.1,
+    "shed_W_when_guard_60": 7.4,
+    "shed_W_when_guard_44": 3.2
+   },
+   "open windows, gap 3.5": {
+    "frame_C_when_guard_60": 73.4,
+    "frame_C_when_guard_44": 50.2,
+    "shed_W_when_guard_60": 8.8,
+    "shed_W_when_guard_44": 3.6
+   },
+   "open windows, gap 5": {
+    "frame_C_when_guard_60": 78.9,
+    "frame_C_when_guard_44": 52.4,
+    "shed_W_when_guard_60": 12.2,
+    "shed_W_when_guard_44": 4.6
+   },
+   "open windows, gap 6.5": {
+    "frame_C_when_guard_60": 84.7,
+    "frame_C_when_guard_44": 55.1,
+    "shed_W_when_guard_60": 16.4,
+    "shed_W_when_guard_44": 6.2
+   },
+   "open windows, gap 8": {
+    "frame_C_when_guard_60": 89.3,
+    "frame_C_when_guard_44": 57.5,
+    "shed_W_when_guard_60": 19.7,
+    "shed_W_when_guard_44": 7.7
+   },
+   "open windows, gap 10": {
+    "frame_C_when_guard_60": 93.4,
+    "frame_C_when_guard_44": 59.9,
+    "shed_W_when_guard_60": 22.3,
+    "shed_W_when_guard_44": 9.1
+   },
+   "open windows, gap 15": {
+    "frame_C_when_guard_60": 98.3,
+    "frame_C_when_guard_44": 63.0,
+    "shed_W_when_guard_60": 24.8,
+    "shed_W_when_guard_44": 10.6
+   },
+   "panes, gap 2": {
+    "frame_C_when_guard_60": 68.7,
+    "frame_C_when_guard_44": 48.0,
+    "shed_W_when_guard_60": 7.2,
+    "shed_W_when_guard_44": 3.1
+   },
+   "panes, gap 3.5": {
+    "frame_C_when_guard_60": 72.7,
+    "frame_C_when_guard_44": 50.0,
+    "shed_W_when_guard_60": 7.8,
+    "shed_W_when_guard_44": 3.3
+   },
+   "panes, gap 5": {
+    "frame_C_when_guard_60": 76.3,
+    "frame_C_when_guard_44": 51.6,
+    "shed_W_when_guard_60": 9.3,
+    "shed_W_when_guard_44": 3.7
+   },
+   "panes, gap 6.5": {
+    "frame_C_when_guard_60": 80.6,
+    "frame_C_when_guard_44": 53.4,
+    "shed_W_when_guard_60": 12.0,
+    "shed_W_when_guard_44": 4.5
+   },
+   "panes, gap 8": {
+    "frame_C_when_guard_60": 85.2,
+    "frame_C_when_guard_44": 55.4,
+    "shed_W_when_guard_60": 15.3,
+    "shed_W_when_guard_44": 5.7
+   },
+   "panes, gap 10": {
+    "frame_C_when_guard_60": 89.7,
+    "frame_C_when_guard_44": 58.0,
+    "shed_W_when_guard_60": 18.4,
+    "shed_W_when_guard_44": 7.3
+   },
+   "panes, gap 15": {
+    "frame_C_when_guard_60": 95.0,
+    "frame_C_when_guard_44": 61.3,
+    "shed_W_when_guard_60": 21.4,
+    "shed_W_when_guard_44": 9.0
+   }
+  }
+ },
+ "hour": {
+  "80 kg, 1.51 Nm/kg, shorts, room 20, stages on the frame": {
+   "bare": {
+    "frame_C": 104,
+    "guard_C": null,
+    "board_C": 122,
+    "ankle_winding_C": 153,
+    "after_10_min_standing": {
+     "frame_C": 87,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 116,
+    "guard_C": 70,
+    "board_C": 133,
+    "ankle_winding_C": 168,
+    "after_10_min_standing": {
+     "frame_C": 99,
+     "guard_C": 64
+    }
+   },
+   "guard, panes": {
+    "frame_C": 118,
+    "guard_C": 72,
+    "board_C": 135,
+    "ankle_winding_C": 170,
+    "after_10_min_standing": {
+     "frame_C": 101,
+     "guard_C": 66
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 114,
+    "guard_C": 57,
+    "board_C": 131,
+    "ankle_winding_C": 165,
+    "after_10_min_standing": {
+     "frame_C": 96,
+     "guard_C": 52
+    }
+   }
+  },
+  "80 kg, 1.51 Nm/kg, shorts, room 20, stages on their own plate": {
+   "bare": {
+    "frame_C": 99,
+    "guard_C": null,
+    "board_C": 67,
+    "ankle_winding_C": 147,
+    "after_10_min_standing": {
+     "frame_C": 80,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 111,
+    "guard_C": 67,
+    "board_C": 70,
+    "ankle_winding_C": 162,
+    "after_10_min_standing": {
+     "frame_C": 92,
+     "guard_C": 60
+    }
+   },
+   "guard, panes": {
+    "frame_C": 113,
+    "guard_C": 69,
+    "board_C": 70,
+    "ankle_winding_C": 164,
+    "after_10_min_standing": {
+     "frame_C": 94,
+     "guard_C": 62
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 108,
+    "guard_C": 54,
+    "board_C": 69,
+    "ankle_winding_C": 158,
+    "after_10_min_standing": {
+     "frame_C": 88,
+     "guard_C": 49
+    }
+   }
+  },
+  "80 kg, 1.51 Nm/kg, shorts, room 30, stages on the frame": {
+   "bare": {
+    "frame_C": 117,
+    "guard_C": null,
+    "board_C": 135,
+    "ankle_winding_C": 170,
+    "after_10_min_standing": {
+     "frame_C": 99,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 130,
+    "guard_C": 83,
+    "board_C": 147,
+    "ankle_winding_C": 186,
+    "after_10_min_standing": {
+     "frame_C": 112,
+     "guard_C": 76
+    }
+   },
+   "guard, panes": {
+    "frame_C": 132,
+    "guard_C": 85,
+    "board_C": 148,
+    "ankle_winding_C": 188,
+    "after_10_min_standing": {
+     "frame_C": 113,
+     "guard_C": 78
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 128,
+    "guard_C": 70,
+    "board_C": 145,
+    "ankle_winding_C": 183,
+    "after_10_min_standing": {
+     "frame_C": 108,
+     "guard_C": 64
+    }
+   }
+  },
+  "80 kg, 1.51 Nm/kg, shorts, room 30, stages on their own plate": {
+   "bare": {
+    "frame_C": 112,
+    "guard_C": null,
+    "board_C": 78,
+    "ankle_winding_C": 164,
+    "after_10_min_standing": {
+     "frame_C": 92,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 125,
+    "guard_C": 80,
+    "board_C": 81,
+    "ankle_winding_C": 180,
+    "after_10_min_standing": {
+     "frame_C": 104,
+     "guard_C": 72
+    }
+   },
+   "guard, panes": {
+    "frame_C": 127,
+    "guard_C": 82,
+    "board_C": 82,
+    "ankle_winding_C": 182,
+    "after_10_min_standing": {
+     "frame_C": 106,
+     "guard_C": 73
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 122,
+    "guard_C": 67,
+    "board_C": 81,
+    "ankle_winding_C": 177,
+    "after_10_min_standing": {
+     "frame_C": 101,
+     "guard_C": 61
+    }
+   }
+  },
+  "80 kg, 1.51 Nm/kg, trousers, room 20, stages on the frame": {
+   "bare": {
+    "frame_C": 127,
+    "guard_C": null,
+    "board_C": 144,
+    "ankle_winding_C": 181,
+    "after_10_min_standing": {
+     "frame_C": 110,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 128,
+    "guard_C": 97,
+    "board_C": 146,
+    "ankle_winding_C": 183,
+    "after_10_min_standing": {
+     "frame_C": 112,
+     "guard_C": 84
+    }
+   },
+   "guard, panes": {
+    "frame_C": 131,
+    "guard_C": 101,
+    "board_C": 149,
+    "ankle_winding_C": 186,
+    "after_10_min_standing": {
+     "frame_C": 115,
+     "guard_C": 88
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 121,
+    "guard_C": 76,
+    "board_C": 139,
+    "ankle_winding_C": 174,
+    "after_10_min_standing": {
+     "frame_C": 103,
+     "guard_C": 65
+    }
+   }
+  },
+  "80 kg, 1.51 Nm/kg, trousers, room 20, stages on their own plate": {
+   "bare": {
+    "frame_C": 121,
+    "guard_C": null,
+    "board_C": 75,
+    "ankle_winding_C": 174,
+    "after_10_min_standing": {
+     "frame_C": 102,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 123,
+    "guard_C": 92,
+    "board_C": 75,
+    "ankle_winding_C": 176,
+    "after_10_min_standing": {
+     "frame_C": 104,
+     "guard_C": 78
+    }
+   },
+   "guard, panes": {
+    "frame_C": 126,
+    "guard_C": 97,
+    "board_C": 76,
+    "ankle_winding_C": 180,
+    "after_10_min_standing": {
+     "frame_C": 107,
+     "guard_C": 82
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 115,
+    "guard_C": 72,
+    "board_C": 73,
+    "ankle_winding_C": 167,
+    "after_10_min_standing": {
+     "frame_C": 95,
+     "guard_C": 60
+    }
+   }
+  },
+  "80 kg, 1.51 Nm/kg, trousers, room 30, stages on the frame": {
+   "bare": {
+    "frame_C": 142,
+    "guard_C": null,
+    "board_C": 159,
+    "ankle_winding_C": 200,
+    "after_10_min_standing": {
+     "frame_C": 124,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 143,
+    "guard_C": 112,
+    "board_C": 161,
+    "ankle_winding_C": 202,
+    "after_10_min_standing": {
+     "frame_C": 126,
+     "guard_C": 98
+    }
+   },
+   "guard, panes": {
+    "frame_C": 146,
+    "guard_C": 116,
+    "board_C": 164,
+    "ankle_winding_C": 205,
+    "after_10_min_standing": {
+     "frame_C": 129,
+     "guard_C": 102
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 136,
+    "guard_C": 90,
+    "board_C": 154,
+    "ankle_winding_C": 193,
+    "after_10_min_standing": {
+     "frame_C": 117,
+     "guard_C": 79
+    }
+   }
+  },
+  "80 kg, 1.51 Nm/kg, trousers, room 30, stages on their own plate": {
+   "bare": {
+    "frame_C": 136,
+    "guard_C": null,
+    "board_C": 86,
+    "ankle_winding_C": 193,
+    "after_10_min_standing": {
+     "frame_C": 116,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 138,
+    "guard_C": 107,
+    "board_C": 87,
+    "ankle_winding_C": 196,
+    "after_10_min_standing": {
+     "frame_C": 118,
+     "guard_C": 92
+    }
+   },
+   "guard, panes": {
+    "frame_C": 141,
+    "guard_C": 112,
+    "board_C": 88,
+    "ankle_winding_C": 199,
+    "after_10_min_standing": {
+     "frame_C": 121,
+     "guard_C": 96
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 130,
+    "guard_C": 87,
+    "board_C": 85,
+    "ankle_winding_C": 186,
+    "after_10_min_standing": {
+     "frame_C": 109,
+     "guard_C": 74
+    }
+   }
+  },
+  "80 kg, 1.2 Nm/kg, shorts, room 20, stages on the frame": {
+   "bare": {
+    "frame_C": 73,
+    "guard_C": null,
+    "board_C": 88,
+    "ankle_winding_C": 89,
+    "after_10_min_standing": {
+     "frame_C": 63,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 80,
+    "guard_C": 50,
+    "board_C": 95,
+    "ankle_winding_C": 97,
+    "after_10_min_standing": {
+     "frame_C": 71,
+     "guard_C": 48
+    }
+   },
+   "guard, panes": {
+    "frame_C": 81,
+    "guard_C": 51,
+    "board_C": 95,
+    "ankle_winding_C": 98,
+    "after_10_min_standing": {
+     "frame_C": 72,
+     "guard_C": 49
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 79,
+    "guard_C": 42,
+    "board_C": 94,
+    "ankle_winding_C": 96,
+    "after_10_min_standing": {
+     "frame_C": 69,
+     "guard_C": 41
+    }
+   }
+  },
+  "80 kg, 1.2 Nm/kg, shorts, room 20, stages on their own plate": {
+   "bare": {
+    "frame_C": 68,
+    "guard_C": null,
+    "board_C": 52,
+    "ankle_winding_C": 85,
+    "after_10_min_standing": {
+     "frame_C": 57,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 76,
+    "guard_C": 48,
+    "board_C": 54,
+    "ankle_winding_C": 92,
+    "after_10_min_standing": {
+     "frame_C": 65,
+     "guard_C": 45
+    }
+   },
+   "guard, panes": {
+    "frame_C": 77,
+    "guard_C": 49,
+    "board_C": 54,
+    "ankle_winding_C": 93,
+    "after_10_min_standing": {
+     "frame_C": 66,
+     "guard_C": 46
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 75,
+    "guard_C": 40,
+    "board_C": 53,
+    "ankle_winding_C": 91,
+    "after_10_min_standing": {
+     "frame_C": 63,
+     "guard_C": 38
+    }
+   }
+  },
+  "80 kg, 1.2 Nm/kg, shorts, room 30, stages on the frame": {
+   "bare": {
+    "frame_C": 83,
+    "guard_C": null,
+    "board_C": 99,
+    "ankle_winding_C": 101,
+    "after_10_min_standing": {
+     "frame_C": 73,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 91,
+    "guard_C": 61,
+    "board_C": 106,
+    "ankle_winding_C": 109,
+    "after_10_min_standing": {
+     "frame_C": 81,
+     "guard_C": 59
+    }
+   },
+   "guard, panes": {
+    "frame_C": 92,
+    "guard_C": 62,
+    "board_C": 106,
+    "ankle_winding_C": 110,
+    "after_10_min_standing": {
+     "frame_C": 82,
+     "guard_C": 59
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 90,
+    "guard_C": 53,
+    "board_C": 105,
+    "ankle_winding_C": 108,
+    "after_10_min_standing": {
+     "frame_C": 80,
+     "guard_C": 51
+    }
+   }
+  },
+  "80 kg, 1.2 Nm/kg, shorts, room 30, stages on their own plate": {
+   "bare": {
+    "frame_C": 79,
+    "guard_C": null,
+    "board_C": 62,
+    "ankle_winding_C": 96,
+    "after_10_min_standing": {
+     "frame_C": 68,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 87,
+    "guard_C": 59,
+    "board_C": 64,
+    "ankle_winding_C": 104,
+    "after_10_min_standing": {
+     "frame_C": 75,
+     "guard_C": 55
+    }
+   },
+   "guard, panes": {
+    "frame_C": 87,
+    "guard_C": 59,
+    "board_C": 64,
+    "ankle_winding_C": 105,
+    "after_10_min_standing": {
+     "frame_C": 76,
+     "guard_C": 56
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 86,
+    "guard_C": 51,
+    "board_C": 64,
+    "ankle_winding_C": 103,
+    "after_10_min_standing": {
+     "frame_C": 74,
+     "guard_C": 49
+    }
+   }
+  },
+  "80 kg, 1.2 Nm/kg, trousers, room 20, stages on the frame": {
+   "bare": {
+    "frame_C": 86,
+    "guard_C": null,
+    "board_C": 101,
+    "ankle_winding_C": 102,
+    "after_10_min_standing": {
+     "frame_C": 76,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 87,
+    "guard_C": 66,
+    "board_C": 102,
+    "ankle_winding_C": 104,
+    "after_10_min_standing": {
+     "frame_C": 78,
+     "guard_C": 59
+    }
+   },
+   "guard, panes": {
+    "frame_C": 88,
+    "guard_C": 68,
+    "board_C": 103,
+    "ankle_winding_C": 105,
+    "after_10_min_standing": {
+     "frame_C": 79,
+     "guard_C": 62
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 83,
+    "guard_C": 53,
+    "board_C": 98,
+    "ankle_winding_C": 100,
+    "after_10_min_standing": {
+     "frame_C": 73,
+     "guard_C": 48
+    }
+   }
+  },
+  "80 kg, 1.2 Nm/kg, trousers, room 20, stages on their own plate": {
+   "bare": {
+    "frame_C": 81,
+    "guard_C": null,
+    "board_C": 56,
+    "ankle_winding_C": 98,
+    "after_10_min_standing": {
+     "frame_C": 70,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 82,
+    "guard_C": 63,
+    "board_C": 57,
+    "ankle_winding_C": 99,
+    "after_10_min_standing": {
+     "frame_C": 71,
+     "guard_C": 55
+    }
+   },
+   "guard, panes": {
+    "frame_C": 84,
+    "guard_C": 65,
+    "board_C": 57,
+    "ankle_winding_C": 100,
+    "after_10_min_standing": {
+     "frame_C": 73,
+     "guard_C": 57
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 78,
+    "guard_C": 51,
+    "board_C": 56,
+    "ankle_winding_C": 95,
+    "after_10_min_standing": {
+     "frame_C": 67,
+     "guard_C": 45
+    }
+   }
+  },
+  "80 kg, 1.2 Nm/kg, trousers, room 30, stages on the frame": {
+   "bare": {
+    "frame_C": 97,
+    "guard_C": null,
+    "board_C": 112,
+    "ankle_winding_C": 115,
+    "after_10_min_standing": {
+     "frame_C": 87,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 99,
+    "guard_C": 78,
+    "board_C": 113,
+    "ankle_winding_C": 117,
+    "after_10_min_standing": {
+     "frame_C": 89,
+     "guard_C": 71
+    }
+   },
+   "guard, panes": {
+    "frame_C": 100,
+    "guard_C": 80,
+    "board_C": 115,
+    "ankle_winding_C": 118,
+    "after_10_min_standing": {
+     "frame_C": 91,
+     "guard_C": 73
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 95,
+    "guard_C": 65,
+    "board_C": 110,
+    "ankle_winding_C": 113,
+    "after_10_min_standing": {
+     "frame_C": 84,
+     "guard_C": 59
+    }
+   }
+  },
+  "80 kg, 1.2 Nm/kg, trousers, room 30, stages on their own plate": {
+   "bare": {
+    "frame_C": 92,
+    "guard_C": null,
+    "board_C": 67,
+    "ankle_winding_C": 110,
+    "after_10_min_standing": {
+     "frame_C": 81,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 94,
+    "guard_C": 74,
+    "board_C": 67,
+    "ankle_winding_C": 112,
+    "after_10_min_standing": {
+     "frame_C": 83,
+     "guard_C": 66
+    }
+   },
+   "guard, panes": {
+    "frame_C": 95,
+    "guard_C": 76,
+    "board_C": 67,
+    "ankle_winding_C": 113,
+    "after_10_min_standing": {
+     "frame_C": 84,
+     "guard_C": 68
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 90,
+    "guard_C": 63,
+    "board_C": 66,
+    "ankle_winding_C": 108,
+    "after_10_min_standing": {
+     "frame_C": 78,
+     "guard_C": 56
+    }
+   }
+  },
+  "60 kg, 1.2 Nm/kg, shorts, room 20, stages on the frame": {
+   "bare": {
+    "frame_C": 56,
+    "guard_C": null,
+    "board_C": 70,
+    "ankle_winding_C": 63,
+    "after_10_min_standing": {
+     "frame_C": 50,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 61,
+    "guard_C": 40,
+    "board_C": 75,
+    "ankle_winding_C": 68,
+    "after_10_min_standing": {
+     "frame_C": 55,
+     "guard_C": 40
+    }
+   },
+   "guard, panes": {
+    "frame_C": 62,
+    "guard_C": 41,
+    "board_C": 75,
+    "ankle_winding_C": 69,
+    "after_10_min_standing": {
+     "frame_C": 56,
+     "guard_C": 40
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 61,
+    "guard_C": 35,
+    "board_C": 74,
+    "ankle_winding_C": 68,
+    "after_10_min_standing": {
+     "frame_C": 54,
+     "guard_C": 35
+    }
+   }
+  },
+  "60 kg, 1.2 Nm/kg, shorts, room 20, stages on their own plate": {
+   "bare": {
+    "frame_C": 52,
+    "guard_C": null,
+    "board_C": 44,
+    "ankle_winding_C": 60,
+    "after_10_min_standing": {
+     "frame_C": 46,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 57,
+    "guard_C": 38,
+    "board_C": 45,
+    "ankle_winding_C": 64,
+    "after_10_min_standing": {
+     "frame_C": 50,
+     "guard_C": 37
+    }
+   },
+   "guard, panes": {
+    "frame_C": 58,
+    "guard_C": 39,
+    "board_C": 45,
+    "ankle_winding_C": 65,
+    "after_10_min_standing": {
+     "frame_C": 51,
+     "guard_C": 38
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 57,
+    "guard_C": 33,
+    "board_C": 45,
+    "ankle_winding_C": 64,
+    "after_10_min_standing": {
+     "frame_C": 50,
+     "guard_C": 33
+    }
+   }
+  },
+  "60 kg, 1.2 Nm/kg, shorts, room 30, stages on the frame": {
+   "bare": {
+    "frame_C": 66,
+    "guard_C": null,
+    "board_C": 80,
+    "ankle_winding_C": 73,
+    "after_10_min_standing": {
+     "frame_C": 60,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 71,
+    "guard_C": 50,
+    "board_C": 85,
+    "ankle_winding_C": 79,
+    "after_10_min_standing": {
+     "frame_C": 65,
+     "guard_C": 50
+    }
+   },
+   "guard, panes": {
+    "frame_C": 72,
+    "guard_C": 51,
+    "board_C": 85,
+    "ankle_winding_C": 79,
+    "after_10_min_standing": {
+     "frame_C": 66,
+     "guard_C": 50
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 71,
+    "guard_C": 45,
+    "board_C": 84,
+    "ankle_winding_C": 78,
+    "after_10_min_standing": {
+     "frame_C": 65,
+     "guard_C": 45
+    }
+   }
+  },
+  "60 kg, 1.2 Nm/kg, shorts, room 30, stages on their own plate": {
+   "bare": {
+    "frame_C": 62,
+    "guard_C": null,
+    "board_C": 54,
+    "ankle_winding_C": 70,
+    "after_10_min_standing": {
+     "frame_C": 55,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 68,
+    "guard_C": 49,
+    "board_C": 55,
+    "ankle_winding_C": 75,
+    "after_10_min_standing": {
+     "frame_C": 61,
+     "guard_C": 47
+    }
+   },
+   "guard, panes": {
+    "frame_C": 68,
+    "guard_C": 49,
+    "board_C": 55,
+    "ankle_winding_C": 75,
+    "after_10_min_standing": {
+     "frame_C": 61,
+     "guard_C": 48
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 67,
+    "guard_C": 44,
+    "board_C": 55,
+    "ankle_winding_C": 75,
+    "after_10_min_standing": {
+     "frame_C": 60,
+     "guard_C": 43
+    }
+   }
+  },
+  "60 kg, 1.2 Nm/kg, trousers, room 20, stages on the frame": {
+   "bare": {
+    "frame_C": 64,
+    "guard_C": null,
+    "board_C": 78,
+    "ankle_winding_C": 71,
+    "after_10_min_standing": {
+     "frame_C": 59,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 66,
+    "guard_C": 51,
+    "board_C": 79,
+    "ankle_winding_C": 73,
+    "after_10_min_standing": {
+     "frame_C": 60,
+     "guard_C": 47
+    }
+   },
+   "guard, panes": {
+    "frame_C": 66,
+    "guard_C": 52,
+    "board_C": 80,
+    "ankle_winding_C": 73,
+    "after_10_min_standing": {
+     "frame_C": 61,
+     "guard_C": 48
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 63,
+    "guard_C": 43,
+    "board_C": 77,
+    "ankle_winding_C": 70,
+    "after_10_min_standing": {
+     "frame_C": 57,
+     "guard_C": 40
+    }
+   }
+  },
+  "60 kg, 1.2 Nm/kg, trousers, room 20, stages on their own plate": {
+   "bare": {
+    "frame_C": 60,
+    "guard_C": null,
+    "board_C": 47,
+    "ankle_winding_C": 68,
+    "after_10_min_standing": {
+     "frame_C": 54,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 62,
+    "guard_C": 48,
+    "board_C": 47,
+    "ankle_winding_C": 69,
+    "after_10_min_standing": {
+     "frame_C": 55,
+     "guard_C": 44
+    }
+   },
+   "guard, panes": {
+    "frame_C": 62,
+    "guard_C": 49,
+    "board_C": 47,
+    "ankle_winding_C": 69,
+    "after_10_min_standing": {
+     "frame_C": 56,
+     "guard_C": 45
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 60,
+    "guard_C": 41,
+    "board_C": 47,
+    "ankle_winding_C": 67,
+    "after_10_min_standing": {
+     "frame_C": 52,
+     "guard_C": 37
+    }
+   }
+  },
+  "60 kg, 1.2 Nm/kg, trousers, room 30, stages on the frame": {
+   "bare": {
+    "frame_C": 75,
+    "guard_C": null,
+    "board_C": 89,
+    "ankle_winding_C": 82,
+    "after_10_min_standing": {
+     "frame_C": 69,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 76,
+    "guard_C": 62,
+    "board_C": 90,
+    "ankle_winding_C": 83,
+    "after_10_min_standing": {
+     "frame_C": 70,
+     "guard_C": 58
+    }
+   },
+   "guard, panes": {
+    "frame_C": 77,
+    "guard_C": 63,
+    "board_C": 90,
+    "ankle_winding_C": 84,
+    "after_10_min_standing": {
+     "frame_C": 71,
+     "guard_C": 59
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 74,
+    "guard_C": 54,
+    "board_C": 88,
+    "ankle_winding_C": 81,
+    "after_10_min_standing": {
+     "frame_C": 68,
+     "guard_C": 50
+    }
+   }
+  },
+  "60 kg, 1.2 Nm/kg, trousers, room 30, stages on their own plate": {
+   "bare": {
+    "frame_C": 71,
+    "guard_C": null,
+    "board_C": 57,
+    "ankle_winding_C": 78,
+    "after_10_min_standing": {
+     "frame_C": 64,
+     "guard_C": null
+    }
+   },
+   "guard, open windows": {
+    "frame_C": 72,
+    "guard_C": 59,
+    "board_C": 57,
+    "ankle_winding_C": 79,
+    "after_10_min_standing": {
+     "frame_C": 65,
+     "guard_C": 54
+    }
+   },
+   "guard, panes": {
+    "frame_C": 73,
+    "guard_C": 60,
+    "board_C": 57,
+    "ankle_winding_C": 80,
+    "after_10_min_standing": {
+     "frame_C": 66,
+     "guard_C": 55
+    }
+   },
+   "guard 8 mm, panes": {
+    "frame_C": 70,
+    "guard_C": 52,
+    "board_C": 57,
+    "ankle_winding_C": 77,
+    "after_10_min_standing": {
+     "frame_C": 63,
+     "guard_C": 48
+    }
+   }
+  }
+ }
+}

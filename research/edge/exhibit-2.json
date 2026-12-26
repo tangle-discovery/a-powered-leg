@@ -1,0 +1,13 @@
+{
+ "status": "ready",
+ "sentences": [
+  "We shoved our walker backward until it fell, forty times, and at the moment when we could find no rescue any more we gave its artificial knee different orders.",
+  "Locked, it set the hips down hardest, at 3.3 metres a second; a knee that let go landed at 2.8, and so did the leg that simply went on trying to step.",
+  "But letting go by mistake, for less than a third of a second, threw 11 of 60 people who were recovering, against 1 when the leg stepped on, so in our model it does best to keep stepping to the end."
+ ],
+ "drawing": "four-knees.svg",
+ "caption": "One simulated fall, four knees, a figure every 0.3 seconds. Orange is the artificial leg. Speeds are those of the hips at the floor, means of forty falls.",
+ "must_say_nearby": "Backward falls only. In forward falls, and at the head, this body does not land as people do, so we say nothing there. No side to turn onto, no soft tissue. A leg that knelt on purpose set the hips down more softly, but it threw 42 of the 60. On the walker now on this page the gap between locked and let go is 0.3, not 0.5, and it comes from falls in which the artificial leg carried no weight.",
+ "numbers": "results-2.json: past_saving.rules, past_saving.against_lock, price_handed_back_after_0_3_s",
+ "walker": "8f061c8, with a falling body that only brakes (README-2.md, change 1)"
+}

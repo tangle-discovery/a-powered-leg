@@ -1,0 +1,516 @@
+{
+ "about": "python analysis/leg2/stairs_left.py      climbing straight after an hour's walk: how long the ankle's and the knee's push last, in the sums' own full model (open_back.py, minutes.py)",
+ "made_from": "888189b424c6",
+ "rows": {
+  "60 kg, stood an hour in good air": {
+   "ankle": {
+    "asked_Nm": 70.7,
+    "limit_first_bites_s": 855.0,
+    "moment_under_95pct_s": 1060.0,
+    "lowest_Nm": 35.1,
+    "lowest_from_s": 1230.0,
+    "Nm_at": {
+     "15 s": 70.7,
+     "30 s": 70.7,
+     "45 s": 70.7,
+     "60 s": 70.7,
+     "90 s": 70.7,
+     "120 s": 70.7,
+     "180 s": 70.7,
+     "240 s": 70.7,
+     "300 s": 70.7
+    },
+    "what": "touch"
+   },
+   "knee": {
+    "asked_Nm": 73.0,
+    "limit_first_bites_s": null,
+    "moment_under_95pct_s": null,
+    "lowest_Nm": 73.0,
+    "lowest_from_s": null,
+    "Nm_at": {
+     "15 s": 73.0,
+     "30 s": 73.0,
+     "45 s": 73.0,
+     "60 s": 73.0,
+     "90 s": 73.0,
+     "120 s": 73.0,
+     "180 s": 73.0,
+     "240 s": 73.0,
+     "300 s": 73.0
+    },
+    "what": "board"
+   }
+  },
+  "70 kg, stood an hour in good air": {
+   "ankle": {
+    "asked_Nm": 82.5,
+    "limit_first_bites_s": 605.0,
+    "moment_under_95pct_s": 875.0,
+    "lowest_Nm": 34.5,
+    "lowest_from_s": 990.0,
+    "Nm_at": {
+     "15 s": 82.5,
+     "30 s": 82.5,
+     "45 s": 82.5,
+     "60 s": 82.5,
+     "90 s": 82.5,
+     "120 s": 82.5,
+     "180 s": 82.5,
+     "240 s": 82.5,
+     "300 s": 82.5
+    },
+    "what": "touch"
+   },
+   "knee": {
+    "asked_Nm": 85.1,
+    "limit_first_bites_s": 1075.0,
+    "moment_under_95pct_s": 1105.0,
+    "lowest_Nm": 74.9,
+    "lowest_from_s": 1260.0,
+    "Nm_at": {
+     "15 s": 85.1,
+     "30 s": 85.1,
+     "45 s": 85.1,
+     "60 s": 85.1,
+     "90 s": 85.1,
+     "120 s": 85.1,
+     "180 s": 85.1,
+     "240 s": 85.1,
+     "300 s": 85.1
+    },
+    "what": "copper"
+   }
+  },
+  "80 kg, stood an hour in good air": {
+   "ankle": {
+    "asked_Nm": 94.3,
+    "limit_first_bites_s": null,
+    "moment_under_95pct_s": null,
+    "lowest_Nm": 94.3,
+    "lowest_from_s": null,
+    "Nm_at": {
+     "15 s": 94.3,
+     "30 s": 94.3,
+     "45 s": 94.3,
+     "60 s": 94.3,
+     "90 s": 94.3,
+     "120 s": 94.3,
+     "180 s": 94.3,
+     "240 s": 94.3,
+     "300 s": 94.3
+    },
+    "what": "board"
+   },
+   "knee": {
+    "asked_Nm": 97.3,
+    "limit_first_bites_s": null,
+    "moment_under_95pct_s": null,
+    "lowest_Nm": 97.3,
+    "lowest_from_s": null,
+    "Nm_at": {
+     "15 s": 97.3,
+     "30 s": 97.3,
+     "45 s": 97.3,
+     "60 s": 97.3,
+     "90 s": 97.3,
+     "120 s": 97.3,
+     "180 s": 97.3,
+     "240 s": 97.3,
+     "300 s": 97.3
+    },
+    "what": "board"
+   }
+  },
+  "90 kg, stood an hour in good air": {
+   "ankle": {
+    "asked_Nm": 106.1,
+    "limit_first_bites_s": 260.0,
+    "moment_under_95pct_s": 300.0,
+    "lowest_Nm": 100.2,
+    "lowest_from_s": 295.0,
+    "Nm_at": {
+     "15 s": 106.1,
+     "30 s": 106.1,
+     "45 s": 106.1,
+     "60 s": 106.1,
+     "90 s": 106.1,
+     "120 s": 106.1,
+     "180 s": 106.1,
+     "240 s": 106.1,
+     "300 s": 100.2
+    },
+    "what": "board"
+   },
+   "knee": {
+    "asked_Nm": 109.5,
+    "limit_first_bites_s": 300.0,
+    "moment_under_95pct_s": null,
+    "lowest_Nm": 104.5,
+    "lowest_from_s": null,
+    "Nm_at": {
+     "15 s": 109.5,
+     "30 s": 109.5,
+     "45 s": 109.5,
+     "60 s": 109.5,
+     "90 s": 108.9,
+     "120 s": 108.1,
+     "180 s": 106.8,
+     "240 s": 105.7,
+     "300 s": 104.5
+    },
+    "what": "board"
+   }
+  },
+  "100 kg, stood an hour in good air": {
+   "ankle": {
+    "asked_Nm": 117.9,
+    "limit_first_bites_s": 175.0,
+    "moment_under_95pct_s": 185.0,
+    "lowest_Nm": 93.6,
+    "lowest_from_s": 270.0,
+    "Nm_at": {
+     "15 s": 117.9,
+     "30 s": 117.9,
+     "45 s": 117.9,
+     "60 s": 117.9,
+     "90 s": 117.9,
+     "120 s": 117.9,
+     "180 s": 112.9,
+     "240 s": 99.3,
+     "300 s": 93.6
+    },
+    "what": "board"
+   },
+   "knee": {
+    "asked_Nm": 121.6,
+    "limit_first_bites_s": 200.0,
+    "moment_under_95pct_s": 5.0,
+    "lowest_Nm": 87.3,
+    "lowest_from_s": 280.0,
+    "Nm_at": {
+     "15 s": 112.0,
+     "30 s": 110.8,
+     "45 s": 109.8,
+     "60 s": 109.0,
+     "90 s": 107.9,
+     "120 s": 107.0,
+     "180 s": 105.5,
+     "240 s": 95.0,
+     "300 s": 87.3
+    },
+    "what": "board"
+   }
+  },
+  "60 kg, walked an hour in good air": {
+   "ankle": {
+    "asked_Nm": 70.7,
+    "limit_first_bites_s": 370.0,
+    "moment_under_95pct_s": 505.0,
+    "lowest_Nm": 34.5,
+    "lowest_from_s": 660.0,
+    "Nm_at": {
+     "15 s": 70.7,
+     "30 s": 70.7,
+     "45 s": 70.7,
+     "60 s": 70.7,
+     "90 s": 70.7,
+     "120 s": 70.7,
+     "180 s": 70.7,
+     "240 s": 70.7,
+     "300 s": 70.7
+    },
+    "what": "touch"
+   },
+   "knee": {
+    "asked_Nm": 73.0,
+    "limit_first_bites_s": null,
+    "moment_under_95pct_s": null,
+    "lowest_Nm": 73.0,
+    "lowest_from_s": null,
+    "Nm_at": {
+     "15 s": 73.0,
+     "30 s": 73.0,
+     "45 s": 73.0,
+     "60 s": 73.0,
+     "90 s": 73.0,
+     "120 s": 73.0,
+     "180 s": 73.0,
+     "240 s": 73.0,
+     "300 s": 73.0
+    },
+    "what": "board"
+   }
+  },
+  "70 kg, walked an hour in good air": {
+   "ankle": {
+    "asked_Nm": 82.5,
+    "limit_first_bites_s": 185.0,
+    "moment_under_95pct_s": 285.0,
+    "lowest_Nm": 34.5,
+    "lowest_from_s": 395.0,
+    "Nm_at": {
+     "15 s": 82.5,
+     "30 s": 82.5,
+     "45 s": 82.5,
+     "60 s": 82.5,
+     "90 s": 82.5,
+     "120 s": 82.5,
+     "180 s": 82.5,
+     "240 s": 82.5,
+     "300 s": 71.4
+    },
+    "what": "touch"
+   },
+   "knee": {
+    "asked_Nm": 85.1,
+    "limit_first_bites_s": 485.0,
+    "moment_under_95pct_s": 510.0,
+    "lowest_Nm": 72.0,
+    "lowest_from_s": 1015.0,
+    "Nm_at": {
+     "15 s": 85.1,
+     "30 s": 85.1,
+     "45 s": 85.1,
+     "60 s": 85.1,
+     "90 s": 85.1,
+     "120 s": 85.1,
+     "180 s": 85.1,
+     "240 s": 85.1,
+     "300 s": 85.1
+    },
+    "what": "copper"
+   }
+  },
+  "80 kg, walked an hour in good air": {
+   "ankle": {
+    "asked_Nm": 94.3,
+    "limit_first_bites_s": 5.0,
+    "moment_under_95pct_s": 65.0,
+    "lowest_Nm": 34.5,
+    "lowest_from_s": 200.0,
+    "Nm_at": {
+     "15 s": 94.3,
+     "30 s": 94.3,
+     "45 s": 93.1,
+     "60 s": 89.8,
+     "90 s": 81.1,
+     "120 s": 69.7,
+     "180 s": 43.0,
+     "240 s": 34.5,
+     "300 s": 34.5
+    },
+    "what": "touch"
+   },
+   "knee": {
+    "asked_Nm": 97.3,
+    "limit_first_bites_s": 95.0,
+    "moment_under_95pct_s": 105.0,
+    "lowest_Nm": 71.6,
+    "lowest_from_s": 255.0,
+    "Nm_at": {
+     "15 s": 97.3,
+     "30 s": 97.3,
+     "45 s": 97.3,
+     "60 s": 97.3,
+     "90 s": 97.3,
+     "120 s": 86.4,
+     "180 s": 78.4,
+     "240 s": 74.1,
+     "300 s": 71.6
+    },
+    "what": "copper"
+   }
+  },
+  "90 kg, walked an hour in good air": {
+   "ankle": {
+    "asked_Nm": 106.1,
+    "limit_first_bites_s": 5.0,
+    "moment_under_95pct_s": 5.0,
+    "lowest_Nm": 34.5,
+    "lowest_from_s": 160.0,
+    "Nm_at": {
+     "15 s": 74.9,
+     "30 s": 73.4,
+     "45 s": 70.8,
+     "60 s": 67.1,
+     "90 s": 58.0,
+     "120 s": 48.0,
+     "180 s": 34.5,
+     "240 s": 34.5,
+     "300 s": 34.5
+    },
+    "what": "touch"
+   },
+   "knee": {
+    "asked_Nm": 109.5,
+    "limit_first_bites_s": 30.0,
+    "moment_under_95pct_s": 15.0,
+    "lowest_Nm": 65.9,
+    "lowest_from_s": 220.0,
+    "Nm_at": {
+     "15 s": 103.9,
+     "30 s": 102.2,
+     "45 s": 87.5,
+     "60 s": 81.1,
+     "90 s": 76.3,
+     "120 s": 73.4,
+     "180 s": 69.6,
+     "240 s": 67.4,
+     "300 s": 65.9
+    },
+    "what": "copper"
+   }
+  },
+  "100 kg, walked an hour in good air": {
+   "ankle": {
+    "asked_Nm": 117.9,
+    "limit_first_bites_s": 5.0,
+    "moment_under_95pct_s": 5.0,
+    "lowest_Nm": 34.5,
+    "lowest_from_s": 140.0,
+    "Nm_at": {
+     "15 s": 65.3,
+     "30 s": 63.8,
+     "45 s": 61.2,
+     "60 s": 57.8,
+     "90 s": 49.7,
+     "120 s": 41.0,
+     "180 s": 34.5,
+     "240 s": 34.5,
+     "300 s": 34.5
+    },
+    "what": "touch"
+   },
+   "knee": {
+    "asked_Nm": 121.6,
+    "limit_first_bites_s": 20.0,
+    "moment_under_95pct_s": 5.0,
+    "lowest_Nm": 61.7,
+    "lowest_from_s": 195.0,
+    "Nm_at": {
+     "15 s": 103.1,
+     "30 s": 85.0,
+     "45 s": 76.2,
+     "60 s": 73.2,
+     "90 s": 70.0,
+     "120 s": 67.7,
+     "180 s": 64.7,
+     "240 s": 62.9,
+     "300 s": 61.7
+    },
+    "what": "copper"
+   }
+  }
+ },
+ "after_a_rest": {
+  "80 kg, an hour walked, then 5 min standing": {
+   "ankle": {
+    "asked_Nm": 94.3,
+    "moment_under_95pct_s": 205.0,
+    "Nm_at_45_s": 94.3
+   },
+   "knee": {
+    "asked_Nm": 97.3,
+    "moment_under_95pct_s": 205.0,
+    "Nm_at_45_s": 97.3
+   }
+  },
+  "80 kg, an hour walked, then 10 min standing": {
+   "ankle": {
+    "asked_Nm": 94.3,
+    "moment_under_95pct_s": 290.0,
+    "Nm_at_45_s": 94.3
+   },
+   "knee": {
+    "asked_Nm": 97.3,
+    "moment_under_95pct_s": 295.0,
+    "Nm_at_45_s": 97.3
+   }
+  },
+  "80 kg, an hour walked, then 20 min standing": {
+   "ankle": {
+    "asked_Nm": 94.3,
+    "moment_under_95pct_s": null,
+    "Nm_at_45_s": 94.3
+   },
+   "knee": {
+    "asked_Nm": 97.3,
+    "moment_under_95pct_s": null,
+    "Nm_at_45_s": 97.3
+   }
+  },
+  "90 kg, an hour walked, then 5 min standing": {
+   "ankle": {
+    "asked_Nm": 106.1,
+    "moment_under_95pct_s": 95.0,
+    "Nm_at_45_s": 106.1
+   },
+   "knee": {
+    "asked_Nm": 109.5,
+    "moment_under_95pct_s": 50.0,
+    "Nm_at_45_s": 104.2
+   }
+  },
+  "90 kg, an hour walked, then 10 min standing": {
+   "ankle": {
+    "asked_Nm": 106.1,
+    "moment_under_95pct_s": 140.0,
+    "Nm_at_45_s": 106.1
+   },
+   "knee": {
+    "asked_Nm": 109.5,
+    "moment_under_95pct_s": 80.0,
+    "Nm_at_45_s": 105.4
+   }
+  },
+  "90 kg, an hour walked, then 20 min standing": {
+   "ankle": {
+    "asked_Nm": 106.1,
+    "moment_under_95pct_s": 215.0,
+    "Nm_at_45_s": 106.1
+   },
+   "knee": {
+    "asked_Nm": 109.5,
+    "moment_under_95pct_s": 140.0,
+    "Nm_at_45_s": 107.0
+   }
+  },
+  "100 kg, an hour walked, then 5 min standing": {
+   "ankle": {
+    "asked_Nm": 117.9,
+    "moment_under_95pct_s": 60.0,
+    "Nm_at_45_s": 117.9
+   },
+   "knee": {
+    "asked_Nm": 121.6,
+    "moment_under_95pct_s": 5.0,
+    "Nm_at_45_s": 103.4
+   }
+  },
+  "100 kg, an hour walked, then 10 min standing": {
+   "ankle": {
+    "asked_Nm": 117.9,
+    "moment_under_95pct_s": 80.0,
+    "Nm_at_45_s": 117.9
+   },
+   "knee": {
+    "asked_Nm": 121.6,
+    "moment_under_95pct_s": 5.0,
+    "Nm_at_45_s": 104.6
+   }
+  },
+  "100 kg, an hour walked, then 20 min standing": {
+   "ankle": {
+    "asked_Nm": 117.9,
+    "moment_under_95pct_s": 125.0,
+    "Nm_at_45_s": 117.9
+   },
+   "knee": {
+    "asked_Nm": 121.6,
+    "moment_under_95pct_s": 5.0,
+    "Nm_at_45_s": 106.3
+   }
+  }
+ }
+}

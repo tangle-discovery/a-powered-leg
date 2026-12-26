@@ -1,0 +1,114 @@
+{
+ "way_Pa": {
+  "0.5 l/s": {
+   "whole": 13,
+   "field_only": 8
+  },
+  "1.0 l/s": {
+   "whole": 37,
+   "field_only": 21
+  },
+  "1.5 l/s": {
+   "whole": 72,
+   "field_only": 41
+  },
+  "2.0 l/s": {
+   "whole": 117,
+   "field_only": 67
+  },
+  "3.0 l/s": {
+   "whole": 236,
+   "field_only": 136
+  },
+  "4.0 l/s": {
+   "whole": 391,
+   "field_only": 228
+  }
+ },
+ "blowers": {
+  "40 x 40 x 20, Same Sky CBM-4020B-160-367": {
+   "free_l_s": 1.26,
+   "closed_Pa": 47,
+   "whole": {
+    "l_s": 0.7,
+    "Pa": 21,
+    "carries_at_most_W_K": 0.79
+   },
+   "field_only": {
+    "l_s": 0.83,
+    "Pa": 16,
+    "carries_at_most_W_K": 0.94
+   }
+  },
+  "50 x 50 x 20, Delta BFB0512HHD": {
+   "free_l_s": 2.74,
+   "closed_Pa": 158,
+   "whole": {
+    "l_s": 1.5,
+    "Pa": 72,
+    "carries_at_most_W_K": 1.71
+   },
+   "field_only": {
+    "l_s": 1.79,
+    "Pa": 55,
+    "carries_at_most_W_K": 2.03
+   }
+  },
+  "two of 50 x 50 x 20 side by side": {
+   "free_l_s": 5.47,
+   "closed_Pa": 158,
+   "whole": {
+    "l_s": 1.87,
+    "Pa": 104,
+    "carries_at_most_W_K": 2.13
+   },
+   "field_only": {
+    "l_s": 2.37,
+    "Pa": 90,
+    "carries_at_most_W_K": 2.7
+   }
+  },
+  "75 x 75 x 30, Delta BFB0712H": {
+   "free_l_s": 5.33,
+   "closed_Pa": 120,
+   "whole": {
+    "l_s": 1.64,
+    "Pa": 83,
+    "carries_at_most_W_K": 1.86
+   },
+   "field_only": {
+    "l_s": 2.1,
+    "Pa": 73,
+    "carries_at_most_W_K": 2.39
+   }
+  },
+  "76 x 76 x 27, ebm-papst RL48-19/14": {
+   "free_l_s": 7.79,
+   "closed_Pa": 150,
+   "whole": {
+    "l_s": 1.95,
+    "Pa": 112,
+    "carries_at_most_W_K": 2.22
+   },
+   "field_only": {
+    "l_s": 2.54,
+    "Pa": 101,
+    "carries_at_most_W_K": 2.89
+   }
+  },
+  "97 x 33, splash proof, San Ace 9W1B": {
+   "free_l_s": 18.17,
+   "closed_Pa": 540,
+   "whole": {
+    "l_s": 4.14,
+    "Pa": 417,
+    "carries_at_most_W_K": 4.72
+   },
+   "field_only": {
+    "l_s": 5.31,
+    "Pa": 382,
+    "carries_at_most_W_K": 6.04
+   }
+  }
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "about": "Made by the owner of ankle and foot from analysis/leg2/foot.py. Loads for a wearer of 100 kg. nothing=true: the mistake changes no number in the walk.",
+ "mistakes": [
+  {
+   "id": "high_boot",
+   "mistake": "A high boot put over the leg",
+   "part": "foot/outsole",
+   "changes": [],
+   "nothing": false,
+   "what_happens": "Whether the foot goes into any shoe or boot has not been checked. A boot pulled over the leg would stand in front of the openings at z 118 to 142, and of the mouth at the heel, through which the leg blows out its warm air: on the scan of one boot, seen from outside, the shaft reaches 178 mm up (analysis/leg2/foot.py --boot). Calculated for exits closed to less than about a sixth (analysis/leg2/noair.py): the fans turn, hardly any air leaves, windings and boards warm up, and push and stair lift are meant to fade within 90 seconds while the knee keeps holding. A warning is meant to come; the program for it is not written. A looser boot, or one together with a dusty filter, may pass unseen, minutes long."
+  },
+  {
+   "id": "foot_screw_loose",
+   "mistake": "One rear foot screw left loose",
+   "part": "ankle/flange_screw",
+   "changes": [],
+   "nothing": true,
+   "what_happens": "Nothing in this walk, but not harmless. The other rear screw takes 2441 N in a stumble instead of 1243, below its preload, so the face stays shut. After weeks (assumed, not computed) the loose screw works its way out, the others slacken, the foot clicks and wears its dowel holes oval; with all four loose the foot tips. Check the four at every service."
+  },
+  {
+   "id": "helper_spring_missing",
+   "mistake": "Helper spring left out, bridge in place",
+   "part": "ankle/disc_up",
+   "changes": [
+    {
+     "parameter": "ankle.helper_spring_scale",
+     "right": 1,
+     "wrong": 0
+    },
+    {
+     "parameter": "ankle.front_stop",
+     "right": true,
+     "wrong": false
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The motor has to give up to 49 Nm more at every step of level walking and grows warmer: after 15 minutes its copper stands at 99 degrees for a wearer of 100 kg, against 63 with the spring, and at 68 against 53 for 80 kg (computed walker, which has not passed its gate). The sleeve, which is also the front stop, is not held; what follows from that with a dead motor has not been checked."
+  },
+  {
+   "id": "disc_broken",
+   "mistake": "One disc of the helper spring broken, not exchanged",
+   "part": "ankle/disc_up",
+   "changes": [
+    {
+     "parameter": "ankle.helper_spring_scale",
+     "right": 1,
+     "wrong": 0.9
+    }
+   ],
+   "nothing": false,
+   "what_happens": "Wear, the first thing expected to break in the ankle; that is why the discs are changed every two years or 4 million strides. The broken disc lies flat: the stack is 0.72 mm shorter and starts 2.3 degrees later, 44 instead of 49 Nm at 9.5 degrees. The wearer feels a click and a later support; he does not fall, the motor makes up the rest and runs warmer. The other discs carry more and follow. The front stop still holds: it is the sleeve, not the discs. Life computed from plain bars, untested."
+  },
+  {
+   "id": "end_cap_missing",
+   "mistake": "Left pivot cap and its screw left out",
+   "part": "ankle/end_cap",
+   "changes": [],
+   "nothing": true,
+   "what_happens": "Nothing in this walk, but not harmless: needles and dog screw still hold the shaft. The two frames are no longer tied at the bottom. After weeks (assumed, not computed) they spread under side load, the thrust washers get loose, the foot clicks sideways, and the shaft hangs on the dog screw alone."
+  },
+  {
+   "id": "heel_bond_lets_go",
+   "mistake": "Bond between the heel spring's rubber and a steel end has let go, spring not changed",
+   "part": "foot/heel_spring",
+   "changes": [],
+   "nothing": true,
+   "what_happens": "Nothing in this walk, but not harmless. The spool is only ever squeezed while one stands on it, so it goes on carrying; the lower steel's boss stands 6.5 deep in it and keeps it in place. The wearer feels the heel sink deeper and hears it squeak; in the air the rubber can part from the steel and slaps at each step. Sign: a gap at the rim of a steel end that takes a sheet of paper. If it is left until the rubber is gone, steel meets steel 23 mm lower at the heel: a stumble. How long that takes is not known."
+  },
+  {
+   "id": "cross_bar_forgotten",
+   "mistake": "Cross bar over the spring bridge left out",
+   "part": "ankle/cross_bar",
+   "changes": [],
+   "nothing": true,
+   "what_happens": "Nothing in this walk. The bridge then hangs on its four M5 alone: 0.8 kN on each at every step, 6.7 kN with a dead motor under the heaviest load of the strength test (the forces of analysis/leg2/foot.json by four). Whether they bear that has not been checked. Sign: one can look through the window from side to side. Look before the side guards go on."
+  },
+  {
+   "id": "cross_bar_slipped",
+   "mistake": "Side guards off, cross bar slipped out at one end",
+   "part": "ankle/cross_bar",
+   "changes": [],
+   "nothing": true,
+   "what_happens": "Nothing in this walk. Only one frame then carries the push through the bar, the other side hangs on two screws; whether that holds has not been checked. Sign: an end face must show in each window, 0.8 inside the outline."
+  }
+ ]
+}

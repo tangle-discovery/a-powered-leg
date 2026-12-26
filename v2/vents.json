@@ -1,0 +1,126 @@
+{
+ "note": "The air's one way: in at the shin, along the boards' ribs, over the wall between the drives, through the two fans, down between guard and frame, round the ankle motor, out at the heel (foot/heel_skirt, its owner's). at: leg coordinates, mm. out: the way the air goes. Areas are drawn, not solved. Written by v2/covers.py.",
+ "in_cm2": 3.3,
+ "out_cm2": 0.0,
+ "vents": [
+  {
+   "id": "shin_inlet",
+   "part": "covers/shell_fl",
+   "at": [
+    31.0,
+    0.0,
+    160.0
+   ],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "area_mm2": 333,
+   "air": "in",
+   "note": "behind the shin's lower edge, opens downwards; the filter foam stands across it"
+  },
+  {
+   "id": "fan_out_left",
+   "part": "covers/fan_collar_left",
+   "at": [
+    -46.0,
+    44.9,
+    443.0
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "area_mm2": 110,
+   "air": "inside",
+   "note": "round the frame's rear edge into the guard"
+  },
+  {
+   "id": "guard_duct_left",
+   "part": "covers/guard_left",
+   "at": [
+    -12.0,
+    52.2,
+    334.0
+   ],
+   "out": [
+    0,
+    0,
+    -1
+   ],
+   "area_mm2": 240,
+   "air": "inside",
+   "note": "4 deep, one way down"
+  },
+  {
+   "id": "duct_out_left",
+   "part": "covers/shell_ca",
+   "at": [
+    -41.9,
+    27.4,
+    204.0
+   ],
+   "out": [
+    -0.6,
+    -0.8,
+    0
+   ],
+   "area_mm2": 224,
+   "air": "inside",
+   "note": "back in to the ankle motor's hollow, in three pieces between the calf shell's screws, z 170 to 246"
+  },
+  {
+   "id": "fan_out_right",
+   "part": "covers/fan_collar_right",
+   "at": [
+    -46.0,
+    -44.9,
+    443.0
+   ],
+   "out": [
+    0,
+    -1,
+    0
+   ],
+   "area_mm2": 110,
+   "air": "inside",
+   "note": "round the frame's rear edge into the guard"
+  },
+  {
+   "id": "guard_duct_right",
+   "part": "covers/guard_right",
+   "at": [
+    -12.0,
+    -52.2,
+    334.0
+   ],
+   "out": [
+    0,
+    0,
+    -1
+   ],
+   "area_mm2": 240,
+   "air": "inside",
+   "note": "4 deep, one way down"
+  },
+  {
+   "id": "duct_out_right",
+   "part": "covers/shell_ca",
+   "at": [
+    -41.9,
+    -27.4,
+    204.0
+   ],
+   "out": [
+    -0.6,
+    0.8,
+    0
+   ],
+   "area_mm2": 224,
+   "air": "inside",
+   "note": "back in to the ankle motor's hollow, in three pieces between the calf shell's screws, z 170 to 246"
+  }
+ ]
+}

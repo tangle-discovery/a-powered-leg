@@ -1,0 +1,180 @@
+{
+ "solids_of_commit": "6a0df59",
+ "condition": "with the space behind the knee closed; that part is drawn, its leak not yet measured; limits count the air behind the guards as in the leg with its knee top shut, which is decided but not drawn; the leg as drawn today (open there) carries less, 4 to 13 kg by a quick sum",
+ "made_from": "f74634b0b088",
+ "kind": "computed",
+ "extra_heat_W": {
+  "winding": 0.0,
+  "stage": 0.0
+ },
+ "draws": 160,
+ "kg": {
+  "inlet 35 C, 1.51 Nm/kg": {
+   "middle": 68,
+   "ended_by": "guard",
+   "of_95_in_100": 59,
+   "sure_between": [
+    57,
+    60
+   ],
+   "first": {
+    "guard": 136,
+    "pack": 1,
+    "shells": 1,
+    "winding": 22
+   }
+  },
+  "inlet 35 C, 1.2 Nm/kg": {
+   "middle": 82,
+   "ended_by": "guard",
+   "of_95_in_100": 70,
+   "sure_between": [
+    68,
+    71
+   ],
+   "first": {
+    "guard": 146,
+    "winding": 14
+   }
+  },
+  "inlet 40 C, 1.51 Nm/kg": {
+   "middle": 65,
+   "ended_by": "guard",
+   "of_95_in_100": 54,
+   "sure_between": [
+    53,
+    57
+   ],
+   "first": {
+    "guard": 148,
+    "winding": 12
+   }
+  },
+  "inlet 40 C, 1.2 Nm/kg": {
+   "middle": 78,
+   "ended_by": "guard",
+   "of_95_in_100": 64,
+   "sure_between": [
+    62,
+    67
+   ],
+   "first": {
+    "guard": 157,
+    "winding": 3
+   }
+  },
+  "inlet 45 C, 1.51 Nm/kg": {
+   "middle": 60,
+   "ended_by": "guard",
+   "of_95_in_100": 50,
+   "sure_between": [
+    46,
+    51
+   ],
+   "first": {
+    "board": 2,
+    "guard": 155,
+    "winding": 3
+   }
+  },
+  "inlet 45 C, 1.2 Nm/kg": {
+   "middle": 71,
+   "ended_by": "guard",
+   "of_95_in_100": 59,
+   "sure_between": [
+    54,
+    60
+   ],
+   "first": {
+    "board": 2,
+    "guard": 158
+   }
+  }
+ },
+ "minutes_80_kg": {
+  "inlet 35 C, 1.51 Nm/kg": {
+   "middle": 28,
+   "ended_by": "guard",
+   "of_95_in_100": 14,
+   "sure_between": [
+    13,
+    15
+   ],
+   "first": {
+    "board": 12,
+    "guard": 51,
+    "winding": 97
+   }
+  },
+  "inlet 35 C, 1.2 Nm/kg": {
+   "middle": 72,
+   "ended_by": "guard",
+   "of_95_in_100": 36,
+   "sure_between": [
+    36,
+    40
+   ],
+   "first": {
+    "battery": 37,
+    "guard": 122,
+    "shells": 1
+   }
+  },
+  "inlet 40 C, 1.51 Nm/kg": {
+   "middle": 26,
+   "ended_by": "guard",
+   "of_95_in_100": 7,
+   "sure_between": [
+    5,
+    10
+   ],
+   "first": {
+    "board": 33,
+    "guard": 48,
+    "winding": 79
+   }
+  },
+  "inlet 40 C, 1.2 Nm/kg": {
+   "middle": 54,
+   "ended_by": "guard",
+   "of_95_in_100": 32,
+   "sure_between": [
+    30,
+    34
+   ],
+   "first": {
+    "battery": 7,
+    "board": 1,
+    "guard": 152
+   }
+  },
+  "inlet 45 C, 1.51 Nm/kg": {
+   "middle": 10,
+   "ended_by": "board",
+   "of_95_in_100": 2,
+   "sure_between": [
+    1,
+    3
+   ],
+   "first": {
+    "board": 77,
+    "guard": 48,
+    "winding": 35
+   }
+  },
+  "inlet 45 C, 1.2 Nm/kg": {
+   "middle": 40,
+   "ended_by": "guard",
+   "of_95_in_100": 20,
+   "sure_between": [
+    13,
+    26
+   ],
+   "first": {
+    "battery": 1,
+    "board": 16,
+    "guard": 143
+   }
+  }
+ }
+}

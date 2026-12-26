@@ -1,0 +1,112 @@
+{
+ "about": "python analysis/leg2/flextest.py     the bending test of the two flat ribbons, so that a workshop can run it: motion, current, numbers, how a broken layer shows, what counts as passed. A second; writes flextest.json",
+ "state": "written, never run; nothing was built",
+ "question": "Do all 18 copper layers of each ribbon last three years in the leg?",
+ "joints": {
+  "knee": {
+   "ring_radius_start_end_mm": [
+    16.3,
+    20.5
+   ],
+   "arc_deg": 203,
+   "free_length_drawn_mm": 65.3,
+   "step_deg": 6.1,
+   "whole_deg": 9.1,
+   "tilt_deg": 0.51,
+   "strain_pct": {
+    "step": 0.013,
+    "whole": 0.018,
+    "tilt_adds_at_most": 0.0005
+   },
+   "free_length_mm": 65,
+   "one_layer_at_80C_mOhm": 11.6,
+   "volts_over_one_layer_mV": 27.2
+  },
+  "ankle": {
+   "ring_radius_start_end_mm": [
+    15.0,
+    18.0
+   ],
+   "arc_deg": 115,
+   "free_length_drawn_mm": 33.3,
+   "step_deg": 2.0,
+   "whole_deg": 3.7,
+   "tilt_deg": 0.17,
+   "end_turned_flatter_deg": 12,
+   "strain_pct": {
+    "step": 0.027,
+    "whole": 0.044,
+    "tilt_adds_at_most": 0.0032
+   },
+   "free_length_mm": 33,
+   "one_layer_at_80C_mOhm": 5.9,
+   "volts_over_one_layer_mV": 13.8
+  }
+ },
+ "sample": {
+  "what": "the ribbon as it goes into the leg, same maker, same foil and film, half of the samples from a second lot; clamped in the leg's own two blocks with the leg's own bars and screws. Only one thing differs: the layers are not bolted together at the lugs, each of the 18 ends in its own terminal",
+  "each_joint": {
+   "at_the_leg_s_angle": 8,
+   "at_three_times_the_angle": 4
+  },
+  "made": "threaded round the ring with the pulling sleeve and pressed round both noses exactly as in the service, because that may hurt it more than walking"
+ },
+ "rig": {
+  "motion": "one block stands on a plate, the other on an arm that turns about the ring's middle; a motor with a crank gives a smooth to and fro. Angle measured at the arm, within .1 degree",
+  "tilt": "the arm's axis stands tilted by the frame's largest tilt, all the time: harder than in the leg, where it comes once in a stumble",
+  "twist": "none on purpose; the tilt twists the ribbon a little, as in the leg",
+  "per_second": 10,
+  "whole_bends": "after every 41 steps one bend through the whole travel, 2 a second",
+  "air": "80 C, still air, in an oven: the frame's temperature with trousers over it in heat.py",
+  "dust": "none; the run in the leg is not part of this test"
+ },
+ "current": {
+  "A_in_each_layer": 2.33,
+  "how": "direct current, all 18 layers one behind the other, so that every layer carries the same: 14.0 A a phase, which the leg only sees at the peak of a stair step at 110 kg",
+  "harder_than_the_leg": "twice the heat of a sine with that peak",
+  "source_of_the_14_A": "loom's owner, computed"
+ },
+ "count": {
+  "strides_a_year": 1500000.0,
+  "years": 3,
+  "times": 3,
+  "steps": 13500000.0,
+  "whole_bends": 328500,
+  "days_running": 17.5,
+  "note": "steady running, stops not counted. All samples of one joint can sit on one arm"
+ },
+ "broken_layer": {
+  "measure": "two thin leads of its own at each layer's ends, voltage over each layer WHILE it moves, 1000 readings a second, the largest and mean of every 1000 bends kept",
+  "why_moving": "a foil that is cracked almost right across closes again when it lies still and then hardly shows",
+  "source": {
+   "link": "https://ntrs.nasa.gov/citations/20210023847",
+   "what": "Analysis of a Dynamic Flexed Flat Cable Harness; the finding as the loom's owner read it there",
+   "opened_by": "loom's owner; here only its entry was opened"
+  },
+  "warmth": "each layer is compared with the middle value of its 17 neighbours, so warm air does not look like a crack",
+  "look": ">2 % above its neighbours: note it, take a reading every bend",
+  "broken": ">10 % above its neighbours at any moment of a bend, or the current stops",
+  "then": "the layer is bridged, the count noted, the sample runs on: how fast the second and third follow tells what a torn layer means in the leg",
+  "film": "before, once a day standing, and after: 500 V between the phases, at least 100 MOhm; the moving film can rub through before copper breaks",
+  "after": "two samples of each joint cut and looked at under a microscope: at both clamps' edges and in the middle of the ring"
+ },
+ "rule": {
+  "passed": "no broken layer and no film fault in any of the 8 samples of BOTH joints at 13.5 million steps: new ribbons every third year",
+  "failed": "interval = steps of the FIRST broken layer divided by 3 and by the strides of a year, rounded down to half years; below half a year the ribbon must be drawn anew",
+  "says": "8 of 8 whole at 3 times the life means: at least 97 of 100 ribbons last three years, said with 90 % certainty, if lives scatter as assumed (Weibull shape 2)",
+  "three_times_the_angle": "run until a layer breaks, or to the same count. Shows WHERE it breaks and how far away that is; without a single broken layer nobody knows the margin"
+ },
+ "not_tested": [
+  "sweat and grease on the film",
+  "a ribbon pinched by a wrong hand",
+  "knocks",
+  "wearers who walk more than 1.5 million strides a year"
+ ],
+ "assumed": [
+  "strides a year",
+  "Weibull shape",
+  "3 times",
+  "14 A on both joints",
+  "limits of 2 and 10 %"
+ ]
+}

@@ -1,0 +1,529 @@
+[
+ {
+  "cable": "brake_lead",
+  "move": "knee",
+  "length": 128.6,
+  "bundle_min": 7.59,
+  "ends_min": 5.14,
+  "gap": 0.35,
+  "stretch": 0.0,
+  "spare": 81.05,
+  "back": -18.8,
+  "at": {
+   "bundle_min": [
+    112
+   ],
+   "ends_min": [
+    0.0
+   ],
+   "gap": [
+    120,
+    -10.0,
+    -29.2,
+    283.3
+   ],
+   "spare": [
+    120
+   ]
+  },
+  "bundle_needs": 7.9,
+  "ends_need": 3.6,
+  "ok": false
+ },
+ {
+  "cable": "knee_enc",
+  "move": "knee",
+  "length": 86.6,
+  "bundle_min": 11.48,
+  "ends_min": 2.91,
+  "gap": -0.61,
+  "stretch": 0.11,
+  "spare": 25.37,
+  "back": -20.0,
+  "at": {
+   "bundle_min": [
+    0.0
+   ],
+   "ends_min": [
+    120
+   ],
+   "gap": [
+    120,
+    -17.6,
+    -20.6,
+    244.8
+   ],
+   "spare": [
+    120
+   ]
+  },
+  "bundle_needs": 8.5,
+  "ends_need": 2.4,
+  "ok": false
+ },
+ {
+  "cable": "thigh",
+  "move": "knee",
+  "length": 228.9,
+  "bundle_min": 7.56,
+  "ends_min": 3.8,
+  "gap": -1.41,
+  "stretch": 0.82,
+  "spare": 78.91,
+  "back": -124.7,
+  "at": {
+   "bundle_min": [
+    112
+   ],
+   "ends_min": [
+    88
+   ],
+   "gap": [
+    88,
+    -57.9,
+    34.8,
+    432.7
+   ],
+   "spare": [
+    24
+   ]
+  },
+  "bundle_needs": 7.1,
+  "ends_need": 2.7,
+  "ok": false
+ },
+ {
+  "cable": "load_cell",
+  "move": "ankle_down",
+  "length": 215.8,
+  "bundle_min": 11.36,
+  "ends_min": 4.4,
+  "gap": 0.35,
+  "stretch": 0.01,
+  "spare": 41.84,
+  "back": -31.6,
+  "at": {
+   "bundle_min": [
+    -4
+   ],
+   "ends_min": [
+    0
+   ],
+   "gap": [
+    -20,
+    4.6,
+    -31.0,
+    225.5
+   ],
+   "spare": [
+    0
+   ]
+  },
+  "bundle_needs": 6.3,
+  "ends_need": 2.4,
+  "ok": true
+ },
+ {
+  "cable": "load_cell",
+  "move": "ankle_up",
+  "length": 215.8,
+  "bundle_min": 12.39,
+  "ends_min": 4.4,
+  "gap": 0.35,
+  "stretch": 0.0,
+  "spare": 27.92,
+  "back": -31.7,
+  "at": {
+   "bundle_min": [
+    4
+   ],
+   "ends_min": [
+    0
+   ],
+   "gap": [
+    16,
+    -15.5,
+    -20.0,
+    168.5
+   ],
+   "spare": [
+    20
+   ]
+  },
+  "bundle_needs": 6.3,
+  "ends_need": 2.4,
+  "ok": true
+ },
+ {
+  "cable": "ankle_phase_1",
+  "move": "ankle_down",
+  "length": 53.6,
+  "bundle_min": 7.3,
+  "ends_min": 7.3,
+  "gap": 0.25,
+  "stretch": 0.01,
+  "spare": 13.84,
+  "back": 0.0,
+  "at": {
+   "bundle_min": [
+    -20
+   ],
+   "ends_min": [
+    -20
+   ],
+   "gap": [
+    0,
+    14.8,
+    -24.0,
+    227.1
+   ],
+   "spare": [
+    0
+   ]
+  },
+  "bundle_needs": 6.0,
+  "ends_need": 6.0,
+  "ok": true
+ },
+ {
+  "cable": "ankle_phase_1",
+  "move": "ankle_up",
+  "length": 53.6,
+  "bundle_min": 7.3,
+  "ends_min": 7.3,
+  "gap": 0.25,
+  "stretch": 0.01,
+  "spare": 12.4,
+  "back": 0.0,
+  "at": {
+   "bundle_min": [
+    16
+   ],
+   "ends_min": [
+    16
+   ],
+   "gap": [
+    0,
+    14.8,
+    -24.0,
+    227.1
+   ],
+   "spare": [
+    20
+   ]
+  },
+  "bundle_needs": 6.0,
+  "ends_need": 6.0,
+  "ok": true
+ },
+ {
+  "cable": "ankle_phase_2",
+  "move": "ankle_down",
+  "length": 43.0,
+  "bundle_min": 5.97,
+  "ends_min": 5.97,
+  "gap": -1.8,
+  "stretch": 0.66,
+  "spare": 15.27,
+  "back": 0.0,
+  "at": {
+   "bundle_min": [
+    0
+   ],
+   "ends_min": [
+    0
+   ],
+   "gap": [
+    0,
+    16.6,
+    -20.9,
+    229.9
+   ],
+   "spare": [
+    0
+   ]
+  },
+  "bundle_needs": 6.0,
+  "ends_need": 6.0,
+  "ok": false
+ },
+ {
+  "cable": "ankle_phase_2",
+  "move": "ankle_up",
+  "length": 43.0,
+  "bundle_min": 5.97,
+  "ends_min": 5.97,
+  "gap": -1.9,
+  "stretch": 1.22,
+  "spare": 13.39,
+  "back": 0.0,
+  "at": {
+   "bundle_min": [
+    0
+   ],
+   "ends_min": [
+    0
+   ],
+   "gap": [
+    20,
+    16.5,
+    -21.6,
+    229.0
+   ],
+   "spare": [
+    20
+   ]
+  },
+  "bundle_needs": 6.0,
+  "ends_need": 6.0,
+  "ok": false
+ },
+ {
+  "cable": "ankle_phase_3",
+  "move": "ankle_down",
+  "length": 40.7,
+  "bundle_min": 5.77,
+  "ends_min": 5.77,
+  "gap": -0.2,
+  "stretch": 0.56,
+  "spare": 9.35,
+  "back": 0.0,
+  "at": {
+   "bundle_min": [
+    0
+   ],
+   "ends_min": [
+    0
+   ],
+   "gap": [
+    0,
+    17.7,
+    -26.0,
+    219.6
+   ],
+   "spare": [
+    0
+   ]
+  },
+  "bundle_needs": 6.0,
+  "ends_need": 6.0,
+  "ok": false
+ },
+ {
+  "cable": "ankle_phase_3",
+  "move": "ankle_up",
+  "length": 40.7,
+  "bundle_min": 5.77,
+  "ends_min": 5.77,
+  "gap": -0.2,
+  "stretch": 0.17,
+  "spare": 7.31,
+  "back": 0.0,
+  "at": {
+   "bundle_min": [
+    0
+   ],
+   "ends_min": [
+    0
+   ],
+   "gap": [
+    0,
+    17.7,
+    -26.0,
+    219.6
+   ],
+   "spare": [
+    20
+   ]
+  },
+  "bundle_needs": 6.0,
+  "ends_need": 6.0,
+  "ok": false
+ },
+ {
+  "cable": "knee_phase_1",
+  "move": "knee",
+  "length": 106.3,
+  "bundle_min": 6.0,
+  "ends_min": 6.0,
+  "gap": -0.28,
+  "stretch": 0.6,
+  "spare": 54.14,
+  "back": -17.1,
+  "at": {
+   "bundle_min": [
+    24
+   ],
+   "ends_min": [
+    24
+   ],
+   "gap": [
+    32,
+    -4.1,
+    -30.7,
+    277.5
+   ],
+   "spare": [
+    56
+   ]
+  },
+  "bundle_needs": 6.0,
+  "ends_need": 6.0,
+  "ok": false
+ },
+ {
+  "cable": "knee_phase_2",
+  "move": "knee",
+  "length": 111.8,
+  "bundle_min": 3.86,
+  "ends_min": 3.86,
+  "gap": -1.95,
+  "stretch": 0.65,
+  "spare": 48.33,
+  "back": -17.1,
+  "at": {
+   "bundle_min": [
+    0.0
+   ],
+   "ends_min": [
+    0.0
+   ],
+   "gap": [
+    0.0,
+    27.5,
+    -30.1,
+    256.3
+   ],
+   "spare": [
+    56
+   ]
+  },
+  "bundle_needs": 6.0,
+  "ends_need": 6.0,
+  "ok": false
+ },
+ {
+  "cable": "knee_phase_3",
+  "move": "knee",
+  "length": 126.4,
+  "bundle_min": 4.59,
+  "ends_min": 4.59,
+  "gap": -1.17,
+  "stretch": 0.78,
+  "spare": 47.53,
+  "back": -19.0,
+  "at": {
+   "bundle_min": [
+    0.0
+   ],
+   "ends_min": [
+    0.0
+   ],
+   "gap": [
+    0.0,
+    23.6,
+    -33.1,
+    238.8
+   ],
+   "spare": [
+    56
+   ]
+  },
+  "bundle_needs": 6.0,
+  "ends_need": 6.0,
+  "ok": false
+ },
+ {
+  "cable": "ankle_enc",
+  "move": "ankle_down",
+  "length": 118.8,
+  "bundle_min": 4.54,
+  "ends_min": 3.06,
+  "gap": -0.82,
+  "stretch": 0.1,
+  "spare": 48.05,
+  "back": 0.0,
+  "at": {
+   "bundle_min": [
+    -4
+   ],
+   "ends_min": [
+    0
+   ],
+   "gap": [
+    -12,
+    20.1,
+    26.0,
+    212.9
+   ],
+   "spare": [
+    0
+   ]
+  },
+  "bundle_needs": 8.5,
+  "ends_need": 2.4,
+  "ok": false
+ },
+ {
+  "cable": "ankle_enc",
+  "move": "ankle_up",
+  "length": 118.8,
+  "bundle_min": 4.72,
+  "ends_min": 3.06,
+  "gap": -0.82,
+  "stretch": 0.16,
+  "spare": 46.59,
+  "back": 0.0,
+  "at": {
+   "bundle_min": [
+    4
+   ],
+   "ends_min": [
+    0
+   ],
+   "gap": [
+    8,
+    20.1,
+    26.0,
+    212.9
+   ],
+   "spare": [
+    20
+   ]
+  },
+  "bundle_needs": 8.5,
+  "ends_need": 2.4,
+  "ok": false
+ },
+ {
+  "cable": "release_sheath",
+  "move": "knee",
+  "length": 191.4,
+  "bundle_min": 9.57,
+  "ends_min": 9.57,
+  "gap": -0.2,
+  "stretch": 0.14,
+  "spare": 38.42,
+  "back": -61.2,
+  "at": {
+   "bundle_min": [
+    120
+   ],
+   "ends_min": [
+    120
+   ],
+   "gap": [
+    120,
+    -59.6,
+    22.4,
+    279.4
+   ],
+   "spare": [
+    56
+   ]
+  },
+  "bundle_needs": 9.0,
+  "ends_need": 9.0,
+  "ok": false
+ }
+]

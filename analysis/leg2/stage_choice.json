@@ -1,0 +1,813 @@
+{
+ "source": "https://github.com/mjbots/moteus/tree/5d9c6693123a68a71894b2b1acdaa12868313307",
+ "cap_deg": 15.8,
+ "losses_x": 1.45,
+ "wiring": "star-parallel",
+ "kg": 80,
+ "floor": {
+  "steps": 17,
+  "strides": 8.5
+ },
+ "rows": {
+  "a comb on its own plate, ankle": {
+   "on_60C": {
+    "level_W": 4.3,
+    "level": 85,
+    "fast_level": 92,
+    "stairs_W": 7.2,
+    "floors_3": 96,
+    "floors_10": 102,
+    "endless": 103,
+    "plate_after_10": 60,
+    "floors_to_68": 0.0
+   },
+   "plate_at_most": {
+    "level": 42,
+    "floors_10": 27
+   },
+   "area": {
+    "air 30 C": {
+     "cm2": null,
+     "g": null,
+     "level_W": 4.3,
+     "level": 55,
+     "fast_level": 61,
+     "stairs_W": 7.0,
+     "floors_3": 65,
+     "floors_10": 71,
+     "endless": 72,
+     "plate_after_10": 31,
+     "floors_to_68": 4.5
+    },
+    "air 40 C": {
+     "cm2": null,
+     "g": null,
+     "level_W": 4.3,
+     "level": 65,
+     "fast_level": 72,
+     "stairs_W": 7.1,
+     "floors_3": 76,
+     "floors_10": 81,
+     "endless": 83,
+     "plate_after_10": 41,
+     "floors_to_68": 0.8
+    }
+   }
+  },
+  "a comb on its own plate, knee": {
+   "on_60C": {
+    "level_W": 2.8,
+    "level": 78,
+    "fast_level": 83,
+    "stairs_W": 5.2,
+    "floors_3": 87,
+    "floors_10": 93,
+    "endless": 94,
+    "plate_after_10": 60,
+    "floors_to_68": 0.0
+   },
+   "plate_at_most": {
+    "level": 50,
+    "floors_10": 35
+   },
+   "area": {
+    "air 30 C": {
+     "cm2": 114,
+     "g": 46,
+     "level_W": 2.7,
+     "level": 52,
+     "fast_level": 58,
+     "stairs_W": 5.1,
+     "floors_3": 61,
+     "floors_10": 67,
+     "endless": 72,
+     "plate_after_10": 40,
+     "floors_to_68": null
+    },
+    "air 40 C": {
+     "cm2": null,
+     "g": null,
+     "level_W": 2.7,
+     "level": 58,
+     "fast_level": 63,
+     "stairs_W": 5.2,
+     "floors_3": 67,
+     "floors_10": 73,
+     "endless": 74,
+     "plate_after_10": 40,
+     "floors_to_68": 3.6
+    }
+   }
+  },
+  "c both faces, own plate, ankle": {
+   "on_60C": {
+    "level_W": 4.3,
+    "level": 77,
+    "fast_level": 81,
+    "stairs_W": 7.1,
+    "floors_3": 85,
+    "floors_10": 87,
+    "endless": 88,
+    "plate_after_10": 60,
+    "floors_to_68": 0.0
+   },
+   "plate_at_most": {
+    "level": 51,
+    "floors_10": 41
+   },
+   "area": {
+    "air 30 C": {
+     "cm2": 142,
+     "g": 58,
+     "level_W": 4.3,
+     "level": 55,
+     "fast_level": 62,
+     "stairs_W": 7.0,
+     "floors_3": 63,
+     "floors_10": 67,
+     "endless": 73,
+     "plate_after_10": 45,
+     "floors_to_68": null
+    },
+    "air 40 C": {
+     "cm2": 2552,
+     "g": 1034,
+     "level_W": 4.3,
+     "level": 57,
+     "fast_level": 61,
+     "stairs_W": 7.0,
+     "floors_3": 65,
+     "floors_10": 67,
+     "endless": 68,
+     "plate_after_10": 41,
+     "floors_to_68": null
+    }
+   }
+  },
+  "c both faces, own plate, knee": {
+   "on_60C": {
+    "level_W": 2.8,
+    "level": 71,
+    "fast_level": 74,
+    "stairs_W": 5.2,
+    "floors_3": 78,
+    "floors_10": 81,
+    "endless": 81,
+    "plate_after_10": 60,
+    "floors_to_68": 0.0
+   },
+   "plate_at_most": {
+    "level": 56,
+    "floors_10": 47
+   },
+   "area": {
+    "air 30 C": {
+     "cm2": 43,
+     "g": 18,
+     "level_W": 2.7,
+     "level": 54,
+     "fast_level": 61,
+     "stairs_W": 5.1,
+     "floors_3": 62,
+     "floors_10": 67,
+     "endless": 76,
+     "plate_after_10": 54,
+     "floors_to_68": null
+    },
+    "air 40 C": {
+     "cm2": 147,
+     "g": 59,
+     "level_W": 2.7,
+     "level": 57,
+     "fast_level": 62,
+     "stairs_W": 5.1,
+     "floors_3": 64,
+     "floors_10": 67,
+     "endless": 72,
+     "plate_after_10": 50,
+     "floors_to_68": null
+    }
+   }
+  },
+  "n1, bare, air 30": {
+   "ankle": {
+    "level_W": 4.2,
+    "stairs_W": 6.9,
+    "level": 80,
+    "fast_level": 95,
+    "floors_3": 86,
+    "floors_10": 97,
+    "endless": 110
+   },
+   "knee": {
+    "level_W": 2.7,
+    "stairs_W": 5.2,
+    "level": 61,
+    "fast_level": 69,
+    "floors_3": 68,
+    "floors_10": 78,
+    "endless": 91
+   }
+  },
+  "n1, bare, air 60": {
+   "ankle": {
+    "level_W": 4.2,
+    "stairs_W": 6.9,
+    "level": 110,
+    "fast_level": 125,
+    "floors_3": 116,
+    "floors_10": 127,
+    "endless": 140
+   },
+   "knee": {
+    "level_W": 2.7,
+    "stairs_W": 5.2,
+    "level": 91,
+    "fast_level": 99,
+    "floors_3": 98,
+    "floors_10": 108,
+    "endless": 121
+   }
+  },
+  "n1, his_spreader, air 30": {
+   "ankle": {
+    "level_W": 4.2,
+    "stairs_W": 6.9,
+    "level": 72,
+    "fast_level": 84,
+    "floors_3": 77,
+    "floors_10": 86,
+    "endless": 97
+   },
+   "knee": {
+    "level_W": 2.7,
+    "stairs_W": 5.2,
+    "level": 56,
+    "fast_level": 63,
+    "floors_3": 62,
+    "floors_10": 70,
+    "endless": 81
+   }
+  },
+  "n1, his_spreader, air 60": {
+   "ankle": {
+    "level_W": 4.2,
+    "stairs_W": 6.9,
+    "level": 102,
+    "fast_level": 114,
+    "floors_3": 107,
+    "floors_10": 116,
+    "endless": 127
+   },
+   "knee": {
+    "level_W": 2.7,
+    "stairs_W": 5.2,
+    "level": 86,
+    "fast_level": 93,
+    "floors_3": 92,
+    "floors_10": 100,
+    "endless": 111
+   }
+  },
+  "n1, fan_5v, air 30": {
+   "ankle": {
+    "level_W": 4.2,
+    "stairs_W": 6.9,
+    "level": 47,
+    "fast_level": 53,
+    "floors_3": 53,
+    "floors_10": 57,
+    "endless": 58
+   },
+   "knee": {
+    "level_W": 2.7,
+    "stairs_W": 5.2,
+    "level": 41,
+    "fast_level": 44,
+    "floors_3": 46,
+    "floors_10": 50,
+    "endless": 51
+   }
+  },
+  "n1, fan_5v, air 60": {
+   "ankle": {
+    "level_W": 4.2,
+    "stairs_W": 6.9,
+    "level": 77,
+    "fast_level": 83,
+    "floors_3": 83,
+    "floors_10": 87,
+    "endless": 88
+   },
+   "knee": {
+    "level_W": 2.7,
+    "stairs_W": 5.2,
+    "level": 71,
+    "fast_level": 74,
+    "floors_3": 76,
+    "floors_10": 80,
+    "endless": 81
+   }
+  },
+  "n1, strong_fan, air 30": {
+   "ankle": {
+    "level_W": 4.2,
+    "stairs_W": 6.9,
+    "level": 43,
+    "fast_level": 47,
+    "floors_3": 48,
+    "floors_10": 50,
+    "endless": 51
+   },
+   "knee": {
+    "level_W": 2.7,
+    "stairs_W": 5.2,
+    "level": 38,
+    "fast_level": 40,
+    "floors_3": 43,
+    "floors_10": 45,
+    "endless": 46
+   }
+  },
+  "n1, strong_fan, air 60": {
+   "ankle": {
+    "level_W": 4.2,
+    "stairs_W": 6.9,
+    "level": 73,
+    "fast_level": 77,
+    "floors_3": 78,
+    "floors_10": 80,
+    "endless": 81
+   },
+   "knee": {
+    "level_W": 2.7,
+    "stairs_W": 5.2,
+    "level": 68,
+    "fast_level": 70,
+    "floors_3": 73,
+    "floors_10": 75,
+    "endless": 76
+   }
+  },
+  "x1, bare, air 30": {
+   "ankle": {
+    "level_W": 3.3,
+    "stairs_W": 5.2,
+    "level": 57,
+    "fast_level": 64,
+    "floors_3": 60,
+    "floors_10": 66,
+    "endless": 72
+   },
+   "knee": {
+    "level_W": 2.2,
+    "stairs_W": 4.0,
+    "level": 48,
+    "fast_level": 52,
+    "floors_3": 51,
+    "floors_10": 56,
+    "endless": 63
+   }
+  },
+  "x1, bare, air 60": {
+   "ankle": {
+    "level_W": 3.3,
+    "stairs_W": 5.2,
+    "level": 87,
+    "fast_level": 94,
+    "floors_3": 90,
+    "floors_10": 96,
+    "endless": 102
+   },
+   "knee": {
+    "level_W": 2.2,
+    "stairs_W": 4.0,
+    "level": 78,
+    "fast_level": 82,
+    "floors_3": 81,
+    "floors_10": 86,
+    "endless": 93
+   }
+  },
+  "x1, his_spreader, air 30": {
+   "ankle": {
+    "level_W": 3.3,
+    "stairs_W": 5.2,
+    "level": 58,
+    "fast_level": 66,
+    "floors_3": 62,
+    "floors_10": 67,
+    "endless": 75
+   },
+   "knee": {
+    "level_W": 2.2,
+    "stairs_W": 4.0,
+    "level": 49,
+    "fast_level": 53,
+    "floors_3": 52,
+    "floors_10": 57,
+    "endless": 65
+   }
+  },
+  "x1, his_spreader, air 60": {
+   "ankle": {
+    "level_W": 3.3,
+    "stairs_W": 5.2,
+    "level": 88,
+    "fast_level": 96,
+    "floors_3": 92,
+    "floors_10": 97,
+    "endless": 105
+   },
+   "knee": {
+    "level_W": 2.2,
+    "stairs_W": 4.0,
+    "level": 79,
+    "fast_level": 83,
+    "floors_3": 82,
+    "floors_10": 87,
+    "endless": 95
+   }
+  },
+  "x1, fan_5v, air 30": {
+   "ankle": {
+    "level_W": 3.3,
+    "stairs_W": 5.2,
+    "level": 39,
+    "fast_level": 42,
+    "floors_3": 42,
+    "floors_10": 44,
+    "endless": 45
+   },
+   "knee": {
+    "level_W": 2.2,
+    "stairs_W": 4.0,
+    "level": 36,
+    "fast_level": 38,
+    "floors_3": 39,
+    "floors_10": 41,
+    "endless": 41
+   }
+  },
+  "x1, fan_5v, air 60": {
+   "ankle": {
+    "level_W": 3.3,
+    "stairs_W": 5.2,
+    "level": 69,
+    "fast_level": 72,
+    "floors_3": 72,
+    "floors_10": 74,
+    "endless": 75
+   },
+   "knee": {
+    "level_W": 2.2,
+    "stairs_W": 4.0,
+    "level": 66,
+    "fast_level": 68,
+    "floors_3": 69,
+    "floors_10": 71,
+    "endless": 71
+   }
+  },
+  "odrive_s1, bare, air 30": {
+   "ankle": {
+    "level_W": 3.3,
+    "stairs_W": 5.3,
+    "level": 52,
+    "fast_level": 57,
+    "floors_3": 53,
+    "floors_10": 56,
+    "endless": 65
+   },
+   "knee": {
+    "level_W": 2.3,
+    "stairs_W": 4.1,
+    "level": 45,
+    "fast_level": 48,
+    "floors_3": 46,
+    "floors_10": 49,
+    "endless": 57
+   }
+  },
+  "odrive_s1, bare, air 60": {
+   "ankle": {
+    "level_W": 3.3,
+    "stairs_W": 5.3,
+    "level": 82,
+    "fast_level": 87,
+    "floors_3": 83,
+    "floors_10": 86,
+    "endless": 95
+   },
+   "knee": {
+    "level_W": 2.3,
+    "stairs_W": 4.1,
+    "level": 75,
+    "fast_level": 78,
+    "floors_3": 76,
+    "floors_10": 79,
+    "endless": 87
+   }
+  },
+  "odrive_s1, his_spreader, air 30": {
+   "ankle": {
+    "level_W": 3.3,
+    "stairs_W": 5.3,
+    "level": 46,
+    "fast_level": 49,
+    "floors_3": 46,
+    "floors_10": 48,
+    "endless": 55
+   },
+   "knee": {
+    "level_W": 2.3,
+    "stairs_W": 4.1,
+    "level": 41,
+    "fast_level": 43,
+    "floors_3": 41,
+    "floors_10": 43,
+    "endless": 49
+   }
+  },
+  "odrive_s1, his_spreader, air 60": {
+   "ankle": {
+    "level_W": 3.3,
+    "stairs_W": 5.3,
+    "level": 76,
+    "fast_level": 79,
+    "floors_3": 76,
+    "floors_10": 78,
+    "endless": 85
+   },
+   "knee": {
+    "level_W": 2.3,
+    "stairs_W": 4.1,
+    "level": 71,
+    "fast_level": 73,
+    "floors_3": 71,
+    "floors_10": 73,
+    "endless": 79
+   }
+  },
+  "odrive_s1, fan_5v, air 30": {
+   "ankle": {
+    "level_W": 3.3,
+    "stairs_W": 5.3,
+    "level": 34,
+    "fast_level": 35,
+    "floors_3": 35,
+    "floors_10": 35,
+    "endless": 36
+   },
+   "knee": {
+    "level_W": 2.3,
+    "stairs_W": 4.1,
+    "level": 33,
+    "fast_level": 33,
+    "floors_3": 33,
+    "floors_10": 34,
+    "endless": 35
+   }
+  },
+  "odrive_s1, fan_5v, air 60": {
+   "ankle": {
+    "level_W": 3.3,
+    "stairs_W": 5.3,
+    "level": 64,
+    "fast_level": 65,
+    "floors_3": 65,
+    "floors_10": 65,
+    "endless": 66
+   },
+   "knee": {
+    "level_W": 2.3,
+    "stairs_W": 4.1,
+    "level": 63,
+    "fast_level": 63,
+    "floors_3": 63,
+    "floors_10": 64,
+    "endless": 65
+   }
+  },
+  "odrive_pro, bare, air 30": {
+   "ankle": {
+    "level_W": 4.7,
+    "stairs_W": 6.8,
+    "level": 61,
+    "fast_level": 68,
+    "floors_3": 63,
+    "floors_10": 67,
+    "endless": 76
+   },
+   "knee": {
+    "level_W": 3.5,
+    "stairs_W": 5.5,
+    "level": 53,
+    "fast_level": 57,
+    "floors_3": 55,
+    "floors_10": 59,
+    "endless": 67
+   }
+  },
+  "odrive_pro, bare, air 60": {
+   "ankle": {
+    "level_W": 4.7,
+    "stairs_W": 6.8,
+    "level": 91,
+    "fast_level": 98,
+    "floors_3": 93,
+    "floors_10": 97,
+    "endless": 106
+   },
+   "knee": {
+    "level_W": 3.5,
+    "stairs_W": 5.5,
+    "level": 83,
+    "fast_level": 87,
+    "floors_3": 85,
+    "floors_10": 89,
+    "endless": 97
+   }
+  },
+  "odrive_pro, his_spreader, air 30": {
+   "ankle": {
+    "level_W": 4.7,
+    "stairs_W": 6.8,
+    "level": 55,
+    "fast_level": 60,
+    "floors_3": 56,
+    "floors_10": 58,
+    "endless": 67
+   },
+   "knee": {
+    "level_W": 3.5,
+    "stairs_W": 5.5,
+    "level": 49,
+    "fast_level": 52,
+    "floors_3": 50,
+    "floors_10": 51,
+    "endless": 60
+   }
+  },
+  "odrive_pro, his_spreader, air 60": {
+   "ankle": {
+    "level_W": 4.7,
+    "stairs_W": 6.8,
+    "level": 85,
+    "fast_level": 90,
+    "floors_3": 86,
+    "floors_10": 88,
+    "endless": 97
+   },
+   "knee": {
+    "level_W": 3.5,
+    "stairs_W": 5.5,
+    "level": 79,
+    "fast_level": 82,
+    "floors_3": 80,
+    "floors_10": 81,
+    "endless": 90
+   }
+  },
+  "odrive_pro, fan_5v, air 30": {
+   "ankle": {
+    "level_W": 4.7,
+    "stairs_W": 6.8,
+    "level": 37,
+    "fast_level": 38,
+    "floors_3": 38,
+    "floors_10": 39,
+    "endless": 40
+   },
+   "knee": {
+    "level_W": 3.5,
+    "stairs_W": 5.5,
+    "level": 35,
+    "fast_level": 36,
+    "floors_3": 36,
+    "floors_10": 37,
+    "endless": 38
+   }
+  },
+  "odrive_pro, fan_5v, air 60": {
+   "ankle": {
+    "level_W": 4.7,
+    "stairs_W": 6.8,
+    "level": 67,
+    "fast_level": 68,
+    "floors_3": 68,
+    "floors_10": 69,
+    "endless": 70
+   },
+   "knee": {
+    "level_W": 3.5,
+    "stairs_W": 5.5,
+    "level": 65,
+    "fast_level": 66,
+    "floors_3": 66,
+    "floors_10": 67,
+    "endless": 68
+   }
+  }
+ },
+ "temperatures_as_asked_80kg": {
+  "1.0": {
+   "ankle": {
+    "level_W": 3.0,
+    "level": 77,
+    "fast_level": 82,
+    "stairs_W": 4.9,
+    "floors_3": 84,
+    "floors_10": 88,
+    "endless": 89,
+    "plate_after_10": 60,
+    "floors_to_68": 0.0
+   },
+   "knee": {
+    "level_W": 1.9,
+    "level": 72,
+    "fast_level": 76,
+    "stairs_W": 3.6,
+    "floors_3": 78,
+    "floors_10": 82,
+    "endless": 83,
+    "plate_after_10": 60,
+    "floors_to_68": 0.0
+   }
+  },
+  "1.45": {
+   "ankle": {
+    "level_W": 4.3,
+    "level": 85,
+    "fast_level": 92,
+    "stairs_W": 7.2,
+    "floors_3": 96,
+    "floors_10": 102,
+    "endless": 103,
+    "plate_after_10": 60,
+    "floors_to_68": 0.0
+   },
+   "knee": {
+    "level_W": 2.8,
+    "level": 78,
+    "fast_level": 83,
+    "stairs_W": 5.2,
+    "floors_3": 87,
+    "floors_10": 93,
+    "endless": 94,
+    "plate_after_10": 60,
+    "floors_to_68": 0.0
+   }
+  }
+ },
+ "temperatures_as_asked_100kg": {
+  "1.0": {
+   "ankle": {
+    "level_W": 4.5,
+    "level": 86,
+    "fast_level": 85,
+    "stairs_W": 5.4,
+    "floors_3": 90,
+    "floors_10": 92,
+    "endless": 92,
+    "plate_after_10": 60,
+    "floors_to_68": 0.0
+   },
+   "knee": {
+    "level_W": 2.3,
+    "level": 75,
+    "fast_level": 80,
+    "stairs_W": 4.8,
+    "floors_3": 84,
+    "floors_10": 90,
+    "endless": 91,
+    "plate_after_10": 60,
+    "floors_to_68": 0.0
+   }
+  },
+  "1.45": {
+   "ankle": {
+    "level_W": 6.6,
+    "level": 99,
+    "fast_level": 97,
+    "stairs_W": 7.9,
+    "floors_3": 103,
+    "floors_10": 106,
+    "endless": 107,
+    "plate_after_10": 60,
+    "floors_to_68": 0.0
+   },
+   "knee": {
+    "level_W": 3.3,
+    "level": 81,
+    "fast_level": 89,
+    "stairs_W": 7.0,
+    "floors_3": 95,
+    "floors_10": 104,
+    "endless": 106,
+    "plate_after_10": 60,
+    "floors_to_68": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,2426 @@
+{
+ "kinds": {
+  "frame": {
+   "does": "Carries the body from the soft inner socket to the metal below.",
+   "without": "The stump stands on the bolt heads of the load cell; no weight can be put on the leg.",
+   "made": [
+    "carbon fabric and epoxy; see making/laminate.json",
+    "layers pulled over the inner socket on the cast, metal anchor between them",
+    "resin drawn in under vacuum film, cured warm",
+    "cut free from the cast, window and brim trimmed, edge ground round and sealed",
+    "wall thickness by gauge, tap test for hollow places, load test before a person stands on it"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "shape drawn round the stand-in thigh of person/; a real one is taken from a cast or a scan",
+    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10342716/"
+   },
+   "mass_g": null,
+   "looks": "Black carbon under clear resin: the braid shows as a diamond pattern that follows the shape; not drawn in the solid. Glossy but not flat: the peel of the bag leaves soft waves. Window and brim are cut and sanded: there the plies show as thin grey lines in the 3.2 mm edge, rounded and sealed with resin.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "inner_socket": {
+   "does": "Soft wall that seals on the skin side and gives where the bones are.",
+   "without": "The hard edge of the frame rubs the thigh open within an hour.",
+   "made": [
+    "silicone or soft thermoplastic sheet",
+    "heated and drawn over the cast by vacuum",
+    "trimmed above the frame edge",
+    "holds vacuum for a minute"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "soft plastic 1.2 to 2 thick; not a ring in a groove: the stump presses it outwards against the frame, no squeeze of its own; assumed",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Smoky, slightly see-through soft plastic, satin; drawn thinner over curves; edge cut, rolled over and buffed.",
+   "squeezed": {
+    "not": "a soft wall, no ring in a groove: the stump presses it out against the frame"
+   },
+   "supply": {
+    "as": "made"
+   }
+  },
+  "liner_gel": {
+   "does": "Gel sleeve on the skin: spreads pressure and shear.",
+   "without": "Blisters; the socket slips at every step.",
+   "made": [
+    "bought in sizes, or cast from two-part silicone",
+    "mixed, air drawn out",
+    "moulded, cured",
+    "stretched and looked at for tears"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "3.4 thick as drawn, no groove; bought smaller than the limb and rolled on, so it is stretched 5 to 15 per cent round and gets thinner by the same share; assumed, no size table of a maker opened",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Skin-like silicone, slightly sticky sheen, soft reflections; faint parting line up one side, not drawn.",
+   "squeezed": {
+    "not": "rolled onto the skin and stretched, no groove; its four lips do the sealing"
+   },
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "liner_textile": {
+   "does": "Slippery outer face of the liner.",
+   "without": "The liner sticks to the socket and rolls up while putting it on.",
+   "made": [
+    "nylon and elastane yarn",
+    "knitted as a tube",
+    "bonded to the gel in the mould",
+    "pull test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine grey knit, loops visible close by, slightly fuzzy; stretched lines over the limb.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "collar": {
+   "does": "Grips the pyramid of the knee and lets the leg be tilted.",
+   "without": "Socket and knee are not joined.",
+   "made": [
+    "7075-T6 bar",
+    "turned, inside cone milled",
+    "slit sawn, four M8 threads cut",
+    "black anodise",
+    "thread gauges, crack test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Milled, blasted, black anodised; cutter steps faint inside the slit; edges broken. Bore for the pyramid finer and polished in patches.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "set_screw": {
+   "does": "Four screws press on the four faces of the pyramid: turn one out and its opposite in, and the leg tilts.",
+   "without": "One loose: the socket knocks and tilts to that side. Two opposite ones loose: the leg comes off.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, cup point formed, thread rolled",
+    "hardened",
+    "thread gauge"
+   ],
+   "size": {
+    "from": "published",
+    "note": "M8 in the lengths 10, 12, 14 and 16 are what one maker of prosthetic knees lists, tightened to 15 Nm at most",
+    "link": "https://spa-prod-commerce.cep.ottobock.com/medias/4769996.pdf?context=bWFzdGVyfHJvb3R8MjU5MzkzMXxhcHBsaWNhdGlvbi9wZGZ8aGIxL2hlOC85MTYwOTUyMTg0ODYyLnBkZnwyMDY0ZTNkZTRmODY0MzczZGE2ODE4NWViZDMxOTk4NGM2ZTEyZGUzZTdlODkyZGI2ODAxNjA4MDFmNmI1NTVh&attachment=true"
+   },
+   "mass_g": null,
+   "looks": "Bare steel, bright; cup point with a sharp ring, thread rolled smooth.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "set_paint": {
+   "does": "Shows at a glance whether one of the four screws that carry the whole wearer has turned.",
+   "without": "A screw creeps back for weeks and nobody looks, until the socket knocks or comes off.",
+   "made": [
+    "bought",
+    "paint for marking screws, a tube with a fine nozzle",
+    "drawn on by hand",
+    "dries in the air",
+    "looked at every week: roll the cuff up, all four lines whole; a broken line means fifteen newton metres again and a new line, twice in a month means the workshop"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "about 1 wide, .3 thick; a workshop could",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Orange paint, slightly raised and soft at the edges, one narrow line from the screw onto the collar.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "pinch_bolt": {
+   "does": "Closes the collar on the spigot of the load cell.",
+   "without": "The foot turns out by itself during a step.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dull black with a thin film of oil; forged head with a soft rounded rim, sharp hexagon with a small burr at its mouth, rolled thread smooth and slightly shiny on its crests.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "pinch_washer": {
+   "does": "Spreads the head of the pinch bolt.",
+   "without": "The head eats into the aluminium and the clamp goes slack.",
+   "made": [
+    "bought",
+    "steel strip",
+    "stamped, tumbled",
+    "black oxide",
+    "micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Punched and blacked: one edge slightly rolled over, the other with a fine break line.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "load_cell": {
+   "does": "Four thin beams that bend a little under the body: the leg weighs its wearer.",
+   "without": "The leg does not know whether the foot is on the ground: it has to stay in its safe state.",
+   "made": [
+    "17-4PH stainless bar, hardened to H900",
+    "turned",
+    "four beams cut by wire erosion",
+    "bare metal, beam faces ground for the gauges",
+    "known weights hung on it, six directions"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "beams 12 wide, 3.6 high, 8.1 long: by a closed formula they hold 1.5 times the 4480 N test push and begin to yield at 2.5 times the repeated walking test; 1170 MPa for the steel is from memory. No mesh was solved (making/recount/9.py)",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dull bare stainless steel, milled pockets with straight cutter lines; four thin bending beams with a finer finish where the gauges are glued.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "cell_screw": {
+   "does": "Bolts the load cell to the adapter.",
+   "without": "With several missing one beam carries too much: the scale lies, later the beam cracks.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dull black with a thin film of oil; forged head with a soft rounded rim, sharp hexagon with a small burr at its mouth, rolled thread smooth and slightly shiny on its crests.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "strain_gauge": {
+   "does": "Metal film that changes its resistance as the beam stretches.",
+   "without": "That bridge is out of balance; the weight reading jumps.",
+   "made": [
+    "bought",
+    "constantan foil on polyimide",
+    "rolled, etched to a grid",
+    "trimmed to its resistance",
+    "resistance measured after gluing"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Amber film with a silver zigzag, clear glue squeezed out at its rim.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "cell_board": {
+   "does": "Carries the amplifiers.",
+   "without": "No weight signal.",
+   "made": [
+    "bought",
+    "glass cloth and epoxy with copper",
+    "drilled, plated, etched",
+    "routed to a ring",
+    "electrical test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dark solder mask, satin; pale routed edge with the glass cloth showing.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "cell_chip": {
+   "does": "Makes a readable number out of a thousandth of a volt.",
+   "without": "That bridge is silent.",
+   "made": [
+    "bought",
+    "silicon wafer",
+    "patterned, sawn, packed in resin",
+    "soldered in the oven",
+    "optical inspection"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt black epoxy with a laser-grey number and a dot at pin 1, not drawn; bright tin at its feet.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "cell_cap": {
+   "does": "Keeps the supply quiet.",
+   "without": "Noise in the weight signal.",
+   "made": [
+    "bought",
+    "ceramic tape and nickel ink",
+    "stacked, pressed, cut, fired",
+    "ends dipped",
+    "electrical test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Tan ceramic, bright tinned ends in small fillets of solder.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "cell_lid": {
+   "does": "Keeps sweat off the board.",
+   "without": "Salt creeps under the chips; the weight drifts, months later.",
+   "made": [
+    "6061 sheet 0.6",
+    "stamped or turned",
+    "black anodise",
+    "bonded all round with silicone, looked at"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Turned from thin plate, black anodised; lines round it; a thin bead of silicone at the rim.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "cell_oring": {
+   "does": "Seals the spigot in the collar.",
+   "without": "Sweat gets into the clamp and it seizes.",
+   "made": [
+    "bought",
+    "rubber cord",
+    "moulded",
+    "flash removed",
+    "size on a cone"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "free: 1.5 cord, 31.5 bore; the groove leaves 1.2: squeezed 0.3, 20 per cent; the squeeze of 10 to 30 per cent usual for a ring that does not move is from memory, no handbook could be opened",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt black rubber, smooth, with a hair-thin parting line round it, not drawn; a wet gleam of grease.",
+   "squeezed": {
+    "free": 1.5,
+    "gap": 1.2,
+    "mm": 0.3,
+    "percent": 20,
+    "by": "our own choice; NASA SP-8119 table V, opened by the drives' owner, gives 16.5 to 26 % for resting rings of 1.78 cord",
+    "between": [
+     "socket/load_cell",
+     "socket/collar"
+    ]
+   },
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "rot_adapter": {
+   "does": "Lets the foot be turned in or out, with a scale to read.",
+   "without": "The load cell has nothing to bolt to.",
+   "made": [
+    "7075-T6 bar",
+    "turned, countersinks and threads",
+    "scale engraved",
+    "black anodise",
+    "thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Turned, black anodised, satin with fine lines round it; scale and KN-0305 cut through the black, so they show bare silver. Countersinks bright from the screws.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "anchor_screw": {
+   "does": "Four screws that carry the whole leg into the laminate.",
+   "without": "With one missing the others carry a third more; with all missing the leg falls off.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "head turned down to 10.0 across, the drawn hole is sunk for that (the standard M6 has at least 11.34); go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dull black with a thin film of oil; forged head with a soft rounded rim, sharp hexagon with a small burr at its mouth, rolled thread smooth and slightly shiny on its crests.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "scale_mark": {
+   "does": "Shows the angle set.",
+   "without": "The setting cannot be repeated after taking apart.",
+   "made": [
+    "brass strip",
+    "sawn, filed",
+    "polished",
+    "looked at against the scale"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Brass, yellow, filed to a point, fine scratches along it.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "center_bush": {
+   "does": "Centres the adapter under the anchor.",
+   "without": "The leg sits half a millimetre to one side; no harm felt.",
+   "made": [
+    "tin bronze bar",
+    "turned",
+    "reamed",
+    "plug gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Turned bronze, fine lines round it; edges broken.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "cuff": {
+   "does": "Covers the neck between knee and socket, so that cloth and rain stay off the set screws and the load cell.",
+   "without": "Trousers catch on the screw heads and wear through; the leg works.",
+   "made": [
+    "polyamide and elastane yarn",
+    "knitted as a tube, wider at the top, three ribs knitted looser so that it folds there",
+    "hems turned in and doubled",
+    "washed, pulled over a form of the neck: it must slide up with two fingers and stay down by itself"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dark grey knit, matt; ribbed hems doubled at both ends, three unequal soft folds. Loops are not in the solid.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "anchor": {
+   "does": "Star of titanium laminated into the end of the frame.",
+   "without": "Screws in bare laminate pull out under the first hard step.",
+   "made": [
+    "Ti-6Al-4V plate",
+    "milled, with four posts tapped blind so that the screws bite 7 deep",
+    "arms bent to the cast",
+    "blasted so that resin holds",
+    "thread gauge, crack test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Titanium, warm grey, blasted rough where the resin must grip; 28 R and the words DRAWING ONLY cut 0.3 deep. Mostly hidden in the laminate.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "arm_rivet": {
+   "does": "Pins the arm to the laminate, should the resin let go.",
+   "without": "Nothing at first. If the bond cracks, the anchor starts to turn and creak.",
+   "made": [
+    "bought",
+    "steel wire",
+    "headed",
+    "hole drilled through laminate and arm together",
+    "set with a press; looked at for crushed fibre"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "flex": {
+    "how": "stays bent",
+    "mm": 0.85
+   },
+   "looks": "Dull black domed head with a faint ring from the setting tool; the resin round it is slightly dented.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "distal_filler": {
+   "does": "Fills the round end so that the layers lie on something flat.",
+   "without": "The laminate sags into the hollow, resin collects there and cracks.",
+   "made": [
+    "two-part polyurethane",
+    "mixed and poured on the end of the cast",
+    "sanded to shape",
+    "looked at for holes"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Cream foam with fine open pores where it was cut and sanded.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "seal_1": {
+   "does": "One of four soft lips on the liner that hold the vacuum.",
+   "without": "The socket still holds on the other three, a little less well; with none it drops off in the swing.",
+   "made": [
+    "silicone, two parts",
+    "moulded onto the liner",
+    "flash trimmed",
+    "vacuum held for a minute"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "free: the lip stands 2.0 out of the liner; room to the inner socket as drawn 1.3; laid over and squeezed 0.7, 35 per cent; all assumed, no drawing of a maker opened. Both faces it seals between are soft (liner and inner socket)",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Smooth silicone lip, satin, thin and slightly see-through at its edge.",
+   "squeezed": {
+    "not": "a lip between two soft walls, liner and inner socket: laid over 0.7 of 2.0, assumed"
+   },
+   "supply": {
+    "as": "made"
+   }
+  },
+  "seal_2": {
+   "does": "One of four soft lips on the liner that hold the vacuum.",
+   "without": "The socket still holds on the other three, a little less well; with none it drops off in the swing.",
+   "made": [
+    "silicone, two parts",
+    "moulded onto the liner",
+    "flash trimmed",
+    "vacuum held for a minute"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "free: the lip stands 2.0 out of the liner; room to the inner socket as drawn 1.3; laid over and squeezed 0.7, 35 per cent; all assumed, no drawing of a maker opened. Both faces it seals between are soft (liner and inner socket)",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "As the lip above it.",
+   "squeezed": {
+    "not": "a lip between two soft walls, liner and inner socket: laid over 0.7 of 2.0, assumed"
+   },
+   "supply": {
+    "as": "made"
+   }
+  },
+  "seal_3": {
+   "does": "One of four soft lips on the liner that hold the vacuum.",
+   "without": "The socket still holds on the other three, a little less well; with none it drops off in the swing.",
+   "made": [
+    "silicone, two parts",
+    "moulded onto the liner",
+    "flash trimmed",
+    "vacuum held for a minute"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "free: the lip stands 2.0 out of the liner; room to the inner socket as drawn 1.3; laid over and squeezed 0.7, 35 per cent; all assumed, no drawing of a maker opened. Both faces it seals between are soft (liner and inner socket)",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "As the lip above it.",
+   "squeezed": {
+    "not": "a lip between two soft walls, liner and inner socket: laid over 0.7 of 2.0, assumed"
+   },
+   "supply": {
+    "as": "made"
+   }
+  },
+  "seal_4": {
+   "does": "One of four soft lips on the liner that hold the vacuum.",
+   "without": "The socket still holds on the other three, a little less well; with none it drops off in the swing.",
+   "made": [
+    "silicone, two parts",
+    "moulded onto the liner",
+    "flash trimmed",
+    "vacuum held for a minute"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "free: the lip stands 2.0 out of the liner; room to the inner socket as drawn 1.3; laid over and squeezed 0.7, 35 per cent; all assumed, no drawing of a maker opened. Both faces it seals between are soft (liner and inner socket)",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "As the lip above it.",
+   "squeezed": {
+    "not": "a lip between two soft walls, liner and inner socket: laid over 0.7 of 2.0, assumed"
+   },
+   "supply": {
+    "as": "made"
+   }
+  },
+  "liner_cap": {
+   "does": "Hard end of the liner, a place to pull and to guide it.",
+   "without": "The gel end folds under when the stump slides in.",
+   "made": [
+    "6061 bar",
+    "turned, hexagon socket",
+    "clear anodise",
+    "moulded into the gel; pull test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Turned aluminium, bare; fine lines run in a flat spiral to the middle.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "valve_pad": {
+   "does": "Flat place in the curved wall for the valve to seal on.",
+   "without": "The valve leaks along its rim.",
+   "made": [
+    "carbon offcut, same as the frame",
+    "cut, laid in with the outer layers",
+    "faced flat with a mill",
+    "straight edge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Flat spot in the laminate, milled: rings of cut plies show like contour lines, sealed with resin.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "valve_body": {
+   "does": "Holds the valve in the wall.",
+   "without": "A hole in the socket: no vacuum, the leg falls off in the swing.",
+   "made": [
+    "bought",
+    "granules",
+    "injection moulded",
+    "thread gauge and leak test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Injection moulded black, fine matt grain; a hair-thin parting line and a small gate mark, not drawn.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "valve_ring": {
+   "does": "Draws the valve body tight on its O-ring.",
+   "without": "The valve wobbles and leaks.",
+   "made": [
+    "bought",
+    "granules",
+    "injection moulded",
+    "thread gauge and leak test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Injection moulded black, fine matt grain; a hair-thin parting line and a small gate mark, not drawn.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "valve_oring": {
+   "does": "Seals the valve on the outside.",
+   "without": "The socket slowly loses its vacuum.",
+   "made": [
+    "bought",
+    "rubber cord",
+    "moulded",
+    "flash removed",
+    "size on a cone"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "free: 1.2 cord, 24 bore; the ring leaves 1.0 when screwed home: squeezed 0.2, 17 per cent; the squeeze of 10 to 30 per cent usual for a ring that does not move is from memory, no handbook could be opened",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Orange rubber, smooth, hair-thin parting line.",
+   "squeezed": {
+    "free": 1.2,
+    "gap": 1.0,
+    "mm": 0.2,
+    "percent": 17,
+    "by": "our own choice; NASA SP-8119 table V, opened by the drives' owner, gives 16.5 to 26 % for resting rings of 1.78 cord",
+    "between": [
+     "socket/valve_ring",
+     "socket/valve_pad"
+    ]
+   },
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "valve_washer": {
+   "does": "Seals the valve on the inside.",
+   "without": "The socket slowly loses its vacuum.",
+   "made": [
+    "bought",
+    "rubber sheet",
+    "punched",
+    "none",
+    "thickness"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "free 1.2 thick; the nut leaves 0.9 when it is hand tight: squeezed 0.3, 25 per cent; assumed. On one side lies the soft inner socket, on the other the nut",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Black rubber, punched: faces smooth, edge matt.",
+   "squeezed": {
+    "not": "squeezed 0.3 of 1.2, but against the soft inner socket on one side"
+   },
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "valve_nut": {
+   "does": "Holds the valve from inside.",
+   "without": "The body can be pulled out with a finger.",
+   "made": [
+    "bought",
+    "granules",
+    "injection moulded",
+    "thread gauge and leak test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Off-white nylon, moulded; small flash line on the hexagon.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "valve_seat": {
+   "does": "Smooth edge for the membrane.",
+   "without": "Air leaks back at each step.",
+   "made": [
+    "brass bar",
+    "turned",
+    "edge lapped",
+    "leak test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Turned brass; the sealing edge polished to a thin bright ring.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "valve_membrane": {
+   "does": "Lets air out and none in: each step pushes the last air out.",
+   "without": "No vacuum builds; the wearer pistons in the socket.",
+   "made": [
+    "silicone sheet 0.5",
+    "punched",
+    "none",
+    "leak test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "0.6 thick; no groove and not squeezed: it lies on its brass seat, 0.05 free as drawn, and the vacuum behind it pulls it shut; assumed",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Clear milky silicone, thin, cut edge.",
+   "squeezed": {
+    "not": "a flap, not a ring: it lies free on its brass seat and the vacuum pulls it shut"
+   },
+   "supply": {
+    "as": "made"
+   }
+  },
+  "valve_stem": {
+   "does": "Lifts the membrane when the button is pressed.",
+   "without": "The vacuum cannot be let go: the leg will not come off.",
+   "made": [
+    "steel wire",
+    "ground",
+    "end rounded",
+    "micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Ground: bright, with fine lines running round it that break the light into a narrow streak; edges broken 0.2.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "valve_spring": {
+   "does": "Brings the button back.",
+   "without": "The button stays in and the valve stays open.",
+   "made": [
+    "bought",
+    "spring wire",
+    "coiled",
+    "tempered, ends ground",
+    "force at one length"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Bright drawn wire, faint die lines along it, ends ground flat.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "valve_button": {
+   "does": "What the finger presses to take the leg off.",
+   "without": "No way to let the air in but a tool.",
+   "made": [
+    "bought",
+    "granules",
+    "injection moulded",
+    "thread gauge and leak test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Injection moulded black, fine matt grain; a hair-thin parting line and a small gate mark, not drawn. Its top rubbed shiny by the thumb.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "valve_filter": {
+   "does": "Keeps lint out of the valve.",
+   "without": "A hair under the membrane, and the vacuum is gone.",
+   "made": [
+    "bronze powder",
+    "pressed",
+    "sintered",
+    "air flow"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Sintered bronze: hundreds of tiny balls, dull gold.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "valve_clip": {
+   "does": "Keeps the button in.",
+   "without": "The spring throws the button out.",
+   "made": [
+    "bought",
+    "spring steel",
+    "stamped",
+    "hardened",
+    "snaps into its groove"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "flex": {
+    "how": "springs",
+    "mm": 0.75
+   },
+   "looks": "Dull black, punched, one rounded and one sharp edge.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "lace": {
+   "does": "Pulls the pad onto the thigh.",
+   "without": "The socket cannot be tightened when the thigh gets thinner over the day.",
+   "made": [
+    "steel wires, nylon",
+    "stranded, nylon pressed over",
+    "cut, ends melted",
+    "pull test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Tight black braid, slight sheen, a herringbone up its length; darker and flatter where it slides.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "lace_cover": {
+   "does": "Keeps lace and trousers apart.",
+   "without": "Cloth gets caught in the lace.",
+   "made": [
+    "nylon powder",
+    "laser sintered or moulded",
+    "smoothed, dyed black",
+    "fits without gaps by eye"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Injection moulded black, fine matt grain; a hair-thin parting line and a small gate mark, not drawn. Grooves for the lace polished by it.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "cover_screw": {
+   "does": "Holds the cover.",
+   "without": "The cover lifts and rattles.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dull black with a thin film of oil; forged head with a soft rounded rim, sharp hexagon with a small burr at its mouth, rolled thread smooth and slightly shiny on its crests.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "pad": {
+   "does": "Spreads the pull of the lace.",
+   "without": "The lace cuts a line into the inner socket and the skin.",
+   "made": [
+    "carbon offcut",
+    "laid up on the cast, cured",
+    "trimmed, edge rounded",
+    "fits the cast without rocking"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "How much it takes up: the lace can pull the pad about 6 mm inwards, until the lace runs straight between the edges of the window (window 66 round the thigh at the pad, radius 80). That takes about 19 mm of lace, a quarter turn of the dial, nine clicks. Over the pad it is some 40 ml, about one part in seventy of a thigh in this socket: enough for a slack afternoon, no more. After six clicks a sock goes on over the liner and the dial starts at nought again; if two socks are not enough, the socket is remade. The six clicks are our rule; no wearer has tried it",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Carbon laminate, glossy face; edge sanded so that the plies show as fine lines.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "dial_base": {
+   "does": "Housing of the lace winder.",
+   "without": "The dial has nothing to stand on.",
+   "made": [
+    "bought",
+    "granules",
+    "injection moulded",
+    "thread gauge and leak test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Injection moulded black, fine matt grain; a hair-thin parting line and a small gate mark, not drawn.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "dial_ratchet": {
+   "does": "Inner teeth the pawl clicks into.",
+   "without": "The lace slips back as soon as the hand lets go.",
+   "made": [
+    "bought",
+    "granules",
+    "injection moulded",
+    "thread gauge and leak test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "White nylon, moulded; teeth with slightly soft tips.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "dial_spool": {
+   "does": "Winds the lace.",
+   "without": "Turning the dial does nothing.",
+   "made": [
+    "aluminium bar",
+    "turned, holes drilled",
+    "clear anodise",
+    "runs true"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Bare turned aluminium, fine lines round it; lace holes with rounded rims.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "dial_pawl": {
+   "does": "Clicks from tooth to tooth and holds.",
+   "without": "The lace slips back.",
+   "made": [
+    "spring steel strip",
+    "stamped, bent",
+    "hardened",
+    "force"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Spring steel, blue-grey, punched edges.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "dial_knob": {
+   "does": "What the hand turns.",
+   "without": "The socket cannot be tightened by hand.",
+   "made": [
+    "rubber over a nylon core",
+    "moulded",
+    "flash trimmed",
+    "torque by hand"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt black rubber with thirty grips, slightly dusty; the crests go shiny with use.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "dial_cap": {
+   "does": "Closes the dial and says which way to turn.",
+   "without": "The screw is open to dirt.",
+   "made": [
+    "6061 bar",
+    "turned, engraved",
+    "black anodise",
+    "looked at"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Turned, black anodised; arrow, TIGHTER, LOOSER and KN-0317 cut 0.15 to 0.2 deep through the black, bare silver.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "dial_screw": {
+   "does": "Holds the dial together.",
+   "without": "The dial comes off in the hand and the lace runs free.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dull black with a thin film of oil; forged head with a soft rounded rim, sharp hexagon with a small burr at its mouth, rolled thread smooth and slightly shiny on its crests.",
+   "supply": {
+    "as": "bought"
+   }
+  }
+ },
+ "steps": [
+  {
+   "id": "socket.010",
+   "bench": "socket laminate",
+   "add": [
+    "socket/inner_socket"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "drawn warm over the cast by vacuum",
+   "torque_Nm": null,
+   "why": "the frame is laid up on it, so that the two fit",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10342716/"
+  },
+  {
+   "id": "socket.011",
+   "bench": "socket laminate",
+   "add": [
+    "socket/distal_filler"
+   ],
+   "way": "poured",
+   "because": "foam is mixed and poured on the end into a collar of film as its mould, then sanded and drilled 10.7 where the four posts of the anchor go",
+   "hand": "sanding block, drill and the anchor as a jig",
+   "torque_Nm": null,
+   "why": "gives the anchor a flat bed",
+   "source": "a workshop could",
+   "tool": {
+    "name": "spout of the mixing cup",
+    "d": 20,
+    "l": 100,
+    "at": "part",
+    "tip": {
+     "d": 6,
+     "l": 30
+    }
+   }
+  },
+  {
+   "id": "socket.012",
+   "bench": "socket laminate",
+   "add": [
+    "socket/anchor"
+   ],
+   "along": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "the four arms were bent to this cast with irons beforehand; set on from the end of the cast",
+   "torque_Nm": null,
+   "why": "lies between the inner and the outer layers of carbon. Its height on the cast sets the length of the leg for good: there is no tube to cut later, so both shoes are measured before this step. Limits, read from the solids: the stump must end at least 167 mm above the knee axis. The leg is set for its own sole beside a sound foot in a work boot; a boot over this foot makes it 23 mm longer and needs a new socket with the anchor 23 mm nearer the stump, which leaves 0.7 mm on paper and is neither drawn nor tested",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10342716/"
+  },
+  {
+   "id": "socket.013",
+   "bench": "socket laminate",
+   "add": [
+    "socket/valve_pad"
+   ],
+   "way": "laid",
+   "because": "pre-cut stack of carbon laid between the layers",
+   "hand": "gloves",
+   "torque_Nm": null,
+   "why": "before the outer layers",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.014",
+   "bench": "socket laminate",
+   "add": [
+    "socket/frame"
+   ],
+   "way": "laid",
+   "because": "made in this place, it never comes in as a finished piece: fabric is pulled over the cast layer by layer, inside and outside of the anchor, and the resin drawn through under film; drawn as one piece",
+   "hand": "gloves, two people for the film",
+   "torque_Nm": null,
+   "why": "only now is everything in place that has to be inside it. Chain and faults: making/laminate.json",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10342716/"
+  },
+  {
+   "id": "socket.015",
+   "bench": "socket laminate",
+   "add": [
+    "socket/arm_rivet"
+   ],
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "way": "bent",
+   "because": "pushed in from outside, then the tail is pressed flat inside: the drawn shape is the finished one",
+   "hand": "rivet press",
+   "torque_Nm": null,
+   "why": "after curing, holes drilled through laminate and arm together",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.020",
+   "bench": "socket liner",
+   "add": [
+    "socket/liner_textile"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pulled over the mould",
+   "torque_Nm": null,
+   "why": "first",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.021",
+   "bench": "socket liner",
+   "add": [
+    "socket/liner_gel"
+   ],
+   "way": "poured",
+   "because": "silicone is pressed into the mould and wets the knit",
+   "hand": "mould",
+   "torque_Nm": null,
+   "why": "the gel holds the knit",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.022",
+   "bench": "socket liner",
+   "add": [
+    "socket/liner_cap"
+   ],
+   "way": "poured",
+   "because": "the gel is moulded round its rim",
+   "hand": "mould",
+   "torque_Nm": null,
+   "why": "in the same shot",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.023",
+   "bench": "socket liner",
+   "add": [
+    "socket/seal_1"
+   ],
+   "way": "bent",
+   "because": "soft ring stretched over the liner and bonded into its seat",
+   "hand": "both hands",
+   "torque_Nm": null,
+   "why": "from the lower end upwards",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.024",
+   "bench": "socket liner",
+   "add": [
+    "socket/seal_2"
+   ],
+   "way": "bent",
+   "because": "soft ring stretched over the liner and bonded into its seat",
+   "hand": "both hands",
+   "torque_Nm": null,
+   "why": "from the lower end upwards",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.025",
+   "bench": "socket liner",
+   "add": [
+    "socket/seal_3"
+   ],
+   "way": "bent",
+   "because": "soft ring stretched over the liner and bonded into its seat",
+   "hand": "both hands",
+   "torque_Nm": null,
+   "why": "from the lower end upwards",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.026",
+   "bench": "socket liner",
+   "add": [
+    "socket/seal_4"
+   ],
+   "way": "bent",
+   "because": "soft ring stretched over the liner and bonded into its seat",
+   "hand": "both hands",
+   "torque_Nm": null,
+   "why": "from the lower end upwards",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.030",
+   "bench": "socket load cell",
+   "add": [
+    "socket/load_cell"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "held by the rim",
+   "torque_Nm": null,
+   "why": "first",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.031",
+   "bench": "socket load cell",
+   "add": [
+    "socket/strain_gauge[0:4]"
+   ],
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, thin glue, pressed with tape until hard",
+   "torque_Nm": null,
+   "why": "gauges need bare metal and quiet: before anything else",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.032",
+   "bench": "socket load cell",
+   "add": [
+    "socket/strain_gauge[4:8]"
+   ],
+   "way": "laid",
+   "because": "a film as thin as paper, slid in from the ring-shaped opening below and pressed up under the beam with a bent spatula: the hub covers a part of its place",
+   "hand": "bent spatula, thin glue",
+   "torque_Nm": null,
+   "why": "the lower side of the same beams",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.033",
+   "bench": "socket cell board",
+   "add": [
+    "socket/cell_board"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "board factory",
+   "torque_Nm": null,
+   "why": "first",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.034",
+   "bench": "socket cell board",
+   "add": [
+    "socket/cell_chip"
+   ],
+   "way": "soldered",
+   "because": "set into solder paste and soldered in the oven, all in one pass",
+   "hand": "placing machine",
+   "torque_Nm": null,
+   "why": "before the board is in the cell",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.035",
+   "bench": "socket cell board",
+   "add": [
+    "socket/cell_cap"
+   ],
+   "way": "soldered",
+   "because": "set into solder paste and soldered in the oven, all in one pass",
+   "hand": "placing machine",
+   "torque_Nm": null,
+   "why": "before the board is in the cell",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.038",
+   "bench": "socket cell",
+   "add": [
+    "socket/cell_lid"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "ring lies on a flat jig",
+   "torque_Nm": null,
+   "why": "first: the cell comes down over lid and board, where fingers reach all round",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.038b",
+   "bench": "socket cell",
+   "add": [
+    "bench:socket cell board"
+   ],
+   "along": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "laid on the lid with a bead of silicone",
+   "torque_Nm": null,
+   "why": "between lid and cell",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.039",
+   "bench": "socket cell",
+   "add": [
+    "bench:socket load cell"
+   ],
+   "along": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "lowered by the rim; the wires of the gauges are soldered through the ring-shaped opening while it is still held 20 mm up",
+   "torque_Nm": null,
+   "why": "closes the cell for good",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.050",
+   "bench": "socket valve",
+   "add": [
+    "socket/valve_body"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "first",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.051",
+   "bench": "socket valve",
+   "add": [
+    "socket/valve_membrane"
+   ],
+   "along": [
+    0.9503,
+    -0.0539,
+    -0.3065
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, from the inner end",
+   "torque_Nm": null,
+   "why": "lies on the seat",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.052",
+   "bench": "socket valve",
+   "add": [
+    "socket/valve_seat"
+   ],
+   "along": [
+    0.9503,
+    -0.0539,
+    -0.3065
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed in from the inner end",
+   "torque_Nm": null,
+   "why": "holds the membrane",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.055",
+   "bench": "socket valve",
+   "add": [
+    "socket/valve_stem"
+   ],
+   "along": [
+    0.9503,
+    -0.0539,
+    -0.3065
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, from the inner end",
+   "torque_Nm": null,
+   "why": "reaches up through the membrane to the button",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.056",
+   "bench": "socket valve",
+   "add": [
+    "socket/valve_filter"
+   ],
+   "along": [
+    0.9503,
+    -0.0539,
+    -0.3065
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "guards the seat",
+   "source": "a workshop could",
+   "tool": {
+    "name": "press tube",
+    "d": 12,
+    "l": 60,
+    "at": "head",
+    "bore": 5.6
+   }
+  },
+  {
+   "id": "socket.057",
+   "bench": "socket valve",
+   "add": [
+    "socket/valve_clip"
+   ],
+   "along": [
+    0.9503,
+    -0.0539,
+    -0.3065
+   ],
+   "way": "bent",
+   "because": "retaining ring squeezed with pliers and let go in its groove",
+   "hand": "circlip pliers",
+   "torque_Nm": null,
+   "why": "holds everything below it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.058",
+   "bench": "socket valve",
+   "add": [
+    "socket/valve_spring"
+   ],
+   "along": [
+    -0.9503,
+    0.0539,
+    0.3065
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers",
+   "torque_Nm": null,
+   "why": "round the stem",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.059",
+   "bench": "socket valve",
+   "add": [
+    "socket/valve_button"
+   ],
+   "along": [
+    -0.9503,
+    0.0539,
+    0.3065
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "the ring holds it against the spring",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.060",
+   "bench": "socket",
+   "add": [
+    "bench:socket laminate"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "stands upside down on its brim",
+   "torque_Nm": null,
+   "why": "everything is added to it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.061",
+   "bench": "socket",
+   "add": [
+    "socket/center_bush"
+   ],
+   "along": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed in with the thumb",
+   "torque_Nm": null,
+   "why": "centres the adapter",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.062",
+   "bench": "socket",
+   "add": [
+    "socket/rot_adapter"
+   ],
+   "along": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "from below, turned to the mark",
+   "torque_Nm": null,
+   "why": "onto the bush",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.064",
+   "bench": "socket",
+   "add": [
+    "socket/anchor_screw"
+   ],
+   "along": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "from below, crosswise, thread lock",
+   "torque_Nm": 10,
+   "why": "the load cell hides them",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex key 4",
+    "d": 4.6,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "socket.065",
+   "bench": "socket",
+   "add": [
+    "bench:socket cell"
+   ],
+   "along": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "from below, its cable hole to the front left",
+   "torque_Nm": null,
+   "why": "before the collar, which hides its eight screws",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.066",
+   "bench": "socket",
+   "add": [
+    "socket/cell_screw"
+   ],
+   "along": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "from below, crosswise in two rounds",
+   "torque_Nm": 1.8,
+   "why": "even seating, otherwise the scale lies",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex driver 2.5",
+    "d": 4.0,
+    "l": 70,
+    "at": "head"
+   }
+  },
+  {
+   "id": "socket.067",
+   "bench": "socket",
+   "add": [
+    "socket/scale_mark"
+   ],
+   "along": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "bonded into its notch from the front",
+   "torque_Nm": null,
+   "why": "read against the scale",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.070",
+   "bench": "socket",
+   "add": [
+    "socket/cell_oring"
+   ],
+   "way": "bent",
+   "because": "rubber ring rolled over the spigot into its groove",
+   "hand": "fingers, grease",
+   "torque_Nm": null,
+   "why": "before the collar",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.071",
+   "bench": "socket",
+   "add": [
+    "socket/collar"
+   ],
+   "along": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pushed on from below, slit wedged open",
+   "torque_Nm": null,
+   "why": "its turn is set later with the pinch bolt",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.072",
+   "bench": "socket",
+   "add": [
+    "socket/pinch_washer"
+   ],
+   "along": [
+    0.7071,
+    0.7071,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "under the head",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.073",
+   "bench": "socket",
+   "add": [
+    "socket/pinch_bolt"
+   ],
+   "along": [
+    0.7071,
+    0.7071,
+    0.0
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "hex key from the side",
+   "torque_Nm": 7,
+   "why": "hand tight until the foot points right",
+   "source": "https://spa-prod-commerce.cep.ottobock.com/medias/4769996.pdf?context=bWFzdGVyfHJvb3R8MjU5MzkzMXxhcHBsaWNhdGlvbi9wZGZ8aGIxL2hlOC85MTYwOTUyMTg0ODYyLnBkZnwyMDY0ZTNkZTRmODY0MzczZGE2ODE4NWViZDMxOTk4NGM2ZTEyZGUzZTdlODkyZGI2ODAxNjA4MDFmNmI1NTVh&attachment=true",
+   "tool": {
+    "name": "hex key 5",
+    "d": 5.8,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "socket.080",
+   "bench": "socket",
+   "add": [
+    "socket/pad"
+   ],
+   "along": [
+    -0.304,
+    -0.9348,
+    0.1836
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "from outside through the window",
+   "torque_Nm": null,
+   "why": "the lace crosses it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.081",
+   "bench": "socket",
+   "add": [
+    "socket/dial_base"
+   ],
+   "along": [
+    -0.304,
+    -0.9348,
+    0.1836
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "stood on the frame",
+   "torque_Nm": null,
+   "why": "the cover holds its flange",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.082",
+   "bench": "socket",
+   "add": [
+    "socket/dial_ratchet"
+   ],
+   "along": [
+    -0.304,
+    -0.9348,
+    0.1836
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed in",
+   "torque_Nm": null,
+   "why": "before the spool, whose lace crosses it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.083",
+   "bench": "socket",
+   "add": [
+    "socket/dial_spool"
+   ],
+   "along": [
+    -0.304,
+    -0.9348,
+    0.1836
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "on the post",
+   "torque_Nm": null,
+   "why": "takes the ends of the lace",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.084",
+   "bench": "socket",
+   "add": [
+    "socket/lace"
+   ],
+   "way": "wound",
+   "because": "a lace: threaded from side to side over the pad, its ends knotted in the spool",
+   "hand": "threading hook",
+   "torque_Nm": null,
+   "why": "the cover hides it next",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.085",
+   "bench": "socket",
+   "add": [
+    "socket/lace_cover"
+   ],
+   "along": [
+    -0.304,
+    -0.9348,
+    0.1836
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "laid over dial and lace",
+   "torque_Nm": null,
+   "why": "holds the dial's flange",
+   "source": "a workshop could",
+   "tails": {
+    "pieces": [
+     "socket/lace"
+    ],
+    "because": "the lace still lies slack and gives way under the edge of the cover; it is pulled tight only when the dial turns"
+   }
+  },
+  {
+   "id": "socket.086",
+   "bench": "socket",
+   "add": [
+    "socket/cover_screw"
+   ],
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "driver from outside",
+   "torque_Nm": 0.4,
+   "why": "holds the cover",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex driver 1.5",
+    "d": 2.4,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "socket.087",
+   "bench": "socket",
+   "add": [
+    "socket/dial_pawl"
+   ],
+   "along": [
+    -0.304,
+    -0.9348,
+    0.1836
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers",
+   "torque_Nm": null,
+   "why": "rides on the spool",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.088",
+   "bench": "socket",
+   "add": [
+    "socket/dial_knob"
+   ],
+   "along": [
+    -0.304,
+    -0.9348,
+    0.1836
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pushed on, three pegs into the spool",
+   "torque_Nm": null,
+   "why": "turns the spool",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.089",
+   "bench": "socket",
+   "add": [
+    "socket/dial_cap"
+   ],
+   "along": [
+    -0.304,
+    -0.9348,
+    0.1836
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed in",
+   "torque_Nm": null,
+   "why": "covers the core",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.090",
+   "bench": "socket",
+   "add": [
+    "socket/dial_screw"
+   ],
+   "along": [
+    -0.304,
+    -0.9348,
+    0.1836
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "driver",
+   "torque_Nm": 0.6,
+   "why": "last: it holds all of it",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex driver 2",
+    "d": 2.6,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "socket.091",
+   "bench": "socket",
+   "add": [
+    "bench:socket valve"
+   ],
+   "along": [
+    -0.9503,
+    0.0539,
+    0.3065
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "from outside through the wall, the button held in by the thumb",
+   "torque_Nm": null,
+   "why": "before the liner, while a hand still fits inside",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.092",
+   "bench": "socket",
+   "add": [
+    "bench:socket valve ring"
+   ],
+   "along": [
+    -0.9503,
+    0.0539,
+    0.3065
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "fingers from outside",
+   "torque_Nm": null,
+   "why": "holds the button and seals on the pad",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.093",
+   "bench": "socket",
+   "add": [
+    "socket/valve_washer"
+   ],
+   "way": "laid",
+   "because": "carried down through the open top of the socket in the hand and then turned towards the wall: a bent way. The last 100 mm are straight and free; beyond that the opposite wall stands in the line",
+   "hand": "from inside, arm in the socket",
+   "torque_Nm": null,
+   "why": "under the nut",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.094",
+   "bench": "socket",
+   "add": [
+    "socket/valve_nut"
+   ],
+   "along": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "from inside, arm in the socket: down through its open top, in the middle",
+   "torque_Nm": null,
+   "why": "it has to come from inside",
+   "source": "a workshop could",
+   "offset": [
+    -55.1189,
+    3.1283,
+    17.7798
+   ],
+   "held": {
+    "until": "socket.094b",
+    "by": "the hand"
+   }
+  },
+  {
+   "id": "socket.094b",
+   "bench": "socket",
+   "move": "socket/valve_nut",
+   "by": [
+    55.1189,
+    -3.1283,
+    -17.7798
+   ],
+   "hand": "from inside, fingers; then turned onto the thread",
+   "why": "draws the ring down on its O-ring",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.095",
+   "bench": "socket",
+   "add": [
+    "bench:socket liner"
+   ],
+   "along": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "way": "bent",
+   "because": "soft: it is pushed down past the narrower brim and spreads again; the wearer does this with the liner on the stump",
+   "hand": "worn on the stump, pushed in with the body's weight",
+   "torque_Nm": null,
+   "why": "last: nothing is reached from inside afterwards",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.100",
+   "bench": "socket valve ring",
+   "add": [
+    "socket/valve_ring"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "first",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.101",
+   "bench": "socket valve ring",
+   "add": [
+    "socket/valve_oring"
+   ],
+   "way": "bent",
+   "because": "rubber ring stretched into its groove",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "before the ring is turned on",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.300",
+   "bench": "leg",
+   "add": [
+    "bench:socket"
+   ],
+   "along": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "both hands on the frame, lowered onto the pyramid",
+   "torque_Nm": null,
+   "why": "set screws are still out: with their points in, the pyramid does not pass",
+   "source": "a workshop could"
+  },
+  {
+   "id": "socket.301",
+   "bench": "leg",
+   "add": [
+    "socket/set_screw"
+   ],
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "from four sides, in turn, a little each time, in several rounds; thread lock",
+   "torque_Nm": 15,
+   "why": "they pull the collar down on the dome and set the tilt",
+   "source": "https://spa-prod-commerce.cep.ottobock.com/medias/4769996.pdf?context=bWFzdGVyfHJvb3R8MjU5MzkzMXxhcHBsaWNhdGlvbi9wZGZ8aGIxL2hlOC85MTYwOTUyMTg0ODYyLnBkZnwyMDY0ZTNkZTRmODY0MzczZGE2ODE4NWViZDMxOTk4NGM2ZTEyZGUzZTdlODkyZGI2ODAxNjA4MDFmNmI1NTVh&attachment=true",
+   "tool": {
+    "name": "hex key 4",
+    "d": 4.6,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "socket.302",
+   "bench": "leg",
+   "add": [
+    "socket/set_paint"
+   ],
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "way": "laid",
+   "because": "wet paint, drawn with the nozzle across screw and collar",
+   "hand": "nozzle, after the torque was checked a second time",
+   "torque_Nm": null,
+   "why": "the line must be younger than the last turn of the key; the cuff then hides it",
+   "source": "a specialist reading the parts list asked for it (making/SPECIALIST.md, line 22, with the accident it comes from)"
+  },
+  {
+   "id": "socket.310",
+   "bench": "leg",
+   "add": [
+    "socket/cuff"
+   ],
+   "along": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "way": "bent",
+   "because": "a knitted tube: it was pushed up over the socket before the socket went on, and is now pulled down over the collar like the leg of a sock",
+   "hand": "two hands",
+   "torque_Nm": null,
+   "why": "last: under it are the set screws",
+   "source": "a workshop could"
+  }
+ ],
+ "fits": [
+  {
+   "a": "socket/collar",
+   "b": "socket/set_screw",
+   "kind": "thread",
+   "max_mm3": 34,
+   "why": "M8: thread cut into the metal; the drawing lets the flanks overlap"
+  },
+  {
+   "a": "socket/collar",
+   "b": "socket/pinch_bolt",
+   "kind": "thread",
+   "max_mm3": 24,
+   "why": "M6: thread cut into the metal; the drawing lets the flanks overlap"
+  },
+  {
+   "a": "socket/dial_base",
+   "b": "socket/dial_screw",
+   "kind": "thread",
+   "max_mm3": 10,
+   "why": "M3 cut into plastic"
+  },
+  {
+   "a": "socket/anchor_screw",
+   "b": "socket/anchor",
+   "kind": "thread",
+   "max_mm3": 60,
+   "why": "M6: thread cut into the metal; the drawing lets the flanks overlap"
+  },
+  {
+   "a": "socket/frame",
+   "b": "socket/cover_screw",
+   "kind": "thread",
+   "max_mm3": 2,
+   "why": "M2.5 cut into the laminate, set with epoxy"
+  },
+  {
+   "a": "socket/cell_screw",
+   "b": "socket/rot_adapter",
+   "kind": "thread",
+   "max_mm3": 2,
+   "why": "M3: thread cut into the metal; the drawing lets the flanks overlap"
+  },
+  {
+   "a": "socket/lace",
+   "b": "socket/dial_spool",
+   "kind": "soft",
+   "max_mm3": 1,
+   "why": "the lace is pressed flat in the hole of the spool"
+  },
+  {
+   "a": "socket/valve_body",
+   "b": "socket/valve_nut",
+   "kind": "thread",
+   "max_mm3": 1,
+   "why": "fine moulded thread 21 x 1.5 on the body, drawn smooth and .1 free"
+  },
+  {
+   "a": "socket/valve_body",
+   "b": "socket/valve_ring",
+   "kind": "thread",
+   "max_mm3": 1,
+   "why": "the same thread, outer end; drawn smooth and .15 free"
+  },
+  {
+   "a": "socket/valve_button",
+   "b": "socket/valve_stem",
+   "kind": "press",
+   "max_mm3": 1,
+   "why": "pressed into the button"
+  },
+  {
+   "a": "socket/set_screw",
+   "b": "socket/set_paint",
+   "kind": "glue",
+   "max_mm3": 1,
+   "why": "paint, dried on"
+  },
+  {
+   "a": "socket/inner_socket",
+   "b": "socket/pad",
+   "kind": "glue",
+   "max_mm3": 1,
+   "why": "two strips of hook tape, .5 thick, not drawn: the pad can be moved"
+  }
+ ],
+ "holds": [
+  {
+   "held": [
+    "socket/valve_filter"
+   ],
+   "by": "socket/valve_clip",
+   "how": "circlip",
+   "out": [
+    -0.9503,
+    0.0539,
+    0.3065
+   ],
+   "spring": {
+    "pushes": "outward",
+    "why": "an inside ring: squeezed with pliers, it springs open into the groove of the body"
+   },
+   "reason": "the groove is .45 deep all round; it carries only the filter and the push of a finger"
+  },
+  {
+   "held": [
+    "socket/valve_clip"
+   ],
+   "by": "socket/valve_body",
+   "how": "circlip",
+   "out": [
+    -0.9503,
+    0.0539,
+    0.3065
+   ],
+   "spring": {
+    "pushes": "outward",
+    "why": "an inside ring: squeezed with pliers, it springs open into the groove of the body"
+   },
+   "reason": "the groove is .45 deep all round; it carries only the filter and the push of a finger"
+  }
+ ],
+ "service": [
+  {
+   "part": "socket/set_screw (four M8), socket/set_paint",
+   "interval": "every week, look, with the cuff rolled up",
+   "sign": "an orange line is broken; a knock at heel strike",
+   "tool": "eye; torque key 4 at the workshop, 15 Nm and a new line",
+   "minutes": 1,
+   "reason": "the interval was asked for by a specialist (making/SPECIALIST.md, line 22). Twice in a month: workshop"
+  },
+  {
+   "part": "socket/dial_knob (pad)",
+   "interval": "every day, by the wearer",
+   "sign": "more than six clicks since the sock was put on",
+   "tool": "hand",
+   "minutes": 1,
+   "reason": "computed: the pad takes up about 6 mm, nine clicks; after six a sock goes on. The six are our rule"
+  },
+  {
+   "part": "socket/liner_gel with its four lips",
+   "interval": "every evening: wash, look for tears; new when one lip is torn",
+   "sign": "the socket lets go of air, a click of the valve at each step",
+   "tool": "hand, mild soap",
+   "minutes": 5,
+   "reason": "assumed"
+  },
+  {
+   "part": "socket/valve_membrane",
+   "interval": "6 months",
+   "sign": "no vacuum builds",
+   "tool": "the ring is unscrewed by hand",
+   "minutes": 3,
+   "reason": "assumed"
+  },
+  {
+   "part": "socket/frame (carbon)",
+   "interval": "6 months, look and tap",
+   "sign": "a white line, a crackle, a dull sound",
+   "tool": "eye, coin",
+   "minutes": 5,
+   "reason": "assumed; no strip of this laminate has been broken yet"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "withdrawn": "Withdrawn 25 December: flow too low in narrow ways, do not quote. The card had 2 cells across slots of 1.5 mm; in a test slot it then loses 40 to 48 speed heads instead of about 2 (analysis/air/slot.py; analysis/air/check.json, narrow_slot). The air of this leg is not solved",
+ "state": "provisional",
+ "note": "UNPROVEN: heat left the possible range in 12 % of the cells of the card run it comes from (air's owner, 24 December); counts only when OpenFOAM has solved the same case and he releases it. One mesh, older shapes",
+ "meaning": {
+  "total": "l/s through both fans, mean of unlucky and quoted fans",
+  "share": "of it behind both guards",
+  "enter": "how much of the plate's rise the air brings into the guards",
+  "G": "W/K ankle can to the air at this flow",
+  "s": "share of the plate's rise in the air at the ankle can",
+  "weaker_side": "share of the guards' air behind the right guard",
+  "plate_W_K": "W/K stages' plate to the air at 1.0 l/s; knee's motor: 0, not used"
+ },
+ "meshes": {
+  "0.7 mm": {
+   "total": 0.96,
+   "share": 0.9,
+   "enter": 0.65,
+   "G": 0.29,
+   "s": 0.6,
+   "weaker_side": 0.42,
+   "plate_W_K": 0.58
+  }
+ },
+ "released_by": null,
+ "how_to_release": "only the air's owner: one entry a mesh on the final shapes, plate_W_K among them, released_by = file or commit of his result, state = final"
+}

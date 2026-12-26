@@ -1,0 +1,5315 @@
+{
+ "kinds": {
+  "shell_fl": {
+   "does": "closes the front below the battery; its lower edge stands out over the piece below and hides the air's way in, which opens downwards",
+   "without": "rain reaches the boards and plugs behind it, which carry up to 42 V",
+   "made": [
+    "plug milled from tooling board to the leg's surface, sanded, sealed; a glass-fibre mould is laid on it",
+    "carbon cloth with epoxy already in it, cut flat by a knife plotter: four plies, about 1.4 thick",
+    "laid into the mould ply by ply, bag drawn down after each second ply; one open mould, so there is no parting line, and its walls lean out 2 degrees so that the shell lets go (the lean is not drawn)",
+    "a foam cord laid under the last ply for the ribs",
+    "cured under vacuum in an oven at 120 C for 90 minutes, cooled in the mould",
+    "edges, holes and countersinks cut with diamond tools under suction, edges sealed with epoxy, broken by 0.3 with fine paper, clear coat; the cut edge shows the four plies as thin lines",
+    "inspection: tapped all over with a coin for hollow spots, thickness at ten places, tried on a gauge of the frames"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "shell_fu": {
+   "does": "closes the front over the battery and opens without a tool",
+   "without": "the battery and its plug lie open",
+   "made": [
+    "plug milled from tooling board to the leg's surface, sanded, sealed; a glass-fibre mould is laid on it",
+    "carbon cloth with epoxy already in it, cut flat by a knife plotter: four plies, about 1.4 thick",
+    "laid into the mould ply by ply, bag drawn down after each second ply; one open mould, so there is no parting line, and its walls lean out 2 degrees so that the shell lets go (the lean is not drawn)",
+    "magnet seats and the thumb hollow pressed in with the mould",
+    "cured under vacuum in an oven at 120 C for 90 minutes, cooled in the mould",
+    "edges, holes and countersinks cut with diamond tools under suction, edges sealed with epoxy, broken by 0.3 with fine paper, clear coat; the cut edge shows the four plies as thin lines",
+    "inspection: tapped all over with a coin for hollow spots, thickness at ten places, tried on a gauge of the frames"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "shell_br": {
+   "does": "closes the front at the knee and holds the control panel",
+   "without": "the charge port and the node board are open to the rain",
+   "made": [
+    "plug milled from tooling board to the leg's surface, sanded, sealed; a glass-fibre mould is laid on it",
+    "carbon cloth with epoxy already in it, cut flat by a knife plotter: four plies, about 1.4 thick",
+    "laid into the mould ply by ply, bag drawn down after each second ply; one open mould, so there is no parting line, and its walls lean out 2 degrees so that the shell lets go (the lean is not drawn)",
+    "the panel's step formed by a loose block in the mould",
+    "cured under vacuum in an oven at 120 C for 90 minutes, cooled in the mould",
+    "edges, holes and countersinks cut with diamond tools under suction, edges sealed with epoxy, broken by 0.3 with fine paper, clear coat; the cut edge shows the four plies as thin lines",
+    "inspection: tapped all over with a coin for hollow spots, thickness at ten places, tried on a gauge of the frames"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "shell_ca": {
+   "does": "closes the back in the shape of a calf and keeps the fans' air on its way past the two motors",
+   "without": "the fans draw from beside the motors instead of past them, and dust gets at the drives",
+   "made": [
+    "plug milled from tooling board to the leg's surface, sanded, sealed; a glass-fibre mould is laid on it",
+    "carbon cloth with epoxy already in it, cut flat by a knife plotter: four plies, about 1.4 thick",
+    "laid into the mould ply by ply, bag drawn down after each second ply; one open mould, so there is no parting line, and its walls lean out 2 degrees so that the shell lets go (the lean is not drawn)",
+    "the openings at its long edges cut round loose blocks",
+    "cured under vacuum in an oven at 120 C for 90 minutes, cooled in the mould",
+    "edges, holes and countersinks cut with diamond tools under suction, edges sealed with epoxy, broken by 0.3 with fine paper, clear coat; the cut edge shows the four plies as thin lines",
+    "inspection: tapped all over with a coin for hollow spots, thickness at ten places, tried on a gauge of the frames"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "calf_film": {
+   "does": "keeps the heat that the two motor cans radiate off the calf shell, where a hand rests",
+   "without": "the shell under the hand is several kelvin warmer by the project's own heat sums",
+   "made": [
+    "polyester film 0.04 thick with aluminium steamed onto one face in a vacuum, bought on a roll",
+    "cut by the knife plotter in pieces between the ribs, clear of the slots' rims and the screws",
+    "laid into the calf shell as the last layer, polyester to the carbon, bright metal side to the leg's inside",
+    "cured together with the shell at 120 C",
+    "inspection: tape test at the edges, no blister wider than 5"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "the area follows from the shell, its ribs and slots; the metal coat is far thinner than a thousandth of a millimetre, so it carries no current worth naming. Air and dust dull it with the years",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "knee_cap": {
+   "does": "covers the head of the knee and turns with the thigh",
+   "without": "the first kerb the knee is set down on hits the bearing housing",
+   "made": [
+    "plug milled from tooling board to the leg's surface, sanded, sealed; a glass-fibre mould is laid on it",
+    "carbon cloth with epoxy already in it, cut flat by a knife plotter: four plies, about 1.4 thick",
+    "laid into the mould ply by ply, bag drawn down after each second ply; one open mould, so there is no parting line, and its walls lean out 2 degrees so that the shell lets go (the lean is not drawn)",
+    "two more plies in front, where the knee is knelt on",
+    "cured under vacuum in an oven at 120 C for 90 minutes, cooled in the mould",
+    "edges, holes and countersinks cut with diamond tools under suction, edges sealed with epoxy, broken by 0.3 with fine paper, clear coat; the cut edge shows the four plies as thin lines",
+    "inspection: tapped all over with a coin for hollow spots, thickness at ten places, tried on a gauge of the frames"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "knee_pad": {
+   "does": "lets the wearer kneel without a click and without slipping",
+   "without": "kneeling on tiles is loud and the knee skates away",
+   "made": [
+    "silicone or rubber compound weighed out and mixed on rolls",
+    "steel mould milled in two halves, walls leaning 1 degree (not drawn); the parting line runs along the outer edge",
+    "pressed at 170 C onto its primed seat, ten minutes",
+    "flash trimmed by hand: a line about 0.1 high stays where the halves met (not drawn)",
+    "inspection: hardness on the Shore scale, a stretch by hand over a gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "cap_screw_m25": {
+   "does": "holds the knee cap on the head, four",
+   "without": "the cap is lost at the first kneeling",
+   "made": [
+    "bought",
+    "cold headed from alloy steel wire",
+    "socket punched",
+    "thread rolled",
+    "hardened",
+    "blackened",
+    "the maker gauges the thread and breaks samples"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "knee_leaf_1": {
+   "does": "closes the gap below the knee cap while the knee bends, leaf 1 of three",
+   "without": "bending opens a gap a finger or a trouser fold gets into",
+   "made": [
+    "sheet of 5052 aluminium, 0.8 thick",
+    "cut by laser, slots included",
+    "rolled to its radius about the knee axis",
+    "brushed along its length before rolling, edges tumbled to about 0.2, black anodised",
+    "inspection: slides on a gauge drum by its own weight"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "knee_leaf_2": {
+   "does": "closes the gap below the knee cap while the knee bends, leaf 2 of three",
+   "without": "bending opens a gap a finger or a trouser fold gets into",
+   "made": [
+    "sheet of 5052 aluminium, 0.8 thick",
+    "cut by laser, slots included",
+    "rolled to its radius about the knee axis",
+    "brushed along its length before rolling, edges tumbled to about 0.2, black anodised",
+    "inspection: slides on a gauge drum by its own weight"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "knee_leaf_3": {
+   "does": "closes the gap below the knee cap while the knee bends, leaf 3 of three",
+   "without": "bending opens a gap a finger or a trouser fold gets into",
+   "made": [
+    "sheet of 5052 aluminium, 0.8 thick",
+    "cut by laser, slots included",
+    "rolled to its radius about the knee axis",
+    "brushed along its length before rolling, edges tumbled to about 0.2, black anodised",
+    "inspection: slides on a gauge drum by its own weight"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "wiper_1": {
+   "does": "wipes leaf 1 clean and keeps it from rattling",
+   "without": "grit gets between the leaves; they scratch and squeal",
+   "made": [
+    "silicone or rubber compound weighed out and mixed on rolls",
+    "steel mould milled in two halves, walls leaning 1 degree (not drawn); the parting line runs along the outer edge",
+    "pressed as a lip onto the leaf's primed edge",
+    "flash trimmed by hand: a line about 0.1 high stays where the halves met (not drawn)",
+    "inspection: hardness on the Shore scale, a stretch by hand over a gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "wiper_2": {
+   "does": "wipes leaf 2 clean and keeps it from rattling",
+   "without": "grit gets between the leaves; they scratch and squeal",
+   "made": [
+    "silicone or rubber compound weighed out and mixed on rolls",
+    "steel mould milled in two halves, walls leaning 1 degree (not drawn); the parting line runs along the outer edge",
+    "pressed as a lip onto the leaf's primed edge",
+    "flash trimmed by hand: a line about 0.1 high stays where the halves met (not drawn)",
+    "inspection: hardness on the Shore scale, a stretch by hand over a gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "wiper_3": {
+   "does": "wipes leaf 3 clean and keeps it from rattling",
+   "without": "grit gets between the leaves; they scratch and squeal",
+   "made": [
+    "silicone or rubber compound weighed out and mixed on rolls",
+    "steel mould milled in two halves, walls leaning 1 degree (not drawn); the parting line runs along the outer edge",
+    "pressed as a lip onto the leaf's primed edge",
+    "flash trimmed by hand: a line about 0.1 high stays where the halves met (not drawn)",
+    "inspection: hardness on the Shore scale, a stretch by hand over a gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "wiper_cap": {
+   "does": "wipes the first leaf where it goes under the cap",
+   "without": "as above, at the cap",
+   "made": [
+    "silicone or rubber compound weighed out and mixed on rolls",
+    "steel mould milled in two halves, walls leaning 1 degree (not drawn); the parting line runs along the outer edge",
+    "pressed as a lip onto the cap's primed edge",
+    "flash trimmed by hand: a line about 0.1 high stays where the halves met (not drawn)",
+    "inspection: hardness on the Shore scale, a stretch by hand over a gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "slide_stud_1": {
+   "does": "guides leaf 1 and pulls it along at the end of its slot",
+   "without": "the leaf falls behind and stays down",
+   "made": [
+    "bought",
+    "turned from brass rod in an automatic lathe",
+    "parted off",
+    "tumbled",
+    "the maker gauges samples"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "slide_stud_2": {
+   "does": "guides leaf 2 and pulls it along at the end of its slot",
+   "without": "the leaf falls behind and stays down",
+   "made": [
+    "bought",
+    "turned from brass rod in an automatic lathe",
+    "parted off",
+    "tumbled",
+    "the maker gauges samples"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "slide_stud_3": {
+   "does": "guides leaf 3 and pulls it along at the end of its slot",
+   "without": "the leaf falls behind and stays down",
+   "made": [
+    "bought",
+    "turned from brass rod in an automatic lathe",
+    "parted off",
+    "tumbled",
+    "the maker gauges samples"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "boot_back": {
+   "does": "closes the leg behind the ankle and folds as the foot moves",
+   "without": "the shape stops above the joint, and stones fly into the drive's screw",
+   "made": [
+    "silicone or rubber compound weighed out and mixed on rolls",
+    "steel mould milled in two halves, walls leaning 1 degree (not drawn); the parting line runs along the outer edge",
+    "injected at 170 C, folds pulled off the core while warm",
+    "flash trimmed by hand: a line about 0.1 high stays where the halves met (not drawn)",
+    "inspection: hardness on the Shore scale, a stretch by hand over a gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "boot_front": {
+   "does": "closes the leg in front of the ankle and folds as the foot moves",
+   "without": "the helper spring lies open to grit and fingers",
+   "made": [
+    "silicone or rubber compound weighed out and mixed on rolls",
+    "steel mould milled in two halves, walls leaning 1 degree (not drawn); the parting line runs along the outer edge",
+    "injected at 170 C, folds pulled off the core while warm",
+    "flash trimmed by hand: a line about 0.1 high stays where the halves met (not drawn)",
+    "inspection: hardness on the Shore scale, a stretch by hand over a gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "boot_hoop_front": {
+   "does": "presses the front boot's hem against the shin cover from inside",
+   "without": "the hem falls in and the boot hangs like a sock",
+   "made": [
+    "bought",
+    "steel foil or wire wound or bent cold",
+    "heat set",
+    "tumbled",
+    "the maker measures the force at one length on samples"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "flex": {
+    "how": "springs",
+    "mm": 6.0
+   }
+  },
+  "boot_hoop_back": {
+   "does": "presses the back boot's hem against the calf shell from inside",
+   "without": "as in front",
+   "made": [
+    "bought",
+    "steel foil or wire wound or bent cold",
+    "heat set",
+    "tumbled",
+    "the maker measures the force at one length on samples"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "flex": {
+    "how": "springs",
+    "mm": 6.0
+   }
+  },
+  "cord_fl_left": {
+   "does": "seals the seam of the shin cover on the left and keeps it at one width",
+   "without": "water runs into the seam, the shell buzzes",
+   "made": [
+    "bought",
+    "silicone extruded through a die",
+    "cured in a hot tunnel",
+    "cut to length",
+    "the maker gauges the diameter as it runs"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "cord_fl_right": {
+   "does": "seals the seam of the shin cover on the right and keeps it at one width",
+   "without": "water runs into the seam, the shell buzzes",
+   "made": [
+    "bought",
+    "silicone extruded through a die",
+    "cured in a hot tunnel",
+    "cut to length",
+    "the maker gauges the diameter as it runs"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "cord_fu_left": {
+   "does": "seals the seam of the battery cover on the left and keeps it at one width",
+   "without": "water runs into the seam, the shell buzzes",
+   "made": [
+    "bought",
+    "silicone extruded through a die",
+    "cured in a hot tunnel",
+    "cut to length",
+    "the maker gauges the diameter as it runs"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "cord_fu_right": {
+   "does": "seals the seam of the battery cover on the right and keeps it at one width",
+   "without": "water runs into the seam, the shell buzzes",
+   "made": [
+    "bought",
+    "silicone extruded through a die",
+    "cured in a hot tunnel",
+    "cut to length",
+    "the maker gauges the diameter as it runs"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "cord_br_left": {
+   "does": "seals the seam of the knee brow on the left and keeps it at one width",
+   "without": "water runs into the seam, the shell buzzes",
+   "made": [
+    "bought",
+    "silicone extruded through a die",
+    "cured in a hot tunnel",
+    "cut to length",
+    "the maker gauges the diameter as it runs"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "cord_br_right": {
+   "does": "seals the seam of the knee brow on the right and keeps it at one width",
+   "without": "water runs into the seam, the shell buzzes",
+   "made": [
+    "bought",
+    "silicone extruded through a die",
+    "cured in a hot tunnel",
+    "cut to length",
+    "the maker gauges the diameter as it runs"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "cord_ca_left": {
+   "does": "seals the seam of the calf shell on the left and keeps it at one width",
+   "without": "water runs into the seam, the shell buzzes",
+   "made": [
+    "bought",
+    "silicone extruded through a die",
+    "cured in a hot tunnel",
+    "cut to length",
+    "the maker gauges the diameter as it runs"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "cord_ca_right": {
+   "does": "seals the seam of the calf shell on the right and keeps it at one width",
+   "without": "water runs into the seam, the shell buzzes",
+   "made": [
+    "bought",
+    "silicone extruded through a die",
+    "cured in a hot tunnel",
+    "cut to length",
+    "the maker gauges the diameter as it runs"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "cord_cross_low": {
+   "does": "seals the joint between shin cover and battery cover",
+   "without": "rain gets to the pack's plug",
+   "made": [
+    "bought",
+    "silicone extruded through a die",
+    "cured in a hot tunnel",
+    "cut to length",
+    "the maker gauges the diameter as it runs"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "cover_screw": {
+   "does": "holds shells on the frames, always the same length",
+   "without": "a shell hangs by its seal and falls at the first step",
+   "made": [
+    "bought",
+    "cold headed from alloy steel wire",
+    "socket punched",
+    "thread rolled",
+    "hardened",
+    "blackened",
+    "the maker gauges the thread and breaks samples"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "cover_magnet": {
+   "does": "holds the battery cover shut, eight",
+   "without": "the cover needs a tool",
+   "made": [
+    "bought",
+    "neodymium powder pressed in a magnetic field",
+    "sintered",
+    "ground",
+    "nickel plated",
+    "magnetised",
+    "the maker measures the pull of samples"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "strike_screw": {
+   "does": "steel for a magnet to hold on to, eight",
+   "without": "the magnets have only aluminium in front of them and hold nothing",
+   "made": [
+    "bought",
+    "cold headed from alloy steel wire",
+    "socket punched",
+    "thread rolled",
+    "hardened",
+    "blackened",
+    "the maker gauges the thread and breaks samples"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "panel": {
+   "does": "dark plate under the knee brow: carries the touch key, the charge doors and the battery's release",
+   "without": "three separate holes in the shell, each with its own leak",
+   "made": [
+    "PA12 powder melted by laser, layer by layer",
+    "blown clean, tumbled",
+    "dyed black, hinge bores reamed",
+    "inspection: door swings freely, plate lies flat in its seat"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "panel_gasket": {
+   "does": "seals the panel against the shell",
+   "without": "rain runs behind the panel to the node board",
+   "made": [
+    "bought",
+    "silicone extruded through a die",
+    "cured in a hot tunnel",
+    "cut to length",
+    "the maker gauges the diameter as it runs"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "charge_gasket": {
+   "does": "closes the gap between the panel's collar and the charge barrel",
+   "without": "rain from the open door runs onto the node board",
+   "made": [
+    "bought",
+    "closed-cell foam sheet with glue on one face",
+    "punched to a ring",
+    "the maker checks thickness"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "release_button": {
+   "does": "pressed with a thumb, lets the battery go",
+   "without": "the pack can only be prised out",
+   "made": [
+    "bar of 6082-T6 aluminium",
+    "turned, the face last with a fine feed: rings one can just see; parted off, flats milled, an ear 0.9 wide left standing at the back of each end so that it cannot leave forwards",
+    "edge broken 0.3, clear anodised without blasting so that the rings stay",
+    "inspection: slides in a gauge bore"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "touch_film": {
+   "does": "one printed film: the on-off key and three lights",
+   "without": "the leg cannot be switched on or off by hand",
+   "made": [
+    "bought",
+    "copper on polyimide etched",
+    "cover film laminated",
+    "three light chips soldered",
+    "cut out",
+    "the maker tests each circuit"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "touch_marks": {
+   "does": "ring and three windows one can see by day",
+   "without": "nobody finds the key",
+   "made": [
+    "screen",
+    "white ink printed on the film's face through it",
+    "dried under ultraviolet light",
+    "inspection: tape test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "charge_door": {
+   "does": "closes the charge port by itself, two halves",
+   "without": "sand in the charge port: the magnet plug no longer makes contact",
+   "made": [
+    "PA12 powder melted by laser",
+    "tumbled, dyed black",
+    "pin bore reamed",
+    "inspection: closes from every angle"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "door_pin": {
+   "does": "the door half turns on it",
+   "without": "the door falls into the leg",
+   "made": [
+    "bought",
+    "steel rod ground",
+    "cut",
+    "ends tumbled",
+    "the maker checks samples of each batch"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "door_spring": {
+   "does": "closes the door half",
+   "without": "the door stays open after charging",
+   "made": [
+    "bought",
+    "steel foil or wire wound or bent cold",
+    "heat set",
+    "tumbled",
+    "the maker measures the force at one length on samples"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "rocker_bracket": {
+   "does": "carries the release rocker behind the panel",
+   "without": "the button pushes on nothing",
+   "made": [
+    "sheet of 5052 aluminium, 1 thick",
+    "cut by laser, bent",
+    "black anodised",
+    "inspection: pin holes in line"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "release_rocker": {
+   "does": "turns a short push of the thumb into a pull on the cover's hook",
+   "without": "the cover cannot be opened with one hand",
+   "made": [
+    "sheet of spring steel, 1 thick",
+    "cut by laser, hook bent, hardened, tempered",
+    "blackened",
+    "inspection: hook height"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "rocker_pin": {
+   "does": "the rocker turns on it",
+   "without": "the rocker falls into the leg",
+   "made": [
+    "bought",
+    "steel rod ground",
+    "cut",
+    "ends tumbled",
+    "the maker checks samples of each batch"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "rocker_spring": {
+   "does": "brings the rocker back",
+   "without": "the button stays in and the cover rattles",
+   "made": [
+    "bought",
+    "steel foil or wire wound or bent cold",
+    "heat set",
+    "tumbled",
+    "the maker measures the force at one length on samples"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "flex": {
+    "how": "springs",
+    "mm": 0.9,
+    "coil": {
+     "free": 2.3,
+     "solid": 1.4
+    }
+   }
+  },
+  "keeper": {
+   "does": "the battery cover's hook, springs shut",
+   "without": "the cover opens when the trouser pulls on it",
+   "made": [
+    "strip of spring steel, 0.5 thick",
+    "cut and bent in one stroke",
+    "hardened, tempered, blackened",
+    "inspection: height of the hook"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "keeper_rivet": {
+   "does": "holds the keeper on the cover",
+   "without": "the hook tears off with the first pull",
+   "made": [
+    "post turned from black PA12 rod",
+    "none",
+    "none",
+    "put through both holes, its foot melted over with a shaped hot tip",
+    "inspection: the keeper pulled with 60 N on a hand scale"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "guard_left": {
+   "does": "keeps hands and cloth 4 mm off the warm frame; the fan's air runs down in that gap and cools the frame",
+   "without": "the hand that takes hold of the leg touches bare warm metal, and the frame loses its only cooled face",
+   "made": [
+    "plug milled from tooling board to the leg's surface plus the gap, sanded, sealed; a glass-fibre mould is laid on it",
+    "carbon cloth with epoxy already in it, cut flat by a knife plotter, laid with a taped shaft for the rim",
+    "cured under vacuum in an oven; openings and edges trimmed on a five-axis mill",
+    "outer edge broken 0.5 by hand, sanded, painted satin grey",
+    "inspection: gap gauge along the edge on a dummy frame"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "guard_right": {
+   "does": "keeps hands and cloth 4 mm off the warm frame; the fan's air runs down in that gap and cools the frame",
+   "without": "the hand that takes hold of the leg touches bare warm metal, and the frame loses its only cooled face",
+   "made": [
+    "plug milled from tooling board to the leg's surface plus the gap, sanded, sealed; a glass-fibre mould is laid on it",
+    "carbon cloth with epoxy already in it, cut flat by a knife plotter, laid with a taped shaft for the rim",
+    "cured under vacuum in an oven; openings and edges trimmed on a five-axis mill",
+    "outer edge broken 0.5 by hand, sanded, painted satin grey",
+    "inspection: gap gauge along the edge on a dummy frame"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "guard_foam_left": {
+   "does": "closes the gap between the guard's rim and the frame, so that the fan's air stays in its duct",
+   "without": "the cooling air leaks out at the knee, and the guard buzzes on the frame",
+   "made": [
+    "closed-cell silicone foam, 1.4 wide, with a film of glue",
+    "cut to the rim's line by water jet, 0.9 thick; up to 2 where the guard slides past a wider place",
+    "laid on the rim from inside the guard on a printed gauge",
+    "inspection: a sheet of paper is held all along the rim on a dummy frame"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "guard_foam_right": {
+   "does": "closes the gap between the guard's rim and the frame, so that the fan's air stays in its duct",
+   "without": "the cooling air leaks out at the knee, and the guard buzzes on the frame",
+   "made": [
+    "closed-cell silicone foam, 1.4 wide, with a film of glue",
+    "cut to the rim's line by water jet, 0.9 thick; up to 2 where the guard slides past a wider place",
+    "laid on the rim from inside the guard on a printed gauge",
+    "inspection: a sheet of paper is held all along the rim on a dummy frame"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "wall_foam": {
+   "does": "three strips across the back, between the rear wall and the calf shell: they send the air through the wall's slots",
+   "without": "the air runs on behind the wall and misses the ankle motor",
+   "made": [
+    "closed-cell foam sheet 2.1 thick with a film of glue",
+    "cut in strips 3 wide",
+    "laid into the calf shell on marks moulded in it",
+    "inspection: height gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "guard_pane_left": {
+   "does": "lets one see the machine through the guard",
+   "without": "a closed panel: nobody sees that the ball screw needs cleaning",
+   "made": [
+    "cast polycarbonate sheet, hard coated against scratches and glare",
+    "outline and step milled with a single-tooth cutter, edge broken 0.3",
+    "warmed and laid over a wooden form of the leg's curve",
+    "inspection: held against a lamp; no crack at the edge under crossed polarisers"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "200 N on 30 x 30 mm sinks it 0.8 to 2.9 mm of the 3.9 there are, 26 MPa at most: analysis/leg2/pane.py; material values assumed",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "guard_pane_right": {
+   "does": "lets one see the machine through the guard",
+   "without": "a closed panel: nobody sees that the ball screw needs cleaning",
+   "made": [
+    "cast polycarbonate sheet, hard coated against scratches and glare",
+    "outline and step milled with a single-tooth cutter, edge broken 0.3",
+    "warmed and laid over a wooden form of the leg's curve",
+    "inspection: held against a lamp; no crack at the edge under crossed polarisers"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "200 N on 30 x 30 mm sinks it 0.8 to 2.9 mm of the 3.9 there are, 26 MPa at most: analysis/leg2/pane.py; material values assumed",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "window_bond_left": {
+   "does": "holds the pane in the frame's window and closes the line round it",
+   "without": "the pane rattles, and the fan's air slips round its edge back to the inlet",
+   "made": [
+    "one-part silicone that cures without acid, black",
+    "laid from a cartridge as one bead round the window's edge",
+    "pressed out to 0.25 by the pane, squeezed-out rest cut off",
+    "cured one day, tested with a thumb"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "window_bond_right": {
+   "does": "holds the pane in the frame's window and closes the line round it",
+   "without": "the pane rattles, and the fan's air slips round its edge back to the inlet",
+   "made": [
+    "one-part silicone that cures without acid, black",
+    "laid from a cartridge as one bead round the window's edge",
+    "pressed out to 0.25 by the pane, squeezed-out rest cut off",
+    "cured one day, tested with a thumb"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "pane_bond_left": {
+   "does": "glues the pane into its step and gives when pane and guard warm up differently",
+   "without": "a hard glue tears at the corners the first hot day",
+   "made": [
+    "one-part silicone that cures without acid, black",
+    "laid from a cartridge as one bead round the step",
+    "pressed out to 0.15 by the pane's own stops, squeezed-out rest cut off",
+    "cured one day, tested with a thumb"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "pane_bond_right": {
+   "does": "glues the pane into its step and gives when pane and guard warm up differently",
+   "without": "a hard glue tears at the corners the first hot day",
+   "made": [
+    "one-part silicone that cures without acid, black",
+    "laid from a cartridge as one bead round the step",
+    "pressed out to 0.15 by the pane's own stops, squeezed-out rest cut off",
+    "cured one day, tested with a thumb"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "window_pane_left": {
+   "does": "closes the frame's three windows flush, so that the duct has a smooth wall and the fan's air cannot short-circuit into the leg",
+   "without": "the fans blow the air back to where they drew it from",
+   "made": [
+    "cast polycarbonate sheet, hard coated against scratches and glare",
+    "outline and step milled with a single-tooth cutter, edge broken 0.3",
+    "warmed and laid over a wooden form of the leg's curve",
+    "inspection: held against a lamp; no crack at the edge under crossed polarisers"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "window_pane_right": {
+   "does": "closes the frame's three windows flush, so that the duct has a smooth wall and the fan's air cannot short-circuit into the leg",
+   "without": "the fans blow the air back to where they drew it from",
+   "made": [
+    "cast polycarbonate sheet, hard coated against scratches and glare",
+    "outline and step milled with a single-tooth cutter, edge broken 0.3",
+    "warmed and laid over a wooden form of the leg's curve",
+    "inspection: held against a lamp; no crack at the edge under crossed polarisers"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "knee_guard_cap_left": {
+   "does": "keeps a hand off the hot frame at the knee: a hollow cap with 6 mm of still air behind it. It is a touch guard, not the bearing's cover, which sits behind it",
+   "without": "a hand meets the bearing's cover, bare, hot metal; how hot is in analysis/leg2/headline.json",
+   "made": [
+    "PA12 powder melted by laser, layer by layer",
+    "powder blown out, outer face turned smooth on a mandrel, rings cut in the same clamping",
+    "dyed black, tumbled",
+    "inspection: drops into a ring gauge, its shadow line even to 0.2"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "knee_guard_cap_right": {
+   "does": "keeps a hand off the hot frame at the knee: a hollow cap with 6 mm of still air behind it. It is a touch guard, not the bearing's cover, which sits behind it",
+   "without": "a hand meets the bearing's cover, bare, hot metal; how hot is in analysis/leg2/headline.json",
+   "made": [
+    "PA12 powder melted by laser, layer by layer",
+    "powder blown out, outer face turned smooth on a mandrel, rings cut in the same clamping",
+    "dyed black, tumbled",
+    "inspection: drops into a ring gauge, its shadow line even to 0.2"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "ankle_guard_cap_left": {
+   "does": "keeps a hand off the hot frame at the ankle: a hollow cap with 6 mm of still air behind it. It is a touch guard, not the bearing's cover, which sits behind it",
+   "without": "a hand meets the bearing's cover, bare, hot metal; how hot is in analysis/leg2/headline.json",
+   "made": [
+    "PA12 powder melted by laser, layer by layer",
+    "powder blown out, outer face turned smooth on a mandrel, rings cut in the same clamping",
+    "dyed black, tumbled",
+    "inspection: drops into a ring gauge, its shadow line even to 0.2"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "ankle_guard_cap_right": {
+   "does": "keeps a hand off the hot frame at the ankle: a hollow cap with 6 mm of still air behind it. It is a touch guard, not the bearing's cover, which sits behind it",
+   "without": "a hand meets the bearing's cover, bare, hot metal; how hot is in analysis/leg2/headline.json",
+   "made": [
+    "PA12 powder melted by laser, layer by layer",
+    "powder blown out, outer face turned smooth on a mandrel, rings cut in the same clamping",
+    "dyed black, tumbled",
+    "inspection: drops into a ring gauge, its shadow line even to 0.2"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "knee_cap_film_left": {
+   "does": "throws the heat of the knee's metal back, so that the cap's outside stays cooler",
+   "without": "the cap gets warmer to the touch; by how much is not in the last run of the sums",
+   "made": [
+    "polyester film 0.04 thick with aluminium vapour on one face",
+    "cut by a knife plotter",
+    "rolled onto the cap's inside, its glue already on it",
+    "looked at against a lamp"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "knee_cap_film_right": {
+   "does": "throws the heat of the knee's metal back, so that the cap's outside stays cooler",
+   "without": "the cap gets warmer to the touch; by how much is not in the last run of the sums",
+   "made": [
+    "polyester film 0.04 thick with aluminium vapour on one face",
+    "cut by a knife plotter",
+    "rolled onto the cap's inside, its glue already on it",
+    "looked at against a lamp"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "ankle_cap_film_left": {
+   "does": "throws the heat of the ankle's metal back, so that the cap's outside stays cooler",
+   "without": "the cap gets warmer to the touch; by how much is not in the last run of the sums",
+   "made": [
+    "polyester film 0.04 thick with aluminium vapour on one face",
+    "cut by a knife plotter",
+    "rolled onto the cap's inside, its glue already on it",
+    "looked at against a lamp"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "ankle_cap_film_right": {
+   "does": "throws the heat of the ankle's metal back, so that the cap's outside stays cooler",
+   "without": "the cap gets warmer to the touch; by how much is not in the last run of the sums",
+   "made": [
+    "polyester film 0.04 thick with aluminium vapour on one face",
+    "cut by a knife plotter",
+    "rolled onto the cap's inside, its glue already on it",
+    "looked at against a lamp"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "joint_cap_screw": {
+   "does": "holds a touch guard to the guard; a workshop can undo it",
+   "without": "the cap falls off and bare hot metal lies open",
+   "made": [
+    "bought",
+    "cold headed from alloy steel wire",
+    "socket punched",
+    "thread rolled",
+    "hardened",
+    "blackened",
+    "the maker gauges the thread and breaks samples"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "guard_stud": {
+   "does": "the guard hangs on two of these at each ankle",
+   "without": "the guard rattles and gapes at its lower end",
+   "made": [
+    "bought",
+    "turned from stainless bar on an automatic lathe",
+    "thread rolled",
+    "the maker gauges thread and head"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "guard_turn": {
+   "does": "locks the guard with a quarter turn of a coin",
+   "without": "the guard slides down off its studs, or needs a key",
+   "made": [
+    "bought",
+    "turned from steel bar",
+    "cross hole drilled",
+    "pin pressed in",
+    "blackened",
+    "the maker gauges length and pin"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "fan_collar_left": {
+   "does": "holds the fan by its four sides and leads its air up inside the frame and round the rear edge into the guard",
+   "without": "the fan blows into the leg's middle, against its own inlet",
+   "made": [
+    "PA12 powder melted by laser, layer by layer",
+    "powder blown out, tumbled in ceramic stones",
+    "dyed black, both screw holes drilled 2.1",
+    "inspection: a dummy fan snaps in and does not rattle"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "fan_collar_right": {
+   "does": "holds the fan by its four sides and leads its air up inside the frame and round the rear edge into the guard",
+   "without": "the fan blows into the leg's middle, against its own inlet",
+   "made": [
+    "PA12 powder melted by laser, layer by layer",
+    "powder blown out, tumbled in ceramic stones",
+    "dyed black, both screw holes drilled 2.1",
+    "inspection: a dummy fan snaps in and does not rattle"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "collar_screw": {
+   "does": "holds the collar on the frame, driven from outside, under the guard",
+   "without": "collar and fan drop onto the turning drive",
+   "made": [
+    "bought",
+    "cold headed from alloy steel wire",
+    "socket punched",
+    "thread rolled",
+    "hardened",
+    "blackened",
+    "the maker gauges the thread and breaks samples"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "air_wall": {
+   "does": "parts the air before the fans from the air behind them, between the two motors",
+   "without": "the fans draw their own warm air again and the boards stay without",
+   "made": [
+    "polycarbonate and ABS sheet, 1 thick",
+    "warmed and drawn by vacuum over a milled form: the wave",
+    "trimmed to its outline by a knife plotter, four pegs of the same stuff glued into its edge",
+    "inspection: laid on its form, a 0.3 feeler may not pass"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "air_wall_lip": {
+   "does": "closes the wall softly against frames, panes and calf shell",
+   "without": "air leaks round the edge, and a hard edge buzzes on the frame",
+   "made": [
+    "silicone or rubber compound weighed out and mixed on rolls",
+    "steel mould milled in two halves, walls leaning 1 degree (not drawn); the parting line runs along the outer edge",
+    "slit along its inner edge, pushed over the sheet and glued",
+    "flash trimmed by hand: a line about 0.1 high stays where the halves met (not drawn)",
+    "inspection: hardness on the Shore scale, a stretch by hand over a gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "collar_seal_left": {
+   "does": "closes the fan collar against the frame's inside and the window's pane",
+   "without": "the fan sucks its own warm air back round the collar's edge",
+   "made": [
+    "closed-cell foam sheet with a film of glue",
+    "cut in strips by water jet, 1 wide",
+    "laid on edge along the collar on a printed gauge",
+    "inspection: a light behind the collar, set against a plain frame, shows no line"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "collar_seal_right": {
+   "does": "closes the fan collar against the frame's inside and the window's pane",
+   "without": "the fan sucks its own warm air back round the collar's edge",
+   "made": [
+    "closed-cell foam sheet with a film of glue",
+    "cut in strips by water jet, 1 wide",
+    "laid on edge along the collar on a printed gauge",
+    "inspection: a light behind the collar, set against a plain frame, shows no line"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "gaiter_seat_back": {
+   "does": "holds the hem of the knee drive's cloth sleeve behind the drive",
+   "without": "the cloth hangs loose at the calf, and fingers and trouser cloth get to the moving drive",
+   "made": [
+    "PA12 powder melted by laser, layer by layer",
+    "powder blown out of the slot with glass beads",
+    "dyed black, slot edges broken by tumbling",
+    "inspection: a 1.7 strip runs round the slot by hand"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "gaiter_bar": {
+   "does": "carries the front hem of the cloth sleeve between the two fan collars, 1 mm behind the battery",
+   "without": "the sleeve's front hangs free and gets between drive and battery",
+   "made": [
+    "PA12 powder melted by laser, layer by layer",
+    "powder blown out of the slot with glass beads",
+    "dyed black, tumbled",
+    "inspection: snapped into two collars on a gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "flex": {
+    "how": "bends",
+    "mm": 0.9
+   }
+  },
+  "pack_pad_left": {
+   "does": "fills the gap between the battery's top and the left frame",
+   "without": "air of the room runs in beside the battery straight to the fans",
+   "made": [
+    "closed-cell foam sheet, 6 thick",
+    "outline and the pockets for lever and cables cut by water jet",
+    "slit from the edge to each cable",
+    "inspection: laid on a printed outline"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "pack_pad_right": {
+   "does": "fills the gap between the battery's top and the right frame",
+   "without": "air of the room runs in beside the battery straight to the fans",
+   "made": [
+    "closed-cell foam sheet, 6 thick",
+    "outline and the pockets for lever and cables cut by water jet",
+    "slit from the edge to each cable",
+    "inspection: laid on a printed outline"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "pack_strip": {
+   "does": "closes the last gap between the battery's front and its cover",
+   "without": "air of the room runs in before the battery",
+   "made": [
+    "silicone or rubber compound weighed out and mixed on rolls",
+    "steel mould milled in two halves, walls leaning 1 degree (not drawn); the parting line runs along the outer edge",
+    "cut from an extruded strip, glued into the cover",
+    "flash trimmed by hand: a line about 0.1 high stays where the halves met (not drawn)",
+    "inspection: hardness on the Shore scale, a stretch by hand over a gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "gaiter_bar_lip": {
+   "does": "closes the last millimetre to the battery's back",
+   "without": "air slips past the battery",
+   "made": [
+    "silicone or rubber compound weighed out and mixed on rolls",
+    "steel mould milled in two halves, walls leaning 1 degree (not drawn); the parting line runs along the outer edge",
+    "cut from an extruded strip, glued into the bar's front",
+    "flash trimmed by hand: a line about 0.1 high stays where the halves met (not drawn)",
+    "inspection: hardness on the Shore scale, a stretch by hand over a gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "air_wall_foam": {
+   "does": "closes the last 16 mm in front of the wall and lets every cable through",
+   "without": "a hole for each cable, and each hole leaks",
+   "made": [
+    "bought",
+    "closed-cell foam sheet cut with a water jet",
+    "slit from its edge to each cable",
+    "the maker checks thickness"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null
+  },
+  "inlet_filter": {
+   "does": "stops lint, sand and hair at the only way in",
+   "without": "the narrow ribs behind the boards clog within a season (assumed)",
+   "made": [
+    "bought",
+    "open-cell polyurethane foam",
+    "45 pores per inch",
+    "cut with a hot wire",
+    "the maker counts the pores"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "flex": {
+    "how": "springs",
+    "mm": 5.4
+   }
+  },
+  "filter_strip": {
+   "does": "carries the foam and gives two fingers a tab to pull it out downwards",
+   "without": "the foam has to be picked out with tweezers and is left in for good",
+   "made": [
+    "strip of spring steel, 0.4 thick",
+    "cut by laser, bent over a form to the shin's curve",
+    "edges tumbled, blackened",
+    "inspection: springs back flat on the form"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "flex": {
+    "how": "springs",
+    "mm": 2.0
+   }
+  },
+  "air_duct_left": {
+   "does": "leads the cooling air from the upper edge of the drives' cooling plate past the knee motor to the left fan, and behind the battery across to the right one",
+   "without": "the fans draw through every gap round the knee instead of past the boards",
+   "made": [
+    "PA12 powder melted by laser, layer by layer, wall 0.8",
+    "powder blown out, tumbled in ceramic stones",
+    "dyed black, the lug's hole drilled 2.05",
+    "inspection: its two studs snap into a dummy collar; a light inside shows no hole in the wall"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "1.0 clear of the knee drive over the whole bend: v2/duct_room.py",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "air_duct_right": {
+   "does": "closes the hollow under and behind the right fan, so that it draws from the lane beside the battery and from the left side",
+   "without": "the right fan draws warm air from beside the knee motor",
+   "made": [
+    "PA12 powder melted by laser, layer by layer, wall 0.8",
+    "powder blown out, tumbled in ceramic stones",
+    "dyed black, the lug's hole drilled 2.05",
+    "inspection: its two studs snap into a dummy collar"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "1.0 clear of the knee drive over the whole bend: v2/duct_room.py",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "duct_foam_left": {
+   "does": "closes the left duct's edges against frame, window pane, battery and boards; the cables that cross lie in its slits",
+   "without": "the fans draw air of the room past the duct's edges",
+   "made": [
+    "closed-cell foam sheet with a film of glue",
+    "strips and pads cut by water jet, slit from the front edge to each cable",
+    "laid on the duct's edge on a printed gauge",
+    "inspection: a light inside the duct, set against a dummy frame, shows no line"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "duct_foam_right": {
+   "does": "closes the right duct's edges against frame, window pane, battery and boards; the cables that cross lie in its slits",
+   "without": "the fans draw air of the room past the duct's edges",
+   "made": [
+    "closed-cell foam sheet with a film of glue",
+    "strips and pads cut by water jet, slit from the front edge to each cable",
+    "laid on the duct's edge on a printed gauge",
+    "inspection: a light inside the duct, set against a dummy frame, shows no line"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "beam_foam": {
+   "does": "closes the gap between the boards' tray and the ring under the battery, in the middle and on the right",
+   "without": "the air leaves the duct's foot into the knee motor's hollow",
+   "made": [
+    "closed-cell foam sheet, 5 thick, with a film of glue",
+    "cut to a strip 4 wide with one notch by water jet",
+    "none",
+    "inspection: height gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "hose_tape": {
+   "does": "closes the wall of the right cable hose where the hose stands in the duct's air",
+   "without": "the hose is a soft braid, and the fans draw warm air from beside the knee motor through it",
+   "made": [
+    "closed-cell foam tape, 0.7 thick, bought on the roll",
+    "cut to four lengths",
+    "none",
+    "inspection: no braid shows between tape and clips"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "plate_strip": {
+   "does": "closes the gap between the knee motor's board and the cooling plate at the height of the air wall",
+   "without": "the ankle motor's warm air rises between board and plate past the wall",
+   "made": [
+    "closed-cell foam sheet with a film of glue",
+    "cut by water jet with four pockets for the small parts of the board",
+    "none",
+    "inspection: laid on a printed outline"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "tray_strip": {
+   "does": "closes the gap between the tray's upper lip and the main board, left",
+   "without": "the air leaves the duct's mouth downwards behind the board",
+   "made": [
+    "closed-cell foam sheet with a film of glue",
+    "cut by water jet, notched for a row of capacitors",
+    "none",
+    "inspection: laid on a printed outline"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "duct_screw": {
+   "does": "holds collar and duct together on the frame, driven from outside, under the guard",
+   "without": "the duct hangs on its two studs and touches the turning drive",
+   "made": [
+    "bought",
+    "cold headed from alloy steel wire",
+    "socket punched",
+    "thread rolled",
+    "hardened",
+    "blackened",
+    "the maker gauges the thread and breaks samples"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "bought",
+    "maker": "any maker to this standard",
+    "number": "ISO 10642 M2.5 x 20",
+    "why": "the standard's opened pages give the thread, not its head or lengths"
+   }
+  }
+ },
+ "steps": [
+  {
+   "id": "covers.100",
+   "bench": "calf shell",
+   "add": [
+    "covers/shell_ca",
+    "covers/calf_film"
+   ],
+   "way": "poured",
+   "because": "moulded together",
+   "hand": "laid in its cradle, hollow side up",
+   "torque_Nm": null,
+   "why": "the film is moulded in: both come out of one mould",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.101",
+   "bench": "calf shell",
+   "add": [
+    "covers/gaiter_seat_back"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "epoxy on its rim, pushed to the marked height, taped until it is hard",
+   "torque_Nm": null,
+   "why": "takes the drive's gaiter",
+   "source": "a workshop could",
+   "along": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "covers.101b",
+   "bench": "calf shell",
+   "add": [
+    "covers/wall_foam"
+   ],
+   "way": "laid",
+   "because": "soft strips laid on by hand",
+   "hand": "film peeled off, laid on the moulded marks",
+   "torque_Nm": null,
+   "why": "they must stand before the shell goes over the rear wall",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.102",
+   "bench": "calf shell",
+   "add": [
+    "covers/cord_ca_left",
+    "covers/cord_ca_right"
+   ],
+   "way": "laid",
+   "because": "a soft cord is pressed into its groove by hand along its whole length",
+   "hand": "pressed into the groove with a thumb",
+   "torque_Nm": null,
+   "why": "the seam must be sealed before the shell goes on",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.104",
+   "bench": "calf shell",
+   "add": [
+    "covers/boot_back"
+   ],
+   "way": "bent",
+   "because": "soft rubber stretched round the shell's lower edge",
+   "hand": "hem folded over the lower edge from inside",
+   "torque_Nm": null,
+   "why": "afterwards the foot is in the way",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.106",
+   "bench": "calf shell",
+   "add": [
+    "covers/boot_hoop_back"
+   ],
+   "way": "bent",
+   "because": "a spring hoop is squeezed smaller and opens in its place",
+   "hand": "squeezed together between finger and thumb and let go inside the hem",
+   "torque_Nm": null,
+   "why": "it holds the hem",
+   "source": "a workshop could",
+   "along": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "flat stick",
+    "d": 4,
+    "l": 80,
+    "at": "part",
+    "along": [
+     -1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "covers.110",
+   "bench": "shin cover",
+   "add": [
+    "covers/shell_fl"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "in its cradle",
+   "torque_Nm": null,
+   "why": "everything of the shin hangs on it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.112",
+   "bench": "shin cover",
+   "add": [
+    "covers/cord_fl_left",
+    "covers/cord_fl_right",
+    "covers/cord_cross_low"
+   ],
+   "way": "laid",
+   "because": "a soft cord is pressed into its groove by hand along its whole length",
+   "hand": "pressed into the groove with a thumb",
+   "torque_Nm": null,
+   "why": "before the shell goes on",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.114",
+   "bench": "shin cover",
+   "add": [
+    "covers/boot_front"
+   ],
+   "way": "bent",
+   "because": "soft rubber stretched round the shell's lower edge",
+   "hand": "hem folded over the lower edge from inside",
+   "torque_Nm": null,
+   "why": "afterwards the foot is in the way",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.116",
+   "bench": "shin cover",
+   "add": [
+    "covers/boot_hoop_front"
+   ],
+   "way": "bent",
+   "because": "a spring hoop is squeezed smaller and opens in its place",
+   "hand": "squeezed and let go inside the hem",
+   "torque_Nm": null,
+   "why": "it holds the hem",
+   "source": "a workshop could",
+   "along": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "flat stick",
+    "d": 4,
+    "l": 80,
+    "at": "part",
+    "along": [
+     1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "covers.120",
+   "bench": "battery cover",
+   "add": [
+    "covers/shell_fu"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "in its cradle",
+   "torque_Nm": null,
+   "why": "everything of the cover is fixed to it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.121",
+   "bench": "battery cover",
+   "add": [
+    "covers/pack_strip"
+   ],
+   "way": "laid",
+   "because": "a soft strip is laid on by hand",
+   "hand": "glue line inside the front, strip pressed on along a printed gauge",
+   "torque_Nm": null,
+   "why": "easier while the cover lies open",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.122",
+   "bench": "battery cover",
+   "add": [
+    "covers/cover_magnet"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "set with a plastic rod, glue in the seat, poles checked with a marked magnet",
+   "torque_Nm": null,
+   "why": "the seats are open only from inside",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "covers.124",
+   "bench": "battery cover",
+   "add": [
+    "covers/keeper"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers",
+   "torque_Nm": null,
+   "why": "its hook must be there before the rivets",
+   "source": "a workshop could",
+   "along": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "covers.126",
+   "bench": "battery cover",
+   "add": [
+    "covers/keeper_rivet"
+   ],
+   "way": "poured",
+   "because": "the plastic post's foot is melted over in its place",
+   "hand": "shaped hot tip",
+   "torque_Nm": null,
+   "why": "fixes the keeper",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hot tip",
+    "d": 12,
+    "l": 100,
+    "tip": {
+     "d": 3,
+     "l": 15
+    },
+    "at": "part"
+   }
+  },
+  {
+   "id": "covers.128",
+   "bench": "battery cover",
+   "add": [
+    "covers/cord_fu_left",
+    "covers/cord_fu_right"
+   ],
+   "way": "laid",
+   "because": "a soft cord is pressed into its groove by hand along its whole length",
+   "hand": "pressed into the groove",
+   "torque_Nm": null,
+   "why": "before use",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.140",
+   "bench": "panel",
+   "add": [
+    "covers/panel"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "face down on felt",
+   "torque_Nm": null,
+   "why": "all small parts sit in it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.130",
+   "bench": "panel",
+   "add": [
+    "covers/charge_door[0]"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, from behind",
+   "torque_Nm": null,
+   "why": "the pin goes through it",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    1
+   ],
+   "tool": {
+    "name": "tweezers",
+    "d": 3,
+    "l": 100,
+    "at": "part"
+   }
+  },
+  {
+   "id": "covers.131",
+   "bench": "panel",
+   "add": [
+    "covers/door_spring[0]"
+   ],
+   "way": "bent",
+   "because": "the wire's leg is bent a little aside until it springs into its hole",
+   "hand": "tweezers, from behind",
+   "torque_Nm": null,
+   "why": "its one leg stands in the door's hole, the other lies against the collar; then the pin goes through both",
+   "source": "a workshop could",
+   "along": [
+    1,
+    0,
+    -0.07
+   ],
+   "tool": {
+    "name": "fine tweezers",
+    "d": 1.6,
+    "l": 100,
+    "at": "part"
+   }
+  },
+  {
+   "id": "covers.132",
+   "bench": "panel",
+   "add": [
+    "covers/door_pin[0]"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed in with a pin punch until it is flush",
+   "torque_Nm": null,
+   "why": "locks door and spring; it sits tight in the collar and turns free in the door",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    1
+   ],
+   "tool": {
+    "name": "pin punch",
+    "d": 1,
+    "l": 60,
+    "at": "part"
+   }
+  },
+  {
+   "id": "covers.133",
+   "bench": "panel",
+   "add": [
+    "covers/charge_door[1]"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, from behind",
+   "torque_Nm": null,
+   "why": "the pin goes through it",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    1
+   ],
+   "tool": {
+    "name": "tweezers",
+    "d": 3,
+    "l": 100,
+    "at": "part"
+   }
+  },
+  {
+   "id": "covers.134",
+   "bench": "panel",
+   "add": [
+    "covers/door_spring[1]"
+   ],
+   "way": "bent",
+   "because": "the wire's leg is bent a little aside until it springs into its hole",
+   "hand": "tweezers, from behind",
+   "torque_Nm": null,
+   "why": "its one leg stands in the door's hole, the other lies against the collar; then the pin goes through both",
+   "source": "a workshop could",
+   "along": [
+    1,
+    0,
+    -0.07
+   ],
+   "tool": {
+    "name": "fine tweezers",
+    "d": 1.6,
+    "l": 100,
+    "at": "part"
+   }
+  },
+  {
+   "id": "covers.135",
+   "bench": "panel",
+   "add": [
+    "covers/door_pin[1]"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed in with a pin punch until it is flush",
+   "torque_Nm": null,
+   "why": "locks door and spring; it sits tight in the collar and turns free in the door",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    1
+   ],
+   "tool": {
+    "name": "pin punch",
+    "d": 1,
+    "l": 60,
+    "at": "part"
+   }
+  },
+  {
+   "id": "covers.150",
+   "bench": "panel",
+   "add": [
+    "covers/release_button"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "from behind",
+   "torque_Nm": null,
+   "why": "the rocker holds it in",
+   "source": "a workshop could",
+   "along": [
+    1,
+    0,
+    0
+   ],
+   "tool": {
+    "name": "plastic rod",
+    "d": 3,
+    "l": 80,
+    "at": "part"
+   }
+  },
+  {
+   "id": "covers.151",
+   "bench": "panel",
+   "add": [
+    "covers/release_rocker"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers",
+   "torque_Nm": null,
+   "why": "behind the button",
+   "source": "a workshop could",
+   "along": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "covers.152",
+   "bench": "panel",
+   "add": [
+    "covers/rocker_spring"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, from behind",
+   "torque_Nm": null,
+   "why": "press on the rocker",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "covers.153",
+   "bench": "panel",
+   "add": [
+    "covers/rocker_bracket"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "glued with a jig",
+   "torque_Nm": null,
+   "why": "closes over rocker and springs, which it carries",
+   "source": "a workshop could",
+   "along": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "covers.153b",
+   "bench": "panel",
+   "add": [
+    "covers/rocker_pin"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed in with a pin punch until it is flush",
+   "torque_Nm": null,
+   "why": "locks the rocker; it sits tight in the bracket and turns free in the rocker",
+   "source": "a workshop could",
+   "along": [
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     -1,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "covers.153a",
+   "bench": "touch film",
+   "add": [
+    "covers/touch_film"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "laid on the printing table, face up",
+   "torque_Nm": null,
+   "why": "before it is glued anywhere",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.153c",
+   "bench": "touch film",
+   "add": [
+    "covers/touch_marks"
+   ],
+   "way": "poured",
+   "because": "ink",
+   "hand": "printed",
+   "torque_Nm": null,
+   "why": "flat on the table, while nothing stands beside it",
+   "source": "a workshop could",
+   "tool": {
+    "name": "soft printing pad",
+    "d": 16,
+    "l": 40,
+    "at": "part"
+   }
+  },
+  {
+   "id": "covers.153d",
+   "bench": "panel",
+   "add": [
+    "bench:touch film"
+   ],
+   "way": "laid",
+   "because": "a film with glue on its back; its tail is bent through the slot",
+   "hand": "rolled on from one side, tail through its slot; the tail stays folded",
+   "torque_Nm": null,
+   "why": "the marks are already printed on it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.154",
+   "bench": "panel",
+   "add": [
+    "covers/charge_gasket"
+   ],
+   "way": "laid",
+   "because": "soft foam ring glued on",
+   "hand": "backing pulled off",
+   "torque_Nm": null,
+   "why": "seals to the charge barrel",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.155",
+   "bench": "panel",
+   "add": [
+    "covers/panel_gasket"
+   ],
+   "way": "laid",
+   "because": "a soft cord is pressed into its groove by hand along its whole length",
+   "hand": "laid in",
+   "torque_Nm": null,
+   "why": "it comes in with the panel",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.160",
+   "bench": "knee brow",
+   "add": [
+    "covers/shell_br"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "in its cradle",
+   "torque_Nm": null,
+   "why": "carries the panel",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.162",
+   "bench": "knee brow",
+   "add": [
+    "bench:panel"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "from inside, glue on the rim",
+   "torque_Nm": null,
+   "why": "clamped until the glue is hard",
+   "source": "a workshop could",
+   "along": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "covers.163",
+   "bench": "knee brow",
+   "add": [
+    "covers/cord_br_left",
+    "covers/cord_br_right"
+   ],
+   "way": "laid",
+   "because": "a soft cord is pressed into its groove by hand along its whole length",
+   "hand": "pressed into the groove",
+   "torque_Nm": null,
+   "why": "before use",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.170",
+   "bench": "knee shroud",
+   "add": [
+    "covers/knee_cap",
+    "covers/knee_pad",
+    "covers/wiper_cap"
+   ],
+   "way": "poured",
+   "because": "moulded together",
+   "hand": "cap in its cradle, hollow side up",
+   "torque_Nm": null,
+   "why": "pad and wiper are moulded onto the cap",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.172",
+   "bench": "knee shroud",
+   "add": [
+    "covers/knee_leaf_1",
+    "covers/wiper_1"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed up into the leaf before it, from inside",
+   "torque_Nm": null,
+   "why": "leaf inside leaf, from the outside inwards; its wiper is moulded on",
+   "source": "a workshop could",
+   "along": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "covers.173",
+   "bench": "knee shroud",
+   "add": [
+    "covers/slide_stud_1"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "set with a small punch from inside",
+   "torque_Nm": null,
+   "why": "keeps the leaf",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "covers.174",
+   "bench": "knee shroud",
+   "add": [
+    "covers/knee_leaf_2",
+    "covers/wiper_2"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed up into the leaf before it, from inside",
+   "torque_Nm": null,
+   "why": "leaf inside leaf, from the outside inwards; its wiper is moulded on",
+   "source": "a workshop could",
+   "along": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "covers.175",
+   "bench": "knee shroud",
+   "add": [
+    "covers/slide_stud_2"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "set with a small punch from inside",
+   "torque_Nm": null,
+   "why": "keeps the leaf",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "covers.176",
+   "bench": "knee shroud",
+   "add": [
+    "covers/knee_leaf_3",
+    "covers/wiper_3"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed up into the leaf before it, from inside",
+   "torque_Nm": null,
+   "why": "leaf inside leaf, from the outside inwards; its wiper is moulded on",
+   "source": "a workshop could",
+   "along": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "covers.177",
+   "bench": "knee shroud",
+   "add": [
+    "covers/slide_stud_3"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "set with a small punch from inside",
+   "torque_Nm": null,
+   "why": "keeps the leaf",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "covers.179c",
+   "bench": "frame right",
+   "add": [
+    "covers/window_bond_right"
+   ],
+   "way": "laid",
+   "because": "a bead of glue from a cartridge",
+   "hand": "one bead round each of the three openings",
+   "torque_Nm": null,
+   "why": "the panes are pressed into it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.180",
+   "bench": "frame right",
+   "add": [
+    "covers/window_pane_right"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "cleaned, laid in from outside, weighted until the glue holds",
+   "torque_Nm": null,
+   "why": "before the guard's gap closes over them",
+   "source": "a workshop could",
+   "along": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "covers.181",
+   "bench": "frame right",
+   "add": [
+    "covers/guard_stud[2:4]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key on the head's flats, thread-locking glue",
+   "torque_Nm": 0.8,
+   "why": "the guard hangs on them",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "covers.181b",
+   "bench": "collar right",
+   "add": [
+    "covers/fan_collar_right"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "in the hand",
+   "torque_Nm": null,
+   "why": "its foam edge is glued on first",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.181c",
+   "bench": "collar right",
+   "add": [
+    "covers/collar_seal_right"
+   ],
+   "way": "laid",
+   "because": "soft foam laid on by hand",
+   "hand": "film peeled off, foam laid round on the collar's edge",
+   "torque_Nm": null,
+   "why": "closes the fan's side against frame and pane",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.182",
+   "bench": "frame right",
+   "add": [
+    "bench:collar right"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pushed against the frame's inner face",
+   "torque_Nm": null,
+   "why": "before the drives hide this face",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "covers.183",
+   "bench": "frame right",
+   "add": [
+    "covers/collar_screw[1]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from outside",
+   "torque_Nm": 0.35,
+   "why": "holds the collar until the duct's screw comes",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 1.5",
+    "d": 1.8,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "covers.188",
+   "bench": "duct right",
+   "add": [
+    "covers/air_duct_right"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "in the hand",
+   "torque_Nm": null,
+   "why": "its foam edge is glued on first",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.188b",
+   "bench": "duct right",
+   "add": [
+    "covers/duct_foam_right"
+   ],
+   "way": "laid",
+   "because": "soft foam laid on by hand",
+   "hand": "film peeled off, foam laid along the duct's edge",
+   "torque_Nm": null,
+   "why": "closes the duct against frame, battery and boards",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.189",
+   "bench": "right frame fitted",
+   "add": [
+    "bench:duct right"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pushed against the collar until its two studs snap into the collar's floor",
+   "torque_Nm": null,
+   "why": "after fan, capacitor and the cables on this frame: it covers them",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "covers.189b",
+   "bench": "right frame fitted",
+   "add": [
+    "covers/duct_screw[1]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from outside",
+   "torque_Nm": 0.35,
+   "why": "goes through frame and collar into the duct's lug; undone together with the collar's other screw, collar, fan and duct come off as one",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 1.5",
+    "d": 1.8,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "covers.184",
+   "bench": "guard right",
+   "add": [
+    "covers/guard_right"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "in its cradle",
+   "torque_Nm": null,
+   "why": "the pane is glued into it from outside",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.185",
+   "bench": "guard right",
+   "add": [
+    "covers/pane_bond_right"
+   ],
+   "way": "laid",
+   "because": "a bead of glue from a cartridge",
+   "hand": "one bead round the step",
+   "torque_Nm": null,
+   "why": "the pane is pressed into it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.186",
+   "bench": "guard right",
+   "add": [
+    "covers/guard_pane_right"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed in with suction cup and thumbs",
+   "torque_Nm": null,
+   "why": "flush with the guard",
+   "source": "a workshop could",
+   "along": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "covers.184b",
+   "bench": "guard right",
+   "add": [
+    "covers/guard_foam_right"
+   ],
+   "way": "laid",
+   "because": "soft foam laid on by hand",
+   "hand": "film peeled off, laid along the rim from inside",
+   "torque_Nm": null,
+   "why": "closes the duct",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.187c",
+   "bench": "guard right",
+   "add": [
+    "covers/ankle_guard_cap_right",
+    "covers/ankle_cap_film_right"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "from inside, tabs under the guard's edge",
+   "torque_Nm": null,
+   "why": "its film is already rolled on",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "covers.187d",
+   "bench": "guard right",
+   "add": [
+    "covers/joint_cap_screw[6:8]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from outside",
+   "torque_Nm": 0.15,
+   "why": "holds the cap",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 1.3",
+    "d": 1.5,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "covers.189c",
+   "bench": "frame left",
+   "add": [
+    "covers/window_bond_left"
+   ],
+   "way": "laid",
+   "because": "a bead of glue from a cartridge",
+   "hand": "one bead round each of the three openings",
+   "torque_Nm": null,
+   "why": "the panes are pressed into it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.190",
+   "bench": "frame left",
+   "add": [
+    "covers/window_pane_left"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "cleaned, laid in from outside, weighted until the glue holds",
+   "torque_Nm": null,
+   "why": "before the guard's gap closes over them",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "covers.191",
+   "bench": "frame left",
+   "add": [
+    "covers/guard_stud[0:2]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key on the head's flats, thread-locking glue",
+   "torque_Nm": 0.8,
+   "why": "the guard hangs on them",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "covers.191b",
+   "bench": "collar left",
+   "add": [
+    "covers/fan_collar_left"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "in the hand",
+   "torque_Nm": null,
+   "why": "its foam edge is glued on first",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.191c",
+   "bench": "collar left",
+   "add": [
+    "covers/collar_seal_left"
+   ],
+   "way": "laid",
+   "because": "soft foam laid on by hand",
+   "hand": "film peeled off, foam laid round on the collar's edge",
+   "torque_Nm": null,
+   "why": "closes the fan's side against frame and pane",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.192",
+   "bench": "frame left",
+   "add": [
+    "bench:collar left"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pushed against the frame's inner face",
+   "torque_Nm": null,
+   "why": "before the drives hide this face",
+   "source": "a workshop could",
+   "along": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "covers.193",
+   "bench": "frame left",
+   "add": [
+    "covers/collar_screw[0]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from outside",
+   "torque_Nm": 0.35,
+   "why": "holds the collar until the duct's screw comes",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 1.5",
+    "d": 1.8,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "covers.198",
+   "bench": "duct left",
+   "add": [
+    "covers/air_duct_left"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "in the hand",
+   "torque_Nm": null,
+   "why": "its foam edge is glued on first",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.198b",
+   "bench": "duct left",
+   "add": [
+    "covers/duct_foam_left"
+   ],
+   "way": "laid",
+   "because": "soft foam laid on by hand",
+   "hand": "film peeled off, foam laid along the duct's edge",
+   "torque_Nm": null,
+   "why": "closes the duct against frame, battery and boards",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.199",
+   "bench": "left frame fitted",
+   "add": [
+    "bench:duct left"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pushed against the collar until its two studs snap into the collar's floor",
+   "torque_Nm": null,
+   "why": "after fan, capacitor and the cables on this frame: it covers them",
+   "source": "a workshop could",
+   "along": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "covers.199b",
+   "bench": "left frame fitted",
+   "add": [
+    "covers/duct_screw[0]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from outside",
+   "torque_Nm": 0.35,
+   "why": "goes through frame and collar into the duct's lug; undone together with the collar's other screw, collar, fan and duct come off as one",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 1.5",
+    "d": 1.8,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "covers.194",
+   "bench": "guard left",
+   "add": [
+    "covers/guard_left"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "in its cradle",
+   "torque_Nm": null,
+   "why": "the pane is glued into it from outside",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.195",
+   "bench": "guard left",
+   "add": [
+    "covers/pane_bond_left"
+   ],
+   "way": "laid",
+   "because": "a bead of glue from a cartridge",
+   "hand": "one bead round the step",
+   "torque_Nm": null,
+   "why": "the pane is pressed into it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.196",
+   "bench": "guard left",
+   "add": [
+    "covers/guard_pane_left"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed in with suction cup and thumbs",
+   "torque_Nm": null,
+   "why": "flush with the guard",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "covers.194b",
+   "bench": "guard left",
+   "add": [
+    "covers/guard_foam_left"
+   ],
+   "way": "laid",
+   "because": "soft foam laid on by hand",
+   "hand": "film peeled off, laid along the rim from inside",
+   "torque_Nm": null,
+   "why": "closes the duct",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.197c",
+   "bench": "guard left",
+   "add": [
+    "covers/ankle_guard_cap_left",
+    "covers/ankle_cap_film_left"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "from inside, tabs under the guard's edge",
+   "torque_Nm": null,
+   "why": "its film is already rolled on",
+   "source": "a workshop could",
+   "along": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "covers.197d",
+   "bench": "guard left",
+   "add": [
+    "covers/joint_cap_screw[2:4]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from outside",
+   "torque_Nm": 0.15,
+   "why": "holds the cap",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 1.3",
+    "d": 1.5,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "covers.201",
+   "bench": "air wall",
+   "add": [
+    "covers/air_wall"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "laid on the table, pegs up",
+   "torque_Nm": null,
+   "why": "the lip goes onto its edge",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.202",
+   "bench": "air wall",
+   "add": [
+    "covers/air_wall_lip"
+   ],
+   "way": "laid",
+   "because": "a slit rubber lip is pulled over the edge by hand",
+   "hand": "lip pushed over the sheet's edge and glued",
+   "torque_Nm": null,
+   "why": "the lip must be on before the wall goes between the frames",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.204",
+   "bench": "gaiter bar",
+   "add": [
+    "covers/gaiter_bar"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "in the hand",
+   "torque_Nm": null,
+   "why": "the lip is glued to it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.205",
+   "bench": "gaiter bar",
+   "add": [
+    "covers/gaiter_bar_lip"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "glue in the seat, strip pressed on from the front",
+   "torque_Nm": null,
+   "why": "closes against the battery",
+   "source": "a workshop could",
+   "along": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "covers.281",
+   "bench": "cooling plate",
+   "add": [
+    "covers/plate_strip"
+   ],
+   "way": "laid",
+   "because": "soft foam strip",
+   "hand": "pressed on by hand along a scribed line",
+   "torque_Nm": null,
+   "why": "after the plate's two pads, before the knee motor's board covers the place",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.282",
+   "bench": "right trunk",
+   "add": [
+    "covers/hose_tape"
+   ],
+   "way": "laid",
+   "because": "soft tape",
+   "hand": "wound round the hose edge to edge, four lengths",
+   "torque_Nm": null,
+   "why": "after the hose, under the cable ties",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.283",
+   "bench": "boards rear",
+   "add": [
+    "covers/tray_strip"
+   ],
+   "way": "laid",
+   "because": "soft foam strip",
+   "hand": "pressed in from above with a flat stick",
+   "torque_Nm": null,
+   "why": "when the main board is on the tray",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.280",
+   "bench": "leg",
+   "add": [
+    "bench:air wall"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "slid down between the two motors, its two lower pegs find their holes in the right frame",
+   "torque_Nm": null,
+   "why": "after both drives, before any cable crosses this level and before the left frame",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "covers.287",
+   "bench": "leg",
+   "add": [
+    "bench:gaiter bar"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "held level, pushed back between the fan collars until its two studs snap",
+   "torque_Nm": null,
+   "why": "after both frames with their collars, before the battery",
+   "source": "a workshop could",
+   "along": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "covers.286",
+   "bench": "leg",
+   "add": [
+    "covers/beam_foam"
+   ],
+   "way": "laid",
+   "because": "soft foam strip",
+   "hand": "glued under the ring, slit laid round the cables",
+   "torque_Nm": null,
+   "why": "before the boards' tray comes under it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.285",
+   "bench": "leg",
+   "add": [
+    "covers/air_wall_foam"
+   ],
+   "way": "laid",
+   "because": "soft foam with a slit to each cable",
+   "hand": "opened at its slits and laid round the cables one by one",
+   "torque_Nm": null,
+   "why": "after the cables, before the plate with the stages closes the front",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.310",
+   "bench": "leg",
+   "add": [
+    "bench:calf shell"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "two hands, from behind; the boot's lower edge is pulled over the ears",
+   "torque_Nm": null,
+   "why": "closes the back when all leads are laid",
+   "source": "a workshop could",
+   "along": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "covers.312",
+   "bench": "leg",
+   "add": [
+    "covers/cover_screw[12]",
+    "covers/cover_screw[13]",
+    "covers/cover_screw[14]",
+    "covers/cover_screw[15]",
+    "covers/cover_screw[16]",
+    "covers/cover_screw[17]",
+    "covers/cover_screw[18]",
+    "covers/cover_screw[19]",
+    "covers/cover_screw[20]",
+    "covers/cover_screw[21]",
+    "covers/cover_screw[22]",
+    "covers/cover_screw[23]",
+    "covers/cover_screw[24]",
+    "covers/cover_screw[25]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from behind",
+   "torque_Nm": 0.35,
+   "why": "holds the calf shell",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 1.5",
+    "d": 1.8,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "covers.329",
+   "bench": "leg",
+   "add": [
+    "covers/knee_guard_cap_right",
+    "covers/knee_cap_film_right"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "in the fingers, held over the joint",
+   "torque_Nm": null,
+   "why": "before the guard: its tabs go under the guard's edge",
+   "source": "a workshop could",
+   "along": [
+    0,
+    1,
+    0
+   ],
+   "held": {
+    "until": "covers.333b",
+    "by": "two fingers on the cap"
+   }
+  },
+  {
+   "id": "covers.330",
+   "bench": "leg",
+   "add": [
+    "bench:guard right"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "held 8 mm low against the frame, so that the two studs stand in the wide ends of the keyholes",
+   "torque_Nm": null,
+   "why": "after the calf shell: it covers that shell's screws",
+   "source": "a workshop could",
+   "along": [
+    0,
+    1,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    -8
+   ],
+   "held": {
+    "until": "covers.333",
+    "by": "one hand on the guard"
+   }
+  },
+  {
+   "id": "covers.331",
+   "bench": "leg",
+   "way": "straight",
+   "because": "",
+   "hand": "pushed up 8 mm until it stops",
+   "torque_Nm": null,
+   "why": "the keyholes lock under the studs' heads",
+   "source": "a workshop could",
+   "move": "bench:guard right",
+   "by": [
+    0,
+    0,
+    8
+   ]
+  },
+  {
+   "id": "covers.332",
+   "bench": "leg",
+   "add": [
+    "covers/guard_turn[1]"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "broad screwdriver in its slot, with its pin upright",
+   "torque_Nm": null,
+   "why": "through guard and frame",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "screwdriver 5 x 1",
+    "d": 5,
+    "l": 60,
+    "at": "head"
+   },
+   "turned": {
+    "pivot": [
+     -29.5,
+     -47.219324,
+     466.5
+    ],
+    "axis": [
+     -0.299849,
+     -0.950003,
+     0.087091
+    ],
+    "deg": 90
+   }
+  },
+  {
+   "id": "covers.333",
+   "bench": "leg",
+   "way": "straight",
+   "because": "",
+   "hand": "coin, a quarter turn",
+   "torque_Nm": null,
+   "why": "the pin stands across the slot behind the frame",
+   "source": "a workshop could",
+   "move": "covers/guard_turn[1]",
+   "pivot": [
+    -29.5,
+    -47.219324,
+    466.5
+   ],
+   "axis": [
+    -0.299849,
+    -0.950003,
+    0.087091
+   ],
+   "deg": -90
+  },
+  {
+   "id": "covers.333b",
+   "bench": "leg",
+   "add": [
+    "covers/joint_cap_screw[4:6]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from outside",
+   "torque_Nm": 0.15,
+   "why": "holds the knee's touch guard to the guard",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 1.3",
+    "d": 1.5,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "covers.333c",
+   "bench": "leg",
+   "add": [
+    "covers/knee_guard_cap_left",
+    "covers/knee_cap_film_left"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "in the fingers, held over the joint; the thigh cable is laid into its channel first",
+   "torque_Nm": null,
+   "why": "before the guard: its tabs go under the guard's edge",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "held": {
+    "until": "covers.337b",
+    "by": "two fingers on the cap"
+   }
+  },
+  {
+   "id": "covers.334",
+   "bench": "leg",
+   "add": [
+    "bench:guard left"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "held 8 mm low against the frame, so that the two studs stand in the wide ends of the keyholes",
+   "torque_Nm": null,
+   "why": "after the calf shell: it covers that shell's screws",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    -8
+   ],
+   "held": {
+    "until": "covers.337",
+    "by": "one hand on the guard"
+   }
+  },
+  {
+   "id": "covers.335",
+   "bench": "leg",
+   "way": "straight",
+   "because": "",
+   "hand": "pushed up 8 mm until it stops",
+   "torque_Nm": null,
+   "why": "the keyholes lock under the studs' heads",
+   "source": "a workshop could",
+   "move": "bench:guard left",
+   "by": [
+    0,
+    0,
+    8
+   ]
+  },
+  {
+   "id": "covers.336",
+   "bench": "leg",
+   "add": [
+    "covers/guard_turn[0]"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "broad screwdriver in its slot, with its pin upright",
+   "torque_Nm": null,
+   "why": "through guard and frame",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "screwdriver 5 x 1",
+    "d": 5,
+    "l": 60,
+    "at": "head"
+   },
+   "turned": {
+    "pivot": [
+     -29.5,
+     47.219324,
+     466.5
+    ],
+    "axis": [
+     -0.299849,
+     0.950003,
+     0.087091
+    ],
+    "deg": 90
+   }
+  },
+  {
+   "id": "covers.337",
+   "bench": "leg",
+   "way": "straight",
+   "because": "",
+   "hand": "coin, a quarter turn",
+   "torque_Nm": null,
+   "why": "the pin stands across the slot behind the frame",
+   "source": "a workshop could",
+   "move": "covers/guard_turn[0]",
+   "pivot": [
+    -29.5,
+    47.219324,
+    466.5
+   ],
+   "axis": [
+    -0.299849,
+    0.950003,
+    0.087091
+   ],
+   "deg": -90
+  },
+  {
+   "id": "covers.337b",
+   "bench": "leg",
+   "add": [
+    "covers/joint_cap_screw[0:2]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from outside",
+   "torque_Nm": 0.15,
+   "why": "holds the knee's touch guard to the guard",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 1.3",
+    "d": 1.5,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "covers.300",
+   "bench": "leg",
+   "add": [
+    "covers/strike_screw"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from in front",
+   "torque_Nm": 0.3,
+   "why": "under the battery cover, which goes on last",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 1.5",
+    "d": 1.8,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "covers.320",
+   "bench": "leg",
+   "add": [
+    "bench:shin cover"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "two hands, from the front",
+   "torque_Nm": null,
+   "why": "after all plugs of the boards",
+   "source": "a workshop could",
+   "along": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "covers.322",
+   "bench": "leg",
+   "add": [
+    "covers/cover_screw[0]",
+    "covers/cover_screw[1]",
+    "covers/cover_screw[2]",
+    "covers/cover_screw[3]",
+    "covers/cover_screw[4]",
+    "covers/cover_screw[5]",
+    "covers/cover_screw[6]",
+    "covers/cover_screw[7]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from in front",
+   "torque_Nm": 0.35,
+   "why": "holds the shin cover",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 1.5",
+    "d": 1.8,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "covers.323",
+   "bench": "leg",
+   "add": [
+    "bench:knee shroud"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "two hands, from the front, knee straight",
+   "torque_Nm": null,
+   "why": "over the head; its last leaf hangs behind the brow, so it goes first",
+   "source": "a workshop could",
+   "along": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "covers.323b",
+   "bench": "leg",
+   "add": [
+    "covers/cap_screw_m25"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from in front",
+   "torque_Nm": 0.4,
+   "why": "holds the cap",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 1.5",
+    "d": 1.8,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "covers.324",
+   "bench": "leg",
+   "add": [
+    "bench:knee brow"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "two hands, from the front; one holds the brow near, the other pushes the film's tail down into the knee node's socket, then the tail folds behind the panel",
+   "torque_Nm": null,
+   "why": "after the knee node's plugs",
+   "source": "a workshop could",
+   "along": [
+    -1,
+    0,
+    0
+   ],
+   "tails": {
+    "pieces": [
+     "covers/touch_film"
+    ],
+    "because": "a thin printed film, already mated and held folded behind the panel by hand while the brow closes"
+   }
+  },
+  {
+   "id": "covers.326",
+   "bench": "leg",
+   "add": [
+    "covers/cover_screw[8]",
+    "covers/cover_screw[9]",
+    "covers/cover_screw[10]",
+    "covers/cover_screw[11]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from in front",
+   "torque_Nm": 0.35,
+   "why": "holds the brow",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 1.5",
+    "d": 1.8,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "covers.288",
+   "bench": "leg",
+   "add": [
+    "covers/pack_pad_left",
+    "covers/pack_pad_right"
+   ],
+   "way": "laid",
+   "because": "soft foam with a slit to each cable",
+   "hand": "opened at the slits, laid round lever and cables, glued to the frame",
+   "torque_Nm": null,
+   "why": "after the cables and the gaiter bar, before the battery",
+   "source": "a workshop could"
+  },
+  {
+   "id": "covers.339",
+   "bench": "leg",
+   "way": "straight",
+   "because": "",
+   "hand": "a thumb on the release button",
+   "torque_Nm": null,
+   "why": "the hook swings back and lets the keeper by",
+   "source": "a workshop could",
+   "move": "covers/release_rocker",
+   "pivot": [
+    41.32,
+    0,
+    447.7
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "deg": 10,
+   "tails": {
+    "pieces": [
+     "covers/rocker_spring[0]",
+     "covers/rocker_spring[1]"
+    ],
+    "because": "the button presses its two springs together, 0.5 of the 0.9 they have, measured on the solids along each coil"
+   },
+   "held": {
+    "until": "covers.343",
+    "by": "the thumb on the button"
+   }
+  },
+  {
+   "id": "covers.340",
+   "bench": "leg",
+   "add": [
+    "bench:battery cover"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "two fingers in the thumb hollow; the lower edge stands out by 10 degrees, the keeper goes up behind the brow",
+   "torque_Nm": null,
+   "why": "last: this one comes off every day",
+   "source": "a workshop could",
+   "along": [
+    -1,
+    0,
+    0
+   ],
+   "turned": {
+    "pivot": [
+     44.91,
+     0,
+     438.4
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "deg": -10
+   },
+   "offset": [
+    3.1286893008046173,
+    0,
+    -19.753766811902757
+   ],
+   "held": {
+    "until": "covers.342",
+    "by": "two fingers in the thumb hollow"
+   }
+  },
+  {
+   "id": "covers.341",
+   "bench": "leg",
+   "way": "straight",
+   "because": "",
+   "hand": "slid up 20 mm along the leg until it stops",
+   "torque_Nm": null,
+   "why": "the keeper goes up behind the brow; from below the foot would be in the way",
+   "source": "a workshop could",
+   "move": "bench:battery cover",
+   "by": [
+    -3.1286893008046173,
+    0,
+    19.753766811902757
+   ]
+  },
+  {
+   "id": "covers.342",
+   "bench": "leg",
+   "way": "straight",
+   "because": "",
+   "hand": "pushed home at its lower edge until the rocker clicks and the magnets hold",
+   "torque_Nm": null,
+   "why": "the hook catches only when the cover lies flat",
+   "source": "a workshop could",
+   "move": "bench:battery cover",
+   "pivot": [
+    44.91,
+    0,
+    438.4
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "deg": 10
+  },
+  {
+   "id": "covers.343",
+   "bench": "leg",
+   "way": "straight",
+   "because": "",
+   "hand": "the thumb lets go",
+   "torque_Nm": null,
+   "why": "its springs swing the hook into the keeper",
+   "source": "a workshop could",
+   "move": "covers/release_rocker",
+   "pivot": [
+    41.32,
+    0,
+    447.7
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "deg": -10
+  },
+  {
+   "id": "covers.352",
+   "bench": "leg",
+   "add": [
+    "covers/filter_strip",
+    "covers/inlet_filter"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "two fingers on the tab, held below and in front of the inlet, above the foot",
+   "torque_Nm": null,
+   "why": "last: this one is washed every month (assumed)",
+   "source": "a workshop could",
+   "along": [
+    -1,
+    0,
+    0
+   ],
+   "offset": [
+    18.0,
+    0,
+    -24.0
+   ],
+   "held": {
+    "until": "covers.353",
+    "by": "two fingers on the tab"
+   }
+  },
+  {
+   "id": "covers.353",
+   "bench": "leg",
+   "way": "straight",
+   "because": "",
+   "hand": "pushed up behind the shin's edge by its tab; pulled out downwards the same way, no tool",
+   "torque_Nm": null,
+   "why": "over the foot there is no room for one straight way from outside",
+   "source": "a workshop could",
+   "move": [
+    "covers/filter_strip",
+    "covers/inlet_filter"
+   ],
+   "by": [
+    -18.0,
+    0,
+    24.0
+   ],
+   "tails": {
+    "pieces": [
+     "covers/inlet_filter"
+    ],
+    "because": "soft open foam glued along one edge of the strip: it is squeezed over the shin's edge on its way, about 5 mm, and springs open behind it (from the drawing, tried on no piece)"
+   }
+  }
+ ],
+ "fits": [
+  {
+   "a": "covers/cover_screw",
+   "b": "frame/frame_left",
+   "kind": "thread",
+   "max_mm3": 2.2,
+   "why": "M2.5 in the frame's lug"
+  },
+  {
+   "a": "covers/cover_screw",
+   "b": "frame/frame_right",
+   "kind": "thread",
+   "max_mm3": 2.2,
+   "why": "M2.5 in the frame's lug"
+  },
+  {
+   "a": "covers/strike_screw",
+   "b": "frame/frame_left",
+   "kind": "thread",
+   "max_mm3": 2.2,
+   "why": "M2.5 in the frame's lug"
+  },
+  {
+   "a": "covers/strike_screw",
+   "b": "frame/frame_right",
+   "kind": "thread",
+   "max_mm3": 2.2,
+   "why": "M2.5 in the frame's lug"
+  },
+  {
+   "a": "boards/charge_body",
+   "b": "covers/charge_gasket",
+   "kind": "soft",
+   "max_mm3": 12,
+   "why": "foam squeezed by the barrel"
+  },
+  {
+   "a": "covers/shell_ca",
+   "b": "covers/calf_film",
+   "kind": "moulded",
+   "max_mm3": 18,
+   "why": "cured together"
+  },
+  {
+   "a": "covers/rocker_spring",
+   "b": "covers/release_rocker",
+   "kind": "soft",
+   "max_mm3": 1.0,
+   "why": "the springs are squeezed 0.5 while the button is pressed"
+  },
+  {
+   "a": "covers/keeper",
+   "b": "covers/keeper_rivet",
+   "kind": "press",
+   "max_mm3": 1.5,
+   "why": "the rivet swells in its hole"
+  },
+  {
+   "a": "covers/door_pin",
+   "b": "covers/panel",
+   "kind": "press",
+   "max_mm3": 1.0,
+   "why": "pin d 0.6 in a hole d 0.6, pressed"
+  },
+  {
+   "a": "covers/rocker_pin",
+   "b": "covers/rocker_bracket",
+   "kind": "press",
+   "max_mm3": 1.0,
+   "why": "pin d 1.2 in a hole d 1.2, pressed"
+  },
+  {
+   "a": "covers/cover_screw",
+   "b": "frame/rear_wall",
+   "kind": "thread",
+   "max_mm3": 2.2,
+   "why": "M2.5 in the rear wall's pad"
+  },
+  {
+   "a": "covers/calf_film",
+   "b": "covers/wall_foam",
+   "kind": "soft",
+   "max_mm3": 30,
+   "why": "foam pressed on the film"
+  },
+  {
+   "a": "covers/guard_left",
+   "b": "covers/guard_foam_left",
+   "kind": "glue",
+   "max_mm3": 20,
+   "why": "glued on the rim"
+  },
+  {
+   "a": "covers/guard_right",
+   "b": "covers/guard_foam_right",
+   "kind": "glue",
+   "max_mm3": 20,
+   "why": "glued on the rim"
+  },
+  {
+   "a": "covers/joint_cap_screw",
+   "b": "covers/knee_guard_cap_left",
+   "kind": "thread",
+   "max_mm3": 3,
+   "why": "M2 cuts into the cap's tab"
+  },
+  {
+   "a": "covers/joint_cap_screw",
+   "b": "covers/knee_guard_cap_right",
+   "kind": "thread",
+   "max_mm3": 3,
+   "why": "M2 cuts into the cap's tab"
+  },
+  {
+   "a": "covers/joint_cap_screw",
+   "b": "covers/ankle_guard_cap_left",
+   "kind": "thread",
+   "max_mm3": 3,
+   "why": "M2 cuts into the cap's tab"
+  },
+  {
+   "a": "covers/joint_cap_screw",
+   "b": "covers/ankle_guard_cap_right",
+   "kind": "thread",
+   "max_mm3": 3,
+   "why": "M2 cuts into the cap's tab"
+  },
+  {
+   "a": "covers/knee_guard_cap_left",
+   "b": "covers/knee_cap_film_left",
+   "kind": "moulded",
+   "max_mm3": 3,
+   "why": "glued on"
+  },
+  {
+   "a": "covers/knee_guard_cap_right",
+   "b": "covers/knee_cap_film_right",
+   "kind": "moulded",
+   "max_mm3": 3,
+   "why": "glued on"
+  },
+  {
+   "a": "covers/ankle_guard_cap_left",
+   "b": "covers/ankle_cap_film_left",
+   "kind": "moulded",
+   "max_mm3": 3,
+   "why": "glued on"
+  },
+  {
+   "a": "covers/ankle_guard_cap_right",
+   "b": "covers/ankle_cap_film_right",
+   "kind": "moulded",
+   "max_mm3": 3,
+   "why": "glued on"
+  },
+  {
+   "a": "covers/guard_stud",
+   "b": "frame/frame_left",
+   "kind": "thread",
+   "max_mm3": 3.0,
+   "why": "M3 in the frame"
+  },
+  {
+   "a": "covers/guard_stud",
+   "b": "frame/frame_right",
+   "kind": "thread",
+   "max_mm3": 3.0,
+   "why": "M3 in the frame"
+  },
+  {
+   "a": "covers/collar_screw",
+   "b": "covers/fan_collar_left",
+   "kind": "thread",
+   "max_mm3": 9,
+   "why": "cuts its own thread in the collar's boss"
+  },
+  {
+   "a": "covers/collar_screw",
+   "b": "covers/fan_collar_right",
+   "kind": "thread",
+   "max_mm3": 9,
+   "why": "cuts its own thread in the collar's boss"
+  },
+  {
+   "a": "covers/fan_collar_left",
+   "b": "boards/fan_frame",
+   "kind": "soft",
+   "max_mm3": 6,
+   "why": "two lips of the collar snap over the fan's edge"
+  },
+  {
+   "a": "covers/fan_collar_right",
+   "b": "boards/fan_frame",
+   "kind": "soft",
+   "max_mm3": 6,
+   "why": "two lips of the collar snap over the fan's edge"
+  },
+  {
+   "a": "covers/air_wall_lip",
+   "b": "covers/window_pane_left",
+   "kind": "soft",
+   "max_mm3": 10,
+   "why": "lip pressed on the pane"
+  },
+  {
+   "a": "covers/air_wall_lip",
+   "b": "covers/window_pane_right",
+   "kind": "soft",
+   "max_mm3": 10,
+   "why": "lip pressed on the pane"
+  },
+  {
+   "a": "covers/air_wall_lip",
+   "b": "covers/calf_film",
+   "kind": "soft",
+   "max_mm3": 10,
+   "why": "lip pressed on the film"
+  },
+  {
+   "a": "covers/inlet_filter",
+   "b": "covers/shell_fl",
+   "kind": "soft",
+   "max_mm3": 60,
+   "why": "foam squeezed between the two edges"
+  },
+  {
+   "a": "covers/inlet_filter",
+   "b": "covers/filter_strip",
+   "kind": "soft",
+   "max_mm3": 60,
+   "why": "foam glued on its strip"
+  },
+  {
+   "a": "covers/boot_back",
+   "b": "covers/guard_left",
+   "kind": "soft",
+   "max_mm3": 3,
+   "why": "the rubber fold gives while the guard is held low"
+  },
+  {
+   "a": "covers/boot_back",
+   "b": "covers/guard_right",
+   "kind": "soft",
+   "max_mm3": 3,
+   "why": "the rubber fold gives while the guard is held low"
+  },
+  {
+   "a": "kdrive/gaiter",
+   "b": "covers/gaiter_seat_back",
+   "kind": "soft",
+   "max_mm3": 45,
+   "why": "the cloth sleeve's hem, 1.5 thick, lies loose in the slot of 1.7; the knit brushes its lip"
+  },
+  {
+   "a": "covers/collar_seal_left",
+   "b": "frame/frame_left",
+   "kind": "soft",
+   "max_mm3": 90,
+   "why": "foam pressed by the collar's screws",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/collar_seal_left",
+   "b": "covers/window_pane_left",
+   "kind": "soft",
+   "max_mm3": 90,
+   "why": "foam pressed by the collar's screws",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/collar_seal_right",
+   "b": "frame/frame_right",
+   "kind": "soft",
+   "max_mm3": 90,
+   "why": "foam pressed by the collar's screws",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/collar_seal_right",
+   "b": "covers/window_pane_right",
+   "kind": "soft",
+   "max_mm3": 90,
+   "why": "foam pressed by the collar's screws",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/fan_collar_left",
+   "b": "covers/collar_seal_left",
+   "kind": "glue",
+   "max_mm3": 20,
+   "why": "glued on the collar's edge"
+  },
+  {
+   "a": "covers/fan_collar_right",
+   "b": "covers/collar_seal_right",
+   "kind": "glue",
+   "max_mm3": 20,
+   "why": "glued on the collar's edge"
+  },
+  {
+   "a": "covers/gaiter_bar_lip",
+   "b": "battery/case_back",
+   "kind": "soft",
+   "max_mm3": 60,
+   "why": "the lip presses on the battery's back",
+   "squeeze": {
+    "mm": 0.21,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/pack_pad_left",
+   "b": "battery/case_front",
+   "kind": "soft",
+   "max_mm3": 60,
+   "why": "foam pressed by the battery's side",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/pack_pad_left",
+   "b": "battery/case_back",
+   "kind": "soft",
+   "max_mm3": 60,
+   "why": "foam pressed by the battery's side",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/pack_pad_right",
+   "b": "battery/case_front",
+   "kind": "soft",
+   "max_mm3": 60,
+   "why": "foam pressed by the battery's side",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/pack_pad_right",
+   "b": "battery/case_back",
+   "kind": "soft",
+   "max_mm3": 60,
+   "why": "foam pressed by the battery's side",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/pack_strip",
+   "b": "battery/case_front",
+   "kind": "soft",
+   "max_mm3": 30,
+   "why": "the strip lies on the battery's front",
+   "squeeze": {
+    "mm": 0.2,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/air_wall_lip",
+   "b": "frame/frame_left",
+   "kind": "soft",
+   "max_mm3": 20,
+   "why": "the wall's edge lies on the frame",
+   "squeeze": {
+    "mm": 0.07,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/air_wall_lip",
+   "b": "frame/frame_right",
+   "kind": "soft",
+   "max_mm3": 20,
+   "why": "the wall's edge lies on the frame",
+   "squeeze": {
+    "mm": 0.07,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/air_wall_lip",
+   "b": "covers/air_wall",
+   "kind": "soft",
+   "max_mm3": 200,
+   "why": "pushed over the sheet's edge",
+   "squeeze": {
+    "mm": 0.05,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/air_wall_lip",
+   "b": "covers/shell_ca",
+   "kind": "soft",
+   "max_mm3": 60,
+   "why": "the lip bends against the calf shell",
+   "squeeze": {
+    "mm": 0.87,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/cord_br_left",
+   "b": "frame/frame_left",
+   "kind": "soft",
+   "max_mm3": 30,
+   "why": "cord in the seam",
+   "squeeze": {
+    "mm": 0.19,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/cord_br_right",
+   "b": "frame/frame_right",
+   "kind": "soft",
+   "max_mm3": 30,
+   "why": "cord in the seam",
+   "squeeze": {
+    "mm": 0.19,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/cord_cross_low",
+   "b": "covers/shell_fl",
+   "kind": "soft",
+   "max_mm3": 60,
+   "why": "cord in the cross seam",
+   "squeeze": {
+    "mm": 0.46,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/cord_cross_low",
+   "b": "battery/rail",
+   "kind": "soft",
+   "max_mm3": 2,
+   "why": "the battery's lower rails brush the cord on the way in, 0.24 deep"
+  },
+  {
+   "a": "covers/cord_fu_left",
+   "b": "covers/cover_magnet",
+   "kind": "soft",
+   "max_mm3": 10,
+   "why": "the cord runs over the magnets",
+   "squeeze": {
+    "mm": 0.22,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/cord_fu_right",
+   "b": "covers/cover_magnet",
+   "kind": "soft",
+   "max_mm3": 10,
+   "why": "the cord runs over the magnets",
+   "squeeze": {
+    "mm": 0.22,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/cord_fl_left",
+   "b": "frame/frame_left",
+   "kind": "soft",
+   "max_mm3": 40,
+   "why": "cord in the seam",
+   "squeeze": {
+    "mm": 0.2,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/cord_fu_left",
+   "b": "frame/frame_left",
+   "kind": "soft",
+   "max_mm3": 40,
+   "why": "cord in the seam",
+   "squeeze": {
+    "mm": 0.2,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/cord_ca_left",
+   "b": "frame/frame_left",
+   "kind": "soft",
+   "max_mm3": 40,
+   "why": "cord in the seam",
+   "squeeze": {
+    "mm": 0.2,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/cord_fl_right",
+   "b": "frame/frame_right",
+   "kind": "soft",
+   "max_mm3": 40,
+   "why": "cord in the seam",
+   "squeeze": {
+    "mm": 0.2,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/cord_fu_right",
+   "b": "frame/frame_right",
+   "kind": "soft",
+   "max_mm3": 40,
+   "why": "cord in the seam",
+   "squeeze": {
+    "mm": 0.2,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/cord_ca_right",
+   "b": "frame/frame_right",
+   "kind": "soft",
+   "max_mm3": 40,
+   "why": "cord in the seam",
+   "squeeze": {
+    "mm": 0.2,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/cord_cross_low",
+   "b": "covers/shell_fu",
+   "kind": "soft",
+   "max_mm3": 20,
+   "why": "cord in the cross seam",
+   "squeeze": {
+    "mm": 0.07,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/duct_foam_left",
+   "b": "covers/gaiter_bar",
+   "kind": "soft",
+   "max_mm3": 60,
+   "why": "the bar presses on the foam",
+   "squeeze": {
+    "mm": 0.15,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "covers/gaiter_bar",
+   "kind": "soft",
+   "max_mm3": 60,
+   "why": "the bar presses on the foam",
+   "squeeze": {
+    "mm": 0.15,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/gaiter_bar_lip",
+   "b": "covers/gaiter_bar",
+   "kind": "glue",
+   "max_mm3": 60,
+   "why": "glued on"
+  },
+  {
+   "a": "covers/gaiter_seat_back",
+   "b": "covers/shell_ca",
+   "kind": "glue",
+   "max_mm3": 6,
+   "why": "bonded in"
+  },
+  {
+   "a": "covers/pack_pad_left",
+   "b": "covers/shell_fu",
+   "kind": "soft",
+   "max_mm3": 60,
+   "why": "foam pressed by the battery cover",
+   "squeeze": {
+    "mm": 0.2,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/pack_pad_right",
+   "b": "covers/shell_fu",
+   "kind": "soft",
+   "max_mm3": 60,
+   "why": "foam pressed by the battery cover",
+   "squeeze": {
+    "mm": 0.2,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/duct_screw",
+   "b": "covers/air_duct_left",
+   "kind": "thread",
+   "max_mm3": 9,
+   "why": "cuts its own thread in the duct's lug"
+  },
+  {
+   "a": "covers/duct_screw",
+   "b": "covers/air_duct_right",
+   "kind": "thread",
+   "max_mm3": 9,
+   "why": "cuts its own thread in the duct's lug"
+  },
+  {
+   "a": "covers/air_duct_left",
+   "b": "covers/duct_foam_left",
+   "kind": "glue",
+   "max_mm3": 20,
+   "why": "glued on the duct's edge"
+  },
+  {
+   "a": "covers/air_duct_right",
+   "b": "covers/duct_foam_right",
+   "kind": "glue",
+   "max_mm3": 20,
+   "why": "glued on the duct's edge"
+  },
+  {
+   "a": "covers/air_duct_left",
+   "b": "covers/fan_collar_left",
+   "kind": "press",
+   "max_mm3": 3,
+   "why": "two studs in the collar's floor"
+  },
+  {
+   "a": "covers/air_duct_right",
+   "b": "covers/fan_collar_right",
+   "kind": "press",
+   "max_mm3": 3,
+   "why": "two studs in the collar's floor"
+  },
+  {
+   "a": "covers/duct_foam_left",
+   "b": "loom/pack_plus",
+   "kind": "soft",
+   "max_mm3": 45,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_left",
+   "b": "loom/release_sheath",
+   "kind": "soft",
+   "max_mm3": 45,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_left",
+   "b": "loom/node_supply_minus",
+   "kind": "soft",
+   "max_mm3": 45,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/trunk_right",
+   "kind": "soft",
+   "max_mm3": 200,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/lining_far",
+   "kind": "soft",
+   "max_mm3": 200,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/node_supply_minus",
+   "kind": "soft",
+   "max_mm3": 45,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_left",
+   "b": "frame/frame_left",
+   "kind": "soft",
+   "max_mm3": 120,
+   "why": "foam pressed against the frame",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/duct_foam_left",
+   "b": "frame/ring_mid",
+   "kind": "soft",
+   "max_mm3": 120,
+   "why": "foam pressed against the frame",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/duct_foam_left",
+   "b": "frame/rear_wall",
+   "kind": "soft",
+   "max_mm3": 120,
+   "why": "foam pressed against the frame",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "frame/frame_right",
+   "kind": "soft",
+   "max_mm3": 120,
+   "why": "foam pressed against the frame",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "frame/ring_mid",
+   "kind": "soft",
+   "max_mm3": 120,
+   "why": "foam pressed against the frame",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "frame/rear_wall",
+   "kind": "soft",
+   "max_mm3": 120,
+   "why": "foam pressed against the frame",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/duct_foam_left",
+   "b": "covers/window_pane_left",
+   "kind": "soft",
+   "max_mm3": 60,
+   "why": "foam pressed against its neighbour",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/duct_foam_left",
+   "b": "covers/fan_collar_left",
+   "kind": "soft",
+   "max_mm3": 60,
+   "why": "foam pressed against its neighbour",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/duct_foam_left",
+   "b": "covers/air_wall_lip",
+   "kind": "soft",
+   "max_mm3": 60,
+   "why": "foam pressed against its neighbour; both soft, pressed together by 0.3 mm on the drawing"
+  },
+  {
+   "a": "covers/duct_foam_left",
+   "b": "covers/collar_seal_left",
+   "kind": "soft",
+   "max_mm3": 60,
+   "why": "foam pressed against its neighbour; both soft, pressed together by 0.3 mm on the drawing"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "covers/window_pane_right",
+   "kind": "soft",
+   "max_mm3": 60,
+   "why": "foam pressed against its neighbour",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "covers/fan_collar_right",
+   "kind": "soft",
+   "max_mm3": 60,
+   "why": "foam pressed against its neighbour",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "covers/air_wall_lip",
+   "kind": "soft",
+   "max_mm3": 60,
+   "why": "foam pressed against its neighbour; both soft, pressed together by 0.3 mm on the drawing"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "covers/collar_seal_right",
+   "kind": "soft",
+   "max_mm3": 60,
+   "why": "foam pressed against its neighbour; both soft, pressed together by 0.3 mm on the drawing"
+  },
+  {
+   "a": "covers/duct_foam_left",
+   "b": "battery/case_back",
+   "kind": "soft",
+   "max_mm3": 120,
+   "why": "foam pressed by the battery's back",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "battery/case_back",
+   "kind": "soft",
+   "max_mm3": 120,
+   "why": "foam pressed by the battery's back",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/duct_foam_left",
+   "b": "covers/air_duct_right",
+   "kind": "soft",
+   "max_mm3": 15,
+   "why": "the foam between the two halves, pressed when the left frame goes on",
+   "squeeze": {
+    "mm": 0.1,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/duct_foam_left",
+   "b": "boards/bat_body",
+   "kind": "soft",
+   "max_mm3": 20,
+   "why": "foam pressed by the battery's socket",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/duct_foam_left",
+   "b": "boards/bat_blade",
+   "kind": "soft",
+   "max_mm3": 20,
+   "why": "foam pressed by the battery's socket",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/duct_foam_left",
+   "b": "boards/tray",
+   "kind": "soft",
+   "max_mm3": 20,
+   "why": "foam pressed by the tray's back",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "boards/tray",
+   "kind": "soft",
+   "max_mm3": 20,
+   "why": "foam pressed by the tray's side",
+   "squeeze": {
+    "mm": 0.3,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "covers/beam_foam",
+   "kind": "soft",
+   "max_mm3": 10,
+   "why": "two foams meet; both soft, pressed together by 0.1 mm on the drawing"
+  },
+  {
+   "a": "covers/beam_foam",
+   "b": "boards/mb_pcb",
+   "kind": "soft",
+   "max_mm3": 20,
+   "why": "foam pressed by the board's upper edge",
+   "squeeze": {
+    "mm": 0.2,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/beam_foam",
+   "b": "boards/tray",
+   "kind": "soft",
+   "max_mm3": 20,
+   "why": "foam pressed by the tray's upper edge",
+   "squeeze": {
+    "mm": 0.2,
+    "by": "the maker of the covers, from the drawing; pressed in no test"
+   }
+  },
+  {
+   "a": "covers/air_wall_foam",
+   "b": "boards/plate_seal",
+   "kind": "soft",
+   "max_mm3": 20,
+   "why": "foam pressed on the plate's own seal; both soft, pressed together by 0.3 mm on the drawing"
+  },
+  {
+   "a": "covers/air_wall_foam",
+   "b": "loom/ankle_can_1",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/air_wall_foam",
+   "b": "loom/ankle_can_2",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/air_wall_foam",
+   "b": "loom/knee_can_1",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/air_wall_foam",
+   "b": "loom/knee_can_2",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/air_wall_foam",
+   "b": "loom/knee_lead_1",
+   "kind": "soft",
+   "max_mm3": 17,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/air_wall_foam",
+   "b": "loom/knee_lead_2",
+   "kind": "soft",
+   "max_mm3": 16,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/air_wall_foam",
+   "b": "loom/knee_lead_3",
+   "kind": "soft",
+   "max_mm3": 18,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/air_wall_foam",
+   "b": "loom/knee_phase_1",
+   "kind": "soft",
+   "max_mm3": 18,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/air_wall_foam",
+   "b": "loom/knee_phase_2",
+   "kind": "soft",
+   "max_mm3": 20,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/air_wall_foam",
+   "b": "loom/knee_phase_3",
+   "kind": "soft",
+   "max_mm3": 14,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/air_wall_foam",
+   "b": "loom/knee_power_minus",
+   "kind": "soft",
+   "max_mm3": 26,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/air_wall_foam",
+   "b": "loom/knee_power_plus",
+   "kind": "soft",
+   "max_mm3": 16,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/air_wall_foam",
+   "b": "loom/knee_winding",
+   "kind": "soft",
+   "max_mm3": 3,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/air_wall_foam",
+   "b": "loom/load_cell_taila_1",
+   "kind": "soft",
+   "max_mm3": 3,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/air_wall_foam",
+   "b": "loom/load_cell_taila_2",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/air_wall_foam",
+   "b": "loom/load_cell_taila_3",
+   "kind": "soft",
+   "max_mm3": 3,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/air_wall_foam",
+   "b": "loom/load_cell_taila_4",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/air_wall_foam",
+   "b": "loom/pack_minus",
+   "kind": "soft",
+   "max_mm3": 24,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/air_wall_foam",
+   "b": "loom/pack_plus",
+   "kind": "soft",
+   "max_mm3": 24,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_left",
+   "b": "loom/brake_lead_tailb_1",
+   "kind": "soft",
+   "max_mm3": 6,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_left",
+   "b": "loom/brake_lead_tailb_2",
+   "kind": "soft",
+   "max_mm3": 7,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_left",
+   "b": "loom/node_supply_plus",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_left",
+   "b": "loom/pack_minus",
+   "kind": "soft",
+   "max_mm3": 62,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_left",
+   "b": "loom/release_wire",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/knee_angle_2",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/knee_angle_4",
+   "kind": "soft",
+   "max_mm3": 5,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/knee_enc_1",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/knee_enc_2",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/knee_enc_3",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/knee_enc_4",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/knee_enc_5",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/knee_enc_6",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/knee_enc_7",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/knee_lead_1",
+   "kind": "soft",
+   "max_mm3": 93,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/knee_lead_2",
+   "kind": "soft",
+   "max_mm3": 54,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/knee_lead_3",
+   "kind": "soft",
+   "max_mm3": 89,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/lining_trunk",
+   "kind": "soft",
+   "max_mm3": 102,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/pclip_far",
+   "kind": "soft",
+   "max_mm3": 88,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/pclip_trunk",
+   "kind": "soft",
+   "max_mm3": 108,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/spine_tailb_1",
+   "kind": "soft",
+   "max_mm3": 5,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/spine_tailb_2",
+   "kind": "soft",
+   "max_mm3": 5,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/spine_tailb_3",
+   "kind": "soft",
+   "max_mm3": 5,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/spine_tailb_4",
+   "kind": "soft",
+   "max_mm3": 5,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/spine_tailb_5",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "loom/tie_350",
+   "kind": "soft",
+   "max_mm3": 34,
+   "why": "the foam is slit to each cable and presses on it"
+  },
+  {
+   "a": "covers/hose_tape",
+   "b": "loom/knee_lead_1",
+   "kind": "soft",
+   "max_mm3": 2,
+   "why": "wound tightly round the hose"
+  },
+  {
+   "a": "covers/hose_tape",
+   "b": "loom/knee_lead_2",
+   "kind": "soft",
+   "max_mm3": 3,
+   "why": "wound tightly round the hose"
+  },
+  {
+   "a": "covers/hose_tape",
+   "b": "loom/knee_lead_3",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "wound tightly round the hose"
+  },
+  {
+   "a": "covers/hose_tape",
+   "b": "loom/lining_trunk",
+   "kind": "soft",
+   "max_mm3": 2,
+   "why": "wound tightly round the hose"
+  },
+  {
+   "a": "covers/hose_tape",
+   "b": "loom/node_supply_minus",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "wound tightly round the hose"
+  },
+  {
+   "a": "covers/hose_tape",
+   "b": "loom/node_supply_plus",
+   "kind": "soft",
+   "max_mm3": 6,
+   "why": "wound tightly round the hose"
+  },
+  {
+   "a": "covers/hose_tape",
+   "b": "loom/tie_350",
+   "kind": "soft",
+   "max_mm3": 48,
+   "why": "wound tightly round the hose"
+  },
+  {
+   "a": "covers/hose_tape",
+   "b": "loom/trunk_right",
+   "kind": "soft",
+   "max_mm3": 183,
+   "why": "wound tightly round the hose"
+  },
+  {
+   "a": "covers/cord_fu_left",
+   "b": "covers/pack_pad_left",
+   "kind": "soft",
+   "max_mm3": 3,
+   "why": "the foam gives round the cord"
+  },
+  {
+   "a": "covers/cord_fu_right",
+   "b": "covers/pack_pad_right",
+   "kind": "soft",
+   "max_mm3": 3,
+   "why": "the foam gives round the cord"
+  },
+  {
+   "a": "covers/cover_magnet",
+   "b": "covers/pack_pad_left",
+   "kind": "soft",
+   "max_mm3": 6,
+   "why": "the foam gives round the magnet"
+  },
+  {
+   "a": "covers/cover_magnet",
+   "b": "covers/pack_pad_right",
+   "kind": "soft",
+   "max_mm3": 6,
+   "why": "the foam gives round the magnet"
+  },
+  {
+   "a": "covers/window_bond_left",
+   "b": "covers/duct_foam_left",
+   "kind": "soft",
+   "max_mm3": 6,
+   "why": "foam pressed on the line of adhesive"
+  },
+  {
+   "a": "covers/window_bond_right",
+   "b": "covers/duct_foam_right",
+   "kind": "soft",
+   "max_mm3": 6,
+   "why": "foam pressed on the line of adhesive"
+  },
+  {
+   "a": "covers/duct_foam_left",
+   "b": "covers/beam_foam",
+   "kind": "soft",
+   "max_mm3": 3,
+   "why": "foam on foam"
+  },
+  {
+   "a": "covers/duct_foam_right",
+   "b": "frame/member_screw_m4",
+   "kind": "soft",
+   "max_mm3": 12,
+   "why": "the foam gives round the end of the screw"
+  }
+ ]
+}

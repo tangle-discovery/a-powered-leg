@@ -1,0 +1,68 @@
+{"about":"Which kinds order/prove.py may treat as soft. Every kind that is not named here is stiff. A name without a reason, or made of a material its reason does not list, is stiff too. The owner of a section adds his kinds under the reason that fits, or writes a new reason.",
+"reasons":{
+ "cable":{"why": "a wire or cable: thin copper strands in a soft jacket. It gives way when it is touched; how it lies while the leg bends is judged by the loom's solver, not here", "materials": ["cable_black", "cable_blue", "cable_orange", "cable_red", "cable_white"]},
+ "tie":{"why": "a cable tie or lacing cord: a thin nylon strip or thread pulled round a bundle", "materials": ["nylon"]},
+ "wire rope":{"why": "a thin steel wire rope or a braided sleeve: it bends like a string", "materials": ["braid_nylon", "braid_steel"]},
+ "rubber":{"why": "rubber or silicone, made to be squeezed or folded: how far is its owner's to say", "squeezed": true, "materials": ["rubber", "rubber_orange", "silicone", "silicone_dark"]},
+ "sole or pad":{"why": "a rubber sole, bumper or coloured ring that seals nothing: it gives way where the ground, a foot or a hand presses on it; glued or moulded to what carries it", "materials": ["rubber", "rubber_orange", "silicone", "silicone_dark"]},
+ "rubber that seals nothing":{"why": "a rubber button, strap or ring that is pressed or pulled by a finger; it gives way, but it keeps no water or dust out and has no squeeze to state", "materials": ["rubber", "rubber_orange"]},
+ "foam or cloth":{"why": "foam or cloth: it gives way at a touch", "materials": ["fabric", "foam"]},
+ "film":{"why": "a thin plastic film or a shrunk sleeve: it bends and takes the shape under it", "materials": ["heatshrink", "kapton"]},
+ "print or label":{"why": "a printed mark or a stuck label, a tenth of a millimetre thick at most: it lies on its part", "materials": ["label"]}},
+"soft":{
+ "adrive":{
+  "rubber":["cap_oring", "grommet", "wiper"], "sole or pad":["stop_ring"],
+  "print or label":["label"],
+  "tie":["lace_knot", "lacing"],
+  "cable":["lead_u", "lead_v", "lead_w", "sensor_lead"],
+  "film":["slot_liner", "star_ring"]},
+ "ankle":{
+  "sole or pad":["quiet_ring"]},
+ "battery":{
+  "cable":["balance_wire_1", "balance_wire_10", "balance_wire_2", "balance_wire_3", "balance_wire_4", "balance_wire_5", "balance_wire_6", "balance_wire_7", "balance_wire_8", "balance_wire_9", "lead_key", "lead_bminus", "lead_fuse", "lead_out", "lead_pminus", "ntc_wire"],
+  "print or label":["board_print", "cell_ring", "label"],
+  "film":["board_sheet", "fish_paper", "flex"],
+  "rubber":["case_gasket", "cell_seal"],
+  "rubber that seals nothing":["button", "pull_tab"],
+  "foam or cloth":["foam_low", "foam_sheet", "foam_top"]},
+ "boards":{
+  "print or label":["bz_t", "cap_stripe", "kn_print", "kp_print", "main_marks_front", "main_marks_rear", "mb_print", "mr_print", "n1_print", "node_marks_front", "power_marks_front"],
+  "rubber":["plate_pad"],
+  "rubber that seals nothing":["charge_ring"],
+  "foam or cloth":["plate_seal"],
+  "cable":["buzz_wire_1", "buzz_wire_2"],
+  "film":["buzz_glue"]},
+ "covers":{
+  "foam or cloth":["air_wall_foam", "beam_foam", "charge_gasket", "collar_seal_left", "collar_seal_right", "duct_foam_left", "duct_foam_right", "hose_tape", "inlet_filter", "pack_pad_left", "pack_pad_right", "plate_strip", "tray_strip"],
+  "rubber":["air_wall_lip", "boot_back", "boot_front", "cord_br_left", "cord_br_right", "cord_ca_left", "cord_ca_right", "cord_cross_low", "cord_fl_left", "cord_fl_right", "cord_fu_left", "cord_fu_right", "gaiter_bar_lip", "knee_pad", "pack_strip", "pane_bond_left", "pane_bond_right", "panel_gasket", "window_bond_left", "window_bond_right", "wiper_1", "wiper_2", "wiper_3", "wiper_cap"],
+  "film":["touch_film"]},
+ "foot":{
+  "sole or pad":["grade_ring", "heel_skirt", "heel_spring", "outsole"],
+  "print or label":["label"],
+  "foam or cloth":["midsole"]},
+ "frame":{
+  "rubber":["ankle_trunnion_oring", "knee_seal", "knee_trunnion_oring"]},
+ "kdrive":{
+  "rubber":["brake_grommet", "flange_oring", "gland_oring", "phase_grommet", "rod_seal", "wiper"],
+  "cable":["brake_lead_1", "brake_lead_2", "encoder_lead_1", "encoder_lead_2", "encoder_lead_3", "encoder_lead_4", "encoder_lead_5", "encoder_lead_6", "phase_lead_1", "phase_lead_2", "phase_lead_3", "thermistor_lead_1", "thermistor_lead_2"],
+  "print or label":["label", "phase_band"],
+  "tie":["lace_knot", "lacing"],
+  "foam or cloth":["gaiter"], "film":["slot_liner", "star_ring"]},
+ "knee":{
+  "rubber":["brg_shield", "endcap_oring", "extension_bumper", "flexion_bumper", "plug_grommet", "plug_oring", "sensor_oring"]},
+ "loom":{
+  "cable":["ankle_angle_1", "ankle_angle_2", "ankle_angle_3", "ankle_angle_4", "ankle_angle_5", "ankle_angle_6", "ankle_angle_taila_1", "ankle_angle_taila_2", "ankle_angle_taila_3", "ankle_angle_taila_4", "ankle_angle_taila_5", "ankle_angle_taila_6", "ankle_can_1", "ankle_can_2", "ankle_enc_1", "ankle_enc_2", "ankle_enc_3", "ankle_enc_4", "ankle_enc_5", "ankle_enc_6", "ankle_enc_end_1", "ankle_enc_end_2", "ankle_enc_end_3", "ankle_enc_end_4", "ankle_enc_end_5", "ankle_enc_end_6", "ankle_phase_1", "ankle_phase_1_end_1", "ankle_phase_2", "ankle_phase_2_end_1", "ankle_phase_3", "ankle_phase_3_end_1", "ankle_power_minus", "ankle_power_plus", "ankle_winding", "ankle_winding_end_1", "brake_lead_1", "brake_lead_2", "brake_lead_end_1", "brake_lead_end_2", "brake_lead_tailb_1", "brake_lead_tailb_2", "cell_lead_1", "cell_lead_2", "cell_lead_3", "cell_lead_4", "knee_angle_1", "knee_angle_2", "knee_angle_3", "knee_angle_4", "knee_angle_tailb_1", "knee_angle_tailb_2", "knee_angle_tailb_3", "knee_angle_tailb_4", "knee_can_1", "knee_can_2", "knee_enc_1", "knee_enc_2", "knee_enc_3", "knee_enc_4", "knee_enc_5", "knee_enc_6", "knee_enc_7", "knee_enc_end_1", "knee_enc_end_2", "knee_enc_end_3", "knee_enc_end_4", "knee_enc_end_5", "knee_enc_end_6", "knee_enc_end_7", "knee_lead_1", "knee_lead_1_end_1", "knee_lead_2", "knee_lead_2_end_1", "knee_lead_3", "knee_lead_3_end_1", "knee_phase_1", "knee_phase_2", "knee_phase_3", "knee_power_minus", "knee_power_plus", "knee_sens_1", "knee_sens_2", "knee_sens_3", "knee_sens_4", "knee_sens_5", "knee_sens_6", "knee_winding", "load_cell_1", "load_cell_2", "load_cell_3", "load_cell_4", "load_cell_end_1", "load_cell_end_2", "load_cell_end_3", "load_cell_end_4", "load_cell_taila_1", "load_cell_taila_2", "load_cell_taila_3", "load_cell_taila_4", "node_supply_minus", "node_supply_minus_tailb_1", "node_supply_plus", "node_supply_plus_tailb_1", "pack_minus", "pack_plus", "release_sheath", "release_sheath_end_1", "spine_1", "spine_2", "spine_3", "spine_4", "spine_5", "spine_6", "spine_taila_1", "spine_taila_2", "spine_taila_3", "spine_taila_4", "spine_taila_5", "spine_taila_6", "spine_tailb_1", "spine_tailb_2", "spine_tailb_3", "spine_tailb_4", "spine_tailb_5", "spine_tailb_6", "thigh_1", "thigh_2", "thigh_3", "thigh_4", "thigh_band", "thigh_low_1", "thigh_low_2", "thigh_low_3", "thigh_low_4", "thigh_out_1", "thigh_out_2", "thigh_out_3", "thigh_out_4", "thigh_top_1", "thigh_top_2", "thigh_top_3", "thigh_top_4"],
+  "foam or cloth":["lever_loop"],
+  "rubber":["cell_potting", "cell_potting", "frame_seal", "frame_seal", "lining_far", "lining_small", "lining_trunk", "shaft_seal", "shaft_seal", "thigh_tube", "thigh_tube"],
+  "wire rope":["release_wire", "release_wire_end_1", "thigh_low_sleeve1", "thigh_top_sleeve1", "trunk_right"],
+  "tie":["tie_111", "tie_149", "tie_350"],
+  "film":["trunk_end_1", "trunk_end_2"]},
+ "socket":{
+  "rubber":["cell_oring", "inner_socket", "liner_gel", "seal_1", "seal_2", "seal_3", "seal_4", "valve_membrane", "valve_oring", "valve_washer"],
+  "foam or cloth":["cuff", "distal_filler", "liner_textile"],
+  "wire rope":["lace"],
+  "film":["strain_gauge"]},
+ "spring":{
+  "rubber":["eye_seal"],
+  "film":["gauge_film"],
+  "cable":["gauge_wire_black", "gauge_wire_red"]}}}

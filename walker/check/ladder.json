@@ -1,0 +1,117 @@
+{
+ "what": "two sound legs, 1.80 m, 0.8 m/s, in his own gait: how many of 160 practice events he loses as they get harder. Computed, check/hardness.mjs. 'times': shoves of 100 to 300 N for 0.2 s, 1.1 m up, times this. height_m: block at least this high",
+ "second_walker": {
+  "seed": 804,
+  "shove": [
+   {
+    "times": 1.5,
+    "lost": 19,
+    "of": 160
+   },
+   {
+    "times": 1.75,
+    "lost": 37,
+    "of": 160
+   },
+   {
+    "times": 2.0,
+    "lost": 44,
+    "of": 160
+   },
+   {
+    "times": 2.25,
+    "lost": 59,
+    "of": 160
+   },
+   {
+    "times": 2.5,
+    "lost": 74,
+    "of": 160
+   }
+  ],
+  "block": [
+   {
+    "height_m": 0.2,
+    "lost": 6,
+    "of": 160
+   },
+   {
+    "height_m": 0.225,
+    "lost": 15,
+    "of": 160
+   },
+   {
+    "height_m": 0.25,
+    "lost": 27,
+    "of": 160
+   },
+   {
+    "height_m": 0.275,
+    "lost": 38,
+    "of": 160
+   },
+   {
+    "height_m": 0.3,
+    "lost": 62,
+    "of": 160
+   }
+  ]
+ },
+ "first_walker": {
+  "seed": 803,
+  "shove": [
+   {
+    "times": 1.25,
+    "lost": 27,
+    "of": 160
+   },
+   {
+    "times": 1.5,
+    "lost": 42,
+    "of": 160
+   },
+   {
+    "times": 1.75,
+    "lost": 65,
+    "of": 160
+   },
+   {
+    "times": 2.0,
+    "lost": 82,
+    "of": 160
+   }
+  ],
+  "block": [
+   {
+    "height_m": 0.1,
+    "lost": 3,
+    "of": 160
+   },
+   {
+    "height_m": 0.125,
+    "lost": 10,
+    "of": 160
+   },
+   {
+    "height_m": 0.15,
+    "lost": 11,
+    "of": 160
+   },
+   {
+    "height_m": 0.175,
+    "lost": 18,
+    "of": 160
+   },
+   {
+    "height_m": 0.2,
+    "lost": 37,
+    "of": 160
+   }
+  ]
+ },
+ "people": {
+  "block 7.5 cm at 1.1 m/s": "1 fall in 190 and none in 214 (King 2019, Eveld 2022)",
+  "higher blocks and shoves": "no figure opened"
+ },
+ "note": "the two walkers met different practice events (other seeds), so compare the curves, not single steps"
+}

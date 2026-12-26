@@ -1,0 +1,1024 @@
+[
+ {
+  "section": "Strength",
+  "limit": "Does not hold in our sum: the two windows in the side frames through which the ankle's steel cross bar pushes. Under the standard's single test push on the forefoot (4025 newtons) 914 megapascals stand at a window's corner, and the highest single point, in the other window, reads 3613; the aluminium gives way at 435 and breaks at 505. At every step 290 stand there, 579 at the highest point, and 167 is allowed. In the same sum the bar has 0.88 times the strength it needs, 0.57 at its highest point, and the bridge 0.89.",
+  "why it matters": "With a dead motor, and whenever the front stop is met, the ankle's whole push goes through these two windows. No wearer may stand on them as they are drawn.",
+  "what would settle it": "The same solve with a bar that only presses, on two meshes, and a thicker frame round the windows. In this model the bar is glued into its windows and can also pull: with nothing pushing on it, it still carried 1.7 kilonewtons. A sum of the ankle alone, with the bar only pressing, gave 260 megapascals in the window at about half this push, on one mesh.",
+  "from": "calculated",
+  "by": "python analysis/leg2/frame_final.py, results in analysis/leg2/frame_final.json: one mesh, not refined; the ankle alone: analysis/leg2/bar_fe.json; the metals' strengths are textbook values",
+  "where": [
+   "frame/frame_left",
+   "frame/frame_right",
+   "ankle/cross_bar",
+   "ankle/stop_bridge"
+  ]
+ },
+ {
+  "section": "Strength",
+  "limit": "Where the top blade leaves its clamp the computed stress still grows from mesh to mesh (353, 461, 562 MPa). The finer model with the clamp plate was not finished. No safety figure is claimed for this place.",
+  "why it matters": "It is the place where the blade would be expected to crack first.",
+  "what would settle it": "Bending the clamped blade on a bench, first until it breaks, then a few million times.",
+  "from": "calculated",
+  "by": "analysis/leg2/foot.py --fe, result in analysis/leg2/foot.json under fe",
+  "where": [
+   "foot/top_ply_long",
+   "foot/clamp_plate"
+  ]
+ },
+ {
+  "section": "Strength",
+  "limit": "The ankle's titanium block, which carries the whole weight from the shaft into the foot, has sums by hand only: its clamp, the seats of its pin and its shaft. A solved picture of the stress in its fork, ears and bores was tried and not finished.",
+  "why it matters": "Sums by hand do not see a corner that is too sharp. A crack there would let the foot come off under load.",
+  "what would settle it": "The solve on two meshes (analysis/leg2/ankle_fe.py, case upper), then the finished block pressed and released a few million times on a bench.",
+  "from": "calculated",
+  "by": "analysis/leg2/ankle.py and analysis/leg2/foot.py, sums by hand",
+  "where": [
+   "ankle/block"
+  ]
+ },
+ {
+  "section": "Strength",
+  "limit": "The ankle's cross bar and the bridge under it are solved in contact, walking and stumble on one mesh only (3 millimetres). There the bridge stands 1.8 times below what five million steps may load it with, and 1.6 times below yield in a stumble. In the standard's proof load it stands 1.03 times below yield; in its heaviest single load it bends for good, 1.2 percent at the worst place on both meshes, and holds.",
+  "why it matters": "With a dead motor they carry the push of the front stop.",
+  "what would settle it": "The same solve on the finer mesh, a hardness test of both parts, then the ankle pressed on a bench. The steel's yield of 1300 newtons per square millimetre is assumed.",
+  "from": "calculated",
+  "by": "analysis/leg2/bar_fe.py, results in analysis/leg2/bar_fe.json and bar_fe_plastic.json",
+  "where": [
+   "ankle/cross_bar",
+   "ankle/stop_bridge"
+  ]
+ },
+ {
+  "section": "Strength",
+  "limit": "Not solved: the strength of the frame, its cross members and the knee's arch at eleven more places. All but 2 cubic millimetres of each place stays under its limit, but the highest single point does not. Safety without that point, then at it: knee seat left 1.07 and 0.36, right 1.84 and 0.68; ribs inside the right frame 1.04 and 0.44, the left 1.42 and 0.28; the frame below the arch's right foot 1.11 and 0.83; middle ring 1.13 and 0.42; battery shelf 1.25 and 0.52; rear bridge 1.20 and 0.94; lower blade left 1.43 and 0.48, right 1.55 and 0.64; the knee's stop arch 1.48 and 0.90. Below 1 means it does not hold.",
+  "why it matters": "One sum on one mesh cannot tell whether such a point is real or only made by the mesh. If it is real, a crack starts there.",
+  "what would settle it": "The same sum on two finer meshes with the joints pressing instead of glued, then a loaded frame on a bench.",
+  "from": "calculated",
+  "by": "python analysis/leg2/frame_final.py, results in analysis/leg2/frame_final.json: one mesh, not refined, 13 load cases for a wearer of 100 kg; the metals' strengths are textbook values",
+  "where": [
+   "frame/frame_left",
+   "frame/frame_right",
+   "frame/ring_mid",
+   "frame/shelf_top",
+   "frame/bridge_rear",
+   "knee/stop_arch"
+  ]
+ },
+ {
+  "section": "Strength",
+  "limit": "Not solved: the strength of the knee's head and of the socket frame's wall. The runs were stopped before they gave an answer. No safety figure is claimed for these two.",
+  "why it matters": "All of the wearer's weight goes through the head and the socket's wall, and through the arch when the knee is straight.",
+  "what would settle it": "The runs finished on two meshes each (making/knee_fe.py for head and wall; making/arch_fe.py with making/contact.py for the feet), then a finished knee loaded on a bench.",
+  "where": [
+   "knee/head",
+   "knee/stop_arch",
+   "socket/frame"
+  ]
+ },
+ {
+  "section": "Strength",
+  "limit": "The load cell between socket and knee is reckoned by a formula only. Its four thin beams, 12 wide, 3.6 high and 8.1 long, in hardened stainless steel, hold 1.5 times the standard's single test push of 4480 newtons before they give way. Their surface yields before that: the straight sum gives 1520 megapascals where the steel bears 1170.",
+  "why it matters": "The wearer's whole weight goes through these four beams. As first drawn, 7 wide and in aluminium, they held 0.4 times the push; somebody who had not drawn them found it on the last evening.",
+  "what would settle it": "A solve of the cell on two meshes, and a cell pressed on a bench.",
+  "from": "calculated",
+  "by": "making/recount/9.py, by somebody who did not draw the cell; the standard's push second hand, research/loads/loads.md; the steel's 1170 from memory",
+  "where": [
+   "socket/load_cell"
+  ]
+ },
+ {
+  "section": "The person",
+  "limit": "He does not exist, and nobody has worn this leg. He is drawn from freely licensed shapes and scans.",
+  "why it matters": "A picture of a man walking is easily taken for a trial. It is not one.",
+  "what would settle it": "A trial with a wearer and a prosthetist.",
+  "where": [
+   "walk",
+   "shown"
+  ]
+ },
+ {
+  "section": "The person",
+  "limit": "In the still pictures he walks after published measurements of other people, and his sound hip leaves that table by up to 7.1 degrees in the walk and 9.3 in the stumble, so that both feet meet the floor. Trunk, arms and hands are assumed. In the film the computed walk moves him, and that walk has passed no test.",
+  "why it matters": "The pictures show how the leg could be carried, not how this leg makes a man walk.",
+  "what would settle it": "Measuring one wearer on the leg.",
+  "from": "calculated",
+  "by": "person/motion.py prints both angles; trunk, arms and hands are assumed and carry no number",
+  "where": [
+   "pictures"
+  ]
+ },
+ {
+  "section": "The person",
+  "limit": "His cloth is computed with a stiffness chosen by eye. Small creases are drawn by hand, and the hems are smoothed after the computation. Veins, tendons, skin folds and dirt are drawn by hand too.",
+  "why it matters": "Folds say nothing about how cloth rubs on or catches in the leg, and the skin is nobody's.",
+  "what would settle it": "Trousers of the real cloth, worn on the leg.",
+  "where": [
+   "pictures"
+  ]
+ },
+ {
+  "section": "The person",
+  "limit": "In the page's moving model the clothes follow the bones and do not fall; their folds stay the same in every step. Skin and cloth were checked in five poses, not in every one.",
+  "why it matters": "Here and there skin may show through cloth.",
+  "what would settle it": "Looking through every moment of the movement, or cloth that is computed while he moves.",
+  "where": [
+   "walk",
+   "shown"
+  ]
+ },
+ {
+  "section": "The person",
+  "limit": "The cap is a scan of a real cap and its surface looks a little lumpy from close by.",
+  "why it matters": "Only the look.",
+  "what would settle it": "A better scan.",
+  "where": [
+   "pictures"
+  ]
+ },
+ {
+  "section": "The person",
+  "limit": "He is always shown in shorts and with a boot on the sound foot only.",
+  "why it matters": "How the leg sits under long trousers is not shown.",
+  "what would settle it": "Drawing and wearing long trousers over it."
+ },
+ {
+  "section": "Cables",
+  "limit": "How long the leads to the two motors last where they bend at every step is not known. They are round cables with a plug at each motor. Flat copper ribbons that would bend more easily were worked out and are not drawn into this leg.",
+  "why it matters": "A broken lead stops a motor.",
+  "what would settle it": "A bending test on the finished leads, before anybody wears the leg.",
+  "where": [
+   "loom/knee_phase*",
+   "loom/ankle_phase*"
+  ]
+ },
+ {
+  "section": "Cables",
+  "limit": "Two motor wires can be swapped where they are joined to their contacts or soldered to the power boards. The check at switch-on that would find it is intended, its program is not written.",
+  "why it matters": "Two swapped motor wires make a joint jerk or lock.",
+  "what would settle it": "The program, and a try with swapped wires on a bench.",
+  "where": [
+   "order",
+   "loom/m3_plug",
+   "loom/am3_plug"
+  ]
+ },
+ {
+  "section": "Cables",
+  "limit": "Not solved: the trunk's two six-pole plugs stand in five-pole sockets, one on the main board and one on the knee node. They cut the bodies of the sockets by 8.0 and 7.7 mm3 and their contacts by 1.9 each. The sockets were changed to five poles, the plugs and the sixth wire were not.",
+  "why it matters": "As drawn, these two plugs do not go in.",
+  "what would settle it": "A five-pole plug and one wire less.",
+  "from": "calculated",
+  "by": "python v2/loom_lines.py --all",
+  "where": [
+   "loom/v6a_plug",
+   "boards/v5_b",
+   "boards/v5_c"
+  ]
+ },
+ {
+  "section": "Cables",
+  "limit": "Not solved: the ankle drive goes into the leg swung back by 14 degrees, with its motor plug on. In that place the plug cuts the right frame by 108 mm3, its lid by 22 and one of its leads by 19. At 4 degrees it still touches, at 2 it is free.",
+  "why it matters": "As drawn, the ankle drive does not go in with its plug on.",
+  "what would settle it": "A flatter plug, or one that is put on after the drive has swung home.",
+  "from": "calculated",
+  "by": "python v2/loom_tipped.py",
+  "where": [
+   "loom/am3_plug",
+   "loom/am3_lid"
+  ]
+ },
+ {
+  "section": "Cables",
+  "limit": "Not solved: other places where cables, plugs and clips stand in each other or in a neighbour, on the drawn solids, at rest. At the ankle motor: the lid of its plug and the sensor's plug 8.2 mm3, the plug and its own three wires 6.2, 5.0 and 1.9. The lowest clip of the trunk and the right frame 4.0, its rubber 1.0. One tie and what it holds 3.0, 1.6 and 0.8. Three wires of the knee's sensor and the plug below them 1.8, 1.6 and 1.5. Ten more places of 0.5 to 1.3 each.",
+  "why it matters": "Where two solids share room, one of them has to be cut or moved when the leg is built.",
+  "what would settle it": "Drawing these places again.",
+  "from": "calculated",
+  "by": "python v2/loom_lines.py --all",
+  "where": [
+   "loom/am3_lid",
+   "loom/am3_plug",
+   "loom/pclip_far",
+   "loom/tie_149",
+   "loom/v6a_plug"
+  ]
+ },
+ {
+  "section": "Cables",
+  "limit": "The wires were moved aside after the last change of frame and covers, and looked at only with the leg standing still. Whether they stay clear when knee and ankle bend was not looked at again. Where the thick leads leave their plugs they bend as tight as 1.6 times their own thickness.",
+  "why it matters": "A wire could rub, or break early at its plug.",
+  "what would settle it": "The same count through the whole travel, then a gentler way at these ends.",
+  "from": "calculated",
+  "by": "python v2/loom_shift.py; python v2/loom_lines.py",
+  "where": [
+   "loom/knee_lead_*",
+   "loom/ankle_phase_*",
+   "loom/knee_power_plus",
+   "loom/knee_power_minus"
+  ]
+ },
+ {
+  "section": "Cables",
+  "limit": "How the leads fold behind the cooling plate when it goes home is not judged.",
+  "why it matters": "A lead could be pinched there and nobody would see it.",
+  "what would settle it": "Closing the plate once on a model with real wires.",
+  "where": [
+   "boards/plate"
+  ]
+ },
+ {
+  "section": "Cables",
+  "limit": "The thin wires that cross the knee and the ankle, for sensors and brake, bend at every step. No maker's figure for their life could be opened.",
+  "why it matters": "When the brake's wire breaks, the knee stays locked until it is released by hand. When a sensor's wire breaks, that joint must stop driving.",
+  "what would settle it": "A bending test of each cable in its real loop.",
+  "where": [
+   "loom/knee_angle_*",
+   "loom/ankle_angle_*",
+   "loom/brake_lead_*",
+   "loom/ankle_enc_*",
+   "loom/knee_enc_*"
+  ]
+ },
+ {
+  "section": "Cables",
+  "limit": "The leg's wiring has not been tested against radio, nor for the noise its own motors put on the sensor wires.",
+  "why it matters": "A disturbed sensor can make a joint move wrongly.",
+  "what would settle it": "A measurement in a test chamber.",
+  "where": [
+   "loom/ankle_angle_*",
+   "loom/knee_angle_*"
+  ]
+ },
+ {
+  "section": "Ankle and foot",
+  "limit": "The rubber of the heel spring is judged by a rule for polyurethane with assumed constants. The sum gives 3.8 million strides to breaking at 100 kg, divided by 5 for scatter: look every 3 months, change after 6, up to 80 kg after 12.",
+  "why it matters": "A torn heel spring makes each step harder; the steel ends stay on the foot, so nobody should fall at once.",
+  "what would settle it": "Pressing real spools several million times at 970, 1150 and 1380 N.",
+  "from": "assumed",
+  "by": "analysis/leg2/heel_service.py, result in order/service-heel.json: the sum is calculated, but the rule for the rubber's life was seen only in a search, and the loads of 1150 and 1380 N, their shares and the 5 are assumed",
+  "where": [
+   "foot/heel_spring"
+  ]
+ },
+ {
+  "section": "Ankle and foot",
+  "limit": "How the heel behaves at -10 and at 40 degrees is not known. In frost it may be as hard as a stone until it is walked warm.",
+  "why it matters": "The first steps outdoors in winter may jar.",
+  "what would settle it": "A stiffness sheet for the rubber at these temperatures, or a cold chamber.",
+  "from": "assumed",
+  "by": "no sheet of the rubber was opened; analysis/leg2/heel_curve.json holds for about 20 degrees",
+  "where": [
+   "foot/heel_spring"
+  ]
+ },
+ {
+  "section": "Ankle and foot",
+  "limit": "Stiffness under ball and toe tip is computed from the drawn blades; the foam under them is assumed. Under the ball 310 to 420 N per mm, at the toe tip 137 without foam. The toe hit from the front is only estimated.",
+  "why it matters": "The walking model and the stumble in it rest on these numbers.",
+  "what would settle it": "Pressing the finished foot on a bench at heel, ball and toe.",
+  "from": "assumed",
+  "by": "analysis/leg2/ball_fe.py, result in analysis/leg2/heel_curve.json: the blades are calculated, the foam under them is assumed",
+  "where": [
+   "foot/foot_ply_long",
+   "foot/midsole"
+  ]
+ },
+ {
+  "section": "Ankle and foot",
+  "limit": "Strength of the carbon is taken from measured plies of the same fibre in another laminate, and its life from a published test with one million pulls.",
+  "why it matters": "Beyond a million strides the blades are not covered.",
+  "what would settle it": "Coupons of this laminate, bent a few million times.",
+  "from": "assumed",
+  "by": "life: https://pmc.ncbi.nlm.nih.gov/articles/PMC8709138/ (opened); strength of the plies: https://www.mdpi.com/2077-1312/13/9/1737 (it did not open when checked again on 25 December 2026); that both hold for our laminate is assumed, analysis/leg2/foot.py",
+  "where": [
+   "foot/top_ply_long",
+   "foot/foot_ply_long",
+   "foot/top_ply_cross",
+   "foot/foot_ply_cross"
+  ]
+ },
+ {
+  "section": "Ankle and foot",
+  "limit": "The disc springs' size comes from memory and their life from bars of the same steel, for an assumed working day. So they are changed every two years or 4 million strides.",
+  "why it matters": "A broken disc gives a click and later support, not a fall.",
+  "what would settle it": "The maker's table and fatigue diagram for the disc, or a stack run on a bench.",
+  "from": "assumed",
+  "by": "analysis/leg2/foot.py: the size is from memory; the life of bars from https://www.mdpi.com/2075-4701/15/3/315; the working day is assumed",
+  "where": [
+   "ankle/disc_up",
+   "ankle/disc_down"
+  ]
+ },
+ {
+  "section": "Ankle and foot",
+  "limit": "The helper spring starts at 0 degrees. A start at -2 would spare the ankle's motor and its electronics up to 5 of 44 watts on level ground, but such a stack would last about 3 years instead of 11 by the same sum. It is not drawn.",
+  "why it matters": "A warmer ankle motor means less help on a long walk.",
+  "what would settle it": "A wearer's real day, counted, and a disc stack run on a bench.",
+  "from": "calculated",
+  "by": "analysis/leg2/lessheat.py, result in analysis/leg2/lessheat.json (level walking at 1.25 m/s, 80 kg); its life rests on bars, not discs",
+  "where": [
+   "ankle/disc_up",
+   "who"
+  ]
+ },
+ {
+  "section": "Ankle and foot",
+  "limit": "With a dead battery nothing lifts the toes; the wearer must swing the leg from the hip.",
+  "why it matters": "The toe can catch on a step on the way home.",
+  "what would settle it": "Walking with the motor off on a trial leg.",
+  "where": [
+   "walk"
+  ]
+ },
+ {
+  "section": "Ankle and foot",
+  "limit": "The foot has its own sole. Whether it goes into a shoe has not been checked. How far the toes point outwards is fixed in the foot and cannot be set.",
+  "why it matters": "A wearer may have to put on a shoe, a safety shoe at work for instance. And a prosthetist sets for each wearer how far the toes turn out; here that needs a foot drilled otherwise.",
+  "what would settle it": "The finished foot tried in real shoes, with the leg's air openings watched. For the angle an adapter that turns; it is not part of this design.",
+  "where": [
+   "foot/outsole"
+  ]
+ },
+ {
+  "section": "Ankle and foot",
+  "limit": "Sole foam, friction of the rubber on the floor and the grip in the wet are assumed.",
+  "why it matters": "They decide how soft the first contact is and when the foot slips.",
+  "what would settle it": "A slip test and a pressing test of the finished sole.",
+  "where": [
+   "foot/outsole",
+   "foot/midsole"
+  ]
+ },
+ {
+  "section": "Drives",
+  "limit": "The ball screws wear out. Reckoned for one screw in twenty, the ankle's is pitted after about 8 years at 60 kilograms, 2.6 years at 80 and 1.1 years at 100; the knee's after 33, 14 and 7 years.",
+  "why it matters": "Then the drive must come out and get a new screw. Nobody has watched one of these screws age.",
+  "what would settle it": "A screw of this size run under the walk's load until it pits.",
+  "where": [
+   "kdrive/screw",
+   "adrive/screw",
+   "kdrive/ball",
+   "adrive/ball"
+  ],
+  "from": "calculated",
+  "by": "analysis/leg2/grease.py"
+ },
+ {
+  "section": "Drives",
+  "limit": "How often the screws need new grease is our choice: every six months at first, then once a year. The makers' figures we opened differ widely, and two further makers' sheets could not be opened. Others may ask for it sooner.",
+  "why it matters": "Short strokes push the grease away from the balls. A dry screw wears and gets loud.",
+  "what would settle it": "Samples of the old grease, taken every few weeks from a screw in use.",
+  "where": [
+   "kdrive/screw",
+   "adrive/screw",
+   "kdrive/grease_screw",
+   "adrive/grease_set_nut"
+  ]
+ },
+ {
+  "section": "Drives",
+  "limit": "To take out one of the two motor drives, or a lead behind it, the left side frame must come off. A workshop does this, not the wearer.",
+  "why it matters": "It is a day the leg is missing.",
+  "what would settle it": "The bending test, which is written down but not run.",
+  "where": [
+   "loom/knee_phase*",
+   "loom/ankle_phase*"
+  ]
+ },
+ {
+  "section": "Drives",
+  "limit": "The drives swing in small dry ball rings. Their life is reckoned with the maker's formula, about 25 million swings. Grease that creeps in from the discs beside them would shorten it, and nothing but distance keeps it out.",
+  "why it matters": "Then the drives must come out for new rings.",
+  "what would settle it": "Rings run in the leg's frame with the discs greased.",
+  "where": [
+   "kdrive/trunnion_race",
+   "adrive/trunnion_race",
+   "kdrive/trunnion_sleeve",
+   "adrive/trunnion_ball"
+  ],
+  "from": "calculated",
+  "by": "analysis/leg2/trunnions.py"
+ },
+ {
+  "section": "Drives",
+  "limit": "Friction of the brake's lining, 0.35 when new, and its wear are assumed. Below 0.26 the brake would slip when a man of 100 kilograms stumbles as hard as the mean of seven people; harder stumbles happen. Stronger springs would give more room; they are not drawn, because the magnet would then need more current to open the brake.",
+  "why it matters": "With the power gone the brake alone holds a stumbling wearer. The program must test it at every switch-on and refuse to walk if it slips; it is not written.",
+  "what would settle it": "The brake on a bench, new, worn, warm and with a trace of oil.",
+  "where": [
+   "kdrive/friction_disc",
+   "kdrive/brake_spring"
+  ],
+  "from": "assumed",
+  "by": "analysis/leg2/drivejoints.py"
+ },
+ {
+  "section": "Drives",
+  "limit": "If the program stops, each drive joins its motor's leads. The ankle is then stiff to fast movement, not loose: up to about 60 newton metres, by sum.",
+  "why it matters": "The toes can catch in the next step.",
+  "what would settle it": "The motor turned by hand and by machine with its leads joined.",
+  "where": [
+   "fall"
+  ],
+  "from": "calculated",
+  "by": "order/mistakes-drives.json"
+ },
+ {
+  "section": "Drives",
+  "limit": "How loud the drives are is not known.",
+  "why it matters": "Balls, motor and brake can all be heard; a wearer lives with it all day.",
+  "what would settle it": "A built drive and a microphone.",
+  "where": [
+   "walk"
+  ]
+ },
+ {
+  "section": "Drives",
+  "limit": "Motor, bearings and screw are computed with their makers' data sheets where these were opened, the rest with handbook values. Glue, play and preload are assumed.",
+  "why it matters": "A real drive can be weaker or warmer than its sum.",
+  "what would settle it": "One drive built and loaded on a bench.",
+  "where": [
+   "who"
+  ]
+ },
+ {
+  "section": "Drives",
+  "limit": "The small ball bearing that holds the knee's screw when the motor pulls is rated by its maker for 2,789 newtons along the shaft. The maker asks for a safety of at least 2. We have 1.5 at the program's limit, 1.6 in his own mean stumble, and below 1 in the hardest computed trip, at 100 kilograms. In what he does every day the 2 is met: 3.1 on the level, 2.4 on stairs. The next larger bearing of the same series would hold 4,210 newtons; it needs 4 millimetres more in the neck and 2 in length and is not drawn.",
+  "why it matters": "Not known, first: from somewhere between 200 and 1,450 newtons the balls may run over the edge of the ring's shoulder, so perhaps in every step. Ball and groove are assumed, and how much life it costs is not known. Over its rating the bearing is dented, at 3,984 newtons, the hardest computed trip, by about 0.0007 millimetres: too small to feel. It may cost life and make noise; when to change the bearing is not known. The drive's program must hold the pull to 1,850 newtons; it is not written. The first piece that gives way for good, two small screws at the rod's eye, stands at 5,230.",
+  "what would settle it": "The maker, asked with our loads.",
+  "where": [
+   "kdrive/pull_outer",
+   "kdrive/pull_ball",
+   "walk"
+  ],
+  "from": "assumed",
+  "by": "analysis/leg2/bearing_edge.py: the rating and the 2 are published there with their link, the loads calculated; ball, groove and the law of the dent are assumed"
+ },
+ {
+  "section": "Drives",
+  "limit": "The motors' drawn coil and iron share 40 cubic millimetres in each drive, and the coil shares 37 with its paper liners. The bites are up to 0.4 millimetres deep. In a real motor nothing may overlap.",
+  "why it matters": "The drawn wire is a little too thick a bundle for its slots; the coils are a picture of the winding, not a plan for it.",
+  "what would settle it": "The winding drawn once more, thinner at its outer turns.",
+  "where": [
+   "kdrive/coil",
+   "adrive/coil",
+   "kdrive/lamination",
+   "adrive/lamination"
+  ],
+  "from": "calculated",
+  "by": "making/why/solids.py"
+ },
+ {
+  "section": "The pictures",
+  "limit": "Smears, dust, stains on the floor and the workshop are made up by our picture script, after looking at photographs. They follow no record and no test.",
+  "why it matters": "They look like use. Nobody has used this leg, and the pictures say nothing about how it wears or gets dirty.",
+  "what would settle it": "Photographs of a built leg after some weeks of work.",
+  "where": [
+   "pictures"
+  ]
+ },
+ {
+  "section": "The pictures",
+  "limit": "The width of the carbon bundles (2.0 mm on the big shells, 1.0 mm on small parts) and the size of the dents on the peened frames (0.15 mm) are assumed.",
+  "why it matters": "They decide how these surfaces look, and nobody has measured them on a real sample.",
+  "what would settle it": "A sample of the chosen cloth and a peened test plate, measured under a microscope.",
+  "from": "assumed",
+  "by": "our own choice, no source; carbon: laid() and lay() in v2/shoot.py, dents: marks in v2/shoot.py",
+  "where": [
+   "pictures"
+  ]
+ },
+ {
+  "section": "The cooling air",
+  "limit": "How warm the leg gets, how long it can be walked on and for what weight is not solved. Our fast program lost far too much pressure in narrow ways: 40 to 48 times the pressure of the air's own speed, where about 2 is right. Our careful program did not settle on finer cells. Nobody has blown air through this leg.",
+  "why it matters": "Heat decides how far this leg can walk and with whom. Until that is solved we promise neither.",
+  "what would settle it": "A solution with at least 4 cells across every narrow way. Then smoke and a flow meter at the inlet of the first leg, and thermometers on both motors.",
+  "from": "calculated",
+  "by": "analysis/air/slot.py, results in analysis/air/check.json under narrow_slot",
+  "where": [
+   "air",
+   "who"
+  ]
+ },
+ {
+  "section": "The cooling air",
+  "limit": "Not solved: the air does not only go where it should. In front of the two fans, openings of 0.9 square centimetres in all are left in the drawing; we wanted 0.2. By a rough sum about 80 % of the air then still reaches the boards. The way over the main board is 1.5 square centimetres wide where we wanted 3. Between the warm room behind and the air's way in, 4.4 square centimetres stand open.",
+  "why it matters": "Air that slips in beside the boards does not cool them, and warm air drawn in again cools worse.",
+  "what would settle it": "Smoke and a flow meter on the first leg, then foam where the smoke shows a gap.",
+  "from": "calculated",
+  "by": "analysis/air/ways.py counts the openings on the drawing in cells of 0.5 mm, no flow solved; it is sure to see gaps from 0.5 mm on, finer ones only by luck. The 80 % is a hand estimate from the size of the openings alone.",
+  "where": [
+   "covers/duct_foam_left",
+   "covers/duct_foam_right",
+   "air"
+  ]
+ },
+ {
+  "section": "Socket and knee",
+  "limit": "The stump will turn and slide in the socket. How much on this leg is not known. X-ray film of five other people with other sockets showed the thigh bone turning about 15 degrees front to back and sliding about 2 cm in each step.",
+  "why it matters": "The leg answers later and softer than a sound one, and no sum in this work can say by how much for its wearer.",
+  "what would settle it": "X-ray or marker measurement on the wearer. The figures: Maikos and others 2021, https://pmc.ncbi.nlm.nih.gov/articles/PMC8383143/",
+  "from": "published",
+  "by": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8383143/ (opened; flexion 15.4 and 16.0 degrees, sliding 1.6 and 2.0 cm with two kinds of socket)",
+  "where": [
+   "socket/liner_gel",
+   "socket/frame"
+  ]
+ },
+ {
+  "section": "Socket and knee",
+  "limit": "The knee's stop at full extension is soft for the first degree (rubber) and then almost rigid (steel). Its stiffness is computed and estimated by hand: about 30 Nm at one degree, then some 27,000 Nm per radian, which may be 15,000 or 40,000.",
+  "why it matters": "It decides how standing with a straight knee feels, and how hard the last degree strikes.",
+  "what would settle it": "Pushing the finished knee against its stop on a bench with a weight and a dial gauge.",
+  "from": "assumed",
+  "by": "sums by hand on the solved parts, kept in no script",
+  "where": [
+   "knee/extension_bumper",
+   "knee/stop_arch"
+  ]
+ },
+ {
+  "section": "Socket and knee",
+  "limit": "The strength of the hollow knee shaft and of the crank pin rests on steels of 750 and 900 MPa whose data sheets were not opened.",
+  "why it matters": "A weaker batch would bring the crank pin below its margin.",
+  "what would settle it": "The certificate that comes with the bar, and a hardness test of the finished parts.",
+  "from": "assumed",
+  "by": "the two strengths are assumed; no data sheet was opened",
+  "where": [
+   "knee/shaft",
+   "knee/crank_pin"
+  ]
+ },
+ {
+  "section": "Socket and knee",
+  "limit": "In the heaviest single step of the standard's strength test one knee bearing just reaches the load that its maker allows without dents (1.01 times).",
+  "why it matters": "After a hard fall the knee may run rough. The care list therefore asks for a check by hand after every hard fall.",
+  "what would settle it": "Loading one bearing on a bench and feeling for a dent.",
+  "from": "calculated",
+  "by": "making/knee_bearing.py; the bearing's rating from SKF's catalogue 17000 EN, table 1.1 (opened); the standard's loads second hand, research/loads/loads.md",
+  "where": [
+   "knee/brg_ball",
+   "knee/brg_outer",
+   "knee/brg_inner"
+  ]
+ },
+ {
+  "section": "Weight, heat and battery",
+  "limit": "Every weight, minute and temperature of the leg is computed. Nothing was measured, because nothing was built.",
+  "why it matters": "How warm the leg gets is not solved, so the weight it may carry is not printed at all.",
+  "what would settle it": "The first leg on a test bench: an hour's walk at a known load, with sensors in both motors, on the frames and on the guards.",
+  "where": [
+   "who"
+  ]
+ },
+ {
+  "section": "Drives",
+  "limit": "This leg is not for a wearer of 100 kilograms. On stairs he asks 121 newton metres of the knee, and its motor gives about 100.",
+  "why it matters": "He must climb slowly, one foot first, or rest.",
+  "what would settle it": "A stair test on the bench with a nearly empty battery.",
+  "from": "calculated",
+  "by": "analysis/leg2/drive.py, results in analysis/leg2/drive.json: stair_up, 100 kg, battery at 30 percent, motor at 70 degrees",
+  "where": []
+ },
+ {
+  "section": "Weight, heat and battery",
+  "limit": "Our way of reckoning misses three published measurements. Motor alone: copper 68 degrees over the room, measured 78. The same motor in a housing: 89, measured 72. A published knee with our motor size takes 14.3 joules a stride at 1.2 metres a second, our sum says 8.4; at 0.8 metres a second the two agree within 2 percent.",
+  "why it matters": "If our knee also takes the missing 6 joules, a full battery lasts shorter, and motor or board gets warmer than we reckoned.",
+  "what would settle it": "One knee drive on a bench, driven through a stride at 1.2 metres a second, with a meter on its supply and thermometers on motor and board. It is the first thing to measure.",
+  "from": "calculated",
+  "by": "ours: analysis/leg2/motor.py and drive.py; measured by others: https://par.nsf.gov/servlets/purl/10297861 (motor), https://pmc.ncbi.nlm.nih.gov/articles/PMC13015942/ (knee)",
+  "where": [
+   "who"
+  ]
+ },
+ {
+  "section": "Weight, heat and battery",
+  "limit": "How much current is lost to rubbing in the drives is partly assumed: the needle bearings under load, and the drag that grows with speed.",
+  "why it matters": "No knee of this kind has been measured for it. All of it becomes heat and shortens the battery.",
+  "what would settle it": "Turning each finished drive by a second motor, cold and warm. It is the first thing to measure.",
+  "where": [
+   "who"
+  ]
+ },
+ {
+  "section": "Weight, heat and battery",
+  "limit": "The losses of the two motor drives are taken 1.45 times as high as their maker's published fit.",
+  "why it matters": "If they are lower, the drives stay cooler; if higher, they get warmer. The published fit was made on another cooling.",
+  "what would settle it": "One drive on its plate with a known current.",
+  "where": [
+   "who"
+  ]
+ },
+ {
+  "section": "Weight, heat and battery",
+  "limit": "How well heat passes from the copper to the can, through the resin, and from the drives into the frames, through grease and glue, is reckoned from handbook values.",
+  "why it matters": "A gap or a bubble in the resin makes one motor of the same kind warmer than the next.",
+  "what would settle it": "Heating each finished motor with a steady current and reading its own sensor.",
+  "where": [
+   "who"
+  ]
+ },
+ {
+  "section": "Weight, heat and battery",
+  "limit": "The guard over a warm frame may reach 60 degrees where a hand touches it for less than a minute. The leg has no sensor on the guard. It reads the frame behind it and takes back the ankle's push from 74 degrees there. How warm the guard gets is not solved, and the 74 must be set again when it is.",
+  "why it matters": "A guard that is too warm burns a hand, or the other calf. The 60 degrees are a published limit that we read second hand.",
+  "what would settle it": "Sensors stuck on the guard and on the frame during a warm walk, and the standard itself opened.",
+  "from": "calculated",
+  "by": "analysis/leg2/touch.py and full.py; the 60 degrees as quoted by https://www.cpsc.gov (notice on ATVs, 5 July 2023), link in analysis/leg2/heat.py",
+  "where": [
+   "covers/guard_left",
+   "covers/guard_right",
+   "who"
+  ]
+ },
+ {
+  "section": "Battery and boards",
+  "limit": "The guard on the inner side of the leg, the one towards the other calf, was to get a soft layer 4 mm thick on its outside. That layer is not drawn, and it is in no parts list.",
+  "why it matters": "How warm that side gets against the other calf is not solved, nor how much the layer would help.",
+  "what would settle it": "The layer drawn and glued on, its room between the two legs checked, and sensors on the guard during a warm walk.",
+  "from": "assumed",
+  "by": "our own choice of 4 mm, analysis/leg2/softguard.py",
+  "where": [
+   "covers/guard_left",
+   "covers/guard_right"
+  ]
+ },
+ {
+  "section": "Weight, heat and battery",
+  "limit": "At full speed the fans make about 45 decibels, as others quote their maker's sheet, which we could not open.",
+  "why it matters": "That is heard in a quiet room.",
+  "what would settle it": "A sound meter one metre from the running leg.",
+  "where": [
+   "boards/fan_rotor",
+   "boards/fan_frame",
+   "air"
+  ]
+ },
+ {
+  "section": "Weight, heat and battery",
+  "limit": "The weight of the leg is computed from its drawn parts. For many of them the density or the weight of a bought part is assumed.",
+  "why it matters": "Glue, grease and cables are the least certain.",
+  "what would settle it": "A scale.",
+  "where": [
+   "who"
+  ]
+ },
+ {
+  "section": "Weight, heat and battery",
+  "limit": "The walk behind all sums is that of able-bodied people, with less push at the ankle for the lower case. Wearers of such legs walk differently.",
+  "why it matters": "Heat, battery and weight all follow from how hard the wearer pushes.",
+  "what would settle it": "A gait laboratory with wearers.",
+  "where": [
+   "who"
+  ]
+ },
+ {
+  "section": "Battery and boards",
+  "limit": "One burning cell can light the others. The ten cells stand 1.1 millimetres apart with nothing between them that stops fire. A US Navy laboratory heated one cell until it burned, in two packs with 2 millimetres of air between the cells: both times the fire took every cell.",
+  "why it matters": "The whole pack can burn in a leg that he cannot throw off at once.",
+  "what would settle it": "One cell heated until it burns, in the real pack in the real shin, three times, in a laboratory; pads holding a liquid that boils stopped it in that report, and we have drawn none.",
+  "where": [
+   "battery/holder_1"
+  ],
+  "from": "published",
+  "by": "https://www.cpsc.gov/s3fs-public/CPSC-NSWC_Hoverboard_TestingReport10282019-6bCleared-Clean%20(1).pdf , pages 61 to 65 of the file, opened; our 1.1 millimetres from the drawing, v2/battery.py"
+ },
+ {
+  "section": "Battery and boards",
+  "limit": "No program for the main board, the knee node or the pack's board is written. What they shall do is set down as rules and tables, in words and figures.",
+  "why it matters": "A leg without these programs stays stiff: the brake is shut and the motors are off.",
+  "what would settle it": "Writing them, and running them first on a bench, with the brake and both motors held in a vice.",
+  "where": [
+   "boards/p_qfn48_b",
+   "boards/p_qfn32_b",
+   "battery/micro"
+  ]
+ },
+ {
+  "section": "Battery and boards",
+  "limit": "The circuits of our own four boards are drawn from the makers' sheets and checked leg by leg for voltage and supply. None is simulated, none is built.",
+  "why it matters": "An error in a value is found only when current flows.",
+  "what would settle it": "A first set of boards, tested one function at a time with a current limit.",
+  "where": [
+   "boards/mb_pcb",
+   "boards/kn_pcb",
+   "boards/kp_pcb",
+   "battery/board"
+  ]
+ },
+ {
+  "section": "Battery and boards",
+  "limit": "The copper tracks were laid by our own program, not by the program of a board maker. Not solved: without a way are still, counted in soldered legs: main board 1 (SEL_AIR). That is the wire by which the processor calls the air pressure sensor. The main supply, the heavy currents and the brake have complete ways. No two tracks touch: that is checked on their exact shapes; the smallest gap is 0.09 millimetres.",
+  "why it matters": "A board maker may refuse a gap or a hole, and tracks near each other can disturb the sensors.",
+  "what would settle it": "Laying the boards in a board maker's program, with its rule check, before the first is ordered.",
+  "where": [
+   "boards/main_tracks_front",
+   "boards/main_tracks_rear",
+   "boards/node_tracks_front",
+   "boards/power_tracks_front",
+   "battery/board_tracks"
+  ],
+  "from": "calculated",
+  "by": "python v2/track.py check main node power pack; the open legs: no_way in v2/circuits/track_*.json"
+ },
+ {
+  "section": "Battery and boards",
+  "limit": "How warm our own boards get is reckoned from currents we assumed: about 3 W on the main board. Their losses are not measured, and they are not part of the air sums as single parts.",
+  "why it matters": "A chip too hot switches itself off, and the brake shuts.",
+  "what would settle it": "A thermal camera on the first board after an hour at full load.",
+  "where": [
+   "boards/mb_pcb",
+   "boards/kn_pcb",
+   "boards/kp_pcb"
+  ],
+  "from": "assumed",
+  "by": "the list of loads in v2/circuits/from_main.py"
+ },
+ {
+  "section": "Battery and boards",
+  "limit": "The two small fuses in the feeds of main board and knee node are drawn at an assumed size. No type is chosen that is shown to break 1,000 A at 60 V. The pack's main fuse is not chosen either: it must break what ten cells give into a short, at 42 V direct current.",
+  "why it matters": "A chafed feed wire must melt its fuse, not itself.",
+  "what would settle it": "A maker's sheet with that breaking current, and one short on the bench.",
+  "where": [
+   "boards/feed_fuse",
+   "boards/feed_fuse_cap"
+  ],
+  "from": "assumed",
+  "by": "the list of open things in v2/circuits/from_main.py; no maker's sheet opened"
+ },
+ {
+  "section": "Battery and boards",
+  "limit": "The radio's aerial stands on the back of the main board, between two aluminium frames and behind the cooling plate. Its reach is not reckoned.",
+  "why it matters": "The fitter may have to hold the tablet close, or plug in a cable.",
+  "what would settle it": "Trying it in the closed leg.",
+  "where": [
+   "boards/p_radio_a",
+   "boards/p_radio_c"
+  ]
+ },
+ {
+  "section": "Battery and boards",
+  "limit": "Plugs of one size look alike on the main board: three of six wires (ankle sensor, warmth sensors, the drives' data line) and four of four wires (knee sensor, load cell, two fans). A sensor's plug pushed into a fan's socket gets 12 volts where our circuit gives it 3.3.",
+  "why it matters": "The person at the bench finds out only when the leg does not start.",
+  "what would settle it": "Plugs of different shapes on the next board; until then lengths and colours, and a look before the first switch-on.",
+  "where": [
+   "boards/v4_b",
+   "boards/v6_b"
+  ],
+  "from": "calculated",
+  "by": "counted in v2/circuits/main.json: sockets J6, J8, J9 and J2, J3, J4, J7"
+ },
+ {
+  "section": "Battery and boards",
+  "limit": "The pack's cells drift apart by a little each month. That the watch chip evens them out while charging rests on an assumed drift.",
+  "why it matters": "If they drift faster, the pack gives less before it switches off.",
+  "what would settle it": "Weighing the charge of each pair over some months.",
+  "where": [
+   "battery/monitor_chip",
+   "battery/balance_wire*"
+  ]
+ },
+ {
+  "section": "Battery and boards",
+  "limit": "How fast the knee's brake opens and shuts is computed from its coil and springs: it opens in 13 milliseconds when new and 22 when worn, and shuts to nine tenths of its force in 12 to 18.",
+  "why it matters": "If it is slower, the knee stays stiff for a moment longer at the start of a swing.",
+  "what would settle it": "A coil, a lining and an oscilloscope.",
+  "where": [
+   "boards/p_son33_b"
+  ],
+  "from": "calculated",
+  "by": "analysis/leg2/braketest.py: pull_in rows for a coil of 20 C (12.5 and 21.6 ms), closing rows with the coil discharged against 60 V (12.3 to 17.5 ms)"
+ },
+ {
+  "section": "Battery and boards",
+  "limit": "The cooling plate turns in like a door on two hinge pins, a workshop tool. That is tried on the solids without the wires; the tool's arms that hold the plate are not drawn.",
+  "why it matters": "A lead that is too short pulls at its joint while the door closes.",
+  "what would settle it": "Closing the door once on a model with real wires.",
+  "where": [
+   "boards/plate"
+  ]
+ },
+ {
+  "section": "The walk",
+  "limit": "Two walks were computed. The man you can shove on this page walks as if both his legs were sound. The other walk is computed on this leg, with its motors, its weight and its brake; it is seen in the film only, and the lines below speak of it. In practice it kept him up in 97 of 100 trips. It has passed no test. It was learned, and the film computed, with a shin that weighed 4.39 kilograms with its drives; as drawn today it weighs 4.78.",
+  "why it matters": "Nobody may take either of them for a proof that the leg holds a wearer.",
+  "what would settle it": "One counted test on trips the walk has never seen, with the rule written down before: 36 of 40.",
+  "from": "calculated",
+  "by": "walker/README.md; page/build/sources.mjs chooses the walk of the page",
+  "where": []
+ },
+ {
+  "section": "The walk",
+  "limit": "The walk is computed in one plane. He cannot fall to the side, step aside, turn, hold a rail or use his hands on a wall.",
+  "why it matters": "Real wearers often save themselves with a side step or a hand, and often fall sideways.",
+  "what would settle it": "A model in all three directions, and a wearer in a harness.",
+  "where": [
+   "walk",
+   "fall",
+   "shown"
+  ]
+ },
+ {
+  "section": "The walk",
+  "limit": "The stump turns and slides in a real socket: about 15 to 16 degrees and 16 to 24 millimetres within one step, measured on five wearers. The walk was taught with a rigid socket, the kinder case. We tried a soft one too; it only turns, it does not slide, and its stiffness was chosen to give the measured angle.",
+  "why it matters": "The leg feels the ground later and less exactly than here.",
+  "what would settle it": "The turning force and the angle measured together on this socket with its wearer.",
+  "from": "published",
+  "by": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8383143/ , table 2, opened",
+  "where": [
+   "walk"
+  ]
+ },
+ {
+  "section": "The walk",
+  "limit": "How the foot gives is computed or judged by hand, not measured: the heel's foam, the grip of the sole (0.6), and above all the front edge that meets an obstacle: we let it give one millimetre for every 110 newtons, and the truth lies somewhere between 60 and 400 newtons.",
+  "why it matters": "The stumble begins with a blow on exactly that edge.",
+  "what would settle it": "The finished foot in a press, pushed from below and from the front.",
+  "from": "assumed",
+  "by": "foam, grip and front edge are our own choice; walker/MACHINE.md names each",
+  "where": [
+   "walk"
+  ]
+ },
+ {
+  "section": "The walk",
+  "limit": "The wearer is a computed body with average strength; his hip on the machine's side is taken as 0.7 of a sound one, and his senses as 70 to 120 milliseconds late.",
+  "why it matters": "A weak hip or slow senses mean more falls than shown.",
+  "what would settle it": "Hip strength and reaction time of the wearer.",
+  "from": "assumed",
+  "by": "our own choice: walker/src/leg.js and walker/rig.mjs",
+  "where": [
+   "walk"
+  ]
+ },
+ {
+  "section": "The walk",
+  "limit": "How fast the leg hears its own sensors (10 milliseconds), opens its brake (35 milliseconds) and shorts its motor (9 milliseconds) is assumed or read from the maker's program. The leg's own programs are not written.",
+  "why it matters": "In a stumble some hundredths of a second decide.",
+  "what would settle it": "The boards on a bench, with their program.",
+  "from": "assumed",
+  "by": "our own choice, listed in walker/MACHINE.md; the 9 milliseconds read from the maker's program",
+  "where": [
+   "walk",
+   "mistake"
+  ]
+ },
+ {
+  "section": "The walk",
+  "limit": "Stops and stiffnesses in the knee are hand sums on solved parts: rubber, then steel at full stretch, rubber and a hard end when fully bent.",
+  "why it matters": "They decide how hard the leg lands when it is nearly straight or fully bent.",
+  "what would settle it": "The finished knee pressed against both stops.",
+  "where": [
+   "walk"
+  ]
+ },
+ {
+  "section": "The walk",
+  "limit": "Climbing stairs by himself was not taught. For the stairs we only laid the measured motion of other people on this leg, to see what its drives can give.",
+  "why it matters": "It says whether the drives are strong enough, not whether he keeps his balance.",
+  "what would settle it": "Three to six more teachings with their own test, on the final leg.",
+  "where": [
+   "walk",
+   "who"
+  ]
+ },
+ {
+  "section": "The walk",
+  "limit": "From the stop he does not walk on, and after a fall he does not get up by himself: neither was taught. The stop itself is a posture set by hand, not learned.",
+  "why it matters": "Starting and getting up are daily tasks, and the hardest for many wearers.",
+  "what would settle it": "Further teaching with its own test.",
+  "where": [
+   "fall"
+  ]
+ },
+ {
+  "section": "The walk",
+  "limit": "The walk does not know how hot the boards of the two motors get, and neither do we: how warm the leg gets is not solved. A board that gets too hot cuts the push.",
+  "why it matters": "A heavy wearer who walks far and then climbs may be pushed less than the walk shows.",
+  "what would settle it": "The boards' temperature on a bench, under the walk's current.",
+  "from": "calculated",
+  "by": "nothing was reckoned; what the boards are meant to do stands in analysis/leg2/states.json",
+  "where": [
+   "walk"
+  ]
+ },
+ {
+  "section": "The walk",
+  "limit": "What a mistake does is walked by one computed man with one taught habit, on level ground. Another habit can give another answer. Noise, grating, wear, stairs and what the boards find at switching on are not in the walk: a third of the mistakes show nothing there for that reason. Three mistakes at the ankle (keeper missing, bearing the wrong way round, nut ring missing) fell him in one scene each, the same one: 100 kilograms, a block late in the swing of the sound foot. They do so only since the pull of the knee's motor is limited, and the cause was not found.",
+  "why it matters": "That a mistake shows nothing here does not make it harmless.",
+  "what would settle it": "The mistakes built into a finished leg on a test stand, one at a time.",
+  "from": "calculated",
+  "by": "walker/check/mistakes_table.mjs, walker/mistakes.json",
+  "where": [
+   "mistake"
+  ]
+ },
+ {
+  "section": "The walk",
+  "limit": "Whose fault a fall is, is judged against a computed sound body that takes the same push. In hard pushes and trips the leg is charged about as often as it alone saved him.",
+  "why it matters": "The sum cannot say that the leg is as safe as a sound one, only that it does not see the difference.",
+  "what would settle it": "Wearers and sound people pushed alike, in a harness.",
+  "where": [
+   "walk"
+  ]
+ },
+ {
+  "section": "The walk",
+  "limit": "The walk was taught with the measured motions of other people. That he walks much like them is therefore no proof of the leg.",
+  "why it matters": "A likeness that was built in must not be read as a result.",
+  "what would settle it": "Measured steps of a wearer on this leg.",
+  "where": [
+   "walk"
+  ]
+ },
+ {
+  "section": "This page",
+  "limit": "The man on this page walks with steps computed for two sound legs. The leg moves with him, but does not carry him.",
+  "why it matters": "What he does after a shove shows a sound man, not a man on this leg.",
+  "what would settle it": "The walker taught on this leg, once it has passed its checks.",
+  "until": "walk",
+  "where": [
+   "walk",
+   "shown"
+  ]
+ },
+ {
+  "section": "This page",
+  "limit": "Not solved: how the air flows through the leg, how warm the leg gets, how many minutes its battery lasts, and how heavy its wearer may be.",
+  "why it matters": "From this page nobody can say whom the leg would carry, or how far.",
+  "what would settle it": "The sums finished on the final drawing, and the same worked out a second way.",
+  "from": "assumed",
+  "by": "no number is given"
+ },
+ {
+  "section": "This page",
+  "limit": "What a mistake does is calculated or assumed, not walked, and shown only after somebody who did not write it has tested it. Then the picture stops where it would show, or shows a pose set by hand.",
+  "why it matters": "Whether he would catch himself or fall is not known.",
+  "what would settle it": "The same mistakes run by the walker on this leg.",
+  "until": "walked",
+  "where": [
+   "mistake"
+  ]
+ },
+ {
+  "section": "This page",
+  "limit": "Below what the eye can see, the pictures are schemes. Sizes and distances come from published measurements where they could be read; places, leanings and some sizes are chosen, and the page says which.",
+  "why it matters": "No picture there shows a real piece of this leg.",
+  "what would settle it": "Cutting up the real pieces and looking at them in a microscope.",
+  "where": [
+   "deep"
+  ]
+ },
+ {
+  "section": "This page",
+  "limit": "This page was tried in small windows on a computer, never on a real phone.",
+  "why it matters": "It may be slow or look different there.",
+  "what would settle it": "Opening it on a phone three years old."
+ },
+ {
+  "section": "Parts list",
+  "limit": "For more than half of the kinds that are bought, no maker is chosen. The list then says which property decides the choice. Nothing was ordered, so nobody knows whether every part can be had in the size drawn.",
+  "why it matters": "A part that cannot be bought changes the leg around it.",
+  "what would settle it": "Asking makers, one kind after the other, and buying one leg's worth."
+ },
+ {
+  "section": "Parts list",
+  "limit": "Most sizes are our own choice. The list says so for each kind: published, computed or assumed.",
+  "why it matters": "An assumed size may be too weak, too heavy or impossible to buy.",
+  "what would settle it": "A workshop that builds the leg once and writes down what it changed."
+ },
+ {
+  "section": "Parts list",
+  "limit": "Eleven of the covers' M2.5 screws sit too close to the edge of the rear wall: beside their thread stands only 0.25 to 0.4 millimetres of aluminium, and a few of their turns break out into the open. One M2 screw of the left knee guard has 0.1 millimetres.",
+  "why it matters": "Such a thread can tear when somebody tightens it. The covers would rattle; no load of the wearer hangs on these screws.",
+  "what would settle it": "The screws moved inwards on the next drawing.",
+  "from": "calculated",
+  "by": "python making/thread_wall.py",
+  "where": [
+   "covers/cover_screw",
+   "covers/joint_cap_screw"
+  ]
+ },
+ {
+  "section": "Parts list",
+  "limit": "The countersunk screws from M4 up are drawn with heads smaller than the standard's: M4 7.0 instead of at least 7.5 millimetres, M5 8.5 instead of 9.4, M6 10.0 instead of 11.3.",
+  "why it matters": "A screw from the shelf would stand at least 0.3 (M4), 0.5 (M5) or 0.7 millimetres (M6) proud of its hole. Its head must be turned down or the hole sunk wider.",
+  "what would settle it": "Drawing the standard's heads and sinking the holes to match.",
+  "from": "assumed",
+  "by": "the drawn heads are measured on the solids; the standard's smallest heads (ISO 10642) are from memory, the standard was not opened",
+  "where": [
+   "frame/member_screw_m4",
+   "frame/bridge_screw_m5",
+   "foot/hold_screw",
+   "ankle/end_screw",
+   "socket/anchor_screw"
+  ]
+ },
+ {
+  "section": "This page",
+  "limit": "How he lies on the floor after a fall is posed, not computed. The sum ends when he strikes the floor.",
+  "why it matters": "Nothing can be read from the way he lies, not where he is hurt nor whether the leg came to harm.",
+  "what would settle it": "A body that is computed until it lies still, with floor and clothes.",
+  "where": [
+   "fall"
+  ]
+ }
+]

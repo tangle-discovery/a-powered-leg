@@ -1,0 +1,141 @@
+{
+ "about": "Mistakes a visitor can make at the knee and the socket. effect uses the names of walker/src/mistakes.js; an empty effect means the side-view model has no number for it, and then the text says so. Numbers: python making/nut_lock.py. Nothing has been built.",
+ "nut": {
+  "question": "What keeps the shaft nut from turning loose?",
+  "reaches": "The shaft turns with the head and the nut with the shaft. What drags on the nut is the lip seal of the frame on its collar and, on the left, the bearing's inner ring if it creeps on the shaft. Both change direction with every step.",
+  "where_from": "0.26 Nm on the left nut = 0.10 Nm from the frame's lip seal rubbing on the nut's collar (assumed, on the high side for a dirty 20 mm seal; no measurement and no source) + 0.16 Nm that a creeping inner ring can pass on by friction: 0.15 x 100 N x 10.7 mm. The ring itself could pull with up to 3.0 Nm, but its face slips on the nut long before.",
+  "left": {
+   "reaches_Nm": 0.26,
+   "thread_friction_holds_Nm": 0.12,
+   "margin_friction_only": 0.5,
+   "lock_plate_holds_Nm": 0.98,
+   "margin_with_plate": 3.8
+  },
+  "right": {
+   "reaches_Nm": 0.1,
+   "thread_friction_holds_Nm": 3.79,
+   "margin_friction_only": 37.9,
+   "lock_plate_holds_Nm": 0.98,
+   "margin_with_plate": 9.8
+  },
+  "holds": "A lock plate under the end cap: a tab in one of five slots of the shaft, one of five fingers pressed into one of the nut's four holes. It locks every 3.6 degrees. Thread lock is used too and not counted.",
+  "why_not_thread_lock_alone": "The left nut presses only against the curved washer, about 100 N. By friction it holds less than what reaches it.",
+  "check": "Tighten, press the finger in, try to turn the nut back with the pin spanner at 0.5 Nm: it must not move. Paint a line over nut and shaft; look at it at each service.",
+  "weak": "Friction 0.15, washer force 100 N, bearing load 2 kN and seal drag 0.10 Nm are assumed."
+ },
+ "mistakes": [
+  {
+   "id": "knee_nut_unlocked",
+   "part": "knee/nut_lock",
+   "step": "knee.406",
+   "made": "The lock plate is left out and the left nut has no thread lock.",
+   "effect": {},
+   "then": "The nut creeps off. The curved washer lets go, and the knee knocks sideways at each heel strike. It does not fold: the right bearing still holds the shaft both ways. This walker moves in one plane and cannot show a knock to the side, so here it walks on as if nothing had happened.",
+   "steps": "At least 3 steps until the nut touches the end cap and at least 16 until it is off its thread, if every step turned it by the full 60 degrees of the swing and nothing turned it back. In truth nearly all of each turn is taken back by the next, so it takes far longer. How much longer cannot be bounded from a drawing: no longest time is given.",
+   "feels": "First heard: a small tick once a step, when the foot leaves the ground. Then felt: a short knock to the side at heel strike. Last seen: the left end cap turns loose.",
+   "note": "gap to the end cap 0.46 mm, thread 2.6 mm long, 1 mm a turn; what is heard and felt is our reading of the drawing, nobody has walked on it",
+   "from": "computed"
+  },
+  {
+   "id": "knee_bearing_missing",
+   "part": "knee/brg_outer",
+   "step": "knee.402",
+   "made": "The right bearing is forgotten.",
+   "effect": {
+    "knee_friction_Nm": 8.0,
+    "knee_angle_error_deg": 0.8
+   },
+   "then": "The shaft drops a quarter of a millimetre, until the end cap lies in the bore of the frame's ring nut and grinds there, aluminium on aluminium. The magnets run off centre by as much.",
+   "feels": "The knee grates, bends late, and the motor pushes at the wrong moment.",
+   "note": "friction 0.3 x 2000 N x 13.35 mm; the angle error is the worst one chip can see, a vote of three would notice it",
+   "from": "computed"
+  },
+  {
+   "id": "knee_bearing_dented",
+   "part": "knee/brg_ball",
+   "step": "knee.402",
+   "made": "A hard fall onto the bent knee has pressed dents into the bearings, and nobody looks.",
+   "effect": {
+    "dent_mm": 0.002,
+    "knee_friction_Nm": 0.1
+   },
+   "then": "The hardest-pressed ball carried twice what the rating allows and left a dent of about two thousandths of a millimetre in each ring. Nothing breaks by our estimate, and the knee still bends and locks. The edges of the dents wear, and over months the bearing gets loud and loose.",
+   "feels": "At first nothing: the drive's own drag hides it. With the drive unhooked, a small catch at the same angle each time the knee is turned by hand. Later a grating that others hear too. The leg cannot feel the dent in its motor current: under 0.1 Nm beside 56 in a step. It could notice the fall itself and ask for the check.",
+   "note": "making/knee_bearing.py and knee_tilt.py; the fall is assumed as three times a kneel; dent by the textbook rule that it grows with the square of the ball force, a ten-thousandth of the ball at the rating; the 0.1 Nm is a hand estimate, the wear and the sound are expected, not measured",
+   "from": "computed"
+  },
+  {
+   "id": "crank_pin_clips_missing",
+   "part": "knee/pin_circlip",
+   "step": "knee.443",
+   "made": "The two circlips of the crank pin are forgotten and the pin has walked out.",
+   "effect": {
+    "knee_pull_out_N": 0
+   },
+   "then": "Drive and head are no longer joined: neither motor nor brake reaches the knee.",
+   "feels": "Nothing for a time. On the level he walks on even then, in our computed walk; the knee folds under load once it is bent.",
+   "note": "the time until the pin is out is not known; the model starts with it out",
+   "from": "assumed"
+  },
+  {
+   "id": "knee_arch_on_one_side",
+   "part": "knee/stop_arch",
+   "step": "knee.305",
+   "made": "The knee arch stands on the ledge of one frame only: a chip lies under the other sole, or that ledge is cut too low.",
+   "effect": {},
+   "then": "One side carries the stop alone until the arch has bent so far that the other sole comes down. How far that is, and whether the arch bears it, is not solved. This walker has no number for it and walks on as if nothing had happened.",
+   "feels": "A small click each time the knee comes straight, as the free sole comes down on its ledge. A 0.05 feeler gauge goes in under it.",
+   "note": "The click is what we expect, nobody has heard it. A solve with air under one ledge is prepared in making/arch_fe.py and has given no answer yet",
+   "from": "assumed"
+  },
+  {
+   "id": "crank_pin_dry",
+   "part": "knee/crank_pin",
+   "step": "knee.432",
+   "made": "A hole of the crank pin is blocked with old grease, and at the service nobody looks whether fresh grease comes out at both washers.",
+   "effect": {},
+   "then": "The bronze bush in the rod eye runs dry and wears. The knee gets play between motor and head. It does not fold: pin and eye are still there. This walker has no play in the drive, so here it walks on as if nothing had happened.",
+   "feels": "A squeak at each step first; months later a small knock when the push of the motor changes direction, on stairs before anywhere else. Dark grease or bronze dust at the washers.",
+   "note": "the time until it is felt is not known: nobody has measured the wear of this bush. Service: every six months and after a wetting through, grease until it shows at both washers",
+   "from": "assumed"
+  },
+  {
+   "id": "flexion_bumper_missing",
+   "part": "knee/flexion_bumper",
+   "step": "knee.175",
+   "made": "Both flexion bumpers are left out.",
+   "effect": {
+    "knee_max_deg": 112.0
+   },
+   "then": "The head lands on the bare steel wedges, 4.8 degrees after the rubber would have caught it. Nothing breaks; walking never gets there.",
+   "feels": "Nothing while walking; a bang when kneeling.",
+   "note": "the steel stops the head at 112 on the solids, with or without rubber. A harmless one",
+   "from": "computed"
+  },
+  {
+   "id": "knee_stop_on_two_screws",
+   "part": "knee/stop_arch",
+   "step": "knee.305",
+   "made": "The stop bar is made as a part of its own and held on the knee arch by two M4 screws. This was our own design until we did the sum.",
+   "effect": {},
+   "then": "The stop pushes the bar down and back, above and behind the screws. The foot of the bar is only 6.2 mm high, so the screws pull with a lever of about 3 mm. At the once-in-a-life load each would have to pull about 13 kN; an M4 of class 12.9 can take 8.5 kN. They tear, the bar comes off and the knee bends backwards until the ball screw stops it. This walker has no number for a stop that breaks, so here it walks on as if nothing had happened.",
+   "feels": "Nothing in walking. After a hard fall onto the straight leg: a crack, then a knee that goes too far back.",
+   "note": "hand sum: 7683 N at x 32.5, z 481.2 against screws at x 39, z 474.4 tips the bar with 73 Nm; at half that load, the proof load, about 6.5 kN a screw. Friction, preload and the bending of the bar are left out. What is felt is our reading, nobody has walked on it",
+   "from": "computed"
+  },
+  {
+   "id": "socket_screws_loose",
+   "part": "socket/set_screw",
+   "step": "socket.301",
+   "made": "Two opposite set screws are one turn loose.",
+   "effect": {},
+   "wants": {
+    "socket_play_deg": 2.6
+   },
+   "then": "The leg tilts under the socket by this much to each side. Several turns more and the collar comes off the pyramid.",
+   "feels": "A knock at heel strike and again at push-off; the foot is not where it was. As long as the walker has no play between thigh and leg, it cannot show this and walks on unchanged.",
+   "note": "1.25 mm at 27.5 mm. The walker has no play between thigh and leg yet: its owner would have to add socket_play_deg",
+   "from": "computed"
+  }
+ ]
+}

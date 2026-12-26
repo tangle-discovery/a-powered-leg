@@ -1,0 +1,214 @@
+{
+ "about": "The carbon laminate of the socket frame, from the atom to the wall, and what a spoiled cure does to it. Nothing here has been built or measured by us. Every line says where it comes from: published (the page was opened), computed, or assumed.",
+ "part": "socket/frame",
+ "chain": [
+  {
+   "level": "atom",
+   "title": "Carbon in flat sheets",
+   "lines": [
+    {
+     "text": "Each carbon atom holds three neighbours in a sheet of hexagons by strong shared bonds; between the sheets there is only a weak pull. A perfect stack is 1060 GPa stiff along the sheet, 36.5 GPa across it and 4.5 GPa in sliding.",
+     "from": "published",
+     "link": "https://www.mdpi.com/1996-1944/2/4/2369"
+    },
+    {
+     "text": "In graphite the sheets lie 0.335 nm apart. In carbon fibre they are folded and turned against each other and lie a little wider, up to 0.344 nm; 0.342 nm was measured on a fibre made at 1700 C.",
+     "from": "published",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6025385/"
+    }
+   ]
+  },
+  {
+   "level": "fibre",
+   "title": "From a plastic thread to a carbon thread",
+   "lines": [
+    {
+     "text": "A thread of polyacrylonitrile is stretched and heated in air at 200 to 400 C. Its chains close into ladders and take up 8 to 10 % oxygen: now it no longer melts.",
+     "from": "published",
+     "link": "https://www.mdpi.com/1996-1944/2/4/2369"
+    },
+    {
+     "text": "Then it is heated in nitrogen to 1000 to 1500 C and more, under tension. Hydrogen cyanide and ammonia leave up to about 900 C, nitrogen from about 700 C. Carbon sheets are left, lying mostly along the thread.",
+     "from": "published",
+     "link": "https://www.mdpi.com/1996-1944/2/4/2369"
+    },
+    {
+     "text": "Pulled, the thread is very strong. Pressed, it is weaker: the sheets and fibrils buckle.",
+     "from": "published",
+     "link": "https://www.mdpi.com/1996-1944/2/4/2369"
+    }
+   ]
+  },
+  {
+   "level": "surface",
+   "title": "Where thread and resin hold each other",
+   "lines": [
+    {
+     "text": "Load passes from thread to thread only through the resin, by shear at the surface. Oxidised fibre held 32.9 MPa there in one study; better surfaces raised it by up to 78 %, and the shear strength of the laminate by up to 72 %.",
+     "from": "published",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9026132/"
+    }
+   ]
+  },
+  {
+   "level": "resin",
+   "title": "Two liquids become one molecule",
+   "lines": [
+    {
+     "text": "The resin is an epoxy with an amine hardener. Each hydrogen on the amine's nitrogen opens one three-cornered epoxy ring, whose end carbon then hangs on the nitrogen. No gas is given off. Textbook chemistry; no page was opened for it.",
+     "from": "assumed",
+     "link": ""
+    },
+    {
+     "text": "At about 63 % of all bonds (from theory) the first net reaches from wall to wall: the resin gels and no longer flows. Over the cure it loses about 3 % of its volume.",
+     "from": "published",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11205841/"
+    },
+    {
+     "text": "Finished epoxy of one aerospace grade: 2.85 GPa stiff, softens at 135 C. Cured cooler, it ends less complete and less stiff.",
+     "from": "published",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9269252/"
+    }
+   ]
+  },
+  {
+   "level": "layup",
+   "title": "Which way the threads lie",
+   "lines": [
+    {
+     "text": "One maker's wet way: release film on the cast, four sleeves of fabric, the metal connector on the end, four more sleeves, a bag, one atmosphere of vacuum, resin drawn in, off the cast after about an hour.",
+     "from": "published",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10342716/"
+    },
+    {
+     "text": "Along its threads one autoclave-cured ply gave 178 GPa and 3050 MPa in pull, 1500 MPa in push. Across them only about 13.7 GPa; in shear 5.2 GPa.",
+     "from": "published",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11637026/"
+    },
+    {
+     "text": "Here: woven sleeves at 0/90 and 45 degrees, more layers round the anchor. The number of layers is not drawn and not fixed.",
+     "from": "assumed",
+     "link": ""
+    }
+   ]
+  },
+  {
+   "level": "cure",
+   "title": "Heat and pressure",
+   "lines": [
+    {
+     "text": "The laminate of the void study was cured at 150 C and 0.7 MPa for two hours: 59 % fibre by volume.",
+     "from": "published",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11637026/"
+    },
+    {
+     "text": "A vacuum bag presses with at most 0.1 MPa, a seventh of that. So the numbers of that study are the best case, not this socket.",
+     "from": "computed",
+     "link": "",
+     "note": "one atmosphere = 0.101 MPa; 0.101/0.7 = 0.14"
+    },
+    {
+     "text": "For the socket: wet resin cured warm, about 60 to 80 C for some hours on a plaster cast, which does not stand more. The maker's sheet of the chosen resin decides.",
+     "from": "assumed",
+     "link": ""
+    }
+   ]
+  },
+  {
+   "level": "voids",
+   "title": "Air left inside",
+   "lines": [
+    {
+     "text": "With pressure lowered from 0.6 to 0.2 MPa, voids rose from 0 to 2.5 % of the volume; they were 0.01 to 0.1 mm across.",
+     "from": "published",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11637026/"
+    },
+    {
+     "text": "Shear strength between the layers fell by 15, 30, 40 and 45 % at 1.0, 1.5, 2.0 and 2.5 % voids. Other studies it cites found less: 7 to 10 % for each per cent of voids, up to about 4 %.",
+     "from": "published",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11637026/"
+    },
+    {
+     "text": "Threads still carry pull along their length, so a socket full of voids feels as stiff as a good one, until layers part where the wall bends most: at the window corners and round the anchor.",
+     "from": "assumed",
+     "link": ""
+    }
+   ]
+  },
+  {
+   "level": "spoiled cure",
+   "title": "Too cold, too short, too hot",
+   "lines": [
+    {
+     "text": "Glass fibre, not carbon, but the same kind of resin. Cured at 100 C for one hour the resin stopped at 86 % of its bonds. Strength in push fell by 20 %, stiffness by 10 %, shear between layers by 11 %; it softens at 116 C and not at 130 C.",
+     "from": "published",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13392904/"
+    },
+    {
+     "text": "Kept at 170 C for six and a half hours the resin broke down: strength in push fell by 41 %, shear between layers by 55 %.",
+     "from": "published",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13392904/"
+    },
+    {
+     "text": "A cold cure goes on slowly: an adhesive cured at room temperature went from 6.93 to 8.02 GPa and from 25 to 29 MPa in three years.",
+     "from": "published",
+     "link": "https://www.mdpi.com/2073-4360/18/24/3238"
+    },
+    {
+     "text": "More heat is not simply better: one epoxy after-cured at 80, 100 and 120 C held 115, 103.5 and 94 MPa in bending.",
+     "from": "published",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12528924/"
+    },
+    {
+     "text": "Mixed in the wrong proportion the net has loose ends that no oven can close: the wall stays leathery. No number was found for it.",
+     "from": "assumed",
+     "link": ""
+    }
+   ]
+  }
+ ],
+ "factors": {
+  "about": "Multiply the good laminate by these. Stiffness and strength of the wall between the anchor and the window. From the sources above; glass values are carried over to carbon, which is an assumption.",
+  "good": {
+   "stiffness": 1,
+   "push_strength": 1,
+   "layer_shear": 1
+  },
+  "cold_cure": {
+   "stiffness": 0.9,
+   "push_strength": 0.8,
+   "layer_shear": 0.89,
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13392904/"
+  },
+  "burnt": {
+   "stiffness": 0.86,
+   "push_strength": 0.59,
+   "layer_shear": 0.45,
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13392904/"
+  },
+  "voids_1pct": {
+   "stiffness": 1,
+   "push_strength": null,
+   "layer_shear": 0.85,
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11637026/"
+  },
+  "voids_2_5pct": {
+   "stiffness": 1,
+   "push_strength": null,
+   "layer_shear": 0.55,
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11637026/"
+  }
+ },
+ "workshop_check": [
+  "tap the wall with a coin: a dull place is a hollow place",
+  "press a fingernail or a hardness tester into the resin at the brim",
+  "weigh cloth and finished socket: too heavy is too much resin",
+  "load it before a person stands in it"
+ ],
+ "wearer_feels": "At first nothing. Then creaking near the anchor, white lines in the resin at the window corners, a socket that gives a little more each week. The last step, layers parting at the anchor, comes without more warning.",
+ "false_still": [
+  "no layup is fixed, so no strength of this socket is claimed",
+  "no source was found for hand-laid carbon and epoxy at low heat with both cure and voids measured",
+  "push strength under voids: not found, left empty"
+ ]
+}

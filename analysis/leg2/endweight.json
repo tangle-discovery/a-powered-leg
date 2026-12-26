@@ -1,0 +1,140 @@
+{
+ "solids_of_commit": "6a0df59",
+ "condition": "with the space behind the knee closed; that part is drawn, its leak not yet measured; limits count the air behind the guards as in the leg with its knee top shut, which is decided but not drawn; the leg as drawn today (open there) carries less, 4 to 13 kg by a quick sum",
+ "made_from": "f74634b0b088",
+ "kind": "computed",
+ "masses_kg": {
+  "m_foot": 0.893,
+  "m_shank": 4.417,
+  "c_shank": 0.42,
+  "r_shank": 0.26
+ },
+ "below_knee_about_knee_axis_kgm2": 0.42735257570449253,
+ "rows": {
+  "as drawn, sole 9 mm": {
+   "added_g": 0,
+   "knee_in_swing_Nm_at_80_kg": 18.0,
+   "hip_in_swing_Nm_at_80_kg": 35.6,
+   "heaviest_kg": {
+    "1.2": 82,
+    "1.51": 68
+   },
+   "battery_min_80_kg": {
+    "1.2": 72,
+    "1.51": 49
+   },
+   "about_knee_axis_more_pct": 0
+  },
+  "own thick sole, 32 mm": {
+   "added_g": 253,
+   "knee_in_swing_Nm_at_80_kg": 20.8,
+   "hip_in_swing_Nm_at_80_kg": 38.5,
+   "heaviest_kg": {
+    "1.2": 81,
+    "1.51": 68
+   },
+   "battery_min_80_kg": {
+    "1.2": 73,
+    "1.51": 50
+   },
+   "about_knee_axis_more_pct": 16
+  },
+  "low safety shoe with wedge insole": {
+   "added_g": 783,
+   "knee_in_swing_Nm_at_80_kg": 26.6,
+   "hip_in_swing_Nm_at_80_kg": 44.7,
+   "heaviest_kg": {
+    "1.2": 80,
+    "1.51": 67
+   },
+   "battery_min_80_kg": {
+    "1.2": 75,
+    "1.51": 51
+   },
+   "about_knee_axis_more_pct": 46
+  },
+  "the same, shoe at its lightest": {
+   "added_g": 718,
+   "knee_in_swing_Nm_at_80_kg": 25.9,
+   "hip_in_swing_Nm_at_80_kg": 43.9,
+   "heaviest_kg": {
+    "1.2": 81,
+    "1.51": 67
+   },
+   "battery_min_80_kg": {
+    "1.2": 75,
+    "1.51": 51
+   },
+   "about_knee_axis_more_pct": 43
+  },
+  "the same, shoe at its heaviest": {
+   "added_g": 868,
+   "knee_in_swing_Nm_at_80_kg": 27.6,
+   "hip_in_swing_Nm_at_80_kg": 45.6,
+   "heaviest_kg": {
+    "1.2": 80,
+    "1.51": 67
+   },
+   "battery_min_80_kg": {
+    "1.2": 75,
+    "1.51": 51
+   },
+   "about_knee_axis_more_pct": 51
+  }
+ },
+ "old_sole_g": 57,
+ "lips_on_the_push_tubes": {
+  "no lips": {
+   "N_along_each_tube": 0.0,
+   "still_drag_times": 1.0,
+   "heaviest_kg": {
+    "1.2": 82,
+    "1.51": 68
+   },
+   "battery_min_80_kg": {
+    "1.2": 72,
+    "1.51": 49
+   }
+  },
+  "greased": {
+   "N_along_each_tube": 1.6,
+   "still_drag_times": 1.03,
+   "heaviest_kg": {
+    "1.2": 81,
+    "1.51": 68
+   },
+   "battery_min_80_kg": {
+    "1.2": 72,
+    "1.51": 49
+   }
+  },
+  "middle": {
+   "N_along_each_tube": 4.2,
+   "still_drag_times": 1.09,
+   "heaviest_kg": {
+    "1.2": 81,
+    "1.51": 67
+   },
+   "battery_min_80_kg": {
+    "1.2": 71,
+    "1.51": 49
+   }
+  },
+  "dry": {
+   "N_along_each_tube": 11.2,
+   "still_drag_times": 1.24,
+   "heaviest_kg": {
+    "1.2": 80,
+    "1.51": 66
+   },
+   "battery_min_80_kg": {
+    "1.2": 70,
+    "1.51": 48
+   }
+  }
+ },
+ "spare_pack": {
+  "g": 621,
+  "note": "carried in a bag or pocket, not on the leg: it adds to the wearer's load like any 0.6 kg, not to the swing"
+ }
+}

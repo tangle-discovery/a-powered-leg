@@ -1,0 +1,13 @@
+{
+ "status": "ready",
+ "sentences": [
+  "We tripped our walker forty times, the way a laboratory trips people, and it fell eleven times; of 190 such trips made by seven healthy people, one ended in the safety harness.",
+  "Then we kept its body, its strength and its slow nerves, and let a search that knew exactly what was coming look for better moves: thirty-nine of the forty trips could be survived.",
+  "So most of these falls were not a matter of strength but of doing the right thing in time, and until our walker does that by itself we will not let it say whether a leg or a body is to blame."
+ ],
+ "drawing": "same-trip.svg",
+ "caption": "One simulated trip, one body, a figure every quarter of a second. Orange is the tripped leg.",
+ "must_say_nearby": "The search sees the whole fall in advance. No person or leg can.",
+ "numbers": "results.json: gate.able.survived, gate.able_with_clairvoyant_body",
+ "walker": "8f061c8"
+}

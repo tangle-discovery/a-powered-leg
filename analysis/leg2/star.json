@@ -1,0 +1,2342 @@
+{
+ "sheet": {
+  "source": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf",
+  "delta": {
+   "kT": 0.03,
+   "RTT": 0.064,
+   "LTT": 7.1e-05,
+   "Ir": 18.4
+  },
+  "star": {
+   "kT": 0.052,
+   "RTT": 0.193,
+   "LTT": 0.000213,
+   "Ir": 10.6
+  },
+  "ratio": {
+   "torque_per_ampere": 1.733,
+   "resistance": 3.016,
+   "inductance": 3.0,
+   "rated_current": 0.576
+  },
+  "no_load_rpm_at_V": {
+   "24": {
+    "delta": 6667,
+    "star": 3849,
+    "ratio": 0.577
+   },
+   "36": {
+    "delta": 10000,
+    "star": 5774,
+    "ratio": 0.577
+   },
+   "48": {
+    "delta": 13333,
+    "star": 7698,
+    "ratio": 0.577
+   }
+  },
+  "theory": {
+   "sqrt3": 1.732,
+   "three": 3,
+   "one_by_sqrt3": 0.577
+  },
+  "no_load_V_per_rad_s": {
+   "delta": 0.0344,
+   "star": 0.0595
+  }
+ },
+ "speed_and_moment": {
+  "delta-parallel": {
+   "100 %": {
+    "motor_rpm": {
+     "0.1": 12000,
+     "0.6": 12000,
+     "1.2": 10170
+    },
+    "knee_deg_s_at_0.1_Nm_motor": {
+     "0": 1353,
+     "60": 850
+    },
+    "knee_deg_s_at_0.6_Nm_motor": {
+     "0": 1353,
+     "60": 850
+    },
+    "knee_deg_s_at_1.2_Nm_motor": {
+     "0": 1147,
+     "60": 721
+    },
+    "ankle_deg_s_at_0.1_Nm_motor": {
+     "0": 1026,
+     "-15": 996
+    },
+    "ankle_deg_s_at_0.6_Nm_motor": {
+     "0": 1026,
+     "-15": 996
+    },
+    "ankle_deg_s_at_1.2_Nm_motor": {
+     "0": 869,
+     "-15": 845
+    }
+   },
+   "60 %": {
+    "motor_rpm": {
+     "0.1": 12000,
+     "0.6": 12000,
+     "1.2": 9072
+    },
+    "knee_deg_s_at_0.1_Nm_motor": {
+     "0": 1353,
+     "60": 850
+    },
+    "knee_deg_s_at_0.6_Nm_motor": {
+     "0": 1353,
+     "60": 850
+    },
+    "knee_deg_s_at_1.2_Nm_motor": {
+     "0": 1023,
+     "60": 643
+    },
+    "ankle_deg_s_at_0.1_Nm_motor": {
+     "0": 1026,
+     "-15": 996
+    },
+    "ankle_deg_s_at_0.6_Nm_motor": {
+     "0": 1026,
+     "-15": 996
+    },
+    "ankle_deg_s_at_1.2_Nm_motor": {
+     "0": 776,
+     "-15": 753
+    }
+   },
+   "10 %": {
+    "motor_rpm": {
+     "0.1": 12000,
+     "0.6": 12000,
+     "1.2": 7592
+    },
+    "knee_deg_s_at_0.1_Nm_motor": {
+     "0": 1353,
+     "60": 850
+    },
+    "knee_deg_s_at_0.6_Nm_motor": {
+     "0": 1353,
+     "60": 850
+    },
+    "knee_deg_s_at_1.2_Nm_motor": {
+     "0": 856,
+     "60": 538
+    },
+    "ankle_deg_s_at_0.1_Nm_motor": {
+     "0": 1026,
+     "-15": 996
+    },
+    "ankle_deg_s_at_0.6_Nm_motor": {
+     "0": 1026,
+     "-15": 996
+    },
+    "ankle_deg_s_at_1.2_Nm_motor": {
+     "0": 649,
+     "-15": 630
+    }
+   },
+   "standing_peak_Nm": {
+    "knee": 114.6,
+    "ankle": 95.7
+   }
+  },
+  "star-parallel": {
+   "100 %": {
+    "motor_rpm": {
+     "0.1": 12000,
+     "0.6": 11602,
+     "1.2": 5348
+    },
+    "knee_deg_s_at_0.1_Nm_motor": {
+     "0": 1353,
+     "60": 850
+    },
+    "knee_deg_s_at_0.6_Nm_motor": {
+     "0": 1309,
+     "60": 822
+    },
+    "knee_deg_s_at_1.2_Nm_motor": {
+     "0": 603,
+     "60": 379
+    },
+    "ankle_deg_s_at_0.1_Nm_motor": {
+     "0": 1026,
+     "-15": 996
+    },
+    "ankle_deg_s_at_0.6_Nm_motor": {
+     "0": 992,
+     "-15": 963
+    },
+    "ankle_deg_s_at_1.2_Nm_motor": {
+     "0": 457,
+     "-15": 444
+    }
+   },
+   "60 %": {
+    "motor_rpm": {
+     "0.1": 12000,
+     "0.6": 10218,
+     "1.2": 4679
+    },
+    "knee_deg_s_at_0.1_Nm_motor": {
+     "0": 1353,
+     "60": 850
+    },
+    "knee_deg_s_at_0.6_Nm_motor": {
+     "0": 1152,
+     "60": 724
+    },
+    "knee_deg_s_at_1.2_Nm_motor": {
+     "0": 528,
+     "60": 332
+    },
+    "ankle_deg_s_at_0.1_Nm_motor": {
+     "0": 1026,
+     "-15": 996
+    },
+    "ankle_deg_s_at_0.6_Nm_motor": {
+     "0": 874,
+     "-15": 848
+    },
+    "ankle_deg_s_at_1.2_Nm_motor": {
+     "0": 400,
+     "-15": 389
+    }
+   },
+   "10 %": {
+    "motor_rpm": {
+     "0.1": 12000,
+     "0.6": 8356,
+     "1.2": 3820
+    },
+    "knee_deg_s_at_0.1_Nm_motor": {
+     "0": 1353,
+     "60": 850
+    },
+    "knee_deg_s_at_0.6_Nm_motor": {
+     "0": 942,
+     "60": 592
+    },
+    "knee_deg_s_at_1.2_Nm_motor": {
+     "0": 431,
+     "60": 271
+    },
+    "ankle_deg_s_at_0.1_Nm_motor": {
+     "0": 1026,
+     "-15": 996
+    },
+    "ankle_deg_s_at_0.6_Nm_motor": {
+     "0": 714,
+     "-15": 694
+    },
+    "ankle_deg_s_at_1.2_Nm_motor": {
+     "0": 327,
+     "-15": 317
+    }
+   },
+   "standing_peak_Nm": {
+    "knee": 114.6,
+    "ankle": 95.7
+   }
+  }
+ },
+ "strides": {
+  "level_0.8": {
+   "60 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 19.7,
+      "gives_Nm": 19.7,
+      "why": "met",
+      "lead_A_rms": 4.3,
+      "stage_W": 2.29,
+      "copper_W": 2.26
+     },
+     "star-parallel": {
+      "asks_Nm": 19.7,
+      "gives_Nm": 19.7,
+      "why": "met",
+      "lead_A_rms": 2.5,
+      "stage_W": 1.79,
+      "copper_W": 2.27
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 80.9,
+      "gives_Nm": 80.9,
+      "why": "met",
+      "lead_A_rms": 6.5,
+      "stage_W": 3.06,
+      "copper_W": 5.22
+     },
+     "star-parallel": {
+      "asks_Nm": 80.9,
+      "gives_Nm": 80.9,
+      "why": "met",
+      "lead_A_rms": 3.8,
+      "stage_W": 2.15,
+      "copper_W": 5.24
+     }
+    }
+   },
+   "60 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 19.7,
+      "gives_Nm": 19.7,
+      "why": "met",
+      "lead_A_rms": 4.3,
+      "stage_W": 2.2,
+      "copper_W": 2.26
+     },
+     "star-parallel": {
+      "asks_Nm": 19.7,
+      "gives_Nm": 19.7,
+      "why": "met",
+      "lead_A_rms": 2.5,
+      "stage_W": 1.73,
+      "copper_W": 2.27
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 80.9,
+      "gives_Nm": 80.9,
+      "why": "met",
+      "lead_A_rms": 6.5,
+      "stage_W": 2.91,
+      "copper_W": 5.22
+     },
+     "star-parallel": {
+      "asks_Nm": 80.9,
+      "gives_Nm": 80.9,
+      "why": "met",
+      "lead_A_rms": 3.8,
+      "stage_W": 2.06,
+      "copper_W": 5.24
+     }
+    }
+   },
+   "80 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 26.3,
+      "gives_Nm": 26.3,
+      "why": "met",
+      "lead_A_rms": 5.6,
+      "stage_W": 2.7,
+      "copper_W": 3.85
+     },
+     "star-parallel": {
+      "asks_Nm": 26.3,
+      "gives_Nm": 26.3,
+      "why": "met",
+      "lead_A_rms": 3.2,
+      "stage_W": 1.98,
+      "copper_W": 3.87
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 107.8,
+      "gives_Nm": 107.8,
+      "why": "met",
+      "lead_A_rms": 10.7,
+      "stage_W": 4.64,
+      "copper_W": 14.03
+     },
+     "star-parallel": {
+      "asks_Nm": 107.8,
+      "gives_Nm": 107.8,
+      "why": "met",
+      "lead_A_rms": 6.2,
+      "stage_W": 2.82,
+      "copper_W": 14.08
+     }
+    }
+   },
+   "80 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 26.3,
+      "gives_Nm": 26.3,
+      "why": "met",
+      "lead_A_rms": 5.6,
+      "stage_W": 2.58,
+      "copper_W": 3.85
+     },
+     "star-parallel": {
+      "asks_Nm": 26.3,
+      "gives_Nm": 26.3,
+      "why": "met",
+      "lead_A_rms": 3.2,
+      "stage_W": 1.91,
+      "copper_W": 3.87
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 107.8,
+      "gives_Nm": 107.8,
+      "why": "met",
+      "lead_A_rms": 10.7,
+      "stage_W": 4.42,
+      "copper_W": 14.03
+     },
+     "star-parallel": {
+      "asks_Nm": 107.8,
+      "gives_Nm": 107.8,
+      "why": "met",
+      "lead_A_rms": 6.2,
+      "stage_W": 2.69,
+      "copper_W": 14.08
+     }
+    }
+   },
+   "100 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 32.9,
+      "gives_Nm": 32.9,
+      "why": "met",
+      "lead_A_rms": 6.9,
+      "stage_W": 3.18,
+      "copper_W": 5.91
+     },
+     "star-parallel": {
+      "asks_Nm": 32.9,
+      "gives_Nm": 32.9,
+      "why": "met",
+      "lead_A_rms": 4.0,
+      "stage_W": 2.2,
+      "copper_W": 5.93
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 134.8,
+      "gives_Nm": 134.8,
+      "why": "met",
+      "lead_A_rms": 16.4,
+      "stage_W": 7.52,
+      "copper_W": 32.84
+     },
+     "star-parallel": {
+      "asks_Nm": 134.8,
+      "gives_Nm": 134.8,
+      "why": "met",
+      "lead_A_rms": 9.4,
+      "stage_W": 3.95,
+      "copper_W": 32.96
+     }
+    }
+   },
+   "100 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 32.9,
+      "gives_Nm": 32.9,
+      "why": "met",
+      "lead_A_rms": 6.9,
+      "stage_W": 3.03,
+      "copper_W": 5.91
+     },
+     "star-parallel": {
+      "asks_Nm": 32.9,
+      "gives_Nm": 32.9,
+      "why": "met",
+      "lead_A_rms": 4.0,
+      "stage_W": 2.11,
+      "copper_W": 5.93
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 134.8,
+      "gives_Nm": 134.8,
+      "why": "met",
+      "lead_A_rms": 16.4,
+      "stage_W": 7.18,
+      "copper_W": 32.84
+     },
+     "star-parallel": {
+      "asks_Nm": 134.8,
+      "gives_Nm": 134.8,
+      "why": "met",
+      "lead_A_rms": 9.4,
+      "stage_W": 3.76,
+      "copper_W": 32.96
+     }
+    }
+   }
+  },
+  "level_1.25": {
+   "60 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 33.4,
+      "gives_Nm": 33.4,
+      "why": "met",
+      "lead_A_rms": 6.1,
+      "stage_W": 2.91,
+      "copper_W": 4.58
+     },
+     "star-parallel": {
+      "asks_Nm": 33.4,
+      "gives_Nm": 33.4,
+      "why": "met",
+      "lead_A_rms": 3.5,
+      "stage_W": 2.08,
+      "copper_W": 4.6
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 90.5,
+      "gives_Nm": 90.5,
+      "why": "met",
+      "lead_A_rms": 8.7,
+      "stage_W": 3.82,
+      "copper_W": 9.35
+     },
+     "star-parallel": {
+      "asks_Nm": 90.5,
+      "gives_Nm": 90.5,
+      "why": "met",
+      "lead_A_rms": 5.0,
+      "stage_W": 2.48,
+      "copper_W": 9.38
+     }
+    }
+   },
+   "60 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 33.4,
+      "gives_Nm": 33.4,
+      "why": "met",
+      "lead_A_rms": 6.1,
+      "stage_W": 2.78,
+      "copper_W": 4.58
+     },
+     "star-parallel": {
+      "asks_Nm": 33.4,
+      "gives_Nm": 33.4,
+      "why": "met",
+      "lead_A_rms": 3.5,
+      "stage_W": 2.0,
+      "copper_W": 4.6
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 90.5,
+      "gives_Nm": 90.5,
+      "why": "met",
+      "lead_A_rms": 8.7,
+      "stage_W": 3.63,
+      "copper_W": 9.35
+     },
+     "star-parallel": {
+      "asks_Nm": 90.5,
+      "gives_Nm": 90.5,
+      "why": "met",
+      "lead_A_rms": 5.0,
+      "stage_W": 2.37,
+      "copper_W": 9.38
+     }
+    }
+   },
+   "80 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 44.6,
+      "gives_Nm": 44.6,
+      "why": "met",
+      "lead_A_rms": 8.1,
+      "stage_W": 3.66,
+      "copper_W": 7.99
+     },
+     "star-parallel": {
+      "asks_Nm": 44.6,
+      "gives_Nm": 44.6,
+      "why": "met",
+      "lead_A_rms": 4.7,
+      "stage_W": 2.42,
+      "copper_W": 8.02
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 120.6,
+      "gives_Nm": 120.6,
+      "why": "met",
+      "lead_A_rms": 14.0,
+      "stage_W": 6.11,
+      "copper_W": 23.96
+     },
+     "star-parallel": {
+      "asks_Nm": 120.6,
+      "gives_Nm": 120.6,
+      "why": "met",
+      "lead_A_rms": 8.1,
+      "stage_W": 3.39,
+      "copper_W": 24.05
+     }
+    }
+   },
+   "80 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 44.6,
+      "gives_Nm": 44.6,
+      "why": "met",
+      "lead_A_rms": 8.1,
+      "stage_W": 3.48,
+      "copper_W": 7.99
+     },
+     "star-parallel": {
+      "asks_Nm": 44.6,
+      "gives_Nm": 44.6,
+      "why": "met",
+      "lead_A_rms": 4.7,
+      "stage_W": 2.31,
+      "copper_W": 8.02
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 120.6,
+      "gives_Nm": 120.6,
+      "why": "met",
+      "lead_A_rms": 14.0,
+      "stage_W": 5.82,
+      "copper_W": 23.96
+     },
+     "star-parallel": {
+      "asks_Nm": 120.6,
+      "gives_Nm": 120.6,
+      "why": "met",
+      "lead_A_rms": 8.1,
+      "stage_W": 3.22,
+      "copper_W": 24.09
+     }
+    }
+   },
+   "100 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 55.7,
+      "gives_Nm": 55.7,
+      "why": "met",
+      "lead_A_rms": 10.1,
+      "stage_W": 4.54,
+      "copper_W": 12.57
+     },
+     "star-parallel": {
+      "asks_Nm": 55.7,
+      "gives_Nm": 55.7,
+      "why": "met",
+      "lead_A_rms": 5.8,
+      "stage_W": 2.8,
+      "copper_W": 12.61
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 150.3,
+      "gives_Nm": 137.2,
+      "why": "motor torque",
+      "lead_A_rms": 19.8,
+      "stage_W": 9.51,
+      "copper_W": 47.9
+     },
+     "star-parallel": {
+      "asks_Nm": 150.3,
+      "gives_Nm": 137.2,
+      "why": "motor torque",
+      "lead_A_rms": 11.4,
+      "stage_W": 4.69,
+      "copper_W": 48.26
+     }
+    }
+   },
+   "100 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 55.7,
+      "gives_Nm": 55.7,
+      "why": "met",
+      "lead_A_rms": 10.1,
+      "stage_W": 4.32,
+      "copper_W": 12.57
+     },
+     "star-parallel": {
+      "asks_Nm": 55.7,
+      "gives_Nm": 55.7,
+      "why": "met",
+      "lead_A_rms": 5.8,
+      "stage_W": 2.67,
+      "copper_W": 12.61
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 150.3,
+      "gives_Nm": 137.2,
+      "why": "motor torque",
+      "lead_A_rms": 19.6,
+      "stage_W": 8.96,
+      "copper_W": 46.96
+     },
+     "star-parallel": {
+      "asks_Nm": 150.3,
+      "gives_Nm": 137.2,
+      "why": "motor torque",
+      "lead_A_rms": 11.5,
+      "stage_W": 4.46,
+      "copper_W": 48.59
+     }
+    }
+   }
+  },
+  "level_1.6": {
+   "60 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 49.2,
+      "gives_Nm": 49.2,
+      "why": "met",
+      "lead_A_rms": 8.1,
+      "stage_W": 3.66,
+      "copper_W": 8.1
+     },
+     "star-parallel": {
+      "asks_Nm": 49.2,
+      "gives_Nm": 49.2,
+      "why": "met",
+      "lead_A_rms": 4.7,
+      "stage_W": 2.41,
+      "copper_W": 8.13
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 96.0,
+      "gives_Nm": 96.0,
+      "why": "met",
+      "lead_A_rms": 11.3,
+      "stage_W": 4.88,
+      "copper_W": 15.6
+     },
+     "star-parallel": {
+      "asks_Nm": 96.0,
+      "gives_Nm": 96.0,
+      "why": "met",
+      "lead_A_rms": 6.5,
+      "stage_W": 2.91,
+      "copper_W": 15.66
+     }
+    }
+   },
+   "60 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 49.2,
+      "gives_Nm": 49.2,
+      "why": "met",
+      "lead_A_rms": 8.1,
+      "stage_W": 3.48,
+      "copper_W": 8.1
+     },
+     "star-parallel": {
+      "asks_Nm": 49.2,
+      "gives_Nm": 49.2,
+      "why": "met",
+      "lead_A_rms": 4.7,
+      "stage_W": 2.31,
+      "copper_W": 8.13
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 96.0,
+      "gives_Nm": 96.0,
+      "why": "met",
+      "lead_A_rms": 11.3,
+      "stage_W": 4.64,
+      "copper_W": 15.6
+     },
+     "star-parallel": {
+      "asks_Nm": 96.0,
+      "gives_Nm": 96.0,
+      "why": "met",
+      "lead_A_rms": 6.6,
+      "stage_W": 2.79,
+      "copper_W": 16.15
+     }
+    }
+   },
+   "80 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 65.5,
+      "gives_Nm": 65.5,
+      "why": "met",
+      "lead_A_rms": 10.9,
+      "stage_W": 4.85,
+      "copper_W": 14.45
+     },
+     "star-parallel": {
+      "asks_Nm": 65.5,
+      "gives_Nm": 65.5,
+      "why": "met",
+      "lead_A_rms": 6.3,
+      "stage_W": 2.92,
+      "copper_W": 14.5
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 94.2,
+      "gives_Nm": 90.6,
+      "why": "motor torque",
+      "lead_A_rms": 17.5,
+      "stage_W": 8.02,
+      "copper_W": 37.64
+     },
+     "star-parallel": {
+      "asks_Nm": 94.2,
+      "gives_Nm": 84.6,
+      "why": "voltage",
+      "lead_A_rms": 10.1,
+      "stage_W": 3.94,
+      "copper_W": 34.98
+     }
+    }
+   },
+   "80 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 65.5,
+      "gives_Nm": 65.5,
+      "why": "met",
+      "lead_A_rms": 10.9,
+      "stage_W": 4.61,
+      "copper_W": 14.45
+     },
+     "star-parallel": {
+      "asks_Nm": 65.5,
+      "gives_Nm": 65.5,
+      "why": "met",
+      "lead_A_rms": 6.3,
+      "stage_W": 2.78,
+      "copper_W": 14.5
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 94.2,
+      "gives_Nm": 76.0,
+      "why": "battery sag",
+      "lead_A_rms": 17.1,
+      "stage_W": 7.42,
+      "copper_W": 35.85
+     },
+     "star-parallel": {
+      "asks_Nm": 94.2,
+      "gives_Nm": 71.3,
+      "why": "battery sag",
+      "lead_A_rms": 10.0,
+      "stage_W": 3.76,
+      "copper_W": 35.62
+     }
+    }
+   },
+   "100 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 81.9,
+      "gives_Nm": 81.9,
+      "why": "met",
+      "lead_A_rms": 13.9,
+      "stage_W": 6.37,
+      "copper_W": 23.53
+     },
+     "star-parallel": {
+      "asks_Nm": 81.9,
+      "gives_Nm": 81.9,
+      "why": "met",
+      "lead_A_rms": 8.0,
+      "stage_W": 3.55,
+      "copper_W": 23.62
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 159.4,
+      "gives_Nm": 130.6,
+      "why": "motor torque",
+      "lead_A_rms": 20.7,
+      "stage_W": 10.21,
+      "copper_W": 52.55
+     },
+     "star-parallel": {
+      "asks_Nm": 117.8,
+      "gives_Nm": 84.4,
+      "why": "voltage",
+      "lead_A_rms": 11.8,
+      "stage_W": 4.61,
+      "copper_W": 47.09
+     }
+    }
+   },
+   "100 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 81.9,
+      "gives_Nm": 81.9,
+      "why": "met",
+      "lead_A_rms": 13.9,
+      "stage_W": 6.06,
+      "copper_W": 23.53
+     },
+     "star-parallel": {
+      "asks_Nm": 81.9,
+      "gives_Nm": 81.9,
+      "why": "met",
+      "lead_A_rms": 8.0,
+      "stage_W": 3.37,
+      "copper_W": 23.62
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 117.8,
+      "gives_Nm": 76.8,
+      "why": "battery sag",
+      "lead_A_rms": 19.7,
+      "stage_W": 9.17,
+      "copper_W": 47.67
+     },
+     "star-parallel": {
+      "asks_Nm": 117.8,
+      "gives_Nm": 72.7,
+      "why": "battery sag",
+      "lead_A_rms": 11.6,
+      "stage_W": 4.34,
+      "copper_W": 46.12
+     }
+    }
+   }
+  },
+  "stair_up": {
+   "60 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 73.0,
+      "gives_Nm": 73.0,
+      "why": "met",
+      "lead_A_rms": 12.0,
+      "stage_W": 5.37,
+      "copper_W": 17.56
+     },
+     "star-parallel": {
+      "asks_Nm": 73.0,
+      "gives_Nm": 73.0,
+      "why": "met",
+      "lead_A_rms": 6.9,
+      "stage_W": 3.14,
+      "copper_W": 17.63
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 70.7,
+      "gives_Nm": 70.7,
+      "why": "met",
+      "lead_A_rms": 21.6,
+      "stage_W": 12.02,
+      "copper_W": 57.19
+     },
+     "star-parallel": {
+      "asks_Nm": 70.7,
+      "gives_Nm": 70.7,
+      "why": "met",
+      "lead_A_rms": 12.5,
+      "stage_W": 5.88,
+      "copper_W": 57.4
+     }
+    }
+   },
+   "60 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 73.0,
+      "gives_Nm": 73.0,
+      "why": "met",
+      "lead_A_rms": 12.0,
+      "stage_W": 5.09,
+      "copper_W": 17.56
+     },
+     "star-parallel": {
+      "asks_Nm": 73.0,
+      "gives_Nm": 73.0,
+      "why": "met",
+      "lead_A_rms": 6.9,
+      "stage_W": 2.99,
+      "copper_W": 17.68
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 70.7,
+      "gives_Nm": 70.7,
+      "why": "met",
+      "lead_A_rms": 21.6,
+      "stage_W": 11.43,
+      "copper_W": 57.19
+     },
+     "star-parallel": {
+      "asks_Nm": 70.7,
+      "gives_Nm": 70.7,
+      "why": "met",
+      "lead_A_rms": 12.5,
+      "stage_W": 5.54,
+      "copper_W": 57.4
+     }
+    }
+   },
+   "80 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 97.3,
+      "gives_Nm": 97.3,
+      "why": "met",
+      "lead_A_rms": 16.4,
+      "stage_W": 7.8,
+      "copper_W": 32.97
+     },
+     "star-parallel": {
+      "asks_Nm": 97.3,
+      "gives_Nm": 97.3,
+      "why": "met",
+      "lead_A_rms": 9.5,
+      "stage_W": 4.11,
+      "copper_W": 33.1
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 94.3,
+      "gives_Nm": 94.3,
+      "why": "met",
+      "lead_A_rms": 21.8,
+      "stage_W": 12.02,
+      "copper_W": 58.19
+     },
+     "star-parallel": {
+      "asks_Nm": 94.3,
+      "gives_Nm": 94.3,
+      "why": "met",
+      "lead_A_rms": 12.6,
+      "stage_W": 5.85,
+      "copper_W": 58.4
+     }
+    }
+   },
+   "80 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 96.9,
+      "gives_Nm": 94.4,
+      "why": "battery sag",
+      "lead_A_rms": 16.3,
+      "stage_W": 7.34,
+      "copper_W": 32.67
+     },
+     "star-parallel": {
+      "asks_Nm": 96.9,
+      "gives_Nm": 92.1,
+      "why": "battery sag",
+      "lead_A_rms": 9.6,
+      "stage_W": 3.93,
+      "copper_W": 34.09
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 63.0,
+      "gives_Nm": 78.0,
+      "why": "battery sag",
+      "lead_A_rms": 21.8,
+      "stage_W": 11.37,
+      "copper_W": 57.98
+     },
+     "star-parallel": {
+      "asks_Nm": 62.2,
+      "gives_Nm": 78.5,
+      "why": "battery sag",
+      "lead_A_rms": 12.5,
+      "stage_W": 5.47,
+      "copper_W": 58.12
+     }
+    }
+   },
+   "100 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 121.6,
+      "gives_Nm": 110.1,
+      "why": "motor torque",
+      "lead_A_rms": 20.9,
+      "stage_W": 10.79,
+      "copper_W": 53.47
+     },
+     "star-parallel": {
+      "asks_Nm": 121.1,
+      "gives_Nm": 107.4,
+      "why": "voltage",
+      "lead_A_rms": 12.0,
+      "stage_W": 4.86,
+      "copper_W": 47.3
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 117.9,
+      "gives_Nm": 117.9,
+      "why": "met",
+      "lead_A_rms": 23.6,
+      "stage_W": 13.18,
+      "copper_W": 68.05
+     },
+     "star-parallel": {
+      "asks_Nm": 117.9,
+      "gives_Nm": 117.9,
+      "why": "met",
+      "lead_A_rms": 13.6,
+      "stage_W": 6.24,
+      "copper_W": 68.31
+     }
+    }
+   },
+   "100 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 121.1,
+      "gives_Nm": 94.4,
+      "why": "battery sag",
+      "lead_A_rms": 19.1,
+      "stage_W": 9.14,
+      "copper_W": 44.72
+     },
+     "star-parallel": {
+      "asks_Nm": 121.1,
+      "gives_Nm": 92.1,
+      "why": "battery sag",
+      "lead_A_rms": 11.3,
+      "stage_W": 4.69,
+      "copper_W": 47.44
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 92.6,
+      "gives_Nm": 73.3,
+      "why": "battery sag",
+      "lead_A_rms": 23.2,
+      "stage_W": 12.27,
+      "copper_W": 65.88
+     },
+     "star-parallel": {
+      "asks_Nm": 92.6,
+      "gives_Nm": 75.5,
+      "why": "battery sag",
+      "lead_A_rms": 13.4,
+      "stage_W": 5.8,
+      "copper_W": 66.5
+     }
+    }
+   }
+  },
+  "stair_down": {
+   "60 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 66.7,
+      "gives_Nm": 66.7,
+      "why": "met",
+      "lead_A_rms": 8.3,
+      "stage_W": 4.13,
+      "copper_W": 8.53
+     },
+     "star-parallel": {
+      "asks_Nm": 66.7,
+      "gives_Nm": 66.7,
+      "why": "met",
+      "lead_A_rms": 4.8,
+      "stage_W": 2.67,
+      "copper_W": 8.56
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 71.9,
+      "gives_Nm": 71.9,
+      "why": "met",
+      "lead_A_rms": 11.2,
+      "stage_W": 5.29,
+      "copper_W": 15.45
+     },
+     "star-parallel": {
+      "asks_Nm": 71.9,
+      "gives_Nm": 71.9,
+      "why": "met",
+      "lead_A_rms": 6.5,
+      "stage_W": 3.15,
+      "copper_W": 15.51
+     }
+    }
+   },
+   "60 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 66.7,
+      "gives_Nm": 66.7,
+      "why": "met",
+      "lead_A_rms": 8.3,
+      "stage_W": 3.91,
+      "copper_W": 8.53
+     },
+     "star-parallel": {
+      "asks_Nm": 66.7,
+      "gives_Nm": 66.7,
+      "why": "met",
+      "lead_A_rms": 4.8,
+      "stage_W": 2.57,
+      "copper_W": 8.64
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 71.9,
+      "gives_Nm": 71.9,
+      "why": "met",
+      "lead_A_rms": 11.2,
+      "stage_W": 5.03,
+      "copper_W": 15.45
+     },
+     "star-parallel": {
+      "asks_Nm": 71.9,
+      "gives_Nm": 71.9,
+      "why": "met",
+      "lead_A_rms": 6.5,
+      "stage_W": 3.0,
+      "copper_W": 15.51
+     }
+    }
+   },
+   "80 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 88.9,
+      "gives_Nm": 88.9,
+      "why": "met",
+      "lead_A_rms": 11.4,
+      "stage_W": 5.65,
+      "copper_W": 15.92
+     },
+     "star-parallel": {
+      "asks_Nm": 88.9,
+      "gives_Nm": 88.9,
+      "why": "met",
+      "lead_A_rms": 6.6,
+      "stage_W": 3.34,
+      "copper_W": 15.98
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 95.8,
+      "gives_Nm": 95.8,
+      "why": "met",
+      "lead_A_rms": 10.4,
+      "stage_W": 4.86,
+      "copper_W": 13.17
+     },
+     "star-parallel": {
+      "asks_Nm": 95.8,
+      "gives_Nm": 95.8,
+      "why": "met",
+      "lead_A_rms": 6.0,
+      "stage_W": 2.97,
+      "copper_W": 13.22
+     }
+    }
+   },
+   "80 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 88.9,
+      "gives_Nm": 88.9,
+      "why": "met",
+      "lead_A_rms": 11.4,
+      "stage_W": 5.36,
+      "copper_W": 15.92
+     },
+     "star-parallel": {
+      "asks_Nm": 88.9,
+      "gives_Nm": 88.9,
+      "why": "met",
+      "lead_A_rms": 6.6,
+      "stage_W": 3.19,
+      "copper_W": 16.04
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 95.8,
+      "gives_Nm": 95.8,
+      "why": "met",
+      "lead_A_rms": 10.4,
+      "stage_W": 4.62,
+      "copper_W": 13.17
+     },
+     "star-parallel": {
+      "asks_Nm": 95.8,
+      "gives_Nm": 95.8,
+      "why": "met",
+      "lead_A_rms": 6.0,
+      "stage_W": 2.83,
+      "copper_W": 13.22
+     }
+    }
+   },
+   "100 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 111.1,
+      "gives_Nm": 111.1,
+      "why": "met",
+      "lead_A_rms": 14.6,
+      "stage_W": 7.52,
+      "copper_W": 26.1
+     },
+     "star-parallel": {
+      "asks_Nm": 111.1,
+      "gives_Nm": 111.1,
+      "why": "met",
+      "lead_A_rms": 8.4,
+      "stage_W": 4.14,
+      "copper_W": 26.2
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 119.8,
+      "gives_Nm": 119.8,
+      "why": "met",
+      "lead_A_rms": 12.9,
+      "stage_W": 6.25,
+      "copper_W": 20.36
+     },
+     "star-parallel": {
+      "asks_Nm": 119.8,
+      "gives_Nm": 119.8,
+      "why": "met",
+      "lead_A_rms": 7.4,
+      "stage_W": 3.57,
+      "copper_W": 20.43
+     }
+    }
+   },
+   "100 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 111.1,
+      "gives_Nm": 111.1,
+      "why": "met",
+      "lead_A_rms": 14.6,
+      "stage_W": 7.15,
+      "copper_W": 26.1
+     },
+     "star-parallel": {
+      "asks_Nm": 111.1,
+      "gives_Nm": 111.1,
+      "why": "met",
+      "lead_A_rms": 8.4,
+      "stage_W": 3.94,
+      "copper_W": 26.25
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 119.8,
+      "gives_Nm": 119.8,
+      "why": "met",
+      "lead_A_rms": 12.9,
+      "stage_W": 5.95,
+      "copper_W": 20.36
+     },
+     "star-parallel": {
+      "asks_Nm": 119.8,
+      "gives_Nm": 119.8,
+      "why": "met",
+      "lead_A_rms": 7.4,
+      "stage_W": 3.4,
+      "copper_W": 20.43
+     }
+    }
+   }
+  },
+  "ramp_up_10": {
+   "60 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 39.8,
+      "gives_Nm": 39.8,
+      "why": "met",
+      "lead_A_rms": 7.2,
+      "stage_W": 3.32,
+      "copper_W": 6.38
+     },
+     "star-parallel": {
+      "asks_Nm": 39.8,
+      "gives_Nm": 39.8,
+      "why": "met",
+      "lead_A_rms": 4.2,
+      "stage_W": 2.27,
+      "copper_W": 6.41
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 106.6,
+      "gives_Nm": 106.6,
+      "why": "met",
+      "lead_A_rms": 10.9,
+      "stage_W": 5.24,
+      "copper_W": 14.67
+     },
+     "star-parallel": {
+      "asks_Nm": 106.6,
+      "gives_Nm": 106.6,
+      "why": "met",
+      "lead_A_rms": 6.3,
+      "stage_W": 3.15,
+      "copper_W": 14.72
+     }
+    }
+   },
+   "60 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 39.8,
+      "gives_Nm": 39.8,
+      "why": "met",
+      "lead_A_rms": 7.2,
+      "stage_W": 3.16,
+      "copper_W": 6.38
+     },
+     "star-parallel": {
+      "asks_Nm": 39.8,
+      "gives_Nm": 39.8,
+      "why": "met",
+      "lead_A_rms": 4.2,
+      "stage_W": 2.17,
+      "copper_W": 6.41
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 106.6,
+      "gives_Nm": 106.6,
+      "why": "met",
+      "lead_A_rms": 10.9,
+      "stage_W": 4.95,
+      "copper_W": 14.67
+     },
+     "star-parallel": {
+      "asks_Nm": 106.6,
+      "gives_Nm": 106.6,
+      "why": "met",
+      "lead_A_rms": 6.3,
+      "stage_W": 2.98,
+      "copper_W": 14.72
+     }
+    }
+   },
+   "80 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 53.1,
+      "gives_Nm": 53.1,
+      "why": "met",
+      "lead_A_rms": 9.5,
+      "stage_W": 4.27,
+      "copper_W": 11.14
+     },
+     "star-parallel": {
+      "asks_Nm": 53.1,
+      "gives_Nm": 53.1,
+      "why": "met",
+      "lead_A_rms": 5.5,
+      "stage_W": 2.68,
+      "copper_W": 11.18
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 142.1,
+      "gives_Nm": 142.1,
+      "why": "met",
+      "lead_A_rms": 16.0,
+      "stage_W": 7.65,
+      "copper_W": 31.18
+     },
+     "star-parallel": {
+      "asks_Nm": 142.1,
+      "gives_Nm": 142.1,
+      "why": "met",
+      "lead_A_rms": 9.2,
+      "stage_W": 4.07,
+      "copper_W": 31.29
+     }
+    }
+   },
+   "80 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 53.1,
+      "gives_Nm": 53.1,
+      "why": "met",
+      "lead_A_rms": 9.5,
+      "stage_W": 4.05,
+      "copper_W": 11.14
+     },
+     "star-parallel": {
+      "asks_Nm": 53.1,
+      "gives_Nm": 53.1,
+      "why": "met",
+      "lead_A_rms": 5.5,
+      "stage_W": 2.56,
+      "copper_W": 11.18
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 142.1,
+      "gives_Nm": 142.1,
+      "why": "met",
+      "lead_A_rms": 16.0,
+      "stage_W": 7.26,
+      "copper_W": 31.18
+     },
+     "star-parallel": {
+      "asks_Nm": 142.1,
+      "gives_Nm": 142.1,
+      "why": "met",
+      "lead_A_rms": 9.2,
+      "stage_W": 3.85,
+      "copper_W": 31.29
+     }
+    }
+   },
+   "100 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 66.4,
+      "gives_Nm": 66.4,
+      "why": "met",
+      "lead_A_rms": 12.0,
+      "stage_W": 5.42,
+      "copper_W": 17.55
+     },
+     "star-parallel": {
+      "asks_Nm": 66.4,
+      "gives_Nm": 66.4,
+      "why": "met",
+      "lead_A_rms": 6.9,
+      "stage_W": 3.17,
+      "copper_W": 17.61
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 177.6,
+      "gives_Nm": 145.8,
+      "why": "motor torque",
+      "lead_A_rms": 19.5,
+      "stage_W": 9.79,
+      "copper_W": 46.35
+     },
+     "star-parallel": {
+      "asks_Nm": 177.6,
+      "gives_Nm": 145.8,
+      "why": "motor torque",
+      "lead_A_rms": 11.2,
+      "stage_W": 4.89,
+      "copper_W": 46.52
+     }
+    }
+   },
+   "100 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 66.4,
+      "gives_Nm": 66.4,
+      "why": "met",
+      "lead_A_rms": 12.0,
+      "stage_W": 5.15,
+      "copper_W": 17.55
+     },
+     "star-parallel": {
+      "asks_Nm": 66.4,
+      "gives_Nm": 66.4,
+      "why": "met",
+      "lead_A_rms": 6.9,
+      "stage_W": 3.01,
+      "copper_W": 17.61
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 177.6,
+      "gives_Nm": 145.8,
+      "why": "motor torque",
+      "lead_A_rms": 19.4,
+      "stage_W": 9.28,
+      "copper_W": 46.08
+     },
+     "star-parallel": {
+      "asks_Nm": 177.6,
+      "gives_Nm": 145.8,
+      "why": "motor torque",
+      "lead_A_rms": 11.2,
+      "stage_W": 4.62,
+      "copper_W": 46.47
+     }
+    }
+   }
+  },
+  "ramp_up_15": {
+   "60 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 53.5,
+      "gives_Nm": 53.5,
+      "why": "met",
+      "lead_A_rms": 8.9,
+      "stage_W": 3.98,
+      "copper_W": 9.77
+     },
+     "star-parallel": {
+      "asks_Nm": 53.5,
+      "gives_Nm": 53.5,
+      "why": "met",
+      "lead_A_rms": 5.2,
+      "stage_W": 2.55,
+      "copper_W": 9.8
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 109.8,
+      "gives_Nm": 109.8,
+      "why": "met",
+      "lead_A_rms": 15.8,
+      "stage_W": 8.19,
+      "copper_W": 30.68
+     },
+     "star-parallel": {
+      "asks_Nm": 109.8,
+      "gives_Nm": 109.8,
+      "why": "met",
+      "lead_A_rms": 9.1,
+      "stage_W": 4.4,
+      "copper_W": 30.8
+     }
+    }
+   },
+   "60 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 53.5,
+      "gives_Nm": 53.5,
+      "why": "met",
+      "lead_A_rms": 8.9,
+      "stage_W": 3.78,
+      "copper_W": 9.77
+     },
+     "star-parallel": {
+      "asks_Nm": 53.5,
+      "gives_Nm": 53.5,
+      "why": "met",
+      "lead_A_rms": 5.2,
+      "stage_W": 2.44,
+      "copper_W": 9.8
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 109.8,
+      "gives_Nm": 109.8,
+      "why": "met",
+      "lead_A_rms": 15.8,
+      "stage_W": 7.75,
+      "copper_W": 30.68
+     },
+     "star-parallel": {
+      "asks_Nm": 109.8,
+      "gives_Nm": 109.8,
+      "why": "met",
+      "lead_A_rms": 9.1,
+      "stage_W": 4.15,
+      "copper_W": 30.8
+     }
+    }
+   },
+   "80 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 71.4,
+      "gives_Nm": 71.4,
+      "why": "met",
+      "lead_A_rms": 11.9,
+      "stage_W": 5.36,
+      "copper_W": 17.45
+     },
+     "star-parallel": {
+      "asks_Nm": 71.4,
+      "gives_Nm": 71.4,
+      "why": "met",
+      "lead_A_rms": 6.9,
+      "stage_W": 3.14,
+      "copper_W": 17.52
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 146.4,
+      "gives_Nm": 146.4,
+      "why": "met",
+      "lead_A_rms": 19.1,
+      "stage_W": 10.23,
+      "copper_W": 44.57
+     },
+     "star-parallel": {
+      "asks_Nm": 146.4,
+      "gives_Nm": 146.4,
+      "why": "met",
+      "lead_A_rms": 11.0,
+      "stage_W": 5.19,
+      "copper_W": 44.73
+     }
+    }
+   },
+   "80 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 71.4,
+      "gives_Nm": 71.4,
+      "why": "met",
+      "lead_A_rms": 11.9,
+      "stage_W": 5.09,
+      "copper_W": 17.45
+     },
+     "star-parallel": {
+      "asks_Nm": 71.4,
+      "gives_Nm": 71.4,
+      "why": "met",
+      "lead_A_rms": 6.9,
+      "stage_W": 2.98,
+      "copper_W": 17.52
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 146.4,
+      "gives_Nm": 146.4,
+      "why": "met",
+      "lead_A_rms": 19.1,
+      "stage_W": 9.69,
+      "copper_W": 44.57
+     },
+     "star-parallel": {
+      "asks_Nm": 146.4,
+      "gives_Nm": 146.4,
+      "why": "met",
+      "lead_A_rms": 11.0,
+      "stage_W": 4.89,
+      "copper_W": 44.73
+     }
+    }
+   },
+   "100 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 89.2,
+      "gives_Nm": 89.2,
+      "why": "met",
+      "lead_A_rms": 15.2,
+      "stage_W": 7.12,
+      "copper_W": 28.29
+     },
+     "star-parallel": {
+      "asks_Nm": 89.2,
+      "gives_Nm": 89.2,
+      "why": "met",
+      "lead_A_rms": 8.8,
+      "stage_W": 3.85,
+      "copper_W": 28.39
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 183.0,
+      "gives_Nm": 152.8,
+      "why": "motor torque",
+      "lead_A_rms": 22.2,
+      "stage_W": 12.45,
+      "copper_W": 60.35
+     },
+     "star-parallel": {
+      "asks_Nm": 183.0,
+      "gives_Nm": 152.8,
+      "why": "motor torque",
+      "lead_A_rms": 12.8,
+      "stage_W": 6.03,
+      "copper_W": 60.57
+     }
+    }
+   },
+   "100 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 89.2,
+      "gives_Nm": 89.2,
+      "why": "met",
+      "lead_A_rms": 15.2,
+      "stage_W": 6.77,
+      "copper_W": 28.29
+     },
+     "star-parallel": {
+      "asks_Nm": 89.2,
+      "gives_Nm": 89.2,
+      "why": "met",
+      "lead_A_rms": 8.8,
+      "stage_W": 3.65,
+      "copper_W": 28.39
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 183.0,
+      "gives_Nm": 152.8,
+      "why": "motor torque",
+      "lead_A_rms": 22.0,
+      "stage_W": 11.65,
+      "copper_W": 59.08
+     },
+     "star-parallel": {
+      "asks_Nm": 183.0,
+      "gives_Nm": 152.8,
+      "why": "motor torque",
+      "lead_A_rms": 12.7,
+      "stage_W": 5.65,
+      "copper_W": 59.87
+     }
+    }
+   }
+  },
+  "ramp_down_10": {
+   "60 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 47.9,
+      "gives_Nm": 47.9,
+      "why": "met",
+      "lead_A_rms": 6.7,
+      "stage_W": 3.02,
+      "copper_W": 5.52
+     },
+     "star-parallel": {
+      "asks_Nm": 47.9,
+      "gives_Nm": 47.9,
+      "why": "met",
+      "lead_A_rms": 3.9,
+      "stage_W": 2.12,
+      "copper_W": 5.54
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 77.2,
+      "gives_Nm": 77.2,
+      "why": "met",
+      "lead_A_rms": 4.9,
+      "stage_W": 2.6,
+      "copper_W": 2.9
+     },
+     "star-parallel": {
+      "asks_Nm": 77.2,
+      "gives_Nm": 77.2,
+      "why": "met",
+      "lead_A_rms": 2.8,
+      "stage_W": 1.95,
+      "copper_W": 2.91
+     }
+    }
+   },
+   "60 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 47.9,
+      "gives_Nm": 47.9,
+      "why": "met",
+      "lead_A_rms": 6.7,
+      "stage_W": 2.88,
+      "copper_W": 5.52
+     },
+     "star-parallel": {
+      "asks_Nm": 47.9,
+      "gives_Nm": 47.9,
+      "why": "met",
+      "lead_A_rms": 3.9,
+      "stage_W": 2.04,
+      "copper_W": 5.54
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 77.2,
+      "gives_Nm": 77.2,
+      "why": "met",
+      "lead_A_rms": 4.9,
+      "stage_W": 2.48,
+      "copper_W": 2.9
+     },
+     "star-parallel": {
+      "asks_Nm": 77.2,
+      "gives_Nm": 77.2,
+      "why": "met",
+      "lead_A_rms": 2.8,
+      "stage_W": 1.88,
+      "copper_W": 2.91
+     }
+    }
+   },
+   "80 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 63.9,
+      "gives_Nm": 63.9,
+      "why": "met",
+      "lead_A_rms": 9.0,
+      "stage_W": 3.9,
+      "copper_W": 9.97
+     },
+     "star-parallel": {
+      "asks_Nm": 63.9,
+      "gives_Nm": 63.9,
+      "why": "met",
+      "lead_A_rms": 5.2,
+      "stage_W": 2.5,
+      "copper_W": 10.0
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 103.0,
+      "gives_Nm": 103.0,
+      "why": "met",
+      "lead_A_rms": 9.4,
+      "stage_W": 4.35,
+      "copper_W": 10.86
+     },
+     "star-parallel": {
+      "asks_Nm": 103.0,
+      "gives_Nm": 103.0,
+      "why": "met",
+      "lead_A_rms": 5.4,
+      "stage_W": 2.74,
+      "copper_W": 10.9
+     }
+    }
+   },
+   "80 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 63.9,
+      "gives_Nm": 63.9,
+      "why": "met",
+      "lead_A_rms": 9.0,
+      "stage_W": 3.72,
+      "copper_W": 9.97
+     },
+     "star-parallel": {
+      "asks_Nm": 63.9,
+      "gives_Nm": 63.9,
+      "why": "met",
+      "lead_A_rms": 5.2,
+      "stage_W": 2.39,
+      "copper_W": 10.0
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 103.0,
+      "gives_Nm": 103.0,
+      "why": "met",
+      "lead_A_rms": 9.4,
+      "stage_W": 4.12,
+      "copper_W": 10.86
+     },
+     "star-parallel": {
+      "asks_Nm": 103.0,
+      "gives_Nm": 103.0,
+      "why": "met",
+      "lead_A_rms": 5.4,
+      "stage_W": 2.61,
+      "copper_W": 10.9
+     }
+    }
+   },
+   "100 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 79.8,
+      "gives_Nm": 79.8,
+      "why": "met",
+      "lead_A_rms": 11.5,
+      "stage_W": 4.99,
+      "copper_W": 16.19
+     },
+     "star-parallel": {
+      "asks_Nm": 79.8,
+      "gives_Nm": 79.8,
+      "why": "met",
+      "lead_A_rms": 6.6,
+      "stage_W": 2.96,
+      "copper_W": 16.25
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 128.7,
+      "gives_Nm": 128.7,
+      "why": "met",
+      "lead_A_rms": 14.5,
+      "stage_W": 6.92,
+      "copper_W": 25.74
+     },
+     "star-parallel": {
+      "asks_Nm": 128.7,
+      "gives_Nm": 128.7,
+      "why": "met",
+      "lead_A_rms": 8.4,
+      "stage_W": 3.81,
+      "copper_W": 25.83
+     }
+    }
+   },
+   "100 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 79.8,
+      "gives_Nm": 79.8,
+      "why": "met",
+      "lead_A_rms": 11.5,
+      "stage_W": 4.76,
+      "copper_W": 16.19
+     },
+     "star-parallel": {
+      "asks_Nm": 79.8,
+      "gives_Nm": 79.8,
+      "why": "met",
+      "lead_A_rms": 6.6,
+      "stage_W": 2.83,
+      "copper_W": 16.25
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 128.7,
+      "gives_Nm": 128.7,
+      "why": "met",
+      "lead_A_rms": 14.5,
+      "stage_W": 6.58,
+      "copper_W": 25.74
+     },
+     "star-parallel": {
+      "asks_Nm": 128.7,
+      "gives_Nm": 128.7,
+      "why": "met",
+      "lead_A_rms": 8.4,
+      "stage_W": 3.61,
+      "copper_W": 25.83
+     }
+    }
+   }
+  },
+  "ramp_down_15": {
+   "60 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 86.8,
+      "gives_Nm": 86.8,
+      "why": "met",
+      "lead_A_rms": 12.1,
+      "stage_W": 5.59,
+      "copper_W": 17.82
+     },
+     "star-parallel": {
+      "asks_Nm": 86.8,
+      "gives_Nm": 86.8,
+      "why": "met",
+      "lead_A_rms": 7.0,
+      "stage_W": 3.26,
+      "copper_W": 17.88
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 63.2,
+      "gives_Nm": 63.2,
+      "why": "met",
+      "lead_A_rms": 4.7,
+      "stage_W": 2.43,
+      "copper_W": 2.74
+     },
+     "star-parallel": {
+      "asks_Nm": 63.2,
+      "gives_Nm": 63.2,
+      "why": "met",
+      "lead_A_rms": 2.7,
+      "stage_W": 1.86,
+      "copper_W": 2.75
+     }
+    }
+   },
+   "60 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 86.8,
+      "gives_Nm": 86.8,
+      "why": "met",
+      "lead_A_rms": 12.1,
+      "stage_W": 5.32,
+      "copper_W": 17.82
+     },
+     "star-parallel": {
+      "asks_Nm": 86.8,
+      "gives_Nm": 86.8,
+      "why": "met",
+      "lead_A_rms": 7.0,
+      "stage_W": 3.1,
+      "copper_W": 17.88
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 63.2,
+      "gives_Nm": 63.2,
+      "why": "met",
+      "lead_A_rms": 4.7,
+      "stage_W": 2.33,
+      "copper_W": 2.74
+     },
+     "star-parallel": {
+      "asks_Nm": 63.2,
+      "gives_Nm": 63.2,
+      "why": "met",
+      "lead_A_rms": 2.7,
+      "stage_W": 1.8,
+      "copper_W": 2.75
+     }
+    }
+   },
+   "80 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 115.7,
+      "gives_Nm": 115.7,
+      "why": "met",
+      "lead_A_rms": 16.8,
+      "stage_W": 8.34,
+      "copper_W": 34.64
+     },
+     "star-parallel": {
+      "asks_Nm": 115.7,
+      "gives_Nm": 115.7,
+      "why": "met",
+      "lead_A_rms": 9.7,
+      "stage_W": 4.37,
+      "copper_W": 34.77
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 84.2,
+      "gives_Nm": 84.2,
+      "why": "met",
+      "lead_A_rms": 6.4,
+      "stage_W": 3.21,
+      "copper_W": 4.96
+     },
+     "star-parallel": {
+      "asks_Nm": 84.2,
+      "gives_Nm": 84.2,
+      "why": "met",
+      "lead_A_rms": 3.7,
+      "stage_W": 2.25,
+      "copper_W": 4.98
+     }
+    }
+   },
+   "80 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 115.7,
+      "gives_Nm": 115.7,
+      "why": "met",
+      "lead_A_rms": 16.8,
+      "stage_W": 7.95,
+      "copper_W": 34.64
+     },
+     "star-parallel": {
+      "asks_Nm": 115.7,
+      "gives_Nm": 115.7,
+      "why": "met",
+      "lead_A_rms": 9.7,
+      "stage_W": 4.15,
+      "copper_W": 34.77
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 84.2,
+      "gives_Nm": 84.2,
+      "why": "met",
+      "lead_A_rms": 6.4,
+      "stage_W": 3.05,
+      "copper_W": 4.96
+     },
+     "star-parallel": {
+      "asks_Nm": 84.2,
+      "gives_Nm": 84.2,
+      "why": "met",
+      "lead_A_rms": 3.7,
+      "stage_W": 2.15,
+      "copper_W": 4.98
+     }
+    }
+   },
+   "100 kg, 60 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 130.1,
+      "gives_Nm": 103.6,
+      "why": "motor torque",
+      "lead_A_rms": 21.2,
+      "stage_W": 11.48,
+      "copper_W": 55.25
+     },
+     "star-parallel": {
+      "asks_Nm": 130.1,
+      "gives_Nm": 103.6,
+      "why": "motor torque",
+      "lead_A_rms": 12.3,
+      "stage_W": 5.62,
+      "copper_W": 55.46
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 105.3,
+      "gives_Nm": 105.3,
+      "why": "met",
+      "lead_A_rms": 9.4,
+      "stage_W": 4.56,
+      "copper_W": 10.82
+     },
+     "star-parallel": {
+      "asks_Nm": 105.3,
+      "gives_Nm": 105.3,
+      "why": "met",
+      "lead_A_rms": 5.4,
+      "stage_W": 2.86,
+      "copper_W": 10.86
+     }
+    }
+   },
+   "100 kg, 10 %": {
+    "knee": {
+     "delta-parallel": {
+      "asks_Nm": 130.1,
+      "gives_Nm": 103.6,
+      "why": "motor torque",
+      "lead_A_rms": 21.2,
+      "stage_W": 10.98,
+      "copper_W": 55.25
+     },
+     "star-parallel": {
+      "asks_Nm": 130.1,
+      "gives_Nm": 103.6,
+      "why": "motor torque",
+      "lead_A_rms": 12.3,
+      "stage_W": 5.33,
+      "copper_W": 55.46
+     }
+    },
+    "ankle": {
+     "delta-parallel": {
+      "asks_Nm": 105.3,
+      "gives_Nm": 105.3,
+      "why": "met",
+      "lead_A_rms": 9.4,
+      "stage_W": 4.3,
+      "copper_W": 10.82
+     },
+     "star-parallel": {
+      "asks_Nm": 105.3,
+      "gives_Nm": 105.3,
+      "why": "met",
+      "lead_A_rms": 5.4,
+      "stage_W": 2.71,
+      "copper_W": 10.86
+     }
+    }
+   }
+  }
+ },
+ "shorted": {
+  "delta-parallel": {
+   "all_three_leads_shorted": {
+    "Nm_per_rad_s_at_low_speed": 0.0187,
+    "peak_Nm": 0.85,
+    "at_rpm": 859,
+    "amplitude_A_at_high_speed": 56
+   },
+   "two_leads_shorted": "one phase alone: a third of that, mean"
+  },
+  "star-parallel": {
+   "all_three_leads_shorted": {
+    "Nm_per_rad_s_at_low_speed": 0.0187,
+    "peak_Nm": 0.85,
+    "at_rpm": 869,
+    "amplitude_A_at_high_speed": 33
+   },
+   "two_leads_shorted": "two phases in series: half of that, mean"
+  },
+  "note": "Same copper and magnets: with all three leads joined (stage's lower switches closed, or crushed cable) star and delta brake alike. With only two leads joined star brakes 1.5 times as hard as delta. Half and third hold at low speed, resistance only; iron and cogging left out."
+ }
+}

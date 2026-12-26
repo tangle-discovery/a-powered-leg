@@ -1,0 +1,18 @@
+{
+ "written": "24 December 2026, before any powered network met these events",
+ "question": "how many falls are the leg's fault, when the event is hard",
+ "same_as_the_first_count": "question, bodies, charging, throwing out, limit: fair-rules.json",
+ "event": "the same four kinds in turn, harder: shoves of 175 to 525 N for 0.2 s, 1.1 m up; block of 27.5 cm (higher where the foot would pass over it)",
+ "speed_mps": 0.8,
+ "shove_times": 1.75,
+ "block_height_m": 0.275,
+ "how_the_hardness_was_chosen": "on two sound legs alone, in his own gait, practice seed 804, 160 events each (check/hardness.mjs; the powered network is not loaded there). Aim, set before: two sound legs lose 20 to 30 of 100; of the steps tried the one nearest 25. Shoves x 1.5: 12, x 1.75: 23, x 2: 28, x 2.25: 37, x 2.5: 46 in 100. Block 20 cm: 4, 22.5: 9, 25: 17, 27.5: 24, 30: 39 in 100",
+ "note": "a 27.5 cm block is far higher than any the networks were taught on (5 to 15 cm), for both bodies alike",
+ "counted": {
+  "seed": 9302,
+  "n": 1000,
+  "when": "once, straight after the first count, whatever that says. Both are shown"
+ },
+ "replaces": "the version of f0383ca (shoves x 1.5, block 20 cm), set on the first walker; dropped before any powered network met it, because the second walker is now the sound body (rule for that: PREDICTION.md, 4fe6e23)",
+ "sound_body": "the second frozen walker (frozen/able2), in both counts"
+}

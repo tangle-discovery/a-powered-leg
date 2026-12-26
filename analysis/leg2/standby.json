@@ -1,0 +1,218 @@
+{
+ "seated": {
+  "openings_an_hour": 20,
+  "open_s_each": 32,
+  "coil_W": 2.2,
+  "coil_mean_W": 0.39,
+  "why": "twenty openings an hour assumed, two seconds of moving and thirty at rest before the brake closes; thirty and not ten because the brake's springs have little margin over ten years",
+  "Wh_for_8_h": 12.0,
+  "Wh_for_8_h_if_always_open": 26.5,
+  "Wh_for_8_h_always_shut": 8.9
+ },
+ "states": [
+  "walking",
+  "standing",
+  "sitting",
+  "on its hook"
+ ],
+ "items": {
+  "knee's drive board, without its work": {
+   "W": [
+    1.25,
+    0.7,
+    0.7,
+    0.01
+   ],
+   "source": "assumed; analysis/leg2/electric.py has 1.25 awake; stopped (transistors open, processor and sensor awake) 0.5 to 1.0; on the hook its supply is cut. The maker's documents give no idle figure for this board; for his older board a search summary quotes 0.3 to 0.4 W, not opened, so 1.25 may be too high"
+  },
+  "ankle's drive board, without its work": {
+   "W": [
+    1.25,
+    0.7,
+    0.01,
+    0.01
+   ],
+   "source": "assumed; as the knee's; its supply may be cut while sitting, by the switch that is wanted anyway"
+  },
+  "computer and memory": {
+   "W": [
+    0.8,
+    0.5,
+    0.15,
+    0.02
+   ],
+   "source": "assumed; with radio, sensors and converters 1.5 W awake, inside the 1 to 2 W published for the Open Source Leg's electronics (see drive.py P_board)"
+  },
+  "radio": {
+   "W": [
+    0.1,
+    0.05,
+    0.05,
+    0.0
+   ],
+   "source": "assumed"
+  },
+  "motion sensors, angle sensors, load cell": {
+   "W": [
+    0.35,
+    0.3,
+    0.15,
+    0.01
+   ],
+   "source": "assumed"
+  },
+  "own converters' loss": {
+   "W": [
+    0.25,
+    0.15,
+    0.05,
+    0.01
+   ],
+   "source": "assumed, 15 to 20 %"
+  },
+  "two fans at 1.0 l/s": {
+   "W": [
+    2.1,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source": "computed, onelayout.py 1.9 W, converter 0.9; from search summaries of the fan; 4.5 at full speed, about 0.3 at their slowest"
+  },
+  "knee brake's coil": {
+   "W": [
+    2.2,
+    0.0,
+    0.39,
+    0.0
+   ],
+   "source": "seated the brake is open only while the leg moves, see seated; the holding current of 2.1 A cannot be cut further, the springs would shut it (drives' owner); heat.py BRAKE 2.0 W (assumed, 1.5 to 4.5), converter 0.9; without current the brake is closed"
+  }
+ },
+ "total_W": [
+  8.3,
+  2.4,
+  1.5,
+  0.06
+ ],
+ "wake": {
+  "stopped_drive_ms": {
+   "value": 9,
+   "why": "256 samples of current offset at an assumed 30 kHz, read from the maker's source, commit 5d9c669; not measured"
+  },
+  "brake_opens_ms": {
+   "value": [
+    20,
+    50
+   ],
+   "why": "drives' owner, assumed"
+  },
+  "sensors_and_decision_ms": {
+   "value": [
+    10,
+    20
+   ],
+   "why": "assumed"
+  },
+  "sum_ms": [
+   39,
+   79
+  ],
+  "supply_cut_ms": {
+   "value": "100 to 1000",
+   "why": "assumed: precharge of 0.56 mF and the board's own ceramics through 22 ohm takes 60 ms to 1 % (computed), then the board starts its program; no published time found"
+  }
+ },
+ "cells": {
+  "P26A (drawn)": {
+   "Ah": 2.6,
+   "Wh": 9.5,
+   "A": 35,
+   "charge_A": [
+    2.6,
+    6.0
+   ],
+   "ohm": "AC 20 mOhm at most",
+   "g": 50,
+   "link": "https://www.molicel.com/wp-content/uploads/INR18650P26A_1.4_Product-Data-Sheet-of-INR-18650-P26A-80087.pdf"
+  },
+  "P28A": {
+   "Ah": 2.8,
+   "Wh": 10.3,
+   "A": 35,
+   "charge_A": [
+    2.8,
+    8.4
+   ],
+   "ohm": "DC 20 mOhm (10 A, 1 s)",
+   "link": "https://www.molicel.com/wp-content/uploads/INR18650P28A-V2-80093.pdf"
+  },
+  "P30B": {
+   "Ah": 3.0,
+   "Ah_min": 2.9,
+   "Wh": 10.8,
+   "A": 30,
+   "charge_A": [
+    3.0,
+    9.0
+   ],
+   "ohm": "DC 17 mOhm at half charge",
+   "g": 47,
+   "mm": [
+    18.6,
+    65.2
+   ],
+   "link": "https://www.molicel.com/wp-content/uploads/Product-Data-Sheet-of-INR-18650-P30B-80111-2.pdf"
+  },
+  "M35A": {
+   "Ah": 3.5,
+   "A": 10,
+   "charge_A": [
+    1.7,
+    null
+   ],
+   "link": "https://www.molicel.com/product/inr-18650-m35a/"
+  }
+ },
+ "day": {
+  "note": "0.9 of the printed energy used, assumed; walking 1.3 to 1.7 A from the sums' owner, taken as holding everything",
+  "P26A (drawn)": {
+   "usable_Wh": 86,
+   "walking_2h_Wh": [
+    94,
+    122
+   ],
+   "standing_6h30_Wh": 16,
+   "packs_for_the_day": [
+    1.28,
+    1.61
+   ],
+   "half_hour_at_standard_current_pct": 50,
+   "half_hour_at_most_pct": "about 80, assumed: constant current ends early, then it tapers",
+   "charger_W": [
+    109,
+    252
+   ],
+   "cells_own_heat_at_most_W": 7.2
+  },
+  "P30B": {
+   "usable_Wh": 97,
+   "walking_2h_Wh": [
+    94,
+    122
+   ],
+   "standing_6h30_Wh": 16,
+   "packs_for_the_day": [
+    1.12,
+    1.42
+   ],
+   "half_hour_at_standard_current_pct": 50,
+   "half_hour_at_most_pct": "about 80, assumed: constant current ends early, then it tapers",
+   "charger_W": [
+    126,
+    378
+   ],
+   "cells_own_heat_at_most_W": 16.2
+  }
+ }
+}

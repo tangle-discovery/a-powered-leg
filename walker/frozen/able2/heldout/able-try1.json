@@ -1,0 +1,160 @@
+{
+ "id": "5a6f452d9731",
+ "try": 1,
+ "gate": {
+  "limb": "able",
+  "seed": 7303,
+  "speed_mps": 1.1,
+  "n": 40,
+  "survived": 37,
+  "by_sixth_of_swing": [
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    9,
+    10
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    8,
+    9
+   ],
+   [
+    7,
+    7
+   ]
+  ],
+  "worst_sixth": {
+   "which": 1,
+   "share": 0.75
+  },
+  "thrown_out": {
+   "guard: hit at # of the foot's path, asked #": 2
+  },
+  "lost": [
+   [
+    25,
+    0.21,
+    "sound",
+    "guard: hit at 0.184 of the foot's path, asked 0.215"
+   ],
+   [
+    27,
+    0.43,
+    "sound",
+    "fell after 0.60 s"
+   ],
+   [
+    33,
+    0.59,
+    "sound",
+    "guard: hit at 0.557 of the foot's path, asked 0.589"
+   ]
+  ]
+ },
+ "more": {
+  "limb": "able",
+  "seed": 7311,
+  "speed_mps": 1.1,
+  "n": 190,
+  "survived": 181,
+  "by_sixth_of_swing": [
+   [
+    23,
+    23
+   ],
+   [
+    37,
+    38
+   ],
+   [
+    23,
+    27
+   ],
+   [
+    36,
+    39
+   ],
+   [
+    25,
+    26
+   ],
+   [
+    37,
+    37
+   ]
+  ],
+  "worst_sixth": {
+   "which": 3,
+   "share": 0.852
+  },
+  "thrown_out": {
+   "guard: hit at # of the foot's path, asked #": 1
+  },
+  "lost": [
+   [
+    13,
+    0.37,
+    "sound",
+    "fell after 1.17 s"
+   ],
+   [
+    36,
+    0.48,
+    "prosthetic",
+    "fell after 0.69 s"
+   ],
+   [
+    67,
+    0.41,
+    "sound",
+    "fell after 1.09 s"
+   ],
+   [
+    89,
+    0.27,
+    "sound",
+    "guard: hit at 0.243 of the foot's path, asked 0.274"
+   ],
+   [
+    99,
+    0.42,
+    "sound",
+    "fell after 1.23 s"
+   ],
+   [
+    106,
+    0.56,
+    "prosthetic",
+    "fell after 1.96 s"
+   ],
+   [
+    110,
+    0.47,
+    "prosthetic",
+    "fell after 2.19 s"
+   ],
+   [
+    158,
+    0.43,
+    "prosthetic",
+    "fell after 1.41 s"
+   ],
+   [
+    187,
+    0.46,
+    "sound",
+    "fell after 0.82 s"
+   ]
+  ]
+ }
+}

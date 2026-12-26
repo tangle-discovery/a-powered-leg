@@ -1,0 +1,4 @@
+layout.json is a cut-down copy of hw/n1/moteus_n1.brd and hw/n1/moteus_n1.sch from https://github.com/mjbots/moteus (commit 5d9c6693123a68a71894b2b1acdaa12868313307), the moteus n1 motor drive by mjbots Robotic Systems, LLC.
+Licence: Apache License 2.0, text in LICENSE beside this file. Changed by us: only places, turns, part numbers and pad sizes are kept, written as JSON by import.py. Copper tracks and the schematic's nets are not copied.
+Rebuild: git clone https://github.com/mjbots/moteus; python -I v2/n1/import.py <that folder> v2/n1/layout.json
+The heights of parts and the shapes of plugs in v2/boards.py are ours: plugs measured on the maker's STEP files in hw/c1/3d, the rest assumed from the size in the part's name.

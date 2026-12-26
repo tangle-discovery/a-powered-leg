@@ -1,0 +1,6 @@
+"""The film of the pictures (Blender's AgX, look 'Medium High Contrast') as a table of 32 x 32 x 32 colours, so that the page develops its light the same way.   blender -b -P page/build/film.py -- OUT.npy
+Table: red runs fastest; each step along an axis is an equal step of log2 of the light, from 2^-12 to 2^6."""
+import bpy,sys,os,numpy as np
+out=os.path.abspath(sys.argv[sys.argv.index("--")+1]); n=32; g=2.**(np.arange(n)/(n-1)*18-12); g[0]=0; b,gg,r=np.meshgrid(g,g,g,indexing="ij"); a=np.stack([r,gg,b,np.ones_like(r)],-1).reshape(n,n*n,4).astype("f4")
+im=bpy.data.images.new("t",n*n,n,float_buffer=True,alpha=False); im.colorspace_settings.name="Linear Rec.709"; im.pixels.foreach_set(a.ravel()); s=bpy.context.scene; v=s.view_settings; v.view_transform="AgX"; v.look="AgX - Medium High Contrast"; v.exposure=0; f=s.render.image_settings; f.file_format="PNG"; f.color_depth="16"; f.color_mode="RGB"; im.save_render(out+".png",scene=s)
+q=bpy.data.images.load(out+".png"); q.colorspace_settings.name="Non-Color"; p=np.empty(n*n*n*4,"f4"); q.pixels.foreach_get(p); np.save(out,(p.reshape(n,n,n,4)[...,:3]*255+.5).astype("u1")); os.remove(out+".png"); print("FILM",p.reshape(-1,4)[[0,n//2*(1+n+n*n)]])

@@ -1,0 +1,198 @@
+{
+ "way": {
+  "1.0 l/s": {
+   "narrow": {
+    "stations": 31,
+    "filter": 8,
+    "fins": 15,
+    "all": 54
+   },
+   "wide": {
+    "stations": 11,
+    "filter": 8,
+    "fins": 15,
+    "all": 35
+   }
+  },
+  "1.3 l/s": {
+   "narrow": {
+    "stations": 52,
+    "filter": 11,
+    "fins": 22,
+    "all": 84
+   },
+   "wide": {
+    "stations": 19,
+    "filter": 11,
+    "fins": 22,
+    "all": 52
+   }
+  },
+  "1.6 l/s": {
+   "narrow": {
+    "stations": 79,
+    "filter": 13,
+    "fins": 29,
+    "all": 121
+   },
+   "wide": {
+    "stations": 29,
+    "filter": 13,
+    "fins": 29,
+    "all": 71
+   }
+  }
+ },
+ "fans": {
+  "San Ace 40, 9GA0412P7G001, 40x40x15": {
+   "wide, line": {
+    "Pa": 52,
+    "speed_part": 0.64,
+    "rpm": 8400.0,
+    "W": 0.53,
+    "dBA": 32
+   },
+   "wide, x 0.7": {
+    "Pa": 52,
+    "speed_part": 0.74,
+    "rpm": 9700.0,
+    "W": 0.82,
+    "dBA": 35
+   },
+   "narrow, line": {
+    "Pa": 84,
+    "speed_part": 0.78,
+    "rpm": 10200.0,
+    "W": 0.97,
+    "dBA": 37
+   },
+   "narrow, x 0.7": {
+    "Pa": 84,
+    "speed_part": 0.91,
+    "rpm": 11900.0,
+    "W": 1.53,
+    "dBA": 40
+   }
+  },
+  "San Ace 40, 9GA0412P6G001, 40x40x20": {
+   "wide, line": {
+    "Pa": 52,
+    "speed_part": 0.51,
+    "rpm": 8100.0,
+    "W": 0.36,
+    "dBA": 32
+   },
+   "wide, x 0.7": {
+    "Pa": 52,
+    "speed_part": 0.58,
+    "rpm": 9300.0,
+    "W": 0.55,
+    "dBA": 35
+   },
+   "narrow, line": {
+    "Pa": 84,
+    "speed_part": 0.62,
+    "rpm": 9900.0,
+    "W": 0.65,
+    "dBA": 36
+   },
+   "narrow, x 0.7": {
+    "Pa": 84,
+    "speed_part": 0.72,
+    "rpm": 11500.0,
+    "W": 1.01,
+    "dBA": 40
+   }
+  },
+  "San Ace 40, 9GAX0412P3K001, 40x40x28": {
+   "wide, line": {
+    "Pa": 52,
+    "speed_part": 0.31,
+    "rpm": 6700.0,
+    "W": 0.32,
+    "dBA": 35
+   },
+   "wide, x 0.7": {
+    "Pa": 52,
+    "speed_part": 0.36,
+    "rpm": 7800.0,
+    "W": 0.5,
+    "dBA": 39
+   },
+   "narrow, line": {
+    "Pa": 84,
+    "speed_part": 0.38,
+    "rpm": 8300.0,
+    "W": 0.59,
+    "dBA": 40
+   },
+   "narrow, x 0.7": {
+    "Pa": 84,
+    "speed_part": 0.44,
+    "rpm": 9700.0,
+    "W": 0.94,
+    "dBA": 43
+   }
+  },
+  "San Ace 40W splash proof, 9WL04..P3J001, 40x40x28, IP68": {
+   "wide, line": {
+    "Pa": 52,
+    "speed_part": 0.43,
+    "rpm": 7400.0,
+    "W": 0.48,
+    "dBA": 32
+   },
+   "wide, x 0.7": {
+    "Pa": 52,
+    "speed_part": 0.49,
+    "rpm": 8700.0,
+    "W": 0.76,
+    "dBA": 36
+   },
+   "narrow, line": {
+    "Pa": 84,
+    "speed_part": 0.53,
+    "rpm": 9200.0,
+    "W": 0.9,
+    "dBA": 37
+   },
+   "narrow, x 0.7": {
+    "Pa": 84,
+    "speed_part": 0.61,
+    "rpm": 10700.0,
+    "W": 1.44,
+    "dBA": 40
+   }
+  },
+  "San Ace 36, 9HV3612P3K001, 36x36x28": {
+   "wide, line": {
+    "Pa": 52,
+    "speed_part": 0.25,
+    "rpm": 8200.0,
+    "W": 0.34,
+    "dBA": 37
+   },
+   "wide, x 0.7": {
+    "Pa": 52,
+    "speed_part": 0.29,
+    "rpm": 9400.0,
+    "W": 0.51,
+    "dBA": 40
+   },
+   "narrow, line": {
+    "Pa": 84,
+    "speed_part": 0.31,
+    "rpm": 9900.0,
+    "W": 0.6,
+    "dBA": 41
+   },
+   "narrow, x 0.7": {
+    "Pa": 84,
+    "speed_part": 0.35,
+    "rpm": 11500.0,
+    "W": 0.92,
+    "dBA": 44
+   }
+  }
+ }
+}

@@ -1,0 +1,513 @@
+{
+ "button": {
+  "force_N": 7683,
+  "pocket_floor_MPa": 272,
+  "screw_tip_MPa": 799,
+  "screw_shank_MPa": 541
+ },
+ "shaft, hole 4": {
+  "limit_MPa": 750.0,
+  "note": "42CrMo4 hardened and tempered, yield 750: what the standard asks of bars over 16 mm, from memory (no data sheet could be opened; 930 measured in PMC8472297); the head grips it all round, the bearings push on their seats",
+  "sizes": [
+   3.0,
+   1.8,
+   1.1
+  ],
+  "cases": {
+   "ultimate line II": [
+    {
+     "size": 3.0,
+     "nodes": 22330,
+     "peak": 65,
+     "at": [
+      -0.9,
+      20.5,
+      505.4
+     ],
+     "but_1mm3": 40,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "size": 1.8,
+     "nodes": 47125,
+     "peak": 60,
+     "at": [
+      -0.9,
+      20.5,
+      505.4
+     ],
+     "but_1mm3": 40,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "size": 1.1,
+     "nodes": 148667,
+     "peak": 63,
+     "at": [
+      -0.9,
+      20.5,
+      505.4
+     ],
+     "but_1mm3": 41,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "stairs": [
+    {
+     "size": 3.0,
+     "nodes": 22330,
+     "peak": 20,
+     "at": [
+      1.7,
+      20.0,
+      510.9
+     ],
+     "but_1mm3": 16,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "size": 1.8,
+     "nodes": 47125,
+     "peak": 20,
+     "at": [
+      1.6,
+      20.0,
+      510.9
+     ],
+     "but_1mm3": 16,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "size": 1.1,
+     "nodes": 148667,
+     "peak": 20,
+     "at": [
+      1.7,
+      20.0,
+      510.9
+     ],
+     "but_1mm3": 16,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "fall on the bent knee": [
+    {
+     "size": 3.0,
+     "nodes": 22330,
+     "peak": 267,
+     "at": [
+      2.0,
+      19.2,
+      510.8
+     ],
+     "but_1mm3": 223,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "size": 1.8,
+     "nodes": 47125,
+     "peak": 265,
+     "at": [
+      1.9,
+      19.2,
+      510.8
+     ],
+     "but_1mm3": 217,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "size": 1.1,
+     "nodes": 148667,
+     "peak": 266,
+     "at": [
+      -2.0,
+      19.2,
+      510.8
+     ],
+     "but_1mm3": 226,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "life": {
+   "may_come_5_million_times_MPa": 398,
+   "last_mesh_changes_peak_percent": 5.0,
+   "safety_for_life": {
+    "stairs": 19.92
+   }
+  }
+ },
+ "shaft there, no hole": {
+  "limit_MPa": 750.0,
+  "note": "42CrMo4 hardened and tempered, yield 750: what the standard asks of bars over 16 mm, from memory (no data sheet could be opened; 930 measured in PMC8472297); the head grips it all round, the bearings push on their seats",
+  "sizes": [
+   3.0,
+   1.8,
+   1.1
+  ],
+  "cases": {
+   "ultimate line II": [
+    {
+     "size": 3.0,
+     "nodes": 18047,
+     "peak": 30,
+     "at": [
+      0.2,
+      27.7,
+      505.5
+     ],
+     "but_1mm3": 29,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "size": 1.8,
+     "nodes": 48757,
+     "peak": 30,
+     "at": [
+      -0.1,
+      27.6,
+      505.5
+     ],
+     "but_1mm3": 29,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "size": 1.1,
+     "nodes": 143204,
+     "peak": 30,
+     "at": [
+      -0.5,
+      27.9,
+      505.5
+     ],
+     "but_1mm3": 29,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "stairs": [
+    {
+     "size": 3.0,
+     "nodes": 18047,
+     "peak": 11,
+     "at": [
+      3.2,
+      16.1,
+      510.5
+     ],
+     "but_1mm3": 10,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "size": 1.8,
+     "nodes": 48757,
+     "peak": 11,
+     "at": [
+      2.6,
+      15.4,
+      510.7
+     ],
+     "but_1mm3": 10,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "size": 1.1,
+     "nodes": 143204,
+     "peak": 11,
+     "at": [
+      2.7,
+      15.6,
+      510.7
+     ],
+     "but_1mm3": 10,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "fall on the bent knee": [
+    {
+     "size": 3.0,
+     "nodes": 18047,
+     "peak": 129,
+     "at": [
+      3.2,
+      16.1,
+      510.5
+     ],
+     "but_1mm3": 119,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "size": 1.8,
+     "nodes": 48757,
+     "peak": 128,
+     "at": [
+      -3.2,
+      16.1,
+      510.5
+     ],
+     "but_1mm3": 120,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "size": 1.1,
+     "nodes": 143204,
+     "peak": 127,
+     "at": [
+      -3.4,
+      16.5,
+      510.5
+     ],
+     "but_1mm3": 118,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "life": {
+   "may_come_5_million_times_MPa": 398,
+   "last_mesh_changes_peak_percent": 0.8,
+   "safety_for_life": {
+    "stairs": 36.22
+   }
+  }
+ },
+ "pin": {
+  "limit_MPa": 900.0,
+  "note": "42CrMo4 hardened and tempered, yield 900 ASSUMED: from memory what the standard asks of bars up to 16 mm, no data sheet could be opened (930 measured in PMC8472297); pushed by the rod eye in the middle, held by both bushes, pressure as a cosine",
+  "sizes": [
+   1.0,
+   0.65,
+   0.45
+  ],
+  "cases": {
+   "stumble": [
+    {
+     "size": 1.0,
+     "nodes": 73514,
+     "peak": 418,
+     "at": [
+      -34.1,
+      10.1,
+      546.1
+     ],
+     "but_1mm3": 269,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "size": 0.65,
+     "nodes": 153809,
+     "peak": 423,
+     "at": [
+      -35.3,
+      10.1,
+      546.1
+     ],
+     "but_1mm3": 268,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "size": 0.45,
+     "nodes": 323989,
+     "peak": 425,
+     "at": [
+      -34.1,
+      10.1,
+      546.1
+     ],
+     "but_1mm3": 267,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "stairs": [
+    {
+     "size": 1.0,
+     "nodes": 73514,
+     "peak": 221,
+     "at": [
+      -34.1,
+      10.1,
+      546.1
+     ],
+     "but_1mm3": 143,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "size": 0.65,
+     "nodes": 153809,
+     "peak": 224,
+     "at": [
+      -35.3,
+      10.1,
+      546.1
+     ],
+     "but_1mm3": 142,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "size": 0.45,
+     "nodes": 323989,
+     "peak": 225,
+     "at": [
+      -34.1,
+      10.1,
+      546.1
+     ],
+     "but_1mm3": 142,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "walking": [
+    {
+     "size": 1.0,
+     "nodes": 73514,
+     "peak": 123,
+     "at": [
+      -34.1,
+      10.1,
+      546.1
+     ],
+     "but_1mm3": 79,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "size": 0.65,
+     "nodes": 153809,
+     "peak": 124,
+     "at": [
+      -35.3,
+      10.1,
+      546.1
+     ],
+     "but_1mm3": 79,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "size": 0.45,
+     "nodes": 323989,
+     "peak": 125,
+     "at": [
+      -34.1,
+      10.1,
+      546.1
+     ],
+     "but_1mm3": 79,
+     "mm3_above": 0.0,
+     "left_over_N_Nm": [
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "life": {
+   "may_come_5_million_times_MPa": 398,
+   "last_mesh_changes_peak_percent": 0.8,
+   "safety_for_life": {
+    "stairs": 1.77,
+    "walking": 3.19
+   }
+  }
+ }
+}

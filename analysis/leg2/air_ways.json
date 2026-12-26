@@ -1,0 +1,599 @@
+{
+ "line_free_l_s": 2.74,
+ "line_closed_Pa": 158,
+ "a one blower, ribs beside the stages": {
+  "as quoted": {
+   "pitch": 2.5,
+   "l_s": 0.71,
+   "Pa": {
+    "filter_inlet": 7,
+    "ribs": 101,
+    "duct": 6,
+    "guards": 3,
+    "all": 117
+   },
+   "W_K": 0.68
+  },
+  "x 0.8": {
+   "pitch": 2.5,
+   "l_s": 0.61,
+   "Pa": {
+    "filter_inlet": 6,
+    "ribs": 83,
+    "duct": 4,
+    "guards": 2,
+    "all": 95
+   },
+   "W_K": 0.6
+  },
+  "by_pitch": {
+   "2.0": [
+    0.42,
+    0.47,
+    0.34,
+    0.39
+   ],
+   "2.5": [
+    0.71,
+    0.68,
+    0.61,
+    0.6
+   ],
+   "3.0": [
+    0.9,
+    0.65,
+    0.78,
+    0.6
+   ],
+   "4.0": [
+    1.09,
+    0.52,
+    0.96,
+    0.49
+   ],
+   "5.0": [
+    1.18,
+    0.44,
+    1.04,
+    0.41
+   ],
+   "6.0": [
+    1.22,
+    0.38,
+    1.08,
+    0.36
+   ]
+  },
+  "pitch 4": {
+   "pitch": 4.0,
+   "l_s": 0.96,
+   "Pa": {
+    "filter_inlet": 10,
+    "ribs": 52,
+    "duct": 11,
+    "guards": 4,
+    "all": 77
+   },
+   "W_K": 0.49
+  }
+ },
+ "a+c one blower, stages in the stream": {
+  "as quoted": {
+   "pitch": 2.5,
+   "l_s": 1.13,
+   "Pa": {
+    "filter_inlet": 12,
+    "ribs": 60,
+    "duct": 15,
+    "guards": 6,
+    "all": 93
+   },
+   "W_K": 1.19
+  },
+  "x 0.8": {
+   "pitch": 2.5,
+   "l_s": 0.98,
+   "Pa": {
+    "filter_inlet": 10,
+    "ribs": 50,
+    "duct": 11,
+    "guards": 4,
+    "all": 76
+   },
+   "W_K": 1.05
+  },
+  "by_pitch": {
+   "2.0": [
+    0.78,
+    0.88,
+    0.65,
+    0.74
+   ],
+   "2.5": [
+    1.13,
+    1.19,
+    0.98,
+    1.05
+   ],
+   "3.0": [
+    1.3,
+    1.14,
+    1.14,
+    1.05
+   ],
+   "4.0": [
+    1.44,
+    0.89,
+    1.27,
+    0.84
+   ],
+   "5.0": [
+    1.5,
+    0.71,
+    1.32,
+    0.68
+   ],
+   "6.0": [
+    1.52,
+    0.6,
+    1.35,
+    0.57
+   ]
+  },
+  "pitch 4": {
+   "pitch": 4.0,
+   "l_s": 1.27,
+   "Pa": {
+    "filter_inlet": 14,
+    "ribs": 21,
+    "duct": 19,
+    "guards": 7,
+    "all": 61
+   },
+   "W_K": 0.84
+  }
+ },
+ "b1+c stage blower alone": {
+  "as quoted": {
+   "pitch": 2.5,
+   "l_s": 1.17,
+   "Pa": {
+    "filter_inlet": 13,
+    "ribs": 62,
+    "duct": 16,
+    "guards": 0,
+    "all": 91
+   },
+   "W_K": 1.22
+  },
+  "x 0.8": {
+   "pitch": 2.5,
+   "l_s": 1.01,
+   "Pa": {
+    "filter_inlet": 11,
+    "ribs": 52,
+    "duct": 12,
+    "guards": 0,
+    "all": 75
+   },
+   "W_K": 1.08
+  },
+  "by_pitch": {
+   "2.0": [
+    0.79,
+    0.9,
+    0.66,
+    0.76
+   ],
+   "2.5": [
+    1.17,
+    1.22,
+    1.01,
+    1.08
+   ],
+   "3.0": [
+    1.36,
+    1.17,
+    1.18,
+    1.08
+   ],
+   "4.0": [
+    1.51,
+    0.91,
+    1.33,
+    0.85
+   ],
+   "5.0": [
+    1.57,
+    0.73,
+    1.39,
+    0.69
+   ],
+   "6.0": [
+    1.6,
+    0.61,
+    1.42,
+    0.58
+   ]
+  },
+  "pitch 4": {
+   "pitch": 4.0,
+   "l_s": 1.33,
+   "Pa": {
+    "filter_inlet": 15,
+    "ribs": 22,
+    "duct": 20,
+    "guards": 0,
+    "all": 58
+   },
+   "W_K": 0.85
+  }
+ },
+ "b2+c two through flaps": {
+  "as quoted": {
+   "pitch": 2.5,
+   "l_s": 1.36,
+   "Pa": {
+    "filter_inlet": 16,
+    "ribs": 74,
+    "duct": 21,
+    "guards": 8,
+    "all": 119
+   },
+   "W_K": 1.37
+  },
+  "x 0.8": {
+   "pitch": 2.5,
+   "l_s": 1.17,
+   "Pa": {
+    "filter_inlet": 13,
+    "ribs": 62,
+    "duct": 16,
+    "guards": 6,
+    "all": 97
+   },
+   "W_K": 1.22
+  },
+  "by_pitch": {
+   "2.0": [
+    0.89,
+    1.01,
+    0.74,
+    0.84
+   ],
+   "2.5": [
+    1.36,
+    1.37,
+    1.17,
+    1.22
+   ],
+   "3.0": [
+    1.6,
+    1.29,
+    1.39,
+    1.19
+   ],
+   "4.0": [
+    1.79,
+    0.98,
+    1.57,
+    0.93
+   ],
+   "5.0": [
+    1.87,
+    0.79,
+    1.65,
+    0.74
+   ],
+   "6.0": [
+    1.91,
+    0.66,
+    1.68,
+    0.63
+   ]
+  },
+  "pitch 4": {
+   "pitch": 4.0,
+   "l_s": 1.57,
+   "Pa": {
+    "filter_inlet": 19,
+    "ribs": 28,
+    "duct": 28,
+    "guards": 10,
+    "all": 86
+   },
+   "W_K": 0.93
+  }
+ },
+ "b1 with a: stage blower alone": {
+  "as quoted": {
+   "pitch": 2.5,
+   "l_s": 0.72,
+   "Pa": {
+    "filter_inlet": 7,
+    "ribs": 103,
+    "duct": 6,
+    "guards": 0,
+    "all": 117
+   },
+   "W_K": 0.68
+  },
+  "x 0.8": {
+   "pitch": 2.5,
+   "l_s": 0.61,
+   "Pa": {
+    "filter_inlet": 6,
+    "ribs": 84,
+    "duct": 5,
+    "guards": 0,
+    "all": 95
+   },
+   "W_K": 0.61
+  },
+  "by_pitch": {
+   "2.0": [
+    0.42,
+    0.47,
+    0.35,
+    0.39
+   ],
+   "2.5": [
+    0.72,
+    0.68,
+    0.61,
+    0.61
+   ],
+   "3.0": [
+    0.92,
+    0.65,
+    0.79,
+    0.6
+   ],
+   "4.0": [
+    1.12,
+    0.53,
+    0.98,
+    0.5
+   ],
+   "5.0": [
+    1.21,
+    0.44,
+    1.07,
+    0.42
+   ],
+   "6.0": [
+    1.26,
+    0.39,
+    1.11,
+    0.37
+   ]
+  },
+  "pitch 4": {
+   "pitch": 4.0,
+   "l_s": 0.98,
+   "Pa": {
+    "filter_inlet": 10,
+    "ribs": 54,
+    "duct": 11,
+    "guards": 0,
+    "all": 76
+   },
+   "W_K": 0.5
+  }
+ },
+ "guards' own blower l/s": 2.01,
+ "boards": {
+  "a one blower, ribs beside the stages": {
+   "W_K_level": 0.482,
+   "level": {
+    "field": 47,
+    "ankle": 61,
+    "knee": 56
+   },
+   "floors_3": {
+    "field": 48,
+    "ankle": 66,
+    "knee": 62
+   },
+   "floors_10": {
+    "field": 50,
+    "ankle": 68,
+    "knee": 65
+   }
+  },
+  "a+c one blower, stages in the stream": {
+   "W_K_level": 0.83,
+   "level": {
+    "field": 41,
+    "ankle": 56,
+    "knee": 51
+   },
+   "floors_3": {
+    "field": 42,
+    "ankle": 61,
+    "knee": 57
+   },
+   "floors_10": {
+    "field": 43,
+    "ankle": 63,
+    "knee": 59
+   }
+  },
+  "b1+c stage blower alone": {
+   "W_K_level": 0.84,
+   "level": {
+    "field": 41,
+    "ankle": 56,
+    "knee": 51
+   },
+   "floors_3": {
+    "field": 41,
+    "ankle": 61,
+    "knee": 57
+   },
+   "floors_10": {
+    "field": 43,
+    "ankle": 63,
+    "knee": 59
+   }
+  },
+  "b2+c two through flaps": {
+   "W_K_level": 0.92,
+   "level": {
+    "field": 40,
+    "ankle": 55,
+    "knee": 50
+   },
+   "floors_3": {
+    "field": 41,
+    "ankle": 60,
+    "knee": 56
+   },
+   "floors_10": {
+    "field": 42,
+    "ankle": 62,
+    "knee": 59
+   }
+  },
+  "b1 with a: stage blower alone": {
+   "W_K_level": 0.492,
+   "level": {
+    "field": 46,
+    "ankle": 61,
+    "knee": 56
+   },
+   "floors_3": {
+    "field": 47,
+    "ankle": 66,
+    "knee": 62
+   },
+   "floors_10": {
+    "field": 49,
+    "ankle": 68,
+    "knee": 65
+   }
+  },
+  "b1: stage blower dies, level_1.25": {
+   "start": {
+    "field": 41,
+    "ankle": 56,
+    "knee": 51
+   },
+   "minutes_to_68": 3.3,
+   "first_at_68": "ankle",
+   "minutes_to_71.4": 4.4,
+   "first_at_71.4": "ankle",
+   "minutes_to_75": 5.7,
+   "first_at_75": "ankle",
+   "after_an_hour": {
+    "field": 85,
+    "ankle": 94,
+    "knee": 89
+   }
+  },
+  "b1: stage blower dies, stair_up": {
+   "start": {
+    "field": 41,
+    "ankle": 56,
+    "knee": 51
+   },
+   "minutes_to_68": 1.4,
+   "first_at_68": "ankle",
+   "minutes_to_71.4": 1.9,
+   "first_at_71.4": "ankle",
+   "minutes_to_75": 2.6,
+   "first_at_75": "ankle",
+   "after_an_hour": {
+    "field": 105,
+    "ankle": 117,
+    "knee": 113
+   }
+  },
+  "b2: one of two dies, level_1.25": {
+   "start": {
+    "field": 40,
+    "ankle": 55,
+    "knee": 50
+   },
+   "after_an_hour": {
+    "field": 41,
+    "ankle": 56,
+    "knee": 51
+   }
+  },
+  "b2: one of two dies, stair_up": {
+   "start": {
+    "field": 40,
+    "ankle": 55,
+    "knee": 50
+   },
+   "after_an_hour": {
+    "field": 45,
+    "ankle": 65,
+    "knee": 61
+   }
+  },
+  "passive: as counted": {
+   "start": {
+    "field": 48,
+    "ankle": 62,
+    "knee": 57
+   },
+   "minutes_to_68": 1.9,
+   "first_at_68": "ankle",
+   "passive_hottest": 74.4,
+   "minutes_to_71.4": 11.4,
+   "first_at_71.4": "knee",
+   "after_an_hour": {
+    "field": 69,
+    "ankle": 71,
+    "knee": 74
+   }
+  },
+  "passive: ankle drive without supply": {
+   "start": {
+    "field": 48,
+    "ankle": 62,
+    "knee": 57
+   },
+   "minutes_to_68": 1.9,
+   "first_at_68": "ankle",
+   "passive_hottest": 70.3,
+   "after_an_hour": {
+    "field": 64,
+    "ankle": 63,
+    "knee": 70
+   }
+  },
+  "passive: ankle drive without supply, leg cools": {
+   "start": {
+    "field": 48,
+    "ankle": 62,
+    "knee": 57
+   },
+   "minutes_to_68": 1.9,
+   "first_at_68": "ankle",
+   "passive_hottest": 68.0,
+   "after_an_hour": {
+    "field": 54,
+    "ankle": 52,
+    "knee": 59
+   }
+  },
+  "passive: both as counted, leg cools": {
+   "start": {
+    "field": 48,
+    "ankle": 62,
+    "knee": 57
+   },
+   "minutes_to_68": 1.9,
+   "first_at_68": "ankle",
+   "passive_hottest": 69.9,
+   "after_an_hour": {
+    "field": 59,
+    "ankle": 60,
+    "knee": 63
+   }
+  }
+ }
+}

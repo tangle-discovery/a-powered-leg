@@ -1,0 +1,85 @@
+{
+ "about": "Needs no walker and no network. Computed, nothing built. Asked: the straightening moment of sound people, mean + 2 SD of adults, and the drives' owner's stumble (2.1 Nm per kg at 32 degrees, assumed by him). Held: brake torque of a new brake times the lever of the screw at that angle; friction of the lining assumed. Made by walker/check/brake_holds.py",
+ "rows": [
+  {
+   "when": "level walking",
+   "Nm_per_kg": 0.74,
+   "mean": 0.4,
+   "deg": 19,
+   "adults": 29,
+   "at_100kg_Nm": 74,
+   "brake whole": {
+    "holds_Nm": 256,
+    "up_to_kg": 345
+   },
+   "one nest of springs missing": {
+    "holds_Nm": 213,
+    "up_to_kg": 288
+   },
+   "no brake (key left out)": {
+    "holds_Nm": 0,
+    "up_to_kg": 0
+   }
+  },
+  {
+   "when": "stairs up",
+   "Nm_per_kg": 1.63,
+   "mean": 1.17,
+   "deg": 52,
+   "adults": 22,
+   "at_100kg_Nm": 163,
+   "brake whole": {
+    "holds_Nm": 311,
+    "up_to_kg": 191
+   },
+   "one nest of springs missing": {
+    "holds_Nm": 260,
+    "up_to_kg": 159
+   },
+   "no brake (key left out)": {
+    "holds_Nm": 0,
+    "up_to_kg": 0
+   }
+  },
+  {
+   "when": "stairs down",
+   "Nm_per_kg": 1.64,
+   "mean": 1.22,
+   "deg": 59,
+   "adults": 22,
+   "at_100kg_Nm": 164,
+   "brake whole": {
+    "holds_Nm": 312,
+    "up_to_kg": 191
+   },
+   "one nest of springs missing": {
+    "holds_Nm": 260,
+    "up_to_kg": 159
+   },
+   "no brake (key left out)": {
+    "holds_Nm": 0,
+    "up_to_kg": 0
+   }
+  },
+  {
+   "when": "a stumble",
+   "Nm_per_kg": 2.1,
+   "mean": null,
+   "deg": 32,
+   "adults": null,
+   "at_100kg_Nm": 210,
+   "brake whole": {
+    "holds_Nm": 286,
+    "up_to_kg": 136
+   },
+   "one nest of springs missing": {
+    "holds_Nm": 238,
+    "up_to_kg": 113
+   },
+   "no brake (key left out)": {
+    "holds_Nm": 0,
+    "up_to_kg": 0
+   }
+  }
+ ]
+}

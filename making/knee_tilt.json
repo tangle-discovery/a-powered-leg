@@ -1,0 +1,863 @@
+{
+ "note": "python making/knee_tilt.py [mm ...]    What a knee bearing feels when the two side frames move against each other and the shaft no longer stands square in it. Computed; nothing built or measured.",
+ "free_deg": {
+  "0.005": 0.136,
+  "0.02": 0.269
+ },
+ "C0_ball_N": 1659,
+ "table": [
+  {
+   "case": "level walking",
+   "radial_N": 425,
+   "frames_apart_mm": 0,
+   "tilt_deg": 0.0,
+   "hardest_ball_N": [
+    218,
+    184
+   ],
+   "percent_of_C0": [
+    13,
+    11
+   ]
+  },
+  {
+   "case": "level walking",
+   "radial_N": 425,
+   "frames_apart_mm": 0.1,
+   "tilt_deg": 0.073,
+   "hardest_ball_N": [
+    218,
+    184
+   ],
+   "percent_of_C0": [
+    13,
+    11
+   ]
+  },
+  {
+   "case": "level walking",
+   "radial_N": 425,
+   "frames_apart_mm": 0.25,
+   "tilt_deg": 0.181,
+   "hardest_ball_N": [
+    218,
+    187
+   ],
+   "percent_of_C0": [
+    13,
+    11
+   ]
+  },
+  {
+   "case": "level walking",
+   "radial_N": 425,
+   "frames_apart_mm": 0.5,
+   "tilt_deg": 0.363,
+   "hardest_ball_N": [
+    362,
+    509
+   ],
+   "percent_of_C0": [
+    22,
+    31
+   ]
+  },
+  {
+   "case": "level walking",
+   "radial_N": 425,
+   "frames_apart_mm": 1.0,
+   "tilt_deg": 0.725,
+   "hardest_ball_N": [
+    2809,
+    3249
+   ],
+   "percent_of_C0": [
+    169,
+    196
+   ]
+  },
+  {
+   "case": "level walking",
+   "radial_N": 425,
+   "frames_apart_mm": 2.0,
+   "tilt_deg": 1.451,
+   "hardest_ball_N": [
+    18126,
+    18659
+   ],
+   "percent_of_C0": [
+    1093,
+    1125
+   ]
+  },
+  {
+   "case": "line I, each step",
+   "radial_N": 1036,
+   "frames_apart_mm": 0,
+   "tilt_deg": 0.0,
+   "hardest_ball_N": [
+    490,
+    433
+   ],
+   "percent_of_C0": [
+    30,
+    26
+   ]
+  },
+  {
+   "case": "line I, each step",
+   "radial_N": 1036,
+   "frames_apart_mm": 0.1,
+   "tilt_deg": 0.073,
+   "hardest_ball_N": [
+    490,
+    432
+   ],
+   "percent_of_C0": [
+    30,
+    26
+   ]
+  },
+  {
+   "case": "line I, each step",
+   "radial_N": 1036,
+   "frames_apart_mm": 0.25,
+   "tilt_deg": 0.181,
+   "hardest_ball_N": [
+    487,
+    430
+   ],
+   "percent_of_C0": [
+    29,
+    26
+   ]
+  },
+  {
+   "case": "line I, each step",
+   "radial_N": 1036,
+   "frames_apart_mm": 0.5,
+   "tilt_deg": 0.363,
+   "hardest_ball_N": [
+    634,
+    731
+   ],
+   "percent_of_C0": [
+    38,
+    44
+   ]
+  },
+  {
+   "case": "line I, each step",
+   "radial_N": 1036,
+   "frames_apart_mm": 1.0,
+   "tilt_deg": 0.725,
+   "hardest_ball_N": [
+    2942,
+    3371
+   ],
+   "percent_of_C0": [
+    177,
+    203
+   ]
+  },
+  {
+   "case": "line I, each step",
+   "radial_N": 1036,
+   "frames_apart_mm": 2.0,
+   "tilt_deg": 1.451,
+   "hardest_ball_N": [
+    18194,
+    18728
+   ],
+   "percent_of_C0": [
+    1097,
+    1129
+   ]
+  },
+  {
+   "case": "line I, once",
+   "radial_N": 3364,
+   "frames_apart_mm": 0,
+   "tilt_deg": 0.0,
+   "hardest_ball_N": [
+    1460,
+    1367
+   ],
+   "percent_of_C0": [
+    88,
+    82
+   ]
+  },
+  {
+   "case": "line I, once",
+   "radial_N": 3364,
+   "frames_apart_mm": 0.1,
+   "tilt_deg": 0.073,
+   "hardest_ball_N": [
+    1459,
+    1366
+   ],
+   "percent_of_C0": [
+    88,
+    82
+   ]
+  },
+  {
+   "case": "line I, once",
+   "radial_N": 3364,
+   "frames_apart_mm": 0.25,
+   "tilt_deg": 0.181,
+   "hardest_ball_N": [
+    1455,
+    1363
+   ],
+   "percent_of_C0": [
+    88,
+    82
+   ]
+  },
+  {
+   "case": "line I, once",
+   "radial_N": 3364,
+   "frames_apart_mm": 0.5,
+   "tilt_deg": 0.363,
+   "hardest_ball_N": [
+    1512,
+    1554
+   ],
+   "percent_of_C0": [
+    91,
+    94
+   ]
+  },
+  {
+   "case": "line I, once",
+   "radial_N": 3364,
+   "frames_apart_mm": 1.0,
+   "tilt_deg": 0.725,
+   "hardest_ball_N": [
+    3618,
+    3967
+   ],
+   "percent_of_C0": [
+    218,
+    239
+   ]
+  },
+  {
+   "case": "line I, once",
+   "radial_N": 3364,
+   "frames_apart_mm": 2.0,
+   "tilt_deg": 1.451,
+   "hardest_ball_N": [
+    18477,
+    19014
+   ],
+   "percent_of_C0": [
+    1114,
+    1146
+   ]
+  },
+  {
+   "case": "fall x3",
+   "radial_N": 8016,
+   "frames_apart_mm": 0,
+   "tilt_deg": 0.0,
+   "hardest_ball_N": [
+    3351,
+    3223
+   ],
+   "percent_of_C0": [
+    202,
+    194
+   ]
+  },
+  {
+   "case": "fall x3",
+   "radial_N": 8016,
+   "frames_apart_mm": 0.1,
+   "tilt_deg": 0.073,
+   "hardest_ball_N": [
+    3350,
+    3223
+   ],
+   "percent_of_C0": [
+    202,
+    194
+   ]
+  },
+  {
+   "case": "fall x3",
+   "radial_N": 8016,
+   "frames_apart_mm": 0.25,
+   "tilt_deg": 0.181,
+   "hardest_ball_N": [
+    3346,
+    3220
+   ],
+   "percent_of_C0": [
+    202,
+    194
+   ]
+  },
+  {
+   "case": "fall x3",
+   "radial_N": 8016,
+   "frames_apart_mm": 0.5,
+   "tilt_deg": 0.363,
+   "hardest_ball_N": [
+    3334,
+    3224
+   ],
+   "percent_of_C0": [
+    201,
+    194
+   ]
+  },
+  {
+   "case": "fall x3",
+   "radial_N": 8016,
+   "frames_apart_mm": 1.0,
+   "tilt_deg": 0.725,
+   "hardest_ball_N": [
+    5235,
+    5456
+   ],
+   "percent_of_C0": [
+    316,
+    329
+   ]
+  },
+  {
+   "case": "fall x3",
+   "radial_N": 8016,
+   "frames_apart_mm": 2.0,
+   "tilt_deg": 1.451,
+   "hardest_ball_N": [
+    19153,
+    19686
+   ],
+   "percent_of_C0": [
+    1154,
+    1187
+   ]
+  }
+ ],
+ "life": [
+  {
+   "case": "level walking",
+   "radial_N": 425,
+   "along_shaft_N": 54,
+   "tilt_deg": 0,
+   "million_turns": [
+    2272.3,
+    3132.6
+   ],
+   "five_million_steps": true
+  },
+  {
+   "case": "level walking",
+   "radial_N": 425,
+   "along_shaft_N": 54,
+   "tilt_deg": 0.1,
+   "million_turns": [
+    2045.2,
+    2800.1
+   ],
+   "five_million_steps": true
+  },
+  {
+   "case": "level walking",
+   "radial_N": 425,
+   "along_shaft_N": 54,
+   "tilt_deg": 0.17,
+   "million_turns": [
+    1929.8,
+    2313.2
+   ],
+   "five_million_steps": true
+  },
+  {
+   "case": "level walking",
+   "radial_N": 425,
+   "along_shaft_N": 54,
+   "tilt_deg": 0.22,
+   "million_turns": [
+    1868.0,
+    1285.7
+   ],
+   "five_million_steps": true
+  },
+  {
+   "case": "level walking",
+   "radial_N": 425,
+   "along_shaft_N": 54,
+   "tilt_deg": 0.3,
+   "million_turns": [
+    895.1,
+    381.5
+   ],
+   "five_million_steps": true
+  },
+  {
+   "case": "level walking",
+   "radial_N": 425,
+   "along_shaft_N": 54,
+   "tilt_deg": 0.36,
+   "million_turns": [
+    393.0,
+    125.5
+   ],
+   "five_million_steps": true
+  },
+  {
+   "case": "level walking",
+   "radial_N": 425,
+   "along_shaft_N": 54,
+   "tilt_deg": 0.5,
+   "million_turns": [
+    25.9,
+    8.6
+   ],
+   "five_million_steps": true
+  },
+  {
+   "case": "level walking",
+   "radial_N": 425,
+   "along_shaft_N": 54,
+   "tilt_deg": 0.75,
+   "million_turns": [
+    0.4,
+    0.3
+   ],
+   "five_million_steps": false
+  },
+  {
+   "case": "level walking",
+   "radial_N": 425,
+   "along_shaft_N": 54,
+   "tilt_deg": 1.0,
+   "million_turns": [
+    0.0,
+    0.0
+   ],
+   "five_million_steps": false
+  },
+  {
+   "case": "stairs up",
+   "radial_N": 922,
+   "along_shaft_N": 54,
+   "tilt_deg": 0,
+   "million_turns": [
+    244.1,
+    307.6
+   ],
+   "five_million_steps": true
+  },
+  {
+   "case": "stairs up",
+   "radial_N": 922,
+   "along_shaft_N": 54,
+   "tilt_deg": 0.1,
+   "million_turns": [
+    239.0,
+    299.7
+   ],
+   "five_million_steps": true
+  },
+  {
+   "case": "stairs up",
+   "radial_N": 922,
+   "along_shaft_N": 54,
+   "tilt_deg": 0.17,
+   "million_turns": [
+    237.6,
+    297.9
+   ],
+   "five_million_steps": true
+  },
+  {
+   "case": "stairs up",
+   "radial_N": 922,
+   "along_shaft_N": 54,
+   "tilt_deg": 0.22,
+   "million_turns": [
+    237.5,
+    257.8
+   ],
+   "five_million_steps": true
+  },
+  {
+   "case": "stairs up",
+   "radial_N": 922,
+   "along_shaft_N": 54,
+   "tilt_deg": 0.3,
+   "million_turns": [
+    181.1,
+    117.3
+   ],
+   "five_million_steps": true
+  },
+  {
+   "case": "stairs up",
+   "radial_N": 922,
+   "along_shaft_N": 54,
+   "tilt_deg": 0.36,
+   "million_turns": [
+    102.3,
+    55.8
+   ],
+   "five_million_steps": true
+  },
+  {
+   "case": "stairs up",
+   "radial_N": 922,
+   "along_shaft_N": 54,
+   "tilt_deg": 0.5,
+   "million_turns": [
+    16.2,
+    7.0
+   ],
+   "five_million_steps": true
+  },
+  {
+   "case": "stairs up",
+   "radial_N": 922,
+   "along_shaft_N": 54,
+   "tilt_deg": 0.75,
+   "million_turns": [
+    0.4,
+    0.3
+   ],
+   "five_million_steps": false
+  },
+  {
+   "case": "stairs up",
+   "radial_N": 922,
+   "along_shaft_N": 54,
+   "tilt_deg": 1.0,
+   "million_turns": [
+    0.0,
+    0.0
+   ],
+   "five_million_steps": false
+  },
+  {
+   "case": "line I, each step",
+   "radial_N": 1036,
+   "along_shaft_N": 254,
+   "tilt_deg": 0,
+   "million_turns": [
+    191.8,
+    232.6
+   ],
+   "five_million_steps": true
+  },
+  {
+   "case": "line I, each step",
+   "radial_N": 1036,
+   "along_shaft_N": 254,
+   "tilt_deg": 0.1,
+   "million_turns": [
+    169.6,
+    206.2
+   ],
+   "five_million_steps": true
+  },
+  {
+   "case": "line I, each step",
+   "radial_N": 1036,
+   "along_shaft_N": 254,
+   "tilt_deg": 0.17,
+   "million_turns": [
+    158.2,
+    180.8
+   ],
+   "five_million_steps": true
+  },
+  {
+   "case": "line I, each step",
+   "radial_N": 1036,
+   "along_shaft_N": 254,
+   "tilt_deg": 0.22,
+   "million_turns": [
+    152.1,
+    130.4
+   ],
+   "five_million_steps": true
+  },
+  {
+   "case": "line I, each step",
+   "radial_N": 1036,
+   "along_shaft_N": 254,
+   "tilt_deg": 0.3,
+   "million_turns": [
+    97.1,
+    66.3
+   ],
+   "five_million_steps": true
+  },
+  {
+   "case": "line I, each step",
+   "radial_N": 1036,
+   "along_shaft_N": 254,
+   "tilt_deg": 0.36,
+   "million_turns": [
+    57.8,
+    35.4
+   ],
+   "five_million_steps": true
+  },
+  {
+   "case": "line I, each step",
+   "radial_N": 1036,
+   "along_shaft_N": 254,
+   "tilt_deg": 0.5,
+   "million_turns": [
+    11.9,
+    5.9
+   ],
+   "five_million_steps": true
+  },
+  {
+   "case": "line I, each step",
+   "radial_N": 1036,
+   "along_shaft_N": 254,
+   "tilt_deg": 0.75,
+   "million_turns": [
+    0.4,
+    0.2
+   ],
+   "five_million_steps": false
+  },
+  {
+   "case": "line I, each step",
+   "radial_N": 1036,
+   "along_shaft_N": 254,
+   "tilt_deg": 1.0,
+   "million_turns": [
+    0.0,
+    0.0
+   ],
+   "five_million_steps": false
+  }
+ ],
+ "rule": "rule since 24 Dec, for the plain bearing in a fixed seat. Tilt: each seat against the line through both seats, the worse one.\nEvery step: under 0.22 degrees (0.3 mm over 79), unchanged. ISO line I once and stumble: hardest ball under 150 % of its rating, where it was 0.5 mm of movement before; the limit was changed because the closed frame tilts a third as much, so the ball-shaped tilting ring that was planned for the soft frame can be left out, and because such dents are too small to feel by hand (assumed, no source). ISO line II once and the 8.0 kN fall: under 250 %, what the maker allows a seldom moved ball bearing with lasting dents if the load is well known (SKF 17000 EN, table 7); the knee is checked afterwards. The 9.0 kN fall need only not break the bearing; the maker names no breaking load, so that is assumed.\nSince the evening of 24 Dec each seat is reckoned with its own load and the true direction of its tilt; before, the larger load and the larger tilt were laid together in the worst direction, which no bearing sees. The limits stayed. The change came when the old sum stood on the limit, so both are kept: \"old_sum\" is the old way for line I once, \"stay_under\" the tilt of the right seat at which the new way reaches 150 % there.\nOver 150 % at line I or clearly over 250 % in the 8.0 kN fall, the ring comes back.",
+ "seen": {
+  "source": "frame's owner, run F8, 24 Dec: closed section with arch B, one fine mesh (255,853 elements), everything glued; not final",
+  "tilt": {
+   "ISO I once": [
+    [
+     0.326,
+     -0.003
+    ],
+    [
+     0.454,
+     0.311
+    ]
+   ],
+   "ISO II once": [
+    [
+     0.158,
+     0.097
+    ],
+    [
+     -0.032,
+     0.11
+    ]
+   ],
+   "stumble": [
+    [
+     0.089,
+     -0.201
+    ],
+    [
+     0.377,
+     0.042
+    ]
+   ],
+   "fall 8.0 kN": [
+    [
+     0.149,
+     0.242
+    ],
+    [
+     -0.024,
+     -0.41
+    ]
+   ],
+   "fall 8.0 kN, body 25 to the outside": [
+    [
+     0.149,
+     0.242
+    ],
+    [
+     -0.024,
+     -0.41
+    ]
+   ]
+  },
+  "each_step_deg": {
+   "ISO I (once x 0.308)": 0.17,
+   "push-off": 0.151
+  }
+ },
+ "judged": [
+  {
+   "case": "ISO I once",
+   "seat": "left",
+   "load_N": 2550,
+   "tilt_deg": 0.326,
+   "percent": 68,
+   "limit": 150,
+   "met": true
+  },
+  {
+   "case": "ISO I once",
+   "seat": "right",
+   "load_N": 3364,
+   "tilt_deg": 0.55,
+   "percent": 132,
+   "limit": 150,
+   "met": true
+  },
+  {
+   "case": "ISO II once",
+   "seat": "left",
+   "load_N": 2509,
+   "tilt_deg": 0.185,
+   "percent": 64,
+   "limit": 250,
+   "met": true
+  },
+  {
+   "case": "ISO II once",
+   "seat": "right",
+   "load_N": 3605,
+   "tilt_deg": 0.115,
+   "percent": 93,
+   "limit": 250,
+   "met": true
+  },
+  {
+   "case": "stumble",
+   "seat": "left",
+   "load_N": 1093,
+   "tilt_deg": 0.22,
+   "percent": 28,
+   "limit": 150,
+   "met": true
+  },
+  {
+   "case": "stumble",
+   "seat": "right",
+   "load_N": 1771,
+   "tilt_deg": 0.379,
+   "percent": 67,
+   "limit": 150,
+   "met": true
+  },
+  {
+   "case": "fall 8.0 kN",
+   "seat": "left",
+   "load_N": 8016,
+   "tilt_deg": 0.284,
+   "percent": 194,
+   "limit": 250,
+   "met": true
+  },
+  {
+   "case": "fall 9.0 kN",
+   "seat": "left",
+   "load_N": 9018,
+   "tilt_deg": 0.32,
+   "percent": 216,
+   "limit": "must not break; no breaking load known, assumed"
+  },
+  {
+   "case": "fall 8.0 kN",
+   "seat": "right",
+   "load_N": 6290,
+   "tilt_deg": 0.411,
+   "percent": 161,
+   "limit": 250,
+   "met": true
+  },
+  {
+   "case": "fall 9.0 kN",
+   "seat": "right",
+   "load_N": 7076,
+   "tilt_deg": 0.462,
+   "percent": 189,
+   "limit": "must not break; no breaking load known, assumed"
+  },
+  {
+   "case": "fall 8.0 kN, body 25 to the outside",
+   "seat": "left",
+   "load_N": 6290,
+   "tilt_deg": 0.284,
+   "percent": 151,
+   "limit": 250,
+   "met": true
+  },
+  {
+   "case": "fall 9.0 kN, body 25 to the outside",
+   "seat": "left",
+   "load_N": 7076,
+   "tilt_deg": 0.32,
+   "percent": 169,
+   "limit": "must not break; no breaking load known, assumed"
+  },
+  {
+   "case": "fall 8.0 kN, body 25 to the outside",
+   "seat": "right",
+   "load_N": 8016,
+   "tilt_deg": 0.411,
+   "percent": 202,
+   "limit": 250,
+   "met": true
+  },
+  {
+   "case": "fall 9.0 kN, body 25 to the outside",
+   "seat": "right",
+   "load_N": 9018,
+   "tilt_deg": 0.462,
+   "percent": 233,
+   "limit": "must not break; no breaking load known, assumed"
+  },
+  {
+   "case": "ISO I (once x 0.308), each step",
+   "tilt_deg": 0.17,
+   "limit_deg": 0.22,
+   "met": true
+  },
+  {
+   "case": "push-off, each step",
+   "tilt_deg": 0.151,
+   "limit_deg": 0.22,
+   "met": true
+  }
+ ],
+ "old_sum": {
+  "case": "ISO I once",
+  "way": "larger load, larger tilt, worst direction between them, sideways push one way",
+  "percent_by_tilt_deg": {
+   "0.51": 140,
+   "0.54": 150,
+   "0.55": 154
+  }
+ },
+ "stay_under": {
+  "case": "ISO I once",
+  "right_seat_percent_by_tilt_deg": {
+   "0.5": 116,
+   "0.55": 132,
+   "0.57": 139,
+   "0.59": 148,
+   "0.61": 157,
+   "0.65": 176,
+   "0.7": 206
+  },
+  "limit": 150
+ }
+}

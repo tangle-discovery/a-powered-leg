@@ -1,0 +1,189 @@
+{
+ "about": "flat slice, see field.py; nothing measured by us",
+ "flux_of_magnets_in_one_phase_Wb": 0.003140926876303832,
+ "angle": 0.34917340040595823,
+ "meshes": {
+  "0.3": {
+   "nodes": 40458,
+   "cogging_mNm": [
+    -0.144,
+    -0.091,
+    -0.08,
+    -0.098,
+    -0.126,
+    -0.161,
+    -0.192,
+    -0.212,
+    -0.218,
+    -0.2,
+    -0.144
+   ],
+   "cogging_peak_to_peak_mNm": 0.14,
+   "load": {
+    "5": {
+     "T_Nm": 0.2351,
+     "ripple_Nm": 0.0046
+    },
+    "10.6": {
+     "T_Nm": 0.4966,
+     "ripple_Nm": 0.0099
+    },
+    "20": {
+     "T_Nm": 0.9261,
+     "ripple_Nm": 0.0221
+    },
+    "30": {
+     "T_Nm": 1.3655,
+     "ripple_Nm": 0.0439
+    },
+    "42": {
+     "T_Nm": 1.8618,
+     "ripple_Nm": 0.0786
+    }
+   },
+   "iron_T": 1.74,
+   "back_iron_T": 1.68,
+   "worst_residual": 9.979662617965966e-08
+  },
+  "0.2": {
+   "nodes": 53058,
+   "cogging_mNm": [
+    -0.089,
+    -0.034,
+    -0.01,
+    -0.019,
+    -0.044,
+    -0.075,
+    -0.11,
+    -0.143,
+    -0.16,
+    -0.141,
+    -0.089
+   ],
+   "cogging_peak_to_peak_mNm": 0.15,
+   "load": {
+    "5": {
+     "T_Nm": 0.2354,
+     "ripple_Nm": 0.0046
+    },
+    "10.6": {
+     "T_Nm": 0.4971,
+     "ripple_Nm": 0.0101
+    },
+    "20": {
+     "T_Nm": 0.9271,
+     "ripple_Nm": 0.0224
+    },
+    "30": {
+     "T_Nm": 1.3671,
+     "ripple_Nm": 0.0442
+    },
+    "42": {
+     "T_Nm": 1.8639,
+     "ripple_Nm": 0.0786
+    }
+   },
+   "iron_T": 1.86,
+   "back_iron_T": 1.71,
+   "worst_residual": 9.046564636274691e-08
+  },
+  "0.13": {
+   "nodes": 74124,
+   "cogging_mNm": [
+    0.012,
+    0.033,
+    0.045,
+    0.048,
+    0.045,
+    0.038,
+    0.028,
+    0.017,
+    0.01,
+    0.009,
+    0.012,
+    0.014,
+    0.013,
+    0.005,
+    -0.007,
+    -0.018,
+    -0.023,
+    -0.026,
+    -0.022,
+    -0.009,
+    0.012
+   ],
+   "cogging_peak_to_peak_mNm": 0.07,
+   "load": {
+    "5": {
+     "T_Nm": 0.2356,
+     "ripple_Nm": 0.0047
+    },
+    "10.6": {
+     "T_Nm": 0.4975,
+     "ripple_Nm": 0.0102
+    },
+    "20": {
+     "T_Nm": 0.9277,
+     "ripple_Nm": 0.0226
+    },
+    "30": {
+     "T_Nm": 1.3678,
+     "ripple_Nm": 0.0444
+    },
+    "42": {
+     "T_Nm": 1.8646,
+     "ripple_Nm": 0.0787
+    }
+   },
+   "iron_T": 1.75,
+   "back_iron_T": 1.71,
+   "worst_residual": 5.177049724507459e-08
+  }
+ },
+ "sheet": {
+  "kT": 0.052,
+  "T_rated": 0.54,
+  "I_rated": 10.6,
+  "T_peak": 1.75,
+  "LTT": 0.000213,
+  "source": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+ },
+ "other": {
+  "glue gaps as drawn, .84 iron": {
+   "10.6": 0.4822,
+   "42": 1.7883
+  },
+  "magnet 1.23 T": {
+   "10.6": 0.4772,
+   "42": 1.7908
+  },
+  "magnet 1.35 T": {
+   "10.6": 0.5159,
+   "42": 1.9348
+  },
+  "magnet at 100 C, 1.18 T": {
+   "10.6": 0.4598,
+   "42": 1.7284
+  },
+  "angle -20": {
+   "42.0": 1.7441
+  },
+  "angle -10": {
+   "42.0": 1.8366
+  },
+  "angle +10": {
+   "42.0": 1.8254
+  },
+  "angle +20": {
+   "42.0": 1.7258
+  }
+ },
+ "kT_small_Nm_per_A": 0.04712,
+ "wire_in_one_coil_m": 0.797,
+ "lead_to_lead_ohm_20C": 0.2098,
+ "lead_to_lead_uH_without_end_turns": 137.1,
+ "sheet_ohm": 0.193,
+ "sheet_uH": 213,
+ "kT_from_flux": 0.04711,
+ "seconds": 69
+}

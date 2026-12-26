@@ -1,0 +1,756 @@
+{
+ "neck": {
+  "side_N": 57,
+  "bending_MPa_no_ribs": 16.2,
+  "takes_MPa": 130.0,
+  "note": "ribs not counted; .55 for the windows and 2 for their corners assumed; guide 95 above the nut, friction .12 in the eye, 1 kg at 3 g: assumed"
+ },
+ "angle_chip": {
+  "knee_mT": 45,
+  "knee_gap_plus_half_mT": 38,
+  "ankle_mT": 48,
+  "ankle_gap_plus_half_mT": 38,
+  "wanted_mT": [
+   35,
+   70
+  ],
+  "rpm_at_most": 12000,
+  "board_takes_rpm": 28000,
+  "electrical_Hz": 2000,
+  "board_takes_Hz": 4000,
+  "source": "https://github.com/mjbots/moteus/blob/main/docs/reference/limits.md"
+ },
+ "ankle": [
+  {
+   "chain": "pull",
+   "joint": "load cell to push tube",
+   "carried_by": "thread M23.5 x .75, 10 long",
+   "load": 3900.0,
+   "takes": 147956.4,
+   "unit": "N",
+   "SF": 37.94,
+   "gives_way_at_N": 147956,
+   "note": ""
+  },
+  {
+   "chain": "pull",
+   "joint": "tube to ball nut",
+   "carried_by": "rear shoulder of the tube 1.8 thick, bending",
+   "load": 304.0,
+   "takes": 900.0,
+   "unit": "MPa",
+   "SF": 2.96,
+   "gives_way_at_N": 11547,
+   "note": ""
+  },
+  {
+   "chain": "pull",
+   "joint": "ball nut to screw",
+   "carried_by": "rolling balls, static rating",
+   "load": 3900.0,
+   "takes": 5500.0,
+   "unit": "N",
+   "SF": 1.41,
+   "gives_way_at_N": 5500,
+   "note": "chosen; ratings from the maker's catalogue, read by the parent leg, not opened again"
+  },
+  {
+   "chain": "pull",
+   "joint": "screw",
+   "carried_by": "core d 7.4 in tension",
+   "load": 90.7,
+   "takes": 700.0,
+   "unit": "MPa",
+   "SF": 7.72,
+   "gives_way_at_N": 30106,
+   "note": ""
+  },
+  {
+   "chain": "pull",
+   "joint": "screw to inner ring",
+   "carried_by": "collar r 6.6",
+   "load": 75.1,
+   "takes": 700.0,
+   "unit": "MPa",
+   "SF": 9.32,
+   "gives_way_at_N": 36329,
+   "note": ""
+  },
+  {
+   "chain": "pull",
+   "joint": "screw to lip",
+   "carried_by": "needle thrust bearing 12 x 26, static rating",
+   "load": 3900.0,
+   "takes": 30000.0,
+   "unit": "N",
+   "SF": 7.69,
+   "gives_way_at_N": 30000,
+   "note": "https://www.skf.com/binaries/pub12/Images/0901d196802809de-Rolling-bearings---17000_1-EN_tcm_12-121486.pdf"
+  },
+  {
+   "chain": "pull",
+   "joint": "lip of the housing",
+   "carried_by": "aluminium 3 thick, bending",
+   "load": 105.0,
+   "takes": 480.0,
+   "unit": "MPa",
+   "SF": 4.57,
+   "gives_way_at_N": 17821,
+   "note": "every step at 2300 N: 62 MPa, half as amplitude, against 130"
+  },
+  {
+   "chain": "pull",
+   "joint": "housing to frame, each pin",
+   "carried_by": "steel pin d 8 in the ear, bored 3.2",
+   "load": 167.2,
+   "takes": 700.0,
+   "unit": "MPa",
+   "SF": 4.19,
+   "gives_way_at_N": 16326,
+   "note": ""
+  },
+  {
+   "chain": "push",
+   "joint": "tube to ball nut",
+   "carried_by": "threaded ring M23.5 x .75, 4 long",
+   "load": 1260.0,
+   "takes": 54109.8,
+   "unit": "N",
+   "SF": 42.94,
+   "gives_way_at_N": 54110,
+   "note": ""
+  },
+  {
+   "chain": "push",
+   "joint": "ball nut to screw",
+   "carried_by": "rolling balls, static rating",
+   "load": 1260.0,
+   "takes": 5500.0,
+   "unit": "N",
+   "SF": 4.37,
+   "gives_way_at_N": 5500,
+   "note": ""
+  },
+  {
+   "chain": "push",
+   "joint": "screw to washer",
+   "carried_by": "split keeper in a groove .8 deep",
+   "load": 42.7,
+   "takes": 700.0,
+   "unit": "MPa",
+   "SF": 16.39,
+   "gives_way_at_N": 20655,
+   "note": ""
+  },
+  {
+   "chain": "push",
+   "joint": "ball bearing",
+   "carried_by": "balls against one shoulder",
+   "load": 1260.0,
+   "takes": 2789.5,
+   "unit": "N",
+   "SF": 2.21,
+   "gives_way_at_N": 2789,
+   "note": "static rating published, as at the knee"
+  },
+  {
+   "chain": "push",
+   "joint": "bearing nut to housing",
+   "carried_by": "thread M27 x .75 in aluminium",
+   "load": 1260.0,
+   "takes": 16803.6,
+   "unit": "N",
+   "SF": 13.34,
+   "gives_way_at_N": 16804,
+   "note": ""
+  },
+  {
+   "chain": "rotor torque",
+   "joint": "hub to screw",
+   "carried_by": "taper sleeve",
+   "load": 1.8,
+   "takes": 14.0,
+   "unit": "Nm",
+   "SF": 8.02,
+   "gives_way_at_N": 22046,
+   "note": ""
+  },
+  {
+   "chain": "nut on tube",
+   "joint": "nut against turning in the tube",
+   "carried_by": "friction of its face, at any load",
+   "load": 1.0,
+   "takes": 1.9,
+   "unit": "times",
+   "SF": 1.88,
+   "gives_way_at_N": 7351,
+   "note": "below 1.2 the three set screws are needed"
+  }
+ ],
+ "rule_fails": [
+  {
+   "joint": "ankle, toes down",
+   "screw": "SD_10x4",
+   "case": "push-off of 1.25 m/s",
+   "peak_N": 6477,
+   "ring_MPa": 25.1,
+   "first_to_give": "ball nut to screw, rolling balls, static rating",
+   "gives_way_at_N": 5500,
+   "second": "screw to lip",
+   "second_at_N": 30000,
+   "survives": false
+  },
+  {
+   "joint": "ankle, toes down",
+   "screw": "SD_10x4",
+   "case": "motor runs free, 12000 rpm",
+   "peak_N": 12425,
+   "ring_MPa": 48.2,
+   "first_to_give": "ball nut to screw, rolling balls, static rating",
+   "gives_way_at_N": 5500,
+   "second": "screw to lip",
+   "second_at_N": 30000,
+   "survives": false
+  },
+  {
+   "joint": "ankle, toes down",
+   "screw": "SVC_10x2",
+   "case": "push-off of 1.25 m/s",
+   "peak_N": 12954,
+   "ring_MPa": 50.2,
+   "first_to_give": "ball nut to screw, rolling balls, static rating",
+   "gives_way_at_N": 11400,
+   "second": "screw to lip",
+   "second_at_N": 30000,
+   "survives": false
+  },
+  {
+   "joint": "ankle, toes down",
+   "screw": "SVC_10x2",
+   "case": "motor runs free, 12000 rpm",
+   "peak_N": 16282,
+   "ring_MPa": 63.1,
+   "first_to_give": "ball nut to screw, rolling balls, static rating",
+   "gives_way_at_N": 11400,
+   "second": "screw to lip",
+   "second_at_N": 30000,
+   "survives": false
+  }
+ ],
+ "loads": {
+  "mass_kg": 100.0,
+  "push_stumble": 4251.758047794046,
+  "push_stairs": 2252.328813690134,
+  "pull_stumble": 1702.537764522853,
+  "pull_stairs": 1150.6946818638144,
+  "arm32": 49.391333570581466
+ },
+ "knee": [
+  {
+   "chain": "push",
+   "joint": "tube on nut",
+   "carried_by": "shoulder in steel",
+   "load": 40.532,
+   "takes": 700.0,
+   "unit": "MPa",
+   "SF": 17.27,
+   "note": ""
+  },
+  {
+   "chain": "nut on tube",
+   "joint": "nut against turning on the tube",
+   "carried_by": "friction of face and thread, at any load",
+   "load": 2.436,
+   "takes": 3.405,
+   "unit": "Nm",
+   "SF": 1.4,
+   "note": "set screws come on top and are not counted"
+  },
+  {
+   "chain": "push",
+   "joint": "nut to screw",
+   "carried_by": "rolling balls",
+   "load": 4251.758,
+   "takes": 7091.426,
+   "unit": "N",
+   "SF": 1.67,
+   "note": "pressure on the fullest ball 3542 MPa; 4200 is the limit used for ball bearings"
+  },
+  {
+   "chain": "push",
+   "joint": "shoulder of the screw on the ball bearing's inner ring",
+   "carried_by": "steel on steel",
+   "load": 174.18,
+   "takes": 700.0,
+   "unit": "MPa",
+   "SF": 4.02,
+   "note": ""
+  },
+  {
+   "chain": "push",
+   "joint": "screw to neck",
+   "carried_by": "needle thrust bearing 12 x 26",
+   "load": 4251.758,
+   "takes": 30000.0,
+   "unit": "N",
+   "SF": 7.06,
+   "note": "static rating read: https://www.skf.com/binaries/pub12/Images/0901d196802809de-Rolling-bearings---17000_1-EN_tcm_12-121486.pdf"
+  },
+  {
+   "chain": "push",
+   "joint": "lip of the neck",
+   "carried_by": "aluminium lip 3.2 thick, bending",
+   "load": 100.649,
+   "takes": 480.0,
+   "unit": "MPa",
+   "SF": 4.77,
+   "note": "every stair step: 53 MPa, half of it as amplitude against 130 assumed: 4.9; with its corner and the wall it hangs on solved, analysis/leg2/drivenotch.py: stumble 2.5, stairs 2.1"
+  },
+  {
+   "chain": "push",
+   "joint": "can to frame, each trunnion",
+   "carried_by": "aluminium stub d 12 at its root",
+   "load": 69.052,
+   "takes": 480.0,
+   "unit": "MPa",
+   "SF": 6.95,
+   "note": "with its rounded root solved, analysis/leg2/drivenotch.py: stumble 2.7, five million stair steps 2.2; the d 8 stub drawn before would have cracked"
+  },
+  {
+   "chain": "pull",
+   "joint": "rod eye to push tube",
+   "carried_by": "cross pin d 3 in double shear",
+   "load": 1850.0,
+   "takes": 5739.69,
+   "unit": "N",
+   "SF": 3.1,
+   "note": "",
+   "SF_at_3204_N_without_the_limit": 1.79
+  },
+  {
+   "chain": "pull",
+   "joint": "push tube to nut",
+   "carried_by": "thread M18 x 1, 5 long, in shear",
+   "load": 1850.0,
+   "takes": 55483.668,
+   "unit": "N",
+   "SF": 29.99,
+   "note": "",
+   "SF_at_3204_N_without_the_limit": 17.32
+  },
+  {
+   "chain": "pull",
+   "joint": "screw to its inner ring",
+   "carried_by": "lock nut M10 x 0.75 through sleeve, hub and spacer",
+   "load": 1850.0,
+   "takes": 19387.397,
+   "unit": "N",
+   "SF": 10.48,
+   "note": "the thread; it is tightened to 4000 N",
+   "SF_at_3204_N_without_the_limit": 6.05
+  },
+  {
+   "chain": "pull",
+   "joint": "ball bearing",
+   "carried_by": "balls against one shoulder",
+   "load": 1850.0,
+   "takes": 2789.474,
+   "unit": "N",
+   "SF": 1.51,
+   "note": "static rating 1.06 kN, SKF 71900 ACD/P4A, published; link in analysis/leg2/bearing_edge.py; through .38 for load along the shaft. A plain 61900 has C0 1.27 kN and SKF allows only a quarter of it along the shaft: https://www.skf.com/binaries/pub12/Images/0901d196802809de-Rolling-bearings---17000_1-EN_tcm_12-121486.pdf",
+   "SF_at_3204_N_without_the_limit": 0.87
+  },
+  {
+   "chain": "pull",
+   "joint": "bearing nut to neck",
+   "carried_by": "thread M27 x 0.75, 3 long, in aluminium",
+   "load": 1850.0,
+   "takes": 34766.121,
+   "unit": "N",
+   "SF": 18.79,
+   "note": "",
+   "SF_at_3204_N_without_the_limit": 10.85
+  },
+  {
+   "chain": "pull",
+   "joint": "neck to can",
+   "carried_by": "M3 flange screws",
+   "load": 1850.0,
+   "takes": 18027.52,
+   "unit": "N",
+   "SF": 9.74,
+   "note": "",
+   "SF_at_3204_N_without_the_limit": 5.63
+  },
+  {
+   "chain": "pull",
+   "joint": "bearing nut, bent",
+   "carried_by": "ring 3 thick, free to tip in its short thread",
+   "load": 197.472,
+   "takes": 700.0,
+   "unit": "MPa",
+   "SF": 3.54,
+   "note": "solved, analysis/leg2/drivenotch.py nuts; 1.5 thick, as it was, would have yielded at half of what the motor can pull; steel bar, yield 700 assumed",
+   "SF_at_3204_N_without_the_limit": 2.05
+  },
+  {
+   "chain": "pull",
+   "joint": "shoulder of the screw on the inner ring",
+   "carried_by": "closed by the lock nut's 8 Nm",
+   "load": 1850.0,
+   "takes": 4000.0,
+   "unit": "N",
+   "SF": 2.16,
+   "note": "at 4,000 N the shoulder parts by hundredths of a millimetre, then the lock nut alone carries; nothing breaks. Friction of the thread assumed, .2",
+   "SF_at_3204_N_without_the_limit": 1.25
+  },
+  {
+   "chain": "pull",
+   "joint": "stack under the lock nut",
+   "carried_by": "smallest face: spacer 5.16 to 5.8",
+   "load": 181.518,
+   "takes": 700.0,
+   "unit": "MPa",
+   "SF": 3.86,
+   "note": "the nut's own tightening is more than the pull",
+   "SF_at_3204_N_without_the_limit": 3.86
+  },
+  {
+   "chain": "pull",
+   "joint": "push tube at the cross pin",
+   "carried_by": "pressure of the pin in the tube's wall",
+   "load": 154.167,
+   "takes": 700.0,
+   "unit": "MPa",
+   "SF": 4.54,
+   "note": "",
+   "SF_at_3204_N_without_the_limit": 2.62
+  },
+  {
+   "chain": "pull",
+   "joint": "push tube across the pin's hole",
+   "carried_by": "steel, three times at the hole's edge",
+   "load": 54.898,
+   "takes": 700.0,
+   "unit": "MPa",
+   "SF": 12.75,
+   "note": "",
+   "SF_at_3204_N_without_the_limit": 7.36
+  },
+  {
+   "chain": "pull",
+   "joint": "rod eye held shut",
+   "carried_by": "two M2 screws across its slot",
+   "load": 468.21,
+   "takes": 1324.8,
+   "unit": "N",
+   "SF": 2.83,
+   "note": "the pull opens the slit side of the eye; as if its sides were hinges, the worst; screws of class 8.8 assumed. Tightened they pull 875 N each",
+   "SF_at_3204_N_without_the_limit": 1.63
+  },
+  {
+   "chain": "pull",
+   "joint": "rod eye, sides",
+   "carried_by": "titanium, 3.5 x 14 each side, twice for bending",
+   "load": 37.223,
+   "takes": 800.0,
+   "unit": "MPa",
+   "SF": 21.49,
+   "note": "",
+   "SF_at_3204_N_without_the_limit": 12.41
+  },
+  {
+   "chain": "pull",
+   "joint": "can to frame, each trunnion, pulled",
+   "carried_by": "stub d 12, root solved",
+   "load": 78.316,
+   "takes": 480.0,
+   "unit": "MPa",
+   "SF": 6.13,
+   "note": "",
+   "SF_at_3204_N_without_the_limit": 3.54
+  },
+  {
+   "chain": "pull",
+   "joint": "ball rings in the side frames",
+   "carried_by": "GE 12 C, static rating 28.5 kN read in the maker's table (analysis/leg2/trunnions.py)",
+   "load": 925.0,
+   "takes": 28500.0,
+   "unit": "N",
+   "SF": 30.81,
+   "note": "",
+   "SF_at_3204_N_without_the_limit": 17.79
+  },
+  {
+   "chain": "pull",
+   "joint": "frame's wall round the right ring",
+   "carried_by": "3 thick, solved with the press fit",
+   "load": 88.884,
+   "takes": 480.0,
+   "unit": "MPa",
+   "SF": 5.4,
+   "note": "round piece alone; the plate's own stress is not in it",
+   "SF_at_3204_N_without_the_limit": 4.61
+  },
+  {
+   "chain": "rotor torque",
+   "joint": "magnets to back iron",
+   "carried_by": "glue",
+   "load": 1.75,
+   "takes": 226.244,
+   "unit": "Nm",
+   "SF": 129.28,
+   "note": ""
+  },
+  {
+   "chain": "rotor torque",
+   "joint": "back iron to hub",
+   "carried_by": "glue",
+   "load": 1.75,
+   "takes": 182.087,
+   "unit": "Nm",
+   "SF": 104.05,
+   "note": ""
+  },
+  {
+   "chain": "rotor torque",
+   "joint": "hub to screw",
+   "carried_by": "taper sleeve, pressed in by the lock nut",
+   "load": 1.75,
+   "takes": 14.03,
+   "unit": "Nm",
+   "SF": 8.02,
+   "note": "the nut only presses; no torque runs through its thread"
+  },
+  {
+   "chain": "rotor torque",
+   "joint": "stator to can",
+   "carried_by": "glue",
+   "load": 1.75,
+   "takes": 439.823,
+   "unit": "Nm",
+   "SF": 251.33,
+   "note": ""
+  },
+  {
+   "chain": "brake torque",
+   "joint": "can to brake body",
+   "carried_by": "six M2.5 screws, shear",
+   "load": 16.572,
+   "takes": 1258.368,
+   "unit": "N",
+   "SF": 75.93,
+   "note": ""
+  },
+  {
+   "chain": "brake torque",
+   "joint": "plate and armature to body",
+   "carried_by": "three M3 screws in brass spacers",
+   "load": 18.289,
+   "takes": 1867.136,
+   "unit": "N",
+   "SF": 102.09,
+   "note": ""
+  },
+  {
+   "chain": "brake torque",
+   "joint": "friction disc",
+   "carried_by": "six springs, two faces",
+   "load": 2.436,
+   "takes": 3.316,
+   "unit": "Nm",
+   "SF": 1.36,
+   "note": "springs 330 N, friction 0.35 assumed"
+  },
+  {
+   "chain": "brake torque",
+   "joint": "disc to its hub",
+   "carried_by": "hexagon in the lining",
+   "load": 16.695,
+   "takes": 60.0,
+   "unit": "MPa",
+   "SF": 3.59,
+   "note": ""
+  },
+  {
+   "chain": "brake torque",
+   "joint": "hub to screw",
+   "carried_by": "key 2 x 2",
+   "load": 111.491,
+   "takes": 300.0,
+   "unit": "MPa",
+   "SF": 2.69,
+   "note": "pressure on the slot's side"
+  }
+ ],
+ "knee_capacity": {
+  "pull_lets_go_N": 5230,
+  "pull_lets_go_at": "rod eye held shut: the first piece on the pulling road that gives way for good; the small ball bearing is over its rating before that (pull_N), a dent of less than .001 mm by the usual square law, and carries on",
+  "pull_limit_N": 1850,
+  "pull_limit_as_motor_torque": {
+   "load_drives_the_screw_Nm": 0.99,
+   "motor_drives_the_screw_Nm": 1.37
+  },
+  "pull_limit_note": "Knee only, and only the pull: the motor bends the knee or holds it back from straightening. The small ball bearing (SKF 71900 ACD/P4A) is rated for 2,789 N along the shaft, published by its maker (link and pages: analysis/leg2/bearing_edge.py). The maker asks for a safety of at least 2. We have 1.5 at the program's limit, 1.6 in his own mean stumble, and below 1 in the hardest computed trip. In what he does every day it is met: 3.1 on the level, 2.4 on stairs, at 100 kg. A cure is known: the next larger bearing of the same series would hold 4,210 N; it needs 4 mm more in the neck and 2 mm in length and is not drawn. Not known, first: from somewhere between 200 and 1,450 N the balls may run over the edge of the ring's shoulder, so perhaps in every step; ball and groove are assumed, the sheet does not give them; how much life it costs is not known. The maker would have to be asked with our loads. The drive's program must hold two torques: 0.99 Nm while the load drives the screw and 1.37 Nm while the motor pulls, both 1,850 N. It is not written. What the bearing sees all the same, by computed trips: if the drive were stiff, up to 2,170 N at the worst of 400 events (walker/check/pull.mjs); with its springiness 2,062 to 3,984 N at the worst of 50 trips, over the rating in none to 10 of 50, stiffness and damping assumed (analysis/leg2/drivepull.mjs). Leads joined or main board dead: up to 2,735 and 2,744 N if the drive were stiff (walker/check/pull_out.mjs); higher with its springiness, by how much we do not know, and whether the rod's eye holds then is open. What it means: at the rating the dent is a ten-thousandth of the ball's diameter, .0003 mm; at 3,984 N about .0007 mm by the usual square law. That is too small to feel, may cost life and make noise; when to change the bearing is not known. The first piece that gives way for good stands at 5,230 N, 1.3 times above 3,984. Why not less than 1,850: 1,600 N would cut the wearer's own stumble at 100 kg, 1,703 N in the published mean. A stumble one spread harder asks 2,027 N (analysis/leg2/drive.py, spread assumed): there 1,850 already takes a tenth back",
+  "push_N": 7091,
+  "pull_N": 2789,
+  "motor_Nm": 1.75,
+  "brake_Nm": 3.316,
+  "brake_knee_Nm": 285.9,
+  "asked_brake_Nm": 2.44
+ },
+ "stops": {
+  "stiffness_of_the_drive_kN_mm": 12.2,
+  "knee": [
+   {
+    "case": "no pad",
+    "lead_mm": 4.0,
+    "rpm": 3532,
+    "energy_J": 0.67,
+    "peak_N": 7654,
+    "rotor_joint_Nm": 4.45,
+    "peak_N_motor_off": 4062
+   },
+   {
+    "case": "pad 3 kN/mm at the drive",
+    "lead_mm": 4.0,
+    "rpm": 3532,
+    "energy_J": 0.67,
+    "peak_N": 6036,
+    "rotor_joint_Nm": 3.51,
+    "peak_N_motor_off": 1802
+   },
+   {
+    "case": "pad 1 kN/mm at the drive",
+    "lead_mm": 4.0,
+    "rpm": 3532,
+    "energy_J": 0.67,
+    "peak_N": 5716,
+    "rotor_joint_Nm": 3.32,
+    "peak_N_motor_off": 1116
+   }
+  ],
+  "ankle": [
+   {
+    "ring_mm": 2.2,
+    "ring_MPa": 50.4,
+    "lead_mm": 2.0,
+    "rpm": 6515,
+    "energy_J": 2.29,
+    "peak_N": 12996,
+    "rotor_joint_Nm": 3.78,
+    "peak_N_motor_off": 5098
+   },
+   {
+    "ring_mm": 3.0,
+    "ring_MPa": 49.3,
+    "lead_mm": 2.0,
+    "rpm": 6515,
+    "energy_J": 2.29,
+    "peak_N": 12707,
+    "rotor_joint_Nm": 3.7,
+    "peak_N_motor_off": 4663
+   },
+   {
+    "ring_mm": 2.2,
+    "ring_MPa": 33.6,
+    "lead_mm": 3.0,
+    "rpm": 4343,
+    "energy_J": 1.02,
+    "peak_N": 8664,
+    "rotor_joint_Nm": 3.78,
+    "peak_N_motor_off": 3399
+   },
+   {
+    "ring_mm": 3.0,
+    "ring_MPa": 32.8,
+    "lead_mm": 3.0,
+    "rpm": 4343,
+    "energy_J": 1.02,
+    "peak_N": 8471,
+    "rotor_joint_Nm": 3.7,
+    "peak_N_motor_off": 3109
+   },
+   {
+    "ring_mm": 2.2,
+    "ring_MPa": 25.2,
+    "lead_mm": 4.0,
+    "rpm": 3258,
+    "energy_J": 0.57,
+    "peak_N": 6498,
+    "rotor_joint_Nm": 3.78,
+    "peak_N_motor_off": 2549
+   },
+   {
+    "ring_mm": 3.0,
+    "ring_MPa": 24.6,
+    "lead_mm": 4.0,
+    "rpm": 3258,
+    "energy_J": 0.57,
+    "peak_N": 6353,
+    "rotor_joint_Nm": 3.7,
+    "peak_N_motor_off": 2332
+   },
+   {
+    "ring_mm": 2.2,
+    "ring_MPa": 20.1,
+    "lead_mm": 5.0,
+    "rpm": 2606,
+    "energy_J": 0.37,
+    "peak_N": 5198,
+    "rotor_joint_Nm": 3.78,
+    "peak_N_motor_off": 2039
+   },
+   {
+    "ring_mm": 3.0,
+    "ring_MPa": 19.7,
+    "lead_mm": 5.0,
+    "rpm": 2606,
+    "energy_J": 0.37,
+    "peak_N": 5083,
+    "rotor_joint_Nm": 3.7,
+    "peak_N_motor_off": 1865
+   }
+  ],
+  "outside_load_ankle": {
+   "force_N": 3000,
+   "ring_MPa": 11.6,
+   "lip_MPa": 61.0,
+   "lip_SF": 7.8
+  },
+  "ankle_rule": {
+   "lead 2": {
+    "limit_for_15_MPa_on_the_ring_N": 3870,
+    "motor_alone_can_stop_itself_in_mm": 0.52,
+    "torque_towards_the_stop_in_the_last_2_degrees_Nm": 0.37,
+    "speed_when_the_ring_is_met_mm_s": 104,
+    "if_the_rule_fails_N": 12996,
+    "then_ring_MPa": 50.4
+   },
+   "lead 3": {
+    "limit_for_15_MPa_on_the_ring_N": 3870,
+    "motor_alone_can_stop_itself_in_mm": 0.35,
+    "torque_towards_the_stop_in_the_last_2_degrees_Nm": 0.55,
+    "speed_when_the_ring_is_met_mm_s": 157,
+    "if_the_rule_fails_N": 8664,
+    "then_ring_MPa": 33.6
+   },
+   "lead 4": {
+    "limit_for_15_MPa_on_the_ring_N": 3870,
+    "motor_alone_can_stop_itself_in_mm": 0.26,
+    "torque_towards_the_stop_in_the_last_2_degrees_Nm": 0.74,
+    "speed_when_the_ring_is_met_mm_s": 208,
+    "if_the_rule_fails_N": 6498,
+    "then_ring_MPa": 25.2
+   },
+   "lead 5": {
+    "limit_for_15_MPa_on_the_ring_N": 3870,
+    "motor_alone_can_stop_itself_in_mm": 0.21,
+    "torque_towards_the_stop_in_the_last_2_degrees_Nm": 0.92,
+    "speed_when_the_ring_is_met_mm_s": 261,
+    "if_the_rule_fails_N": 5198,
+    "then_ring_MPa": 20.1
+   }
+  }
+ }
+}

@@ -1,0 +1,37 @@
+Knee arch's feet on the side frames, forces and turning moments each side frame gives (glued whole trial solves, one mesh each, 100 kg, not a proof, nothing built).
+Read by frame_seats.py from the trial solves F8 (first block) and F5 (second block). Replaces figures sent before 24 Dec 2026, read with Poisson's ratio 0.33 instead of the solve's 0.32.
+
+== F8
+arch left: seat nodes 3028, centre [ 13.1  35.1 474.8], box [-40.3   0.5 452.7] [ 40.2  43.5 500. ]
+   ISO I once, 4480 N         F [1230. 1316. 1507.] N  M [ 38.4  -3.9 -15.8] Nm | across 1945 N, twist in seat 3.9 Nm at mean radius 15.0; clamp for friction alone ~15 kN
+   ISO II once, 4025 N        F [1797. 1535. 2731.] N  M [ 19.3 -25.    4.8] Nm | across 3269 N, twist in seat 25.0 Nm at mean radius 15.0; clamp for friction alone ~33 kN
+   stumble, 210 Nm bends the  F [-85. -78. -86.] N  M [ -3.5 -10.1 -12.5] Nm | across 121 N, twist in seat 10.1 Nm at mean radius 15.0; clamp for friction alone ~5 kN
+   push-off with helper sprin F [1215.  984. 1862.] N  M [ 12.2 -15.   -2. ] Nm | across 2223 N, twist in seat 15.0 Nm at mean radius 15.0; clamp for friction alone ~21 kN
+   dead motor, 26.8 kN on the F [2885. 2412. 4297.] N  M [ 35.9 -30.3  -2.9] Nm | across 5176 N, twist in seat 30.3 Nm at mean radius 15.0; clamp for friction alone ~48 kN
+   falling back on this knee, F [-3763.   188. -1031.] N  M [-38.5 -15.3 103.1] Nm | across 3902 N, twist in seat 15.3 Nm at mean radius 15.0; clamp for friction alone ~33 kN
+   twist 50 Nm                F [ 35.   0. 297.] N  M [-14.5 -26.6   1.6] Nm | across 299 N, twist in seat 26.6 Nm at mean radius 15.0; clamp for friction alone ~14 kN
+arch right: seat nodes 2887, centre [ 15.5 -34.2 474. ], box [-39.8 -43.2 453.8] [ 40.8   3.4 498.7]
+   ISO I once, 4480 N         F [ 1689. -1222.  3345.] N  M [ 44.8 -62.8  -2.1] Nm | across 3747 N, twist in seat 62.8 Nm at mean radius 12.3; clamp for friction alone ~59 kN
+   ISO II once, 4025 N        F [ 1953. -1415.  3574.] N  M [ 19.6 -63.3  -7.3] Nm | across 4073 N, twist in seat 63.3 Nm at mean radius 12.3; clamp for friction alone ~62 kN
+   stumble, 210 Nm bends the  F [ 86. 109. 146.] N  M [8.  9.8 4.7] Nm | across 170 N, twist in seat 9.8 Nm at mean radius 12.3; clamp for friction alone ~6 kN
+   push-off with helper sprin F [1377. -893. 2511.] N  M [ 18.3 -46.1  -2.1] Nm | across 2864 N, twist in seat 46.1 Nm at mean radius 12.3; clamp for friction alone ~44 kN
+   dead motor, 26.8 kN on the F [ 3291. -2208.  6103.] N  M [  47.7 -114.7   -7.8] Nm | across 6934 N, twist in seat 114.7 Nm at mean radius 12.3; clamp for friction alone ~109 kN
+   falling back on this knee, F [-3933.  -608. -1284.] N  M [ 21.6  11.2 -96.6] Nm | across 4137 N, twist in seat 11.2 Nm at mean radius 12.3; clamp for friction alone ~34 kN
+   twist 50 Nm                F [ -33.   31. -242.] N  M [-16.4  25.2   1.6] Nm | across 244 N, twist in seat 25.2 Nm at mean radius 12.3; clamp for friction alone ~15 kN
+== F5
+arch left: seat nodes 3091, centre [ 13.7  34.8 474.4], box [-40.8  -1.9 454. ] [ 41.5  43.5 501. ]
+   ISO I once, 4480 N         F [1297.  723. 1516.] N  M [ 44.   -2.4 -19.2] Nm | across 1995 N, twist in seat 2.4 Nm at mean radius 13.9; clamp for friction alone ~14 kN
+   ISO II once, 4025 N        F [1885.  738. 2702.] N  M [ 26.  -21.5  -0.6] Nm | across 3295 N, twist in seat 21.5 Nm at mean radius 13.9; clamp for friction alone ~32 kN
+   stumble, 210 Nm bends the  F [-141.    3.  -78.] N  M [ -4.1 -10.4 -13.2] Nm | across 161 N, twist in seat 10.4 Nm at mean radius 13.9; clamp for friction alone ~6 kN
+   push-off with helper sprin F [1283.  465. 1854.] N  M [ 16.7 -12.8  -5.2] Nm | across 2254 N, twist in seat 12.8 Nm at mean radius 13.9; clamp for friction alone ~21 kN
+   dead motor, 26.8 kN on the F [3055. 1153. 4268.] N  M [ 46.8 -24.9 -10.3] Nm | across 5249 N, twist in seat 24.9 Nm at mean radius 13.9; clamp for friction alone ~47 kN
+   falling back on this knee, F [-4005.   655. -1074.] N  M [-41.3 -20.3 103.5] Nm | across 4146 N, twist in seat 20.3 Nm at mean radius 13.9; clamp for friction alone ~37 kN
+   twist 50 Nm                F [-49.  22. 275.] N  M [-15.  -26.2  -1. ] Nm | across 279 N, twist in seat 26.2 Nm at mean radius 13.9; clamp for friction alone ~14 kN
+arch right: seat nodes 2941, centre [ 16.2 -34.6 474. ], box [-40.7 -43.1 453.4] [ 41.6   3.1 501.6]
+   ISO I once, 4480 N         F [ 1768. -1418.  3579.] N  M [ 45.  -62.7   0.4] Nm | across 3992 N, twist in seat 62.7 Nm at mean radius 11.8; clamp for friction alone ~62 kN
+   ISO II once, 4025 N        F [ 2019. -1671.  3738.] N  M [ 20.4 -63.1  -5.6] Nm | across 4248 N, twist in seat 63.1 Nm at mean radius 11.8; clamp for friction alone ~64 kN
+   stumble, 210 Nm bends the  F [ 73. 130.  99.] N  M [ 7.8 10.6  5.7] Nm | across 123 N, twist in seat 10.6 Nm at mean radius 11.8; clamp for friction alone ~7 kN
+   push-off with helper sprin F [ 1425. -1082.  2631.] N  M [ 18.7 -45.6  -0.8] Nm | across 2992 N, twist in seat 45.6 Nm at mean radius 11.8; clamp for friction alone ~46 kN
+   dead motor, 26.8 kN on the F [ 3416. -2651.  6416.] N  M [  48.9 -114.    -5. ] Nm | across 7269 N, twist in seat 114.0 Nm at mean radius 11.8; clamp for friction alone ~113 kN
+   falling back on this knee, F [-4105.   -95. -1474.] N  M [ 20.7  11.5 -97.6] Nm | across 4362 N, twist in seat 11.5 Nm at mean radius 11.8; clamp for friction alone ~36 kN
+   twist 50 Nm                F [ -68.   67. -363.] N  M [-16.3  25.6   2.2] Nm | across 369 N, twist in seat 25.6 Nm at mean radius 11.8; clamp for friction alone ~17 kN

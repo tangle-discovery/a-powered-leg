@@ -1,0 +1,258 @@
+{
+ "solids_of_commit": "184fca7+",
+ "condition": "computed for the leg with its knee top shut; nothing built, nothing measured",
+ "made_from": "d07da327a5ed",
+ "kind": "computed",
+ "provisional_air": true,
+ "at_the_written_weights": {
+  "68 kg, hour before at 1.2 Nm/kg": {
+   "highest_within_the_claim_C": 58.8,
+   "passes_60_after_min": 7.0,
+   "on_the_way": {
+    "0 min": {
+     "sensor": 65.3,
+     "guard_warmest": 53.7
+    },
+    "1 min": {
+     "sensor": 67.5,
+     "guard_warmest": 54.9
+    },
+    "3 min": {
+     "sensor": 71.2,
+     "guard_warmest": 57.3
+    },
+    "5 min": {
+     "sensor": 73.7,
+     "guard_warmest": 58.8
+    },
+    "7 min": {
+     "sensor": 75.4,
+     "guard_warmest": 60.0
+    },
+    "10 min": {
+     "sensor": 76.8,
+     "guard_warmest": 61.1
+    }
+   }
+  },
+  "57 kg, hour before at 1.51 Nm/kg": {
+   "highest_within_the_claim_C": 57.7,
+   "passes_60_after_min": 8.8,
+   "on_the_way": {
+    "0 min": {
+     "sensor": 65.4,
+     "guard_warmest": 52.9
+    },
+    "1 min": {
+     "sensor": 67.4,
+     "guard_warmest": 53.9
+    },
+    "3 min": {
+     "sensor": 71.0,
+     "guard_warmest": 56.0
+    },
+    "5 min": {
+     "sensor": 73.5,
+     "guard_warmest": 57.7
+    },
+    "7 min": {
+     "sensor": 75.1,
+     "guard_warmest": 59.1
+    },
+    "10 min": {
+     "sensor": 76.5,
+     "guard_warmest": 60.6
+    }
+   }
+  }
+ },
+ "sensor": "ring lug on each side frame, v2 boards/heat_lug; the warmer of the two",
+ "cuts": "ankle motor's current only, never the knee",
+ "falls_from_C": 74.0,
+ "none_from_C": 77.0,
+ "keeps": "the guard's warmest place at 60 C or under in level walking, rooms up to 30 C",
+ "in_a_room_of_35_C_the_guard_may_reach_C": 62.6,
+ "guard_is_60_when_the_sensor_reads": {
+  "room 20 C, 1.2 Nm/kg": null,
+  "room 20 C, 1.51 Nm/kg": 86.5,
+  "room 30 C, 1.2 Nm/kg": 77.1,
+  "room 30 C, 1.51 Nm/kg": 78.8,
+  "room 35 C, 1.2 Nm/kg": 72.1,
+  "room 35 C, 1.51 Nm/kg": 74.2
+ },
+ "guard_after_three_minutes_of_stairs_up_to_80_kg_C": 60.6,
+ "on_stairs_after_an_hours_walk": {
+  "60 kg, room 20": {
+   "0 min": {
+    "sensor": 50.6,
+    "guard_warmest": 40.9
+   },
+   "1 min": {
+    "sensor": 52.8,
+    "guard_warmest": 41.9
+   },
+   "3 min": {
+    "sensor": 58.7,
+    "guard_warmest": 44.4
+   },
+   "5 min": {
+    "sensor": 64.2,
+    "guard_warmest": 46.9
+   },
+   "7 min": {
+    "sensor": 69.1,
+    "guard_warmest": 49.3
+   },
+   "10 min": {
+    "sensor": 73.4,
+    "guard_warmest": 52.0
+   }
+  },
+  "60 kg, room 30": {
+   "0 min": {
+    "sensor": 60.9,
+    "guard_warmest": 51.4
+   },
+   "1 min": {
+    "sensor": 63.2,
+    "guard_warmest": 52.5
+   },
+   "3 min": {
+    "sensor": 68.5,
+    "guard_warmest": 55.0
+   },
+   "5 min": {
+    "sensor": 72.1,
+    "guard_warmest": 57.0
+   },
+   "7 min": {
+    "sensor": 74.4,
+    "guard_warmest": 58.6
+   },
+   "10 min": {
+    "sensor": 76.4,
+    "guard_warmest": 60.3
+   }
+  },
+  "80 kg, room 20": {
+   "0 min": {
+    "sensor": 63.7,
+    "guard_warmest": 47.7
+   },
+   "1 min": {
+    "sensor": 66.0,
+    "guard_warmest": 49.1
+   },
+   "3 min": {
+    "sensor": 71.9,
+    "guard_warmest": 51.8
+   },
+   "5 min": {
+    "sensor": 74.9,
+    "guard_warmest": 53.4
+   },
+   "7 min": {
+    "sensor": 76.9,
+    "guard_warmest": 54.6
+   },
+   "10 min": {
+    "sensor": 78.9,
+    "guard_warmest": 56.0
+   }
+  },
+  "80 kg, room 30": {
+   "0 min": {
+    "sensor": 74.7,
+    "guard_warmest": 58.7
+   },
+   "1 min": {
+    "sensor": 75.6,
+    "guard_warmest": 59.5
+   },
+   "3 min": {
+    "sensor": 76.4,
+    "guard_warmest": 60.6
+   },
+   "5 min": {
+    "sensor": 76.9,
+    "guard_warmest": 61.3
+   },
+   "7 min": {
+    "sensor": 77.2,
+    "guard_warmest": 61.8
+   },
+   "10 min": {
+    "sensor": 77.5,
+    "guard_warmest": 62.3
+   }
+  },
+  "100 kg, room 20": {
+   "0 min": {
+    "sensor": 76.4,
+    "guard_warmest": 55.5
+   },
+   "1 min": {
+    "sensor": 78.1,
+    "guard_warmest": 56.2
+   },
+   "3 min": {
+    "sensor": 80.0,
+    "guard_warmest": 57.0
+   },
+   "5 min": {
+    "sensor": 80.9,
+    "guard_warmest": 57.5
+   },
+   "7 min": {
+    "sensor": 81.6,
+    "guard_warmest": 57.9
+   },
+   "10 min": {
+    "sensor": 82.2,
+    "guard_warmest": 58.4
+   }
+  },
+  "100 kg, room 30": {
+   "0 min": {
+    "sensor": 76.8,
+    "guard_warmest": 61.6
+   },
+   "1 min": {
+    "sensor": 77.0,
+    "guard_warmest": 61.9
+   },
+   "3 min": {
+    "sensor": 77.0,
+    "guard_warmest": 62.2
+   },
+   "5 min": {
+    "sensor": 77.0,
+    "guard_warmest": 62.4
+   },
+   "7 min": {
+    "sensor": 77.1,
+    "guard_warmest": 62.6
+   },
+   "10 min": {
+    "sensor": 77.1,
+    "guard_warmest": 62.7
+   }
+  }
+ },
+ "frame_metal_in_reach": "none allowed: 51 C is passed",
+ "walker_heat": {
+  "knee_can_to_frame_K_per_W": 1.04,
+  "ankle_can_to_frame_K_per_W": 0.5,
+  "frame_to_room_K_per_W": 0.96,
+  "frame_J_per_K": 1142,
+  "miss_at_20_min_C": {
+   "knee": 2.8,
+   "ankle": -1.1
+  },
+  "miss_at_60_min_C": {
+   "knee": 0.9,
+   "ankle": 1.2
+  },
+  "valid": "fans at full, room 30 C, trousers; frame means the place of the sensor"
+ }
+}

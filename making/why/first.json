@@ -1,0 +1,107 @@
+{
+ "kind/foot/heel_bar/without": {
+  "words": "07e61671dd",
+  "how": "taken out",
+  "by": "python making/why/outside.py heel_bar",
+  "saw": "sole's heel turned down 1 degree about the toe: with the bar it bites the blade with 2,105 mm3, without it with 36, and those are the soft hook at the toe",
+  "written": "after"
+ },
+ "kind/socket/cuff/does": {
+  "words": "82ac8e48a8",
+  "how": "taken out",
+  "by": "python making/why/outside.py cuff",
+  "saw": "level lines from every set screw, the clamp's bolt and the load cell, 72 each: with the cuff all 72 end on it, without it none",
+  "written": "after"
+ },
+ "kind/foot/outsole/without": {
+  "words": "d4cd858f74",
+  "how": "cut"
+ },
+ "kind/socket/frame/without": {
+  "words": "139615968e",
+  "how": "cut"
+ },
+ "kind/covers/shell_fu/without": {
+  "words": "308844c97b",
+  "how": "cut"
+ },
+ "kind/covers/shell_fl/without": {
+  "words": "101dd1b9d1",
+  "how": "cut"
+ },
+ "kind/covers/guard_left/without": {
+  "words": "2d1fe2c722",
+  "how": "cut"
+ },
+ "kind/covers/shell_ca/without": {
+  "words": "6eb83568c2",
+  "how": "cut"
+ },
+ "step/foot.073": {
+  "words": "fb5d69c181",
+  "how": "taken out",
+  "by": "python making/why/outside.py heel_bar",
+  "saw": "after the sole only the bar and its 2 screws are put on; with the bar the sole's heel is locked at 1 degree (2,105 mm3), without it free but for the soft hook at the toe (36)",
+  "written": "after"
+ },
+ "readme/spring_helps": {
+  "text": "the spring that helps it",
+  "words": "a43b6a03e9",
+  "how": "taken out",
+  "by": "node making/why/walk.mjs --warm helper_spring_missing 15",
+  "saw": "ankle's copper after 15 minutes on the level: with the spring 53 C at 80 kg and 63 at 100, without it 68 and 99 (computed walker, passed no gate)",
+  "written": "after"
+ },
+ "readme/not_a_heavy_man": {
+  "text": "After an hour's walk the knee's motor is too hot to climb long.",
+  "words": "2b6fa5a1db",
+  "how": "cut"
+ },
+ "readme/battery_lasts_shorter": {
+  "text": "If our knee takes as much, its battery lasts shorter and it carries less.",
+  "words": "afebd0224e",
+  "how": "cut"
+ },
+ "readme/blade_no_safety": {
+  "text": "Where the upper blade leaves its clamp the stress still grows with every finer mesh, so no safety is claimed there.",
+  "words": "0908cf83b0",
+  "how": "taken out",
+  "by": "analysis/leg2/foot.json, fe: coarse, fine, finest (made by analysis/leg2/foot.py)",
+  "saw": "largest stress along the blade 353, 461, 562 MPa on three meshes, each finer: +31 %, +22 %, not settling; making/limits.json names the place and gives no safety figure",
+  "written": "after"
+ },
+ "readme/dead_battery": {
+  "text": "With a dead battery the brake holds the knee and nothing lifts the toes.",
+  "words": "7cd63e2f5b",
+  "how": "taken out",
+  "by": "node making/why/walk.mjs brake_key_missing; node making/why/walk.mjs --toes",
+  "saw": "battery cut at ten moments, 80 and 100 kg: with the brake up to 293 Nm at the knee and none of 20 folds, without it 0 Nm and 1 of 20 folds. Toes in mid swing: lifted 6 to 7 degrees with the battery, 0 to 1 the other way without",
+  "written": "after"
+ },
+ "readme/hand_release": {
+  "text": "A hand release lets him sit.",
+  "words": "b3f1dd3ffb",
+  "how": "cut"
+ },
+ "readme/cell_fire": {
+  "text": "One burning cell can light the others.",
+  "words": "2a3d09c500",
+  "how": "source",
+  "by": "https://www.cpsc.gov/s3fs-public/CPSC-NSWC_Hoverboard_TestingReport10282019-6bCleared-Clean%20(1).pdf",
+  "saw": "pages 61 to 65: two packs with 2 mm between the cells, one cell heated until it burned; full propagation in both",
+  "written": "before"
+ },
+ "page/he_falls_judged": {
+  "text": "On two sound legs he takes the same shove and stays up.",
+  "words": "adb674c315",
+  "how": "taken out",
+  "by": "node making/why/walk.mjs --fair",
+  "saw": "66 shoves at 80 and 100 kg reckoned beside the page's own judge: it said 'the leg' 7 times, and all 7 times he stayed up on two sound legs; of the 16 falls it did not charge to the leg, 14 are falls on sound legs too, in 2 he stays up on them but does not find his pace again",
+  "written": "after"
+ },
+ "page/held_by": {
+  "text": "6 pieces are in the way.",
+  "words": "f563cbec10",
+  "how": "cut"
+ }
+}

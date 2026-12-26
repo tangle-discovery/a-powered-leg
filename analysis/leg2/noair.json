@@ -1,0 +1,469 @@
+{
+ "kind": "computed",
+ "assumed": {
+  "loss_sure": 0.15,
+  "reading_K": 0.5,
+  "room_C": 30.0,
+  "inlet_over_room_K": 5.0,
+  "stage_loss_factor": 1.45,
+  "W_K_good": 0.6,
+  "W_K_dead": 0.05
+ },
+ "lump_J_K": 90.3,
+ "dead": {
+  "level_1.25, 60 kg": {
+   "W": 6.6,
+   "warns_after_s": 146,
+   "push_limited_after_s": 401,
+   "lug_rise_at_warning_K": 10.3
+  },
+  "level_1.25, 80 kg": {
+   "W": 8.8,
+   "warns_after_s": 137,
+   "push_limited_after_s": 222,
+   "lug_rise_at_warning_K": 12.9
+  },
+  "level_1.25, 100 kg": {
+   "W": 10.8,
+   "warns_after_s": 132,
+   "push_limited_after_s": 136,
+   "lug_rise_at_warning_K": 15.3
+  },
+  "stair_up, 60 kg": {
+   "W": 12.5,
+   "warns_after_s": 129,
+   "push_limited_after_s": 92,
+   "lug_rise_at_warning_K": 17.3
+  },
+  "stair_up, 80 kg": {
+   "W": 14.3,
+   "warns_after_s": 127,
+   "push_limited_after_s": 75,
+   "lug_rise_at_warning_K": 19.4
+  },
+  "stair_up, 100 kg": {
+   "W": 16.9,
+   "warns_after_s": 124,
+   "push_limited_after_s": 46,
+   "lug_rise_at_warning_K": 22.4
+  }
+ },
+ "half": {
+  "level_1.25, 60 kg": {
+   "W": 6.6,
+   "warns_after_s": 299,
+   "push_limited_after_s": null,
+   "lug_rise_at_warning_K": 13.9
+  },
+  "level_1.25, 80 kg": {
+   "W": 8.8,
+   "warns_after_s": 280,
+   "push_limited_after_s": 355,
+   "lug_rise_at_warning_K": 17.8
+  },
+  "level_1.25, 100 kg": {
+   "W": 10.8,
+   "warns_after_s": 270,
+   "push_limited_after_s": 172,
+   "lug_rise_at_warning_K": 21.4
+  },
+  "stair_up, 60 kg": {
+   "W": 12.5,
+   "warns_after_s": 263,
+   "push_limited_after_s": 107,
+   "lug_rise_at_warning_K": 24.3
+  },
+  "stair_up, 80 kg": {
+   "W": 14.3,
+   "warns_after_s": 259,
+   "push_limited_after_s": 84,
+   "lug_rise_at_warning_K": 27.4
+  },
+  "stair_up, 100 kg": {
+   "W": 16.9,
+   "warns_after_s": 253,
+   "push_limited_after_s": 49,
+   "lug_rise_at_warning_K": 31.9
+  }
+ },
+ "loss_known_only_to_30_pct": {
+  "level_1.25, 60 kg": {
+   "W": 6.6,
+   "warns_after_s": 263,
+   "push_limited_after_s": 401,
+   "lug_rise_at_warning_K": 17.9
+  },
+  "level_1.25, 80 kg": {
+   "W": 8.8,
+   "warns_after_s": 257,
+   "push_limited_after_s": 222,
+   "lug_rise_at_warning_K": 23.4
+  },
+  "level_1.25, 100 kg": {
+   "W": 10.8,
+   "warns_after_s": 253,
+   "push_limited_after_s": 136,
+   "lug_rise_at_warning_K": 28.3
+  },
+  "stair_up, 60 kg": {
+   "W": 12.5,
+   "warns_after_s": 251,
+   "push_limited_after_s": 92,
+   "lug_rise_at_warning_K": 32.5
+  },
+  "stair_up, 80 kg": {
+   "W": 14.3,
+   "warns_after_s": 249,
+   "push_limited_after_s": 75,
+   "lug_rise_at_warning_K": 36.7
+  },
+  "stair_up, 100 kg": {
+   "W": 16.9,
+   "warns_after_s": 247,
+   "push_limited_after_s": 46,
+   "lug_rise_at_warning_K": 43.1
+  }
+ },
+ "absolute_sensor_error_Pa": {
+  "level, 1.25 m/s": {
+   "height": 0.1,
+   "wind": 0.3,
+   "sum": 0.3
+  },
+  "level, fast, 1.6 m/s": {
+   "height": 0.0,
+   "wind": 0.0,
+   "sum": 0.0
+  },
+  "stairs up, 100 steps a minute": {
+   "height": 0.5,
+   "wind": 0.3,
+   "sum": 0.8
+  },
+  "stairs down, 110 steps a minute": {
+   "height": 0.1,
+   "wind": 0.1,
+   "sum": 0.2
+  },
+  "any stride from 0.8 to 3 s, with the stairs' rise and height, worst": {
+   "height": 2.2,
+   "wind": 1.0,
+   "sum": 3.3
+  }
+ },
+ "to_the_60_pct_line_Pa": 21.0,
+ "gaiter_off_on_a_stair": {
+  "80 kg, plate as cool as the air, no air": {
+   "plate_C": 35.0,
+   "under_95_pct_after_s": 85.0,
+   "under_50_pct_after_s": 195.0,
+   "under_20_pct_after_s": null,
+   "left_after_15_s": 1.0,
+   "left_after_60_s": 1.0,
+   "left_at_the_end": 0.37
+  },
+  "80 kg, plate as cool as the air, good air": {
+   "plate_C": 35.0,
+   "under_95_pct_after_s": 120.8,
+   "under_50_pct_after_s": null,
+   "under_20_pct_after_s": null,
+   "left_after_15_s": 1.0,
+   "left_after_60_s": 1.0,
+   "left_at_the_end": 0.79
+  },
+  "80 kg, after long level walking with good air, no air": {
+   "plate_C": 49.7,
+   "under_95_pct_after_s": 0.2,
+   "under_50_pct_after_s": 99.0,
+   "under_20_pct_after_s": 210.0,
+   "left_after_15_s": 0.83,
+   "left_after_60_s": 0.64,
+   "left_at_the_end": 0.13
+  },
+  "80 kg, after long level walking with good air, good air": {
+   "plate_C": 49.7,
+   "under_95_pct_after_s": 0.2,
+   "under_50_pct_after_s": null,
+   "under_20_pct_after_s": null,
+   "left_after_15_s": 0.87,
+   "left_after_60_s": 0.82,
+   "left_at_the_end": 0.75
+  },
+  "80 kg, after an hour of standing without air, as open_back.py starts, no air": {
+   "plate_C": 56.0,
+   "under_95_pct_after_s": 0.2,
+   "under_50_pct_after_s": 47.5,
+   "under_20_pct_after_s": 158.5,
+   "left_after_15_s": 0.61,
+   "left_after_60_s": 0.46,
+   "left_at_the_end": 0.01
+  },
+  "80 kg, after an hour of standing without air, as open_back.py starts, good air": {
+   "plate_C": 56.0,
+   "under_95_pct_after_s": 0.2,
+   "under_50_pct_after_s": null,
+   "under_20_pct_after_s": null,
+   "left_after_15_s": 0.68,
+   "left_after_60_s": 0.71,
+   "left_at_the_end": 0.74
+  },
+  "100 kg, plate as cool as the air, no air": {
+   "plate_C": 35.0,
+   "under_95_pct_after_s": 55.5,
+   "under_50_pct_after_s": 166.2,
+   "under_20_pct_after_s": null,
+   "left_after_15_s": 1.0,
+   "left_after_60_s": 0.93,
+   "left_at_the_end": 0.3
+  },
+  "100 kg, plate as cool as the air, good air": {
+   "plate_C": 35.0,
+   "under_95_pct_after_s": 67.8,
+   "under_50_pct_after_s": null,
+   "under_20_pct_after_s": null,
+   "left_after_15_s": 1.0,
+   "left_after_60_s": 0.98,
+   "left_at_the_end": 0.7
+  },
+  "100 kg, after long level walking with good air, no air": {
+   "plate_C": 53.0,
+   "under_95_pct_after_s": 0.2,
+   "under_50_pct_after_s": 58.8,
+   "under_20_pct_after_s": 175.5,
+   "left_after_15_s": 0.65,
+   "left_after_60_s": 0.5,
+   "left_at_the_end": 0.07
+  },
+  "100 kg, after long level walking with good air, good air": {
+   "plate_C": 53.0,
+   "under_95_pct_after_s": 0.2,
+   "under_50_pct_after_s": null,
+   "under_20_pct_after_s": null,
+   "left_after_15_s": 0.7,
+   "left_after_60_s": 0.69,
+   "left_at_the_end": 0.67
+  },
+  "100 kg, after an hour of standing without air, as open_back.py starts, no air": {
+   "plate_C": 56.0,
+   "under_95_pct_after_s": 0.2,
+   "under_50_pct_after_s": 32.2,
+   "under_20_pct_after_s": 149.0,
+   "left_after_15_s": 0.56,
+   "left_after_60_s": 0.42,
+   "left_at_the_end": 0.0
+  },
+  "100 kg, after an hour of standing without air, as open_back.py starts, good air": {
+   "plate_C": 56.0,
+   "under_95_pct_after_s": 0.2,
+   "under_50_pct_after_s": null,
+   "under_20_pct_after_s": null,
+   "left_after_15_s": 0.62,
+   "left_after_60_s": 0.64,
+   "left_at_the_end": 0.67
+  }
+ },
+ "suction_full_speed": {
+  "as it should be": {
+   "unlucky fans": {
+    "l_s": 1.25,
+    "suction_Pa": 52.5,
+    "W_K": 0.66
+   },
+   "middle": {
+    "l_s": 1.4,
+    "suction_Pa": 62.4,
+    "W_K": 0.69
+   },
+   "as printed": {
+    "l_s": 1.53,
+    "suction_Pa": 72.0,
+    "W_K": 0.71
+   }
+  },
+  "gaiter left off, 38 cm2": {
+   "unlucky fans": {
+    "l_s": 0.0,
+    "suction_Pa": 0.2,
+    "W_K": 0.06
+   },
+   "middle": {
+    "l_s": 0.0,
+    "suction_Pa": 0.3,
+    "W_K": 0.06
+   },
+   "as printed": {
+    "l_s": 0.0,
+    "suction_Pa": 0.3,
+    "W_K": 0.06
+   }
+  },
+  "rim not seated or a tear, 5 cm2": {
+   "unlucky fans": {
+    "l_s": 0.32,
+    "suction_Pa": 7.8,
+    "W_K": 0.31
+   },
+   "middle": {
+    "l_s": 0.37,
+    "suction_Pa": 9.3,
+    "W_K": 0.35
+   },
+   "as printed": {
+    "l_s": 0.42,
+    "suction_Pa": 10.9,
+    "W_K": 0.37
+   }
+  },
+  "a tear of 2 cm2": {
+   "unlucky fans": {
+    "l_s": 0.68,
+    "suction_Pa": 20.9,
+    "W_K": 0.49
+   },
+   "middle": {
+    "l_s": 0.76,
+    "suction_Pa": 24.8,
+    "W_K": 0.52
+   },
+   "as printed": {
+    "l_s": 0.84,
+    "suction_Pa": 28.5,
+    "W_K": 0.55
+   }
+  },
+  "a tear of 1 cm2": {
+   "unlucky fans": {
+    "l_s": 0.91,
+    "suction_Pa": 31.9,
+    "W_K": 0.57
+   },
+   "middle": {
+    "l_s": 1.02,
+    "suction_Pa": 38.2,
+    "W_K": 0.6
+   },
+   "as printed": {
+    "l_s": 1.12,
+    "suction_Pa": 43.7,
+    "W_K": 0.63
+   }
+  },
+  "filter at 4 times its clean loss": {
+   "unlucky fans": {
+    "l_s": 1.09,
+    "suction_Pa": 69.2,
+    "W_K": 0.62
+   },
+   "middle": {
+    "l_s": 1.23,
+    "suction_Pa": 81.3,
+    "W_K": 0.65
+   },
+   "as printed": {
+    "l_s": 1.35,
+    "suction_Pa": 93.0,
+    "W_K": 0.68
+   }
+  },
+  "filter at 8 times": {
+   "unlucky fans": {
+    "l_s": 0.91,
+    "suction_Pa": 85.0,
+    "W_K": 0.57
+   },
+   "middle": {
+    "l_s": 1.04,
+    "suction_Pa": 99.8,
+    "W_K": 0.61
+   },
+   "as printed": {
+    "l_s": 1.16,
+    "suction_Pa": 114.1,
+    "W_K": 0.64
+   }
+  },
+  "inlet half covered": {
+   "unlucky fans": {
+    "l_s": 1.12,
+    "suction_Pa": 66.1,
+    "W_K": 0.63
+   },
+   "middle": {
+    "l_s": 1.24,
+    "suction_Pa": 79.3,
+    "W_K": 0.66
+   },
+   "as printed": {
+    "l_s": 1.36,
+    "suction_Pa": 92.4,
+    "W_K": 0.68
+   }
+  },
+  "inlet covered to a fifth": {
+   "unlucky fans": {
+    "l_s": 0.73,
+    "suction_Pa": 98.7,
+    "W_K": 0.51
+   },
+   "middle": {
+    "l_s": 0.81,
+    "suction_Pa": 119.7,
+    "W_K": 0.54
+   },
+   "as printed": {
+    "l_s": 0.88,
+    "suction_Pa": 140.5,
+    "W_K": 0.56
+   }
+  },
+  "high boot, exits closed to a fifth": {
+   "unlucky fans": {
+    "l_s": 0.98,
+    "suction_Pa": 36.0,
+    "W_K": 0.59
+   },
+   "middle": {
+    "l_s": 1.09,
+    "suction_Pa": 42.3,
+    "W_K": 0.62
+   },
+   "as printed": {
+    "l_s": 1.19,
+    "suction_Pa": 48.4,
+    "W_K": 0.64
+   }
+  },
+  "high boot, exits closed to a twentieth": {
+   "unlucky fans": {
+    "l_s": 0.38,
+    "suction_Pa": 9.7,
+    "W_K": 0.35
+   },
+   "middle": {
+    "l_s": 0.42,
+    "suction_Pa": 11.1,
+    "W_K": 0.37
+   },
+   "as printed": {
+    "l_s": 0.46,
+    "suction_Pa": 12.4,
+    "W_K": 0.4
+   }
+  }
+ },
+ "sensor": {
+  "part": "LPS22HB, one that could serve",
+  "noise_Pa_rms": 0.75,
+  "size_mm": [
+   2.0,
+   2.0,
+   0.76
+  ],
+  "current_uA_at_1_Hz": 12,
+  "link": "https://www.st.com/resource/en/datasheet/lps22hb.pdf"
+ },
+ "exits_left_open_when_the_60_pct_warning_comes": {
+  "unlucky fans": 0.17,
+  "as printed": 0.17
+ }
+}

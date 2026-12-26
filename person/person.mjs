@@ -1,0 +1,44 @@
+// The light man in a pose: the same sums as rig.py, for the bones of person.glb.  No library needed; made for three.js.
+//   const p = rigPerson(gltf.scene);  const M = p.pose({...WALK.mid_stance});     or in one line: posePerson(gltf.scene, angles)
+// The tables between the marks are written by light.py from rig.py.
+// M.thigh, M.shank, M.foot: 4x4 in rows, metres, z up, the matrices for the groups of the leg (leg coordinates / 1000). M.angles: what was used. toMatrix4(M.thigh, new THREE.Matrix4()) turns one into a matrix of the y-up page.
+export const FING=['thumb','index','middle','ring','little'];
+export const PARENT={pelvis:null,spine:'pelvis',chest:'spine',neck:'chest',head:'neck'};
+for(const s of ['.L','.R']){Object.assign(PARENT,{['clavicle'+s]:'chest',['upperarm'+s]:'clavicle'+s,['forearm'+s]:'upperarm'+s,['forearm_twist'+s]:'forearm'+s,['hand'+s]:'forearm_twist'+s,['thigh'+s]:'pelvis',['shin'+s]:'thigh'+s,['foot'+s]:'shin'+s,['toes'+s]:'foot'+s});for(const f of FING)for(const i of [1,2,3])PARENT[f+i+s]=i>1?f+(i-1)+s:'hand'+s}
+export const WALK=/*WALK*/{"stand":{"stand":"both","shoulder_out_L":8,"shoulder_out_R":8,"elbow_L":14,"elbow_R":14,"ankle_L":0},"mid_stance":{"stand":"R","shoulder_out_L":8,"shoulder_out_R":8,"hip_R":3,"knee_R":3,"ankle_R":4,"hip_L":8,"knee_L":58,"ankle_L":-6,"toes_L":4,"pelvis_side":2,"trunk":2,"shoulder_R":-2,"shoulder_L":2,"elbow_R":16,"elbow_L":20},"heel_strike":{"stand":"both","shoulder_out_L":8,"shoulder_out_R":8,"hip_R":24,"knee_R":3,"ankle_R":0,"hip_L":-16,"knee_L":22,"ankle_L":10,"toes_L":24,"pelvis_turn":5,"trunk_turn":-9,"trunk":3,"shoulder_R":-20,"shoulder_L":18,"elbow_R":14,"elbow_L":30},"push_off":{"stand":"both","shoulder_out_L":8,"shoulder_out_R":8,"hip_R":-18,"knee_R":28,"ankle_R":-6,"hip_L":24,"knee_L":8,"ankle_L":2,"toes_L":8,"pelvis_turn":-5,"trunk_turn":9,"trunk":3,"shoulder_R":22,"shoulder_L":-18,"elbow_R":30,"elbow_L":14},"swing":{"stand":"L","shoulder_out_L":8,"shoulder_out_R":8,"hip_R":20,"knee_R":60,"ankle_R":2,"hip_L":2,"knee_L":6,"ankle_L":5,"pelvis_side":-2,"trunk":3,"shoulder_R":3,"shoulder_L":-2,"elbow_R":22,"elbow_L":16}}/*END*/;
+const SPREAD=/*SPREAD*/{"thumb":24.0,"index":8.0,"middle":2.0,"ring":-5.0,"little":-12.0}/*END*/;
+const TOGETHER=/*TOGETHER*/{"thumb":46.0,"index":36.0,"middle":14.0,"ring":-4.0,"little":-30.0}/*END*/;
+const X=[1,0,0],Y=[0,1,0],Z=[0,0,1],RAD=Math.PI/180,I=[1,0,0,0,1,0,0,0,1];
+const sub=(a,b)=>a.map((v,i)=>v-b[i]),dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],len=a=>Math.sqrt(dot(a,a)),unit=a=>{const l=len(a)+1e-15;return a.map(v=>v/l)};
+const rot=(ax,deg)=>{const [x,y,z]=unit(ax),c=Math.cos(deg*RAD),s=Math.sin(deg*RAD),t=1-c;return[t*x*x+c,t*x*y-s*z,t*x*z+s*y,t*x*y+s*z,t*y*y+c,t*y*z-s*x,t*x*z-s*y,t*y*z+s*x,t*z*z+c]};
+const mul=(a,b)=>{const o=Array(9);for(let i=0;i<3;i++)for(let j=0;j<3;j++)o[i*3+j]=a[i*3]*b[j]+a[i*3+1]*b[3+j]+a[i*3+2]*b[6+j];return o},app=(m,v)=>[0,3,6].map(i=>m[i]*v[0]+m[i+1]*v[1]+m[i+2]*v[2]),R=(...m)=>m.reduce(mul);
+const quat=m=>{const t=m[0]+m[4]+m[8];let q;if(t>0){const s=Math.sqrt(t+1)*2;q=[(m[7]-m[5])/s,(m[2]-m[6])/s,(m[3]-m[1])/s,s/4]}else if(m[0]>m[4]&&m[0]>m[8]){const s=Math.sqrt(1+m[0]-m[4]-m[8])*2;q=[s/4,(m[1]+m[3])/s,(m[2]+m[6])/s,(m[7]-m[5])/s]}else if(m[4]>m[8]){const s=Math.sqrt(1+m[4]-m[0]-m[8])*2;q=[(m[1]+m[3])/s,s/4,(m[5]+m[7])/s,(m[2]-m[6])/s]}else{const s=Math.sqrt(1+m[8]-m[0]-m[4])*2;q=[(m[2]+m[6])/s,(m[5]+m[7])/s,s/4,(m[3]-m[1])/s]}return q};
+const ANGLES=/*ANGLES*/["hip_R","hip_L","hip_out_R","hip_out_L","hip_turn_L","knee_R","knee_L","ankle_R","ankle_L","toes_L","trunk","trunk_side","trunk_turn","pelvis_turn","pelvis_side","pelvis_tilt","head","head_turn","head_side","shoulder_R","shoulder_L","shoulder_out_R","shoulder_out_L","shoulder_turn_R","shoulder_turn_L","elbow_R","elbow_L","palm_R","palm_L","wrist_R","wrist_L","grip_R","grip_L"]/*END*/;
+function constants(H){const C={};for(const [s,sg] of [['.L',1],['.R',-1]]){
+  const up=unit(sub(H['forearm'+s],H['upperarm'+s])),fo=unit(sub(H['hand'+s],H['forearm'+s])),d=unit([.02,sg*.075,-1]),ax=cross(up,d);
+  C['hang'+s]=rot(ax,dot(up,d)>0?Math.asin(len(ax))/RAD:90);C['hinge'+s]=unit(cross(up,fo));C['bent'+s]=Math.acos(dot(up,fo))/RAD;const ac=unit(sub(H['index1'+s],H['little1'+s]));C['fist'+s]=ac;C['flat'+s]=unit(cross(ac,fo));C['fore'+s]=fo}return C}
+function local(a,C){const g=(k,d=0)=>+(a[k]??d),L={};for(const b in PARENT)L[b]=I;for(const k in a)if(!ANGLES.includes(k)&&k!=='root'&&k!=='stand')throw Error('no such joint angle: '+k);
+  L.pelvis=R(rot(Z,g('pelvis_turn')),rot(X,g('pelvis_side')),rot(Y,g('pelvis_tilt')));for(const b of ['spine','chest'])L[b]=R(rot(Z,.5*g('trunk_turn')),rot(X,-.5*g('trunk_side')),rot(Y,.5*g('trunk')));for(const [b,f,h] of [['neck',.4,12],['head',.6,-8]])L[b]=R(rot(Z,f*g('head_turn')),rot(X,-f*g('head_side')),rot(Y,f*g('head')+h));
+  for(const [s,q,sg] of [['.L','_L',1],['.R','_R',-1]]){L['thigh'+s]=R(rot(X,sg*g('hip_out'+q)),rot(Y,-g('hip'+q)),rot(Z,sg>0?g('hip_turn_L'):0));L['shin'+s]=rot(Y,g('knee'+q));L['foot'+s]=rot(Y,-g('ankle'+q));
+    const so=g('shoulder_out'+q),sf=g('shoulder'+q),lift=Math.max(0,so-30)*.3-3;L['clavicle'+s]=R(rot(X,sg*lift),rot(Z,-sg*.08*sf));L['upperarm'+s]=R(rot(X,sg*(so-lift)),rot(Y,-sf),rot(Z,sg*g('shoulder_turn'+q)),C['hang'+s]);
+    L['forearm'+s]=rot(C['hinge'+s],g('elbow'+q,12)-C['bent'+s]);const p=sg*g('palm'+q,22);L['forearm_twist'+s]=rot(C['fore'+s],p*.5);L['hand'+s]=R(rot(C['fore'+s],p*.5),rot(C['fist'+s],-sg*g('wrist'+q,7)));const k=g('grip'+q,.42);
+    const t=Math.min(1,Math.max(0,k/.28));FING.forEach((f,j)=>[[1,62],[2,88],[3,55]].forEach(([i,m])=>{const c=rot(C['fist'+s],-sg*k*[.40,.62,.88,1.04,1.18][j]*m);L[f+i+s]=i===1?R(c,rot(C['flat'+s],SPREAD[f]+t*(TOGETHER[f]-SPREAD[f]))):c}));L['thumb1'+s]=mul(rot(C['fist'+s],sg*19*t),L['thumb1'+s])}
+  L['toes.L']=rot(Y,-g('toes_L'));return L}
+/** root: what holds the loaded file. */
+export function rigPerson(root){
+  const node={};let top=root;root.traverse(o=>{const n=(o.userData&&o.userData.name)||o.name;if(n in PARENT)node[n]=o;if(n==='person')top=o;if(o.isSkinnedMesh)o.frustumCulled=false});for(const b in PARENT)if(!node[b]){const k=b.replace('.','');root.traverse(o=>{if(o.name===k)node[b]=o});if(!node[b])throw Error('person.glb has no bone '+b)}
+  const rest=node.pelvis.userData.rest||(node.pelvis.userData.rest=Object.fromEntries(Object.keys(PARENT).map(b=>[b,node[b].position.toArray()]))),soles=top.userData.soles,lift=top.userData.lift||0,H={};for(const b in PARENT){const p=PARENT[b],r=rest[b];H[b]=p?r.map((v,i)=>v+H[p][i]):r.slice()}for(const b in H){H[b][1]*=-1;H[b][2]+=lift}      // he wears it on his left; the sums are done for the mirror picture (as in rig.py), where R is the side of the machine, and turned over at the end
+  const C=constants(H);
+  const world=(L,move=[0,0,0])=>{const M={};for(const b in PARENT){const h=H[b],q=app(L[b],h),t=sub(h,q),p=M[PARENT[b]];M[b]=p?{r:mul(p.r,L[b]),t:app(p.r,t).map((v,i)=>v+p.t[i])}:{r:L[b],t:t.map((v,i)=>v+move[i])}}return M};
+  const low=(M,k)=>{const f=k==='L'?H['foot.L']:[0,0,0];return Math.min(...soles[k].map(([b,x,y,z])=>app(M[b].r,[x+f[0],y+f[1],z])[2]+M[b].t[2]))};
+  function pose(angles){let a={...angles},st=a.stand,L=local(a,C),M=world(L),move=a.root||[0,0,0];
+    if(!a.root&&st){if(st==='both'){const gap=q=>{const m=world(local(q,C));return low(m,'L')-low(m,'R')};
+        for(const [key,r,n] of [['knee_L',25,26],['pelvis_side',7,15]]){const c=+(a[key]||0),lo=key==='knee_L'?Math.max(0,c-r):c-r,t=Array.from({length:n},(_,i)=>lo+(c+r-lo)*i/(n-1)),g=t.map(v=>gap({...a,[key]:v}));let best=null;for(let i=0;i<n-1;i++)if(g[i]*g[i+1]<=0){const v=t[i]-g[i]*(t[i+1]-t[i])/(g[i+1]-g[i]+1e-15);if(best===null||Math.abs(v-c)<Math.abs(best-c))best=v}
+          if(best!==null){a[key]=best;break}let k=0;g.forEach((v,i)=>{if(Math.abs(v)<Math.abs(g[k]))k=i});a[key]=t[k];if(Math.abs(g[k])<.004)break}
+        L=local(a,C);M=world(L);st='R'}move=[0,0,-low(M,st)];M=world(L,move)}
+    for(const b in PARENT){const [x,y,z,w]=quat(L[b]);node[b].quaternion.set(-x,y,-z,w)}node.pelvis.position.set(...rest.pelvis.map((v,i)=>v+(i===1?-1:1)*move[i]));
+    const m4=({r,t})=>[[r[0],-r[1],r[2],t[0]+r[2]*lift],[-r[3],r[4],-r[5],-t[1]-r[5]*lift],[r[6],-r[7],r[8],t[2]+(r[8]-1)*lift],[0,0,0,1]];const A={};for(const k of ANGLES)A[k]=+(a[k]||0);return{thigh:m4(M['thigh.R']),shank:m4(M['shin.R']),foot:m4(M['foot.R']),angles:A}}
+  return{pose,bones:node,H:Object.fromEntries(Object.entries(H).map(([b,h])=>[b,[h[0],-h[1],h[2]-lift]]))}}
+const KEEP=new WeakMap();export function posePerson(root,angles){if(!KEEP.has(root))KEEP.set(root,rigPerson(root));return KEEP.get(root).pose(angles)}
+/** a matrix of the leg (z up, metres) as a three.js matrix of the page (y up) */
+export function toMatrix4(m,out){return out.set(...m[0],...m[2],...m[1].map(v=>-v),0,0,0,1)}

@@ -1,0 +1,158 @@
+{
+ "solids_of_commit": "6a0df59",
+ "ready": true,
+ "made_from": "f74634b0b088",
+ "person": "63 kg, an hour at 1.25 m/s, the ankle of 24 Dec (helper spring, no series spring)",
+ "cases": {
+  "walking": {
+   "room_C": 30.0,
+   "wind_m_s": 1.25,
+   "expected_inside_air_C": 65.9,
+   "walls": {
+    "knee_motor": {
+     "T_C": 92.2,
+     "W": 2.38,
+     "area_cm2": 176
+    },
+    "ankle_motor": {
+     "T_C": 101.5,
+     "W": 2.43,
+     "area_cm2": 124
+    },
+    "frame": {
+     "T_C": 77.1,
+     "W": 20.43,
+     "area_cm2": 394
+    },
+    "frame_inside": {
+     "T_C": 77.1,
+     "W": 1.71,
+     "area_cm2": 493
+    },
+    "shin_lower": {
+     "T_C": 40.0,
+     "W": null
+    },
+    "shin_upper": {
+     "T_C": 40.0,
+     "W": null
+    },
+    "calf_lower": {
+     "T_C": 45.8,
+     "W": null
+    },
+    "calf_upper": {
+     "T_C": 45.8,
+     "W": null
+    },
+    "brow": {
+     "T_C": 40.0,
+     "W": null
+    },
+    "shin_lower_inside": {
+     "T_C": 40.0,
+     "W": null
+    },
+    "shin_upper_inside": {
+     "T_C": 40.0,
+     "W": null
+    },
+    "calf_lower_inside": {
+     "T_C": 45.8,
+     "W": null
+    },
+    "calf_upper_inside": {
+     "T_C": 45.8,
+     "W": null
+    },
+    "brow_inside": {
+     "T_C": 40.0,
+     "W": null
+    },
+    "battery": {
+     "T_C": 46.2,
+     "W": -1.77
+    },
+    "drive_boards": {
+     "T_C": 82.6,
+     "W": 0.8
+    }
+   }
+  },
+  "still": {
+   "room_C": 30.0,
+   "wind_m_s": 0.0,
+   "expected_inside_air_C": 65.9,
+   "walls": {
+    "knee_motor": {
+     "T_C": 92.2,
+     "W": 2.38,
+     "area_cm2": 176
+    },
+    "ankle_motor": {
+     "T_C": 101.5,
+     "W": 2.43,
+     "area_cm2": 124
+    },
+    "frame": {
+     "T_C": 77.1,
+     "W": 17.9,
+     "area_cm2": 394
+    },
+    "frame_inside": {
+     "T_C": 77.1,
+     "W": 1.71,
+     "area_cm2": 493
+    },
+    "shin_lower": {
+     "T_C": 40.0,
+     "W": null
+    },
+    "shin_upper": {
+     "T_C": 40.0,
+     "W": null
+    },
+    "calf_lower": {
+     "T_C": 45.8,
+     "W": null
+    },
+    "calf_upper": {
+     "T_C": 45.8,
+     "W": null
+    },
+    "brow": {
+     "T_C": 40.0,
+     "W": null
+    },
+    "shin_lower_inside": {
+     "T_C": 40.0,
+     "W": null
+    },
+    "shin_upper_inside": {
+     "T_C": 40.0,
+     "W": null
+    },
+    "calf_lower_inside": {
+     "T_C": 45.8,
+     "W": null
+    },
+    "calf_upper_inside": {
+     "T_C": 45.8,
+     "W": null
+    },
+    "brow_inside": {
+     "T_C": 40.0,
+     "W": null
+    },
+    "battery": {
+     "T_C": 46.2,
+     "W": -1.77
+    },
+    "drive_boards": {
+     "T_C": 82.6,
+     "W": 0.8
+    }
+   }
+  }
+ }
+}

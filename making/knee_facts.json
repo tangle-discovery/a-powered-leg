@@ -1,0 +1,147 @@
+{
+ "about": "Facts of the knee and the socket for the page. Nothing here has been built or measured by us.",
+ "bearing": {
+  "name": "SKF 61904-2RS1, 20 x 37 x 9",
+  "facts": [
+   {
+    "text": "It may carry 3.65 kN standing still and is rated 6.37 kN rolling. Factor f0 = 15.",
+    "from": "published",
+    "link": "https://www.skf.com/binaries/pub12/Images/0901d196802809de-Rolling-bearings---17000_1-EN_tcm_12-121486.pdf",
+    "note": "table 1.1"
+   },
+   {
+    "text": "We draw 11 balls of 4.76 mm. The maker prints neither: the rating fits 10.7 balls of that size, and 11 is also the most that can be filled.",
+    "from": "computed",
+    "link": "",
+    "note": "python making/knee_bearing.py; the ball size is assumed"
+   },
+   {
+    "text": "A ball bearing is never full. The inner ring is pushed to one side, and the balls go in through the gap on the other. Here 18 balls would fill the circle, but only 11 fit through that gap. The cage then spreads them out.",
+    "from": "computed",
+    "link": "",
+    "note": "python making/knee_bearing.py"
+   },
+   {
+    "text": "Bearings that hold more balls exist: both rings then have a slot cut in them to put the balls through.",
+    "from": "published",
+    "link": "https://www.skf.com/binaries/pub12/Images/0901d196802809de-Rolling-bearings---17000_1-EN_tcm_12-121486.pdf",
+    "note": "single row deep groove ball bearings with filling slots"
+   }
+  ],
+  "load": [
+   {
+    "case": "level walking 1.25 m/s, 100 kg: 56 Nm at 20 deg",
+    "on_the_worse_bearing_N": 425,
+    "static_safety": 8.58
+   },
+   {
+    "case": "stairs up, 100 kg: 122 Nm at 60 deg",
+    "on_the_worse_bearing_N": 922,
+    "static_safety": 3.96
+   },
+   {
+    "case": "stumble: 210 Nm at 32 deg",
+    "on_the_worse_bearing_N": 1771,
+    "static_safety": 2.06
+   },
+   {
+    "case": "ISO 10328 line I, each step, 1380 N, knee on its stop",
+    "on_the_worse_bearing_N": 1036,
+    "static_safety": 3.52
+   },
+   {
+    "case": "ISO 10328 line I, proof, 2240 N, on its stop",
+    "on_the_worse_bearing_N": 1682,
+    "static_safety": 2.17
+   },
+   {
+    "case": "ISO 10328 line II, proof, 2013 N, on its stop",
+    "on_the_worse_bearing_N": 1803,
+    "static_safety": 2.02
+   },
+   {
+    "case": "ISO 10328 line I, once, 4480 N, on its stop",
+    "on_the_worse_bearing_N": 3364,
+    "static_safety": 1.09
+   },
+   {
+    "case": "ISO 10328 line II, once, 4025 N, on its stop",
+    "on_the_worse_bearing_N": 3605,
+    "static_safety": 1.01
+   }
+  ],
+  "verdict": "In steps, on stairs, in the assumed stumble and at the proof load of the strength test (ISO 10328) the bearing stays at 2 or more; the catalogue asks for 1 when peaks are possible and small dents are accepted. At the single overload of that test it just passes: 1.09 and 1.01. That is a pass by a hair and rests on hand sums. If it fails there, the raceways get dents and the bearing is dented and changed.",
+  "stop": {
+   "text": "The hard stop pushes with up to 7.7 kN once in a life. It stands 37.5 mm from the knee axis; farther out it would push less, but the third leaf of the shroud passes 42.5 mm from the axis.",
+   "from": "computed",
+   "link": "",
+   "note": "python making/knee_bearing.py; button by hand: 7683 N on a 6 mm seat is 272 MPa in the aluminium, 541 MPa in the shank of the M5 screw"
+  },
+  "table": {
+   "text": "Static safety of ball bearings that move seldom, dents accepted: 0.4 when the load is well known, 1 or more when peaks are possible.",
+   "from": "published",
+   "link": "https://www.skf.com/binaries/pub12/Images/0901d196802809de-Rolling-bearings---17000_1-EN_tcm_12-121486.pdf",
+   "note": "table 7"
+  }
+ },
+ "bend": {
+  "target_deg": 120,
+  "floor_deg": 115,
+  "facts": [
+   {
+    "text": "Sitting on a chair takes about 90 degrees; a low seat or a car more, perhaps 100 to 110.",
+    "from": "assumed",
+    "link": "",
+    "note": "no source opened that measured it"
+   },
+   {
+    "text": "Kneeling upright on the work, thigh standing straight up, takes about 90 degrees.",
+    "from": "assumed",
+    "link": "",
+    "note": "geometry: shin on the floor, thigh upright"
+   },
+   {
+    "text": "Kneeling back on the heels took 130 to 133 degrees, squatting 127 to 131, sitting cross-legged 106, on average.",
+    "from": "published",
+    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11752875/",
+    "note": "spread about 14 to 15 degrees between people for squatting"
+   },
+   {
+    "text": "Another group squatted to 157 degrees with the heels up.",
+    "from": "published",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/16514664/",
+    "note": "30 people, average 48 years; abstract only"
+   },
+   {
+    "text": "One man's artificial leg bent to 140 degrees, and that was not enough for him to kneel and work in tight spaces. A second joint gave him 170.",
+    "from": "published",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/10414774/",
+    "note": "one case, 1999; abstract only"
+   }
+  ],
+  "allows": "With 115 to 120 degrees a carpenter can sit, drive, climb, and kneel upright on one or both knees.",
+  "not_allowed": "He cannot sit back on his heels, nor squat right down. For low work he kneels upright and bends at the hip, or sits on a low box."
+ },
+ "length": {
+  "facts": [
+   {
+    "text": "The length of the leg is fixed when the anchor is set on the cast. Nothing can be shortened later, so both shoes are measured before.",
+    "from": "computed",
+    "link": "",
+    "note": "step socket.012"
+   },
+   {
+    "text": "This knee fits only a stump that ends at least 167 mm above the knee axis.",
+    "from": "computed",
+    "link": "",
+    "note": "read from the solids"
+   },
+   {
+    "text": "The leg is set for its own sole beside a sound foot in a work boot. A boot over this foot makes it 23 mm longer. It would need a new socket with the anchor 23 mm nearer the stump: 0.7 mm is left on paper; not drawn, not tested.",
+    "from": "computed",
+    "link": "",
+    "note": "23 mm from the owner of the foot"
+   }
+  ]
+ }
+}

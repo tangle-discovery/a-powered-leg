@@ -1,0 +1,32 @@
+{
+ "solids_of": "6a0df59",
+ "name": "Share of the push he asks for on stairs that the knee still gives after that hour",
+ "unit": "%",
+ "80 kg, 1 min of climbing": {
+  "theirs": 100,
+  "low": 100,
+  "high": 100,
+  "cold_motor_would_reach": 100
+ },
+ "80 kg, 10 min of climbing": {
+  "theirs": 100,
+  "low": 97,
+  "high": 100,
+  "cold_motor_would_reach": 100
+ },
+ "100 kg, 1 min of climbing": {
+  "theirs": 94,
+  "low": 65,
+  "high": 100,
+  "cold_motor_would_reach": 100
+ },
+ "100 kg, 10 min of climbing": {
+  "theirs": 70,
+  "low": 49,
+  "high": 85,
+  "cold_motor_would_reach": 100
+ },
+ "asked_Nm_per_kg": 1.22,
+ "after": "an hour on the level at 30 C in long trousers",
+ "would_worry_me_percent": 20
+}

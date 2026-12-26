@@ -1,0 +1,856 @@
+{
+ "rule": "less current takes away push and lift, never support; from driven to passive only with the foot unloaded or both feet standing",
+ "states": {
+  "1 normal": "full push and lift",
+  "2 warned": "buzz and light: 'rest soon'. Push at the toe and lift on stairs fall with the current limit; the knee still holds at every angle",
+  "3 passive in stance": "motor windings shorted: the knee gives way slowly and damped, one sinks onto the chair or down the step; no push",
+  "4 passive in swing": "motor open, the leg swings by itself; one walks slower and lifts the hip",
+  "5 locked": "brake closed: a stiff leg, one stands, holds on and rests",
+  "6 dropped": "supply lost: the brake closes by its springs",
+  "7 knee check asked for": "stands beside the others and changes none: after a hard fall on the bent knee, light and buzz at each switch-on until somebody has confirmed the check"
+ },
+ "rules": [
+  {
+   "what": "motor's copper, sensor in the winding, C",
+   "warn": 100,
+   "current_falls": [
+    105.0,
+    125.0
+   ],
+   "cuts": "that motor's own current, knee or ankle; spring and brake keep holding",
+   "go_passive": null,
+   "lock": null,
+   "back": 95,
+   "source": "analysis/leg2/heat.py FADE; the motor's sheet allows the stator 125 (published); warn and back are ours, assumed"
+  },
+  {
+   "what": "hottest cell, bead behind the lower middle cell, C",
+   "warn": 50,
+   "current_falls": [
+    55,
+    60.0
+   ],
+   "go_passive": 57,
+   "lock": 60,
+   "back": 50,
+   "source": "sums' owner, 24 Dec: warn 50, fall 55 to 60; the change at 57 is ours, so that the leg is passive before the current no longer holds"
+  },
+  {
+   "what": "drive board's own thermistor, C",
+   "warn": 64,
+   "current_falls": [
+    68.0,
+    75.0
+   ],
+   "go_passive": 68,
+   "lock": 72,
+   "back": 60,
+   "source": "analysis/leg2/shin_field.py; 75 is the maker's fault limit, where he opens the windings"
+  },
+  {
+   "what": "side frame, ring lug, C",
+   "warn": 72,
+   "current_falls": [
+    74.0,
+    77.0
+   ],
+   "cuts": "ankle motor's current only, never the knee",
+   "go_passive": null,
+   "lock": null,
+   "back": 60,
+   "source": "analysis/leg2/touch_rule.json: keeps the guard's warmest place at 60 C or under in level walking, rooms up to 30 C; computed, its air is provisional. Fans start 60, full 72 from the sums' owner"
+  },
+  {
+   "what": "fans",
+   "start": {
+    "boards": 64,
+    "frame": 60
+   },
+   "full": {
+    "boards": 68,
+    "frame": 72
+   },
+   "stop": {
+    "boards": 58,
+    "frame": 54
+   },
+   "least_min": 2,
+   "one_dead": "other fan full, warn: flat goes on, stairs about 1.3 floors",
+   "both_dead": "warn at once; passive at the next step with the foot unloaded; lock as soon as both feet stand",
+   "source": "sums' owner; onelayout.py"
+  }
+ ],
+ "broken_sensor": "a sensor that reads outside -20 to 120 C, jumps by more than 10 K in a second, or does not follow its neighbour by 15 K: treated as hot. Warned at once, passive at the next standing",
+ "cables": [
+  {
+   "cable": "thigh cable and ankle cable of the load cells, one wire open or two touching",
+   "notices": "proposal: 1 megaohm from one signal wire to the supply and from the other to ground; an open wire drives the reading to its end stop. Two touching signal wires read exactly zero, which a walking leg never does for a whole stride. Checked at every reading, not only at the start",
+   "within_ms": "open wire 5; two touching: one stride, unless the ankle's motor current and the knee angle disagree earlier",
+   "then": "the foot counts as loaded: the knee does not swing free by the load cell alone; warned, and passive at the next standing",
+   "status": "proposal; no amplifier is chosen or drawn as a named part"
+  },
+  {
+   "cable": "motor encoder, knee or ankle",
+   "notices": "the drive stage itself: its software takes a source as dead after servo setting timeout_s, 0.2 s as delivered, then faults (42, theta invalid) and opens the windings. Read in the maker's source, commit 5d9c669. To be set to 0.01 s, untried",
+   "within_ms": "200 as delivered, 10 as proposed; frozen data with a good check sum is seen only by comparing with the joint's own sensor, 20",
+   "then": "windings open. With the foot loaded the brake is let go of its current and closes in 20 to 50 ms (assumed); with the foot in the air the knee stays free, and the brake closes only when both feet stand. What a brake that falls in mid swing does is being tried on the walker, no result yet. Ankle: runs free against its helper spring; no push",
+   "status": "proposal"
+  },
+  {
+   "cable": "joint angle sensor, knee or ankle",
+   "notices": "check sum or no answer; and the motor's angle times the gear must agree with it within 3 degrees",
+   "within_ms": "5 to 20",
+   "then": "the motor's own angle takes over to the end of the step, warned, passive at the next standing",
+   "status": "proposal"
+  },
+  {
+   "cable": "one motor phase open",
+   "notices": "the stage does not name this fault. The current asked for does not flow, torque ripples; the main board sees joint and motor lag",
+   "within_ms": "open: 50 is a guess",
+   "then": "stage stopped by the main board. With the foot loaded the brake is let go of its current and closes in 20 to 50 ms (assumed); with the foot in the air the knee stays free, and the brake closes only when both feet stand. What a brake that falls in mid swing does is being tried on the walker, no result yet.",
+   "status": "open"
+  },
+  {
+   "cable": "two motor phases touching",
+   "notices": "the stage's gate driver sees too much current and faults (33)",
+   "within_ms": "under 1, from general knowledge of such drivers, setting not checked",
+   "then": "that stage opens its windings, but the short itself still brakes the motor in jerks as it is turned; the joint drags, it does not hold. With the foot loaded the brake is let go of its current and closes in 20 to 50 ms (assumed); with the foot in the air the knee stays free, and the brake closes only when both feet stand. What a brake that falls in mid swing does is being tried on the walker, no result yet.",
+   "status": "proposal"
+  },
+  {
+   "cable": "brake lead open",
+   "notices": "the coil's current is measured: none flows though it is switched on",
+   "within_ms": "closes in 20 to 50 (assumed), seen in 5",
+   "then": "without current the brake is CLOSED: the knee is stiff at the angle it has. In stance good, in swing a stiff leg in the air: he may stumble. Nothing in the control can open it",
+   "status": "decided by the drawing; what the stumble does is open"
+  },
+  {
+   "cable": "battery wires to one stage open",
+   "notices": "the stage goes silent on the bus or reports low voltage",
+   "within_ms": "10 to 20",
+   "then": "its transistors have no supply, windings open. The main board still lives if its own branch is whole. With the foot loaded the brake is let go of its current and closes in 20 to 50 ms (assumed); with the foot in the air the knee stays free, and the brake closes only when both feet stand. What a brake that falls in mid swing does is being tried on the walker, no result yet.",
+   "status": "proposal"
+  },
+  {
+   "cable": "bus cable (CAN) to a stage open",
+   "notices": "both ends: the stage hears nothing, the main board gets no answer",
+   "within_ms": "main board 10; stage its own watchdog, to be set to 20",
+   "then": "the stage shorts its windings by itself (timeout mode 15): the joint moves slowly and damped. With the foot loaded the brake is let go of its current and closes in 20 to 50 ms (assumed); with the foot in the air the knee stays free, and the brake closes only when both feet stand. What a brake that falls in mid swing does is being tried on the walker, no result yet.",
+   "status": "decided for the short; times proposed"
+  }
+ ],
+ "hot_cell": [
+  {
+   "at_C": 50,
+   "state": "2 warned",
+   "wearer_feels": "buzz twice, light orange; nothing else changes"
+  },
+  {
+   "at_C": 55,
+   "state": "2 warned",
+   "wearer_feels": "push at the toe and lift on stairs begin to fade, a third is gone by 57; holding is as before"
+  },
+  {
+   "at_C": 57,
+   "state": "3 and 4, at the next step with the foot unloaded or when both feet stand",
+   "wearer_feels": "push and lift are gone, the knee sinks damped when loaded bent; walking is slow"
+  },
+  {
+   "at_C": 60,
+   "state": "5, only when both feet stand still; the motors' current is nothing by then",
+   "wearer_feels": "the knee stands stiff; sit down, change the pack or wait"
+  },
+  {
+   "at_C": "below 50, standing",
+   "state": "1 normal",
+   "wearer_feels": "buzz once; full push again"
+  }
+ ],
+ "precharge": {
+  "capacity_uF": 1308,
+  "without_A": 420,
+  "with_ohm": 74.0,
+  "first_A": 0.57,
+  "to_1_pct_ms": 445,
+  "energy_J": 1.15,
+  "short_W": 23.8,
+  "rule": "the pack switches its main transistors on only when the leg's side has passed 85 % within 0.6 s; the leg's own parts draw some 60 mA meanwhile. If it is not over 20 % after 0.1 s, a short is there and it stops at once; after three tries it stays off",
+  "part": "24 ohm and a self-limiting resistor (PTC) of 50 ohm, 60 V, 5 mm disc, Vishay PTCCL05H940, with a small transistor on the pack's board",
+  "link": "https://www.vishay.com/docs/29085/ptccl30v60vseries.pdf",
+  "sheet": "50 ohm +-20 %, 60 V, holds 94 mA, trips at 145 mA, at most 0.8 A, 22 mA left when tripped, all at 25 C: published. In a pack of 58 C it holds less: check against the 60 mA",
+  "why_not_a_fusible_resistor": "Vishay NFR25H opens without fire, but only from 6 W up, and its sheet allows about 4 W for our pulse of some 30 ms: small enough for the pulse and safe in a short did not go together (https://www.vishay.com/docs/28737/nfr25.pdf)",
+  "note": "capacitors: two of 560 uF, and each drive's ceramics at half their printed value (assumed)"
+ },
+ "precharge_faults": [
+  {
+   "case": "pack pulled out while walking",
+   "then": "Nobody can pull it while walking: trouser, hooked cover and two latches stand before it. That is the whole answer, for without supply the closing of the brake cannot wait. If it happened: state 6, supply gone. The capacitors keep the computer alive about 0.1 s at rest, 2 ms under full push (computed, 1.15 J). The brake closes by its springs in 20 to 50 ms (assumed); in mid swing that means a stiff leg in the air."
+  },
+  {
+   "case": "precharge transistor sticks open",
+   "then": "the leg's side never fills: the pack stays off, after three tries it blinks. Safe, the leg does not start"
+  },
+  {
+   "case": "precharge transistor sticks closed",
+   "then": "the pack cannot switch off wholly: the small path stays open. The leg works; its computer stays awake on the hook and empties the pack slowly. With a short in the leg the self-limiting resistor warms and leaves 22 mA, about 1 W, without flame. The pack sees current while it is off and says so at the next press of the button"
+  }
+ ],
+ "pack_latch": {
+  "load_N": 180.0,
+  "why": "30 g on 0.62 kg, assumed",
+  "one_latch_alone": {
+   "pressure_tooth_on_keeper_MPa": 82,
+   "shear_through_tooth_MPa": 21,
+   "rail_screws_each_N": 90,
+   "pressure_of_two_M2_in_the_case_MPa": 20,
+   "pin_N": "nearly nothing: the lever leans on the rail's end"
+  },
+  "limits_MPa": {
+   "aluminium_6082_T6_yield": "about 250, handbook value, not opened",
+   "glass_filled_nylon": "about 100 pressed, moist less; assumed"
+  },
+  "says": "one latch holds the pack. Weakest are the two small screws of the rail in the nylon. Without both latches the cover still stands 0.3 mm in front of the pack, held by its hook and eight magnets: enough on stairs, not in a fall",
+  "shown": "two clicks; an orange mark on the pack's top shows while an arm stands open. Seen only with the cover off",
+  "leg_knows": "nothing: no switch at the latch. It feels only that the pack's contacts are there; they overlap 5 mm. Open: a small switch, or a second mark on the cover"
+ },
+ "buzzer": "one coin vibration motor (8 x 2.7) behind the main board on the tray and one beeper on the board, both on the main board's own 5 V, so they work with a dead stage; the pack keeps its last 3 % for them and for standing still. Both are common sizes, no part chosen; whether the wearer feels the motor through frame and socket is unknown",
+ "seated": {
+  "status": "a decision on paper: nothing of it was tried",
+  "state": "seated and unloaded",
+  "enters": "knee bent more than 60 degrees by its own angle sensor and less than 50 N on the load cell for 2 s, both assumed",
+  "rest": "after 30 s without movement the brake closes; it needs no current shut. Not after 10, as first written: some 160 closings in eight hours instead of 320. The springs no longer ask for it: by the drives' owner's sum (brakeparts.py) they stand 1.5 times for closings without number, by textbook limits from memory. The brake has six pairs of springs, one in the other. One inner spring gone leaves 3.17 Nm, the stumble of 130 kg; one outer 2.91 Nm, 119 kg; a whole pair 2.76 Nm, 113 kg; two pairs 2.21 Nm, 91 kg. The test at switch-on passes these up to 118, 108, 103 and 82 kg and does not see them below that. The test asks 1.1 times this wearer's stumble, so a brake too weak for him does not pass the next switch-on, however many are broken. A second eye: whenever the brake opens, seated, the current is let up as a ramp and the board notes where the plate jumps. Computed (brakespring.py): with a slow ramp of 20 A per second held by the switch it jumps at 6.1 A with all springs, at 5.9 with one inner gone, 5.7 with one outer, 5.6 with a pair, all at 20 C; at 0 C all springs give 6.2 A and at 60 C 5.9. The pack's voltage does not matter as long as the switch holds the ramp; with the pack put straight on the coil nothing can be told. So temperature alone leaves 0.11 A between whole and one outer spring gone, and hides one inner spring altogether. The value alone does not tell: a gap set 0.02 mm wider or narrower moves it by 0.3 A, and 0.034 mm of wear hides a missing pair. Only the drop against this leg's own last openings tells, and only when corrected for the coil's warmth, which its resistance gives: without that, an outer spring that breaks in a cold night drops by 0.1 A only, under the limit. A sudden corrected drop of more than 0.3 A asks for service, and the weight test is made at once: that finds an outer spring (0.38 A), not an inner one (0.14 A). A brake with a broken spring from its first day is not seen so; that is left to the test at switch-on, with the limits above. Not measured on any brake. While walking the brake is held open and nothing is seen, so a spring that breaks in a walk is found when he next sits down and stands up. Not covered: a stumble before that, a lining that is hot and slipping, and the plate tilting under five uneven springs (not computed)",
+  "opens": {
+   "by_moving": "the load cell's moment about the knee changes by 3 Nm within 0.3 s, about 10 N at the foot; the change counts, not the value, because the hanging shank alone gives several Nm",
+   "by_key": "one press of the key",
+   "never": "while the cell feels more than 50 N along the shank or the knee is less than 60 degrees bent, whatever else is asked, the key included. So weight on the foot does not open it as long as the cell tells the truth",
+   "feel": "a light push against a stiff knee, then it is free: about 0.1 s to be sure, some tens of ms for the coil, 0.15 to 0.2 s in all, assumed"
+  },
+  "closes": "more than 50 N along the shank, or the shin's motion sensor feels rising: coil off; 12 to 24 ms computed by the drives' owner, count with 50, nothing measured; then the stage takes over",
+  "Wh_for_8_h": {
+   "so": 12.0,
+   "always_open": 26.5,
+   "how": "twenty openings an hour assumed, two seconds of moving and thirty at rest before the brake closes; thirty and not ten because the brake's springs have little margin over ten years"
+  },
+  "coil": {
+   "W_at_the_pack": 2.2,
+   "A": 2.1,
+   "why": "cannot be cut further: the springs push 392 N, 2.1 A hold 457 N at the 0.05 mm gap a brass shim sets, but only 375 N at 0.10, too little (computed for air; the drives' owner)"
+  },
+  "pull_in": {
+   "A": 8,
+   "ms": {
+    "new lining": 13,
+    "0.10 mm worn": 22,
+    "from 0.13 mm": "no longer opens"
+   },
+   "gives_up_after_ms": 100,
+   "then": "the leg says: brake does not open",
+   "coil_W": 24,
+   "from_pack_A": 0.8,
+   "why": "by the drives' owner's sum for air only (analysis/leg2/shorted.py); the coil sits behind the switch Q1 on the pack's voltage, pulsed, so the pack gives less than one ampere",
+   "Q1": {
+    "could_be": "Vishay SiR882ADP, 100 V, 11.5 mOhm at most with 4.5 V on its gate, 17.6 A on a board in air at 25 C (for 10 s), 13.9 at 70 C, in the 5 x 6 package that is drawn",
+    "link": "https://www.vishay.com/docs/63367/sir882adp.pdf",
+    "at_8_A_W": 0.7,
+    "sum": "8 A squared times 11.5 mOhm: under a watt for tens of ms, so the switch is not the narrow place"
+   },
+   "open": "its diode, which must let the coil discharge against some 60 V (16 ms instead of 24 to close), the 2-way plug and the brake's two wires must bear 8 A for tens of ms, twenty times an hour: no part chosen for them, nothing tested; the 8 A hang on the gap the drives' owner sets"
+  },
+  "second_guard": {
+   "why": "one broken sensor must not be able to open the brake under a weight",
+   "all_needed": [
+    "the push: the socket's load cell sees its moment about the knee change by 3 Nm, or the key is pressed",
+    "no weight: the same cell's four arms, each with its own amplifier, add up to less than 50 N, and the two pairs of opposite arms tell the same weight within 30 N. Whatever pushes or bends the cell, both pairs must agree; one broken arm, gauge or amplifier breaks that",
+    "no load at the foot: the ankle's own load cell, another cell on another cable, reads the ankle's torque below 5 Nm and steady",
+    "the shin's motion sensor sees no movement upwards or forwards in the last 0.3 s, and the knee's angle sensor says more than 60 degrees",
+    "the knee's drive has answered within the last 10 ms and carries no fault"
+   ],
+   "numbers": "all assumed, to be set on a dummy",
+   "while_opening": "while the brake is open past 60 degrees the knee's motor stays awake without force. If the knee bends faster than 20 degrees a second without the 3 Nm push in that direction, or any reading above fails, the motor brakes at once and holds the speed at 20 degrees a second, and the coil is switched off. At 42 A the motor holds at the knee 148 Nm at 60 degrees, 120 at 90 and 80 at 107, and warms by 8.5 degrees a second: five seconds, no more; at 72 A half as much again for a tenth (drives' owner, computed, without friction). Rising from a chair asks about 0.98 Nm for each kg (half the weight on an arm of 0.2 m at every angle, by hand). So up to about 65 kg the wearer sinks slowly at every angle to the hard end at 112 degrees, where the motor still gives some 65 Nm by the crank's arm; up to 80 kg to 107 degrees; heavier ones sink faster there. The brake needs only some 50 ms of this; what the transistors stand beyond a few tenths of a second with the motor nearly still is not computed. So a wrong opening is a slow sinking until the brake holds, not a drop"
+  },
+  "zero_in_every_swing": {
+   "does": "in the middle of every swing the foot is in the air: the cell must then read the hanging weight of the leg below it, corrected by the motion sensor. Each arm is compared with its own mean of the last 50 strides and with its figure from the last service",
+   "corrects": "slow drift, by at most 10 N a minute and 50 N in all",
+   "refuses": "a jump of more than 30 N between two swings, a pair of arms that disagrees, or more than 50 N away from the service figure: the cell is not believed, the brake no longer opens when seated, the leg warns and asks for service",
+   "cannot": "while he sits or stands no swing comes. After 30 minutes without one the brake opens on the key only, and the other guards still count",
+   "status": "on paper, numbers assumed"
+  },
+  "which_failures_remain": {
+   "one arm, gauge, amplifier or wire of the socket's cell": "caught by the two pairs; the brake stays shut",
+   "the cell stuck, at zero or anywhere": "gives no push either; stays shut. With the key it would need the ankle's cell and the motion sensor to be wrong too",
+   "all four arms drift together, by heat for instance, more than 50 N since the last swing": "not seen by the pairs. If the weight stands straight over the ankle its cell reads little too. Then a push of 3 Nm opens the brake under load: he sinks at 20 degrees a second for up to 50 ms and the brake holds again. This one remains",
+   "the motor's drive fails in the very moment the brake is open under a wrong reading": "two faults at once: he drops until the brake shuts, 50 ms counted",
+   "knee's angle sensor wrong by more than 30 degrees": "the 60 degree rule fails, the other guards stay; the motor's own angle sensor disagrees and stops it"
+  },
+  "danger": "without any fault: he throws his weight on the leg while the brake is open. The coil goes off at 50 N; until the brake holds, 50 ms counted, the motor limits the speed"
+ },
+ "lever": {
+  "today": "dead pack and lever pulled: brake lifted, windings open, the knee is free. Write on leg and leaflet: sit on the sound leg first, then pull",
+  "proposal": "a sprung contact at the lever that joins the knee motor's three wires; the lever opens a small switch within its first 0.5 mm of cable, some 4 of its 52 degrees, on which the main board stops the stage, the second makes the contact",
+  "room": "a box 10 x 8 x 5 fits behind the lever at (1.7, 40.1, 453), but only 0.5 mm from the thigh cable, and the way for three motor wires up there is unchecked",
+  "magnets": "56 A at 100 C leave 0.38 T in the magnets, loss begins near 0.12 T (drives' owner, flat field, grade assumed)",
+  "computed": {
+   "short_circuit_A": 56,
+   "below_the_stages_short_peak_A": 73,
+   "drag_at_30_deg_s_Nm": 41,
+   "most_drag_Nm": 58
+  },
+  "verdict": "it slows, it does not let him down safely: with half of 80 kg on the leg and the thigh leaning 20 degrees the knee already asks about 55 Nm, and past the peak at some 85 degrees a second the drag falls again and the knee runs away. So the sentence 'sit on the sound leg first' stays, with or without the contact",
+  "powered": "lever pulled while the leg drives: if the switch fails, the stage sees a short, faults in under a millisecond (from general knowledge, setting not checked) and lets go; the windings are shorted all the same",
+  "stuck": "contact welded shut: the start test finds it, the leg refuses to walk. Contact worn: as today",
+  "status": "NOT DONE: the loom's owner has no proven way for three more motor wires from the drive's right side to the lever on the left, so with a dead pack the pulled lever leaves the knee free. The sentence on the leg stands alone"
+ },
+ "stage_hot": {
+  "rule": "the main board decides from its OWN sensor on each stage, before the stage's own 68 and 75 C, and does not need the stage's answer: foot loaded, brake closed; foot in the air, stage's supply cut only when both feet stand",
+  "sensor": "one 10 kohm bead in a ring lug under a corner screw of each stage (boards/stage_lug), two wires to the main board",
+  "estimate": "stage = lug + 3.1 K/W times the loss of the current ordered",
+  "limits_of_the_estimate_C": {
+   "rest_soon": 63,
+   "to_passive": 70
+  },
+  "numbers": "the lug lies on the corner of the board, joined to the plate by its screw, and is taken to be as cool as the plate; at 8 W the stage's own sensor reads some 25 K more, so the lug alone says little and the ordered current must be counted in. Between 68 and 75 the stage gives less current by itself. An earlier line here said 5 K: wrong. Measure on the first boards"
+ },
+ "brake_test": {
+  "when": "at every switch-on, seated or the foot unloaded",
+  "does": "the motor pushes against the shut brake, both ways: the current climbs in 0.1 s to 0.0268 Nm at the motor for each kg of the wearer (75 kg 2.0, 100 kg 2.7: 1.1 times what a stumble asks) and is cut at once when the motor's own angle sensor has turned 15 degrees, about 0.2 degrees at the knee",
+  "numbers": "from the drives' owner, analysis/leg2/braketest.py, computed: a new brake holds 3.3 Nm, 1.24 times the test at 100 kg; one with grease on its lining about 0.76; one held half open 1.66 and would pass a test at 1.5. If it slips, 2.7 Nm would be some 190 Nm at a free foot, therefore the cut by angle and not by time. 72 A at 100 kg heat the transistors from 60 to about 87 C inside, allowed for 0.1 s. The motor's maker gives torque only up to 1.75 Nm: measure the first motor",
+  "play": "hexagon, key and armature give 3.9 degrees at the motor's shaft, computed: 15 tell slip from play",
+  "fails": "the 15 degrees are reached: buzz three times, red light, the leg does not walk",
+  "also": "it finds a forgotten lever, a welded contact, an open phase"
+ },
+ "knee_service": {
+  "state": "7 knee check asked for: stands beside any other state and changes none of them",
+  "why": "a hard fall on the bent knee can press dents of some 0.002 mm into the knee's bearings. The leg cannot feel them afterwards (under 0.1 Nm beside 56 in a step, knee's owner), so it must notice the fall",
+  "noticed_when": {
+   "all_within_ms": 100,
+   "position": "shin within 30 degrees of level, by the motion sensors' sense of gravity just before, and the knee bent beyond 70 degrees by its own angle sensor: no step, stair or chair brings both. Assumed",
+   "speed": "the shin tips forward about the toes at 51 degrees a second or more when it is stopped: that is 0.4 m/s at the knee, 450 above the toes. The motion sensor U2 on the knee node's board reads it; U4 on the main board must agree within a third, and so must the speed added up from the lightness of falling",
+   "blow": "right after it a jolt of 8 g or more. The jolt only marks the moment. Its height says nothing: a hard shank on a hard floor stops with some 74 g for a millisecond (computed), more than such a sensor can show (16 g, assumed)",
+   "load_cell": "only noted beside it, never asked for: it sits above the knee and misses what runs from the shin over the stop into the thigh's end",
+   "number_from": "computed in analysis/leg2/knee_fall.py in two ways, for 100 kg. From published drops on donors' knees the worse bearing reaches its limit at 0.46 m/s. For our own hard leg with the flesh of the stump behind it: 0.7 m/s, 0.52 if everything is stiff; 10 kN/mm from socket to floor, tried from 3 to 20, is assumed. The limit sits under all three. Real falls reach 0.8; a drop of 8 mm gives 0.4",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6637232/"
+  },
+  "wearer_gets": {
+   "at_once": "nothing while he lies or gets up; the first time the foot stands loaded for 2 s again: one long buzz and one beep",
+   "then": "the light blinks orange, slowly, for the first minute after each switch-on, with one long buzz. No daily nagging beyond that",
+   "says": "on the leaflet and on the page: 'after a fall: have the knee looked at, within a week'. The week is assumed",
+   "until": "until somebody confirms the check. The mark, the count of strides and the strength of the blow are written into the main board's memory chip (U2) at once, so they outlive switching off, an empty pack and a change of pack"
+  },
+  "confirm": {
+   "who": "the workshop, after the check of the service plan: drive unhooked, knee turned and rocked by hand; rough means new bearings (order/knee.json, some 90 minutes)",
+   "how": "charger plugged in, foot unloaded, knee bent to its stop, power key held ten seconds: long buzz, light green. Three things at once, so that it does not happen in a trouser. A proposal, untried",
+   "cannot": "the leg believes whoever presses. It cannot tell whether anybody looked"
+  },
+  "leg_meanwhile": "walks as before with full push and lift, and the brake holds as before. By the knee's owner's estimate dents break nothing at first; they get loud and loose over months. Before the first step after the fall, with the foot unloaded, it repeats the test of switch-on: brake, stages, sensors, load cell at zero. If that fails, state 5 and red light, as always. A second fall adds one to the count and buzzes once more",
+  "kneeling_at_work": {
+   "does_not_count": "a knee that is let down meets the floor with 0.1 to 0.3 m/s (assumed), or 13 to 38 degrees a second; that stays under the limit however often a day, and nothing is added up. Kneeling still, even with the whole weight on it, gives no blow",
+   "may_count": "dropping onto the knees from the last centimetre, day after day. On a bare floor this is near what really dents, so the question is fair; with a knee pad the bearings stand up to 0.74 m/s and the alarm is false",
+   "price_of_a_false_alarm": "one long buzz and a blinking light, no loss of push, and a needless visit. While the mark stands, further blows are only counted, without a buzz unless they are harder than the first",
+   "remedy": "if a check finds nothing, the workshop may raise the limit for this wearer in steps of 0.05 to 0.6 m/s at most. The leg never raises it by itself"
+  },
+  "misses": [
+   "a heavy wearer with a stiff landing: by the donors' numbers from 0.32 m/s on, under the limit",
+   "slow overload without a blow: something heavy pressing on the kneeling leg, a second person falling on it",
+   "a fall with the shin not level or the knee hardly bent, a blow from the side",
+   "a fall while the leg is off or without its pack",
+   "many blows just under the limit: they are not added up",
+   "the dent itself, and any damage elsewhere: frame, stop, covers. The check should look there too"
+  ],
+  "uncertain": "how stiff leg and stump are is assumed, and the two ways differ by half. The fall limit of the bearing is the maker's rating, where a dent just begins. The reach and speed of the motion sensor are assumed. Drop tests with a loaded leg must set the numbers",
+  "status": "on paper; no program written, nothing tried",
+  "from_": "analysis/leg2/knee_fall.py; making/knee_bearing.py; order/mistakes-knee.json, knee_bearing_dented"
+ },
+ "phase_order": {
+  "question": "does the leg notice that a motor's three leads sit on the wrong places?",
+  "answer": "yes, at switch-on, with the motor standing still, before it carries anybody",
+  "test": "after the brake test: 5 A push to and fro inside the 3.9 degrees of play, then 5 A along the rotor's own field at either end of it. Rightly wired it follows the first and does not move at the second. Knee with its brake shut; ankle with the foot unloaded, cut off after 15 degrees of the motor",
+  "why_two": "a push alone misses two exchanged leads at some standing angles; three leads all shifted by one it always finds",
+  "numbers": "analysis/leg2/phase_order.py, computed: every wrong order shows by at least 2.5 degrees at the shaft, 113 steps of the angle sensor; friction 0.05 Nm assumed",
+  "fails": "buzz three times, red light, the brake stays shut, neither motor is let loose; the stored fault names the motor",
+  "feels": "at switch-on it buzzes three times and lights red. The knee stays stiff. It does not walk until the leads are right",
+  "also": "an angle magnet glued in a quarter turn of the field out shows in the same way"
+ },
+ "motor_leads": {
+  "question": "does the leg feel that a moving motor lead loses its strands?",
+  "answer": "no, not in time: a lead is felt only when nearly all strands at one spot are gone. The interval of change protects the wearer; the test catches the last stretch and a clean break",
+  "test": "at switch-on, foot unloaded, brake shut: each drive sends short pushes of current to and fro through its three phases, 10 A for 10 ms (assumed), so that the motor does not turn. It compares the three phases with each other, which takes the warmth out, and with the three values stored when the leads were new",
+  "feels_from": "about 1.0 mohm between the phases (1 % of a winding of 96.5; assumed). One phase alone against its own past: 2.4, since one degree of warmth makes 0.38",
+  "strands_gone_when_it_warns_pct": {
+   "knee phase, 2 mohm": {
+    "3 mm": 96.6,
+    "10 mm": 89.6
+   },
+   "knee phase, 10 mohm": {
+    "3 mm": 99.3,
+    "10 mm": 97.7
+   },
+   "ankle phase, 2 mohm": {
+    "3 mm": 95.0,
+    "10 mm": 85.1
+   },
+   "ankle phase, 10 mohm": {
+    "3 mm": 99.0,
+    "10 mm": 96.6
+   }
+  },
+  "how_to_read": "3 mm and 10 mm: how far from the break the strands share the current again. In a tight strand they touch, so the short length is the likely one; assumed",
+  "warns": "2.0 mohm at two switch-ons in a row: buzz and beep, blinking orange at each switch-on until the lead is changed; it walks on as before",
+  "stops": "10.0 mohm, or a phase whose current breaks off while the knee moves: that motor gets no more current. Knee: the brake holds, state 5. At 20 A this spot would make 4.0 W on a few millimetres",
+  "while_moving": "a parted lead whose ends still touch flickers as it bends. The drive sees it as a current that does not follow. That shows only the last strands, perhaps hours before the end, perhaps not at all; not known",
+  "brake_lead": "a break is seen at once, and the springs shut the brake. A rise is not: the coil's own warmth hides 13.9 mohm, half the strands gone make 0.38",
+  "last_net": "the limits of 2 and 10 mohm stay, but they come very late: when they speak, nearly all strands at that spot are gone",
+  "protects": "changing the leads by the count of their bends",
+  "count": {
+   "what": "every swing of the drive's body, for that is what bends the lead, not the joint: the joint's own angle sensor gives the bend, a table gives the tilt. Counted from one turning point of the tilt to the next; under 0.5 degrees at the knee and 0.3 at the ankle is left out. At the knee the tilt turns back at 60 degrees of bend, so sitting down to 90 is one swing of 6.1 and one of 3.1",
+   "tilt_deg": {
+    "knee": {
+     "0": 0,
+     "5": 0.88,
+     "10": 1.71,
+     "15": 2.5,
+     "20": 3.22,
+     "30": 4.47,
+     "40": 5.41,
+     "50": 5.97,
+     "60": 6.08,
+     "70": 5.66,
+     "80": 4.65,
+     "90": 2.98,
+     "100": 0.63,
+     "112": -3.0
+    },
+    "ankle": {
+     "-20": -0.65,
+     "-15": -0.77,
+     "-10": -0.69,
+     "-5": -0.43,
+     "0": 0,
+     "5": 0.57,
+     "10": 1.27,
+     "15": 2.07,
+     "20": 2.98
+    }
+   },
+   "weighed": "knee: (size of the swing / 6.1 degrees) to the power 5; ankle: (size / 3.8 degrees) to the power 5; one count for each. The copper curve has a slope of 5.2 at the knee and nearer 7 at the ankle, so 5 is on the safe side",
+   "limits": {
+    "knee": 1600000.0,
+    "knee_status": "provisional, from the loom's owner: computed life 8.2 million swings, a fifth of it; the strand it needs, 0.05 mm, is not chosen, the curve comes from thick test bars",
+    "ankle": 12800000.0,
+    "ankle_status": "provisional and on hold: a bar of the frame may cross the loop's place. From the loom's owner: 64 million swings, a fifth of it; route solved but not drawn, strands of 0.05 mm, sort not chosen",
+    "which_rules": "the knee's, by far: at about two counts a stride each it is reached eight times sooner. Not covered by either: the motors' angle and warmth wires, they have no route yet",
+    "per_stride": "about 2.08 counts at the knee on level ground: 0 to 62 degrees and back, and 0 to 20 and back in stance",
+    "lasts": "some 6 months at 1.5 million strides a year (assumed). That does not fit a yearly service: as things stand the leads are changed twice a year"
+   },
+   "kept": "in the main board's memory chip (U2), beside the mark of the fall; written once an hour and at switching off, so at most one hour is lost",
+   "new_main_board": "starts with 'count unknown', not with nought: it asks at once, and the workshop enters the old count from the service record or changes the leads",
+   "asks_at": "the smaller of the limits that rule, one fifth of the computed life",
+   "note_before": "at each service the board tells the workshop the counts and whether they last until the next one; the wearer hears nothing",
+   "at_the_count": "as in state 7: one long buzz and a beep once, then a slow orange blink for the first minute after each switch-on, with one buzz. It walks and brakes as before; it does not lock itself",
+   "reset_by": "the workshop that put in the new leads, never the wearer: charger plugged in, foot unloaded, knee STRAIGHT (bent to its stop is the sign for the knee's check), power key held ten seconds: two long buzzes. This sets back the counts of both joints, so both sets of leads are changed together, and it stores the three phases' new values",
+   "cannot": "the leg believes whoever presses. Two mistakes follow: lead_count_not_reset, lead_count_reset_only",
+   "does_not_count": "bends made with the leg switched off or in a workshop, and twists from putting it on; nobody has measured how a lead of this kind dies"
+  },
+  "from_": "analysis/leg2/lead_wear.py",
+  "status": "on paper; nothing measured, no program"
+ },
+ "after_the_walk": {
+  "question": "how long do the fans run on when he sits down, and what does he see?",
+  "why": "without fans the guard gets warmer after sitting down before it cools: 62 C at 80 kg in trousers, and over an hour until it is under 43, the limit for resting on it for long. With the fans it is half an hour (analysis/leg2/sit.py, room 30 C)",
+  "runs_until": "the frame's bead reads under 46 C, and the bead at the motors' cans is not rising: in all computed cases the guard is then under 43 (it gets there at 50 to 56 C on the bead with the fans full, at 46.8 to 52.2 at half speed; from the energy's owner). The sum takes the frame as one warmth, so the bead's place may shift this by some kelvin: to be measured. No sensor sits on the guard; the bead is on the frame behind it. The can only guards against a motor still giving off heat, it has no number of its own yet",
+  "steps": [
+   {
+    "frame_over_C": 56,
+    "fans": "full"
+   },
+   {
+    "frame_over_C": 46,
+    "fans": "half speed: half the air, an eighth of the power, some 15 dB quieter"
+   },
+   {
+    "below": "off"
+   }
+  ],
+  "runs": {
+   "69 kg, trousers, all air behind the guards": {
+    "minutes": 40.0,
+    "at_half": 27.0,
+    "Wh": 1.11,
+    "bead_at_the_stop_C": 45.9,
+    "guard_at_the_stop_C": 42.5,
+    "guard_under_43_after_min": 35.5
+   },
+   "69 kg, trousers, a fifth of it there": {
+    "minutes": 44.5,
+    "at_half": 28.0,
+    "Wh": 1.36,
+    "bead_at_the_stop_C": 45.9,
+    "guard_at_the_stop_C": 42.3,
+    "guard_under_43_after_min": 38.0
+   },
+   "69 kg, shorts, all air behind the guards": {
+    "minutes": 26.0,
+    "at_half": 18.0,
+    "Wh": 0.7,
+    "bead_at_the_stop_C": 45.9,
+    "guard_at_the_stop_C": 39.5,
+    "guard_under_43_after_min": 7.5
+   },
+   "69 kg, shorts, a fifth of it there": {
+    "minutes": 29.5,
+    "at_half": 19.0,
+    "Wh": 0.88,
+    "bead_at_the_stop_C": 45.9,
+    "guard_at_the_stop_C": 39.2,
+    "guard_under_43_after_min": 16.0
+   },
+   "80 kg, trousers, all air behind the guards": {
+    "minutes": 47.5,
+    "at_half": 28.5,
+    "Wh": 1.53,
+    "bead_at_the_stop_C": 46.0,
+    "guard_at_the_stop_C": 42.5,
+    "guard_under_43_after_min": 43.0
+   },
+   "80 kg, trousers, a fifth of it there": {
+    "minutes": 53.0,
+    "at_half": 29.0,
+    "Wh": 1.88,
+    "bead_at_the_stop_C": 46.0,
+    "guard_at_the_stop_C": 42.3,
+    "guard_under_43_after_min": 47.0
+   },
+   "80 kg, shorts, all air behind the guards": {
+    "minutes": 32.0,
+    "at_half": 18.5,
+    "Wh": 1.08,
+    "bead_at_the_stop_C": 46.0,
+    "guard_at_the_stop_C": 39.5,
+    "guard_under_43_after_min": 13.0
+   },
+   "80 kg, shorts, a fifth of it there": {
+    "minutes": 36.5,
+    "at_half": 19.5,
+    "Wh": 1.32,
+    "bead_at_the_stop_C": 46.0,
+    "guard_at_the_stop_C": 39.2,
+    "guard_under_43_after_min": 22.5
+   }
+  },
+  "runs_from": "energy's owner, analysis/leg2/guard_share.py: this very rule after an hour's walk, 1.2 Nm/kg, room 30 C; computed",
+  "at_most_min": 60,
+  "after_that": "fans off; if the bead is still over 46 C the light says warm until it is not. Not reached in the computed cases, but likely in a room hotter than 30 C",
+  "begins": "when the leg has not walked for 30 s. A new step ends it, and the rules for walking hold again (fans: they stop at 54 C there only while he stands or walks)",
+  "takes": {
+   "Wh_at_most": 1.88,
+   "percent_of_a_pack": 2.2,
+   "as_walking_min": 2.1,
+   "reckoned": "80 kg in trousers, a fifth of the air behind the guards; pack 86 Wh"
+  },
+  "low_pack": {
+   "rule": "walking home wins over cooling",
+   "above_20_percent": "as above",
+   "from_20_to_10_percent": "half speed at most",
+   "below_10_percent": "fans off, one short buzz, the light says warm; the guard then needs up to 66 minutes at 80 kg in trousers",
+   "why": "the run costs about 2.1 minutes of walking, little on a full pack, much on the last tenth. The two limits are assumed, the energy's owner agrees: at 10 % his evening sums still ask for the full push"
+  },
+  "switched_off_by_the_wearer": "the fans stop at once, he may have a reason, such as a quiet room. The main board stays awake at its small draw with the pack in, reads the frame's bead every 10 s and lets the orange light come and go softly, 2 s up and 2 s down, until the bead is under the limit. Blinking means a fault or a check, coming and going means warm",
+  "pack_taken_out": "no light: nothing feeds it. The leg's own capacitors hold about 1 J, enough for a minute at best. No patch that changes its colour either (decided by the lead): under trousers, where the guard is hottest, nobody sees it, and it fades in sun and sweat",
+  "leaflet": [
+   "Without a pack, count an hour as warm.",
+   "Do not rest the other calf on the leg while the orange light breathes."
+  ],
+  "softer_words_if": "the soft layer on the inner guard, now being reckoned, brings it under the limit",
+  "cannot": "tell the guard's warmth in the sun, or under a blanket, or with a dead bead: then the fans run their 60 minutes and the light stays on for an hour",
+  "status": "on paper; no program, nothing measured",
+  "from_": "analysis/leg2/after_walk.py, sit.py"
+ },
+ "key": "three seconds, only seated or with the foot unloaded; one buzz at the start, one when done. Pressed while standing: nothing but a short buzz",
+ "charger": "while the charger is on, brake closed, both stages stopped, no walking; the plug is a magnet and lets go",
+ "rain": "no rain until a spray test: say so on the leg. Boards are to be coated with varnish except sockets, test points and the thermal pads",
+ "filter": "told by the suction, see no_air",
+ "pack_wire": {
+  "faults": [
+   {
+    "fault": "broken anywhere",
+    "seen": "no words arrive for 0.5 s",
+    "wearer": "'pack unknown': two buzzes, orange light, push at the toe and lift on stairs fade to half within 30 s, as for a warm cell; holding and brake stay",
+    "can_it_switch_the_pack_off": "no: the pack never waits for an answer"
+   },
+   {
+    "fault": "chafed to the leg's minus, or the key held down",
+    "seen": "both ends speak and read nothing: 3 mA flow, no harm. Main board tells it from a break: it pulls up and still reads low",
+    "wearer": "as above; if it ends within 2 s it was the key",
+    "can_it_switch_the_pack_off": "no. Off needs a word of 32 bits from the main board, sent three times; a short cannot spell it. The main board sends it only after a press of the key, foot unloaded or standing still, brake shut"
+   },
+   {
+    "fault": "chafed to battery plus, 42 V",
+    "seen": "both diodes block, the listening pins see 0.4 mA into their 3.3 V zener",
+    "wearer": "as above",
+    "can_it_switch_the_pack_off": "no, and nothing is damaged: every part on the wire is chosen for 100 V or limited by 47 kohm and more"
+   },
+   {
+    "fault": "wet",
+    "seen": "down to about 10 kohm of water the words still arrive",
+    "wearer": "nothing, below that as 'broken'",
+    "can_it_switch_the_pack_off": "no"
+   },
+   {
+    "fault": "wrong words from noise",
+    "seen": "each word carries a check sum; three wrong in a row count as silence",
+    "wearer": "as 'broken'",
+    "can_it_switch_the_pack_off": "no"
+   },
+   {
+    "fault": "pack off, wire chafed to minus",
+    "seen": "looks like a pressed key",
+    "wearer": "the pack wakes, finds the wire low for 10 s and goes back to sleep; the leg cannot be switched off for long: it empties on the hook in days. Buzz at the next switch-on",
+    "can_it_switch_the_pack_off": "not walking"
+   }
+  ],
+  "warning_before_off": {
+   "rule": "the pack says 'I stop in 30 s' and only then stops; a short, or a cell at its last limit, is the only exception",
+   "warm": {
+    "warns_at_C": 50,
+    "fades_from_C": 55,
+    "stops_at_C": 62,
+    "rise_K_per_min": {
+     "stairs": 2.4,
+     "hardest_strides": 6.6
+    },
+    "seconds_from_55_to_62": {
+     "stairs": 179,
+     "hardest_strides": 64
+    },
+    "how": "all heat stays in the cells, 0.29 ohm at a tenth of charge, 480 J/K; so the true time is longer"
+   },
+   "empty": {
+    "warns_at_pct": 10,
+    "stops_at_pct": 2,
+    "minutes_on_stairs": 1.6,
+    "how": "at 8 A without pause, computed stairs figure; the drives fade from 5 % on"
+   },
+   "at_once": [
+    "short circuit, within 0.1 ms: brake shuts by its springs",
+    "a cell below 2.5 V for 1 s although the current was already faded",
+    "fuse"
+   ],
+   "he_can": "stop and stand in two steps, about 2 s; sit down in 30"
+  },
+  "order_of_contacts": {
+   "rule": "the thin contact is 1.5 mm shorter: it meets last and parts first",
+   "in_": "plus and minus stand before the wire: the pack is off then in any case, both ends block",
+   "out": "the wire parts first, plus and minus a moment later; the brake shuts because the current is gone",
+   "other_way_round": "harmless too: the wire alone carries at most 0.4 mA from pack to leg through 100 kohm"
+  }
+ },
+ "silence": {
+  "question": "what happens when the main board's program stops?",
+  "brake": "a watchdog chip wants a pulse from the walking loop every 1.1 to 3.6 ms; without it both switches of the coil open within 4.4 ms and stay open until the program pulses again. No processor's word alone opens the brake",
+  "brake_holds_after_ms": 21.9,
+  "sinks_mm_at_most": 2.4,
+  "motors": {
+   "as_delivered": "0.1 s, then mode 12: the motor turns no more on its own and resists being turned, up to 5 Nm; it stays so until it gets a stop order",
+   "source": "https://raw.githubusercontent.com/mjbots/moteus/main/fw/bldc_servo_structs.h , default_timeout_s, timeout_max_torque_Nm and timeout_mode, opened",
+   "enough": "no. In a tenth of a second the last push goes on: at a fast step the shank turns some 30 degrees in that time",
+   "set_to": "10 ms, sent with every order, and mode 15, brake: the three leads are joined, the motor only resists when it is turned. At a stop of the program the drive needs no order for this",
+   "no_enable_wire": "the drive has none free for us; a dead drive processor is another fault: its gate driver keeps its last state, not looked at yet"
+  },
+  "while_stumbling": {
+   "foot_loaded": "the bending knee, up to 324 degrees a second, is stopped within 3 degrees; the hip sinks 9 mm at the most, the brake reaches 62 % of what it holds and does not slip",
+   "foot_in_the_air": "up to 425 degrees a second, stopped within 9 degrees, 94 %",
+   "but": "stiff in the middle of a swing he mostly falls. In the computed stumbles nobody fell while the board lived. With it dead and the foot in the air 67 of 96 fell within five seconds at 80 kg and 80 of 99 at 100 kg, with the foot loaded 17 of 131 and 19 of 107; with the knee at 60 degrees in the swing everybody fell, 15 of 15 and 17 of 17",
+   "whole_weight_on_a_bent_knee": "the plain worst case, no other leg helps, 100 kg: from 20 degrees at 300 a second the knee goes on 7.5 degrees, the hip sinks 11 mm; from 60 degrees at 200 a second 20 degrees and 86 mm, with the slower one-diode circuit 35 and 159; from 60 degrees at 300 a second he folds with both",
+   "from_": "node walker/check/board_dies.mjs 30, by the walker's owner; computed with a network that has passed no gate (heel4), log walker/check/board_dies.log; to be run again on the named commit"
+  },
+  "wearer_feels": {
+   "standing": "the knee holds; a tick of the brake, no sinking he would feel",
+   "knee_loaded_and_bending": "motor and then brake catch it within 22 ms",
+   "foot_in_the_air": "the knee stiffens in mid swing: he may stumble. That is the price of a brake that closes by itself",
+   "ankle": "turns slowly and heavily: 40 Nm against half a radian a second, 60 at the most, reached at 1.3 and falling again above (sum by the drives' owner, cold winding, before losses, spring not counted). No push at the toes. In the air the toes stay where they are: he may catch them"
+  },
+  "from_": "analysis/leg2/brake_switch.py and the maker's source; computed, nothing built"
+ },
+ "stride_count": {
+  "does": "the main board counts strides by load cell and knee angle and keeps the count in its memory chip without the pack; at 4 million it asks for the ankle's helper spring to be changed (order/ankle.json, service)",
+  "cannot": "the calendar: no clock battery is drawn, so without a pack it does not know the date. The 2 years stay with the service table",
+  "counts": "each stride of this leg once"
+ },
+ "warm_ankle_on_stairs": {
+  "what": "climbing without a stop straight after an hour's walk the ankle's motor is taken away, because frame or guard is too warm to touch; in the end only the helper spring is left, 34.5 Nm. A push that is gone on a stair is a fall, so it may never go unannounced",
+  "who": {
+   "60 kg": {
+    "asked_Nm": 70.7,
+    "warning_after_s": 370.0,
+    "push_under_95_pct_after_s": 505.0,
+    "spring_alone_after_s": 660.0,
+    "minutes_from_warning_to_spring_alone": 4.8
+   },
+   "70 kg": {
+    "asked_Nm": 82.5,
+    "warning_after_s": 185.0,
+    "push_under_95_pct_after_s": 285.0,
+    "spring_alone_after_s": 395.0,
+    "minutes_from_warning_to_spring_alone": 3.5
+   },
+   "80 kg": {
+    "asked_Nm": 94.3,
+    "warning_after_s": 5.0,
+    "push_under_95_pct_after_s": 65.0,
+    "spring_alone_after_s": 200.0,
+    "minutes_from_warning_to_spring_alone": 3.2
+   }
+  },
+  "after_two_floors": {
+   "60 kg": {
+    "ankle": [
+     70.7,
+     70.7
+    ],
+    "knee": [
+     73.0,
+     73.0
+    ]
+   },
+   "70 kg": {
+    "ankle": [
+     82.5,
+     82.5
+    ],
+    "knee": [
+     85.1,
+     85.1
+    ]
+   },
+   "80 kg": {
+    "ankle": [
+     93.1,
+     94.3
+    ],
+    "knee": [
+     97.3,
+     97.3
+    ]
+   }
+  },
+  "two_floors": "40 steps: 24 s at the published pace, 48 s for a climber half as fast; the figures are Nm given of Nm asked after 45 s",
+  "before_a_flight": "at the first step the main board reckons from windings, frame, guard and plate how long the full push lasts, takes half of that, and allows 24 s for each floor of 20 steps, half the published pace. More than three floors: it says nothing. Less: one buzz for each floor it has in hand, light orange. None: a long buzz and beep, 'rest first', and lift and push are not offered; the knee holds and yields, he can go up step by step with the sound leg first. Straight after the hour's walk 80 kg gets one floor, 70 and 60 kg hear nothing",
+  "while_climbing": "the same sum runs on. It warns when half a minute of full push is left, buzz and beep, and again when the push begins to fall. The step begun is finished with full push. Then it fades with the heat, never faster than the 80 kg wearer's fade in the sum, 60 Nm in 135 s, some 0.5 Nm a stride. After a landing no new flight is offered until the sum has a floor in hand again",
+  "rest": {
+   "80 kg, an hour walked, then 5 min standing": {
+    "push_full_for_s": 205.0,
+    "knee_full_for_s": 205.0
+   },
+   "80 kg, an hour walked, then 10 min standing": {
+    "push_full_for_s": 290.0,
+    "knee_full_for_s": 295.0
+   },
+   "80 kg, an hour walked, then 20 min standing": {
+    "push_full_for_s": "more than 300",
+    "knee_full_for_s": "more than 300"
+   }
+  },
+  "knee": "its copper takes part of the lift later: at 80 kg from 105 s on, 72 of 97 Nm at the lowest",
+  "not_caught": "a warm day in the sun, a guard warmed from outside and a dead fan are in no figure here; the sum has to be fed by the sensors under the stages and in the windings, and its error is not known",
+  "from_": "analysis/leg2/stairs_left.py, in the sums' owner's full model: middle case, 30 C, trousers, fans full, good air, 60 % charge; computed, nothing built",
+  "not_final": "these figures are for 60 % charge and for air that no longer holds; analysis/leg2/full.json, stairs_by_weight (10 % charge, after an hour's walk) replaces them. In a trial of that sum the push was much smaller: at 80 kg the knee gave about 73 of 97 Nm after 15 s and 46 after a minute"
+ },
+ "no_air": {
+  "faults": "gaiter round the knee drive left off or torn, its rim not seated; filter full; a trouser fold over the inlet; a high boot pulled over the exits",
+  "temperatures_alone": {
+   "can": "the main board knows the current it orders and carries along how warm the plate should be; it warns when good air could not leave it so warm",
+   "warns_after_s": {
+    "level_1.25, 60 kg": 146,
+    "level_1.25, 80 kg": 137,
+    "level_1.25, 100 kg": 132,
+    "stair_up, 60 kg": 129,
+    "stair_up, 80 kg": 127,
+    "stair_up, 100 kg": 124
+   },
+   "push_limited_after_s": {
+    "level_1.25, 60 kg": 401,
+    "level_1.25, 80 kg": 222,
+    "level_1.25, 100 kg": 136,
+    "stair_up, 60 kg": 92,
+    "stair_up, 80 kg": 75,
+    "stair_up, 100 kg": 46
+   },
+   "start": "plate as cool as the inlet's air, one lump. Level walking after the air is lost, sums' owner's full model, minutes to the first limit at 1.2 and 1.51 Nm/kg: after an hour of standing in good air 80 kg 12.5 and 7.5, 100 kg 7.5 and 4.5; after an hour of walking in good air 80 kg 6 and 3, 100 kg 3 and 1; after an hour of standing without air 80 kg 5.5 and 1.5, 100 kg 1.5 and 0. Say: a few minutes at most",
+   "verdict": "too late; if the losses are known only to 30 instead of 15 % it takes twice as long"
+  },
+  "sensor": "therefore one pressure sensor, a chip of 2 x 2 mm on the main board, which lies between the plate's ribs and the fans. The fans' suction there tells the way of the air at once: LPS22HB, one that could serve could serve, noise 0.75 Pa, https://www.st.com/resource/en/datasheet/lps22hb.pdf",
+  "suction_Pa_fans_at_full": {
+   "as it should be": [
+    52.5,
+    72.0
+   ],
+   "gaiter left off, 38 cm2": [
+    0.2,
+    0.3
+   ],
+   "rim not seated or a tear, 5 cm2": [
+    7.8,
+    10.9
+   ],
+   "a tear of 2 cm2": [
+    20.9,
+    28.5
+   ],
+   "a tear of 1 cm2": [
+    31.9,
+    43.7
+   ],
+   "filter at 4 times its clean loss": [
+    69.2,
+    93.0
+   ],
+   "filter at 8 times": [
+    85.0,
+    114.1
+   ],
+   "inlet half covered": [
+    66.1,
+    92.4
+   ],
+   "inlet covered to a fifth": [
+    98.7,
+    140.5
+   ],
+   "high boot, exits closed to a fifth": [
+    36.0,
+    48.4
+   ],
+   "high boot, exits closed to a twentieth": [
+    9.7,
+    12.4
+   ]
+  },
+  "test": "fans full, off, full, one second each: the middle second against the two others. At switch-on, before the first step; every 30 s on level ground, every 10 s on stairs; walking, a dip of the running fans serves, so nothing howls. Each leg learns its own figure with a clean filter and a seated gaiter, at the end test and at each service. That the fans change speed within a second is assumed",
+  "absolute_sensor": {
+   "error_Pa": {
+    "level, 1.25 m/s": 0.3,
+    "level, fast, 1.6 m/s": 0.0,
+    "stairs up, 100 steps a minute": 0.8,
+    "stairs down, 110 steps a minute": 0.2,
+    "any stride from 0.8 to 3 s, with the stairs' rise and height, worst": 3.3
+   },
+   "to_the_60_pct_line_Pa": 21.0,
+   "verdict": "its error from height, swing and head wind stays under a third of the way to the line, so no second port to the room is needed; the gaits' heights and speeds are assumed. A gust or a door is not in it: two tests of three must agree, the first bad one is repeated at once"
+  },
+  "decides": {
+   "under 60 % of its figure": "'no cooling air': buzz and beep at once, orange. The step begun is finished with full lift. Then lift and push fade evenly, half gone 30 s after the warning, all gone after 90; if the drive's own rule gives less by then, that holds. After a landing or level steps no new flight is offered. The knee holds and yields all the time. At switch-on: no lift on stairs until the test is passed",
+   "over 130 %": "'clean the filter, free the inlet': one light, no buzz",
+   "over 160 %": "as 'no cooling air'"
+  },
+  "gaiter_comes_off_on_a_stair": {
+   "who": "100 kg, stairs without end",
+   "found_after_s": "3 to 16",
+   "lift_half_gone_s": "33 at the shortest",
+   "lift_gone_s": "93 at the shortest, 106 at the longest",
+   "why_not_slower": "two sums differ. Mine, one lump and no sensor lag, puts the lift under half after 32 to 59 s on a warm plate; the sums' owner's full model still gives the whole current for the first minute and 30 to 42 % after four. The shorter one is used here until somebody measures; a flight takes about 15 s (assumed), so two landings are reached",
+   "already_with_good_air": "stairs without end, sums' owner's full model (analysis/leg2/open_back.py, stairs_without_end), Nm given of Nm asked after 15 s, 60 s and 4 min. Started cool: 80 kg knee 97, 97, 97 of 97, ankle 94, 94, 94 of 94; 100 kg knee 112, 109, 95 of 122, ankle 118, 118, 99 of 118. After an hour's walk: 80 kg knee 97, 97, 73 (copper), ankle 94, 91, 35 (warm frame or guard); 100 kg knee 103, 69, 62 of 122 (copper), ankle 66, 61, 35 of 118 (frame or guard). So after a long walk the ankle goes first, and not because of the boards"
+  },
+  "high_boot": "exits closed to a fifth: 36 to 48 Pa, may pass as normal, and the plate still gets most of its air. Closed to a sixth or less the 60 % line is passed; at a twentieth it reads 10 to 12 Pa. A dusty filter raises the reading and a boot lowers it, so the two are told apart, but together they can cancel",
+  "not_caught": "in plain words: a full filter and a tear at the same time, or a full filter under a high boot, can look like a healthy leg to this sensor. Then nothing warns until the plate is warmer than it should be, minutes later; after that the drives themselves cut the push. A tear of 1 cm2 alone may pass too",
+  "from_": "analysis/leg2/noair.py, computed, nothing built"
+ }
+}

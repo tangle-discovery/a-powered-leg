@@ -1,0 +1,107 @@
+{
+ "knee as drawn, 18 balls d 3.175": {
+  "balls_loaded": 18,
+  "equal_share_N": 334.1,
+  "equal_MPa": 3546,
+  "nut_side_MPa": 3034,
+  "stretch_only_worst_N": 349.6,
+  "stretch_only_MPa": 3601,
+  "with_size_errors_worst_N": 420.7,
+  "with_size_errors_MPa": 3830,
+  "half_axes_mm": [
+   0.566,
+   0.082
+  ],
+  "errors_3_um": {
+   "worst_N": 594.5,
+   "MPa": 4298
+  },
+  "load_N": 4252.0,
+  "load_that_dents_N": {
+   "shared_equally": 7065,
+   "stretch": 6746,
+   "stretch_and_errors_of_1_um": 5607,
+   "errors_of_3_um": 3968
+  }
+ },
+ "knee before, 25 balls d 2.38": {
+  "balls_loaded": 25,
+  "equal_share_N": 240.5,
+  "equal_MPa": 3796,
+  "nut_side_MPa": 3379,
+  "stretch_only_worst_N": 251.5,
+  "stretch_only_MPa": 3852,
+  "with_size_errors_worst_N": 314.4,
+  "with_size_errors_MPa": 4150,
+  "half_axes_mm": [
+   0.452,
+   0.069
+  ],
+  "errors_3_um": {
+   "worst_N": 471.1,
+   "MPa": 4749
+  },
+  "load_N": 4252.0,
+  "load_that_dents_N": {
+   "shared_equally": 5759,
+   "stretch": 5512,
+   "stretch_and_errors_of_1_um": 4408,
+   "errors_of_3_um": 2941
+  }
+ },
+ "ankle as drawn, d 2.381, three rows": {
+  "balls_loaded": 30,
+  "equal_share_N": 183.8,
+  "equal_MPa": 3443,
+  "nut_side_MPa": 2953,
+  "stretch_only_worst_N": 228.6,
+  "stretch_only_MPa": 3702,
+  "with_size_errors_worst_N": 281.7,
+  "with_size_errors_MPa": 3969,
+  "half_axes_mm": [
+   0.464,
+   0.063
+  ],
+  "errors_3_um": {
+   "worst_N": 430.9,
+   "MPa": 4573
+  },
+  "load_N": 3900.0,
+  "load_that_dents_N": {
+   "shared_equally": 7079,
+   "stretch": 5695,
+   "stretch_and_errors_of_1_um": 4621,
+   "errors_of_3_um": 3021
+  }
+ },
+ "ankle before, 41 balls d 2": {
+  "balls_loaded": 41,
+  "equal_share_N": 134.5,
+  "equal_MPa": 3437,
+  "nut_side_MPa": 3048,
+  "stretch_only_worst_N": 171.2,
+  "stretch_only_MPa": 3725,
+  "with_size_errors_worst_N": 220.8,
+  "with_size_errors_MPa": 4055,
+  "half_axes_mm": [
+   0.392,
+   0.056
+  ],
+  "errors_3_um": {
+   "worst_N": 341.7,
+   "MPa": 4690
+  },
+  "load_N": 3900.0,
+  "load_that_dents_N": {
+   "shared_equally": 7117,
+   "stretch": 5590,
+   "stretch_and_errors_of_1_um": 4334,
+   "errors_of_3_um": 2801
+  }
+ },
+ "maker": {
+  "ankle_C0_N": 5500,
+  "ball_d": "2.381 assumed by the parent leg",
+  "source": "SKF SD 10x4, the parent leg's list of screws, in the history of this repository: read by the parent leg, not opened again by us"
+ }
+}

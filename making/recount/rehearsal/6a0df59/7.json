@@ -1,0 +1,78 @@
+{
+ "solids_of": "6a0df59",
+ "name": "How long one charge lasts walking",
+ "unit": "J a stride; hours",
+ "charge_Wh": 93.60000000000001,
+ "80": {
+  "joules_a_stride": {
+   "theirs": 68,
+   "low": 42,
+   "high": 90
+  },
+  "hours": {
+   "theirs": 1.34,
+   "low": 0.91,
+   "high": 2.29
+  },
+  "steps_both_feet": 8900.0,
+  "stride_s": 1.09,
+  "speed_ms": 1.25,
+  "where_it_goes_J": {
+   "copper of the ankle's motor": 22.4,
+   "copper of the knee's motor": 6.2,
+   "iron of both": 4.5,
+   "friction": 11.8,
+   "drive boards": 3.4,
+   "fans, computer, brake": 10.4,
+   "into the ground and the body (net)": 8.9
+  },
+  "a_leg_like_Utahs_would_take_J": 30
+ },
+ "100": {
+  "joules_a_stride": {
+   "theirs": 102,
+   "low": 66,
+   "high": 131
+  },
+  "hours": {
+   "theirs": 0.89,
+   "low": 0.62,
+   "high": 1.47
+  },
+  "steps_both_feet": 5900.0,
+  "stride_s": 1.09,
+  "speed_ms": 1.25,
+  "where_it_goes_J": {
+   "copper of the ankle's motor": 47.7,
+   "copper of the knee's motor": 9.6,
+   "iron of both": 4.5,
+   "friction": 13.4,
+   "drive boards": 4.7,
+   "fans, computer, brake": 10.4,
+   "into the ground and the body (net)": 11.1
+  },
+  "a_leg_like_Utahs_would_take_J": 35
+ },
+ "seen_on_built_legs": {
+  "Utah": {
+   "J_per_kg_stride": 0.27,
+   "ms": 1.25,
+   "electronics_W": 2,
+   "what": "Utah leg, knee, ankle and toe, measured at the battery",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9894662/"
+  },
+  "Michigan": {
+   "J_stride": {
+    "0.9": 20.7,
+    "1.1": 14.4,
+    "1.3": 10.2,
+    "1.6": 46.2
+   },
+   "electronics_W": 20,
+   "what": "Michigan leg, same maker's larger motors, one wearer, net of what came back",
+   "link": "https://locolab.robotics.umich.edu/documents/EleryGregg-TRO20preprint.pdf"
+  }
+ },
+ "would_worry_me_percent": 25,
+ "note": "low takes 20 % off for a wearer whose push is weaker than an able man's"
+}

@@ -1,0 +1,626 @@
+{
+ "note": "python analysis/leg2/crank.py     knee crank 54, 58, 62 mm with screw leads 4, 4.4, 5: strides, screw force, stroke, swing of the drive, motor speed. Same direction of the crank, same trunnion. Star motors, windings 90 C, no current against the magnets. Half a minute. Writes crank.json.",
+ "rows": [
+  {
+   "crank_mm": 54.0,
+   "lead_mm": 4.0,
+   "eye_circle_adds_mm": 0.0,
+   "stroke_mm": 91.6,
+   "longest_mm": 233.4,
+   "shortest_mm": 141.8,
+   "swing_deg": [
+    -6.1,
+    5.8
+   ],
+   "arm_at_0_32_60_90_120": [
+    33.9,
+    49.4,
+    53.9,
+    43.7,
+    14.2
+   ],
+   "stumble_push_N": 4252,
+   "still_60_Nm": 104.5,
+   "level_1.25 100 kg 60 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 14.0,
+    "rpm": 4298
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 14.0,
+    "rpm": 4298
+   },
+   "level_1.6 100 kg 60 %": {
+    "gives": 81.9,
+    "asks": 81.9,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 26.2,
+    "rpm": 5097
+   },
+   "level_1.6 100 kg 10 %": {
+    "gives": 81.9,
+    "asks": 81.9,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 26.2,
+    "rpm": 5097
+   },
+   "stair_up 100 kg 60 %": {
+    "gives": 99.3,
+    "asks": 121.1,
+    "why": "voltage",
+    "short_ms": 107,
+    "copper_W": 51.7,
+    "rpm": 5711
+   },
+   "stair_up 100 kg 10 %": {
+    "gives": 82.9,
+    "asks": 121.1,
+    "why": "voltage",
+    "short_ms": 190,
+    "copper_W": 42.6,
+    "rpm": 5711
+   }
+  },
+  {
+   "crank_mm": 54.0,
+   "lead_mm": 4.4,
+   "eye_circle_adds_mm": 0.0,
+   "stroke_mm": 91.6,
+   "longest_mm": 233.4,
+   "shortest_mm": 141.8,
+   "swing_deg": [
+    -6.1,
+    5.8
+   ],
+   "arm_at_0_32_60_90_120": [
+    33.9,
+    49.4,
+    53.9,
+    43.7,
+    14.2
+   ],
+   "stumble_push_N": 4252,
+   "still_60_Nm": 96.4,
+   "level_1.25 100 kg 60 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 16.8,
+    "rpm": 3907
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 16.8,
+    "rpm": 3907
+   },
+   "level_1.6 100 kg 60 %": {
+    "gives": 78.4,
+    "asks": 81.9,
+    "why": "motor torque",
+    "short_ms": 19,
+    "copper_W": 31.6,
+    "rpm": 4634
+   },
+   "level_1.6 100 kg 10 %": {
+    "gives": 78.4,
+    "asks": 81.9,
+    "why": "motor torque",
+    "short_ms": 19,
+    "copper_W": 31.6,
+    "rpm": 4634
+   },
+   "stair_up 100 kg 60 %": {
+    "gives": 96.6,
+    "asks": 121.1,
+    "why": "voltage",
+    "short_ms": 119,
+    "copper_W": 60.2,
+    "rpm": 5191
+   },
+   "stair_up 100 kg 10 %": {
+    "gives": 82.4,
+    "asks": 121.1,
+    "why": "voltage",
+    "short_ms": 166,
+    "copper_W": 51.0,
+    "rpm": 5191
+   }
+  },
+  {
+   "crank_mm": 54.0,
+   "lead_mm": 5.0,
+   "eye_circle_adds_mm": 0.0,
+   "stroke_mm": 91.6,
+   "longest_mm": 233.4,
+   "shortest_mm": 141.8,
+   "swing_deg": [
+    -6.1,
+    5.8
+   ],
+   "arm_at_0_32_60_90_120": [
+    33.9,
+    49.4,
+    53.9,
+    43.7,
+    14.2
+   ],
+   "stumble_push_N": 4252,
+   "still_60_Nm": 86.2,
+   "level_1.25 100 kg 60 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 21.8,
+    "rpm": 3438
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 21.8,
+    "rpm": 3438
+   },
+   "level_1.6 100 kg 60 %": {
+    "gives": 70.3,
+    "asks": 81.9,
+    "why": "motor torque",
+    "short_ms": 48,
+    "copper_W": 37.8,
+    "rpm": 4078
+   },
+   "level_1.6 100 kg 10 %": {
+    "gives": 70.3,
+    "asks": 81.9,
+    "why": "motor torque",
+    "short_ms": 48,
+    "copper_W": 37.8,
+    "rpm": 4078
+   },
+   "stair_up 100 kg 60 %": {
+    "gives": 86.9,
+    "asks": 121.6,
+    "why": "motor torque",
+    "short_ms": 143,
+    "copper_W": 70.2,
+    "rpm": 4569
+   },
+   "stair_up 100 kg 10 %": {
+    "gives": 80.0,
+    "asks": 121.1,
+    "why": "voltage",
+    "short_ms": 155,
+    "copper_W": 62.9,
+    "rpm": 4569
+   }
+  },
+  {
+   "crank_mm": 58.0,
+   "lead_mm": 4.0,
+   "eye_circle_adds_mm": 4.0,
+   "stroke_mm": 98.7,
+   "longest_mm": 236.5,
+   "shortest_mm": 137.9,
+   "swing_deg": [
+    -6.7,
+    6.0
+   ],
+   "arm_at_0_32_60_90_120": [
+    35.9,
+    52.6,
+    58.0,
+    47.7,
+    15.7
+   ],
+   "stumble_push_N": 3988,
+   "still_60_Nm": 112.4,
+   "level_1.25 100 kg 60 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 12.3,
+    "rpm": 4579
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 12.3,
+    "rpm": 4579
+   },
+   "level_1.6 100 kg 60 %": {
+    "gives": 81.9,
+    "asks": 81.9,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 22.6,
+    "rpm": 5432
+   },
+   "level_1.6 100 kg 10 %": {
+    "gives": 0.0,
+    "asks": 13.8,
+    "why": "voltage",
+    "short_ms": 10,
+    "copper_W": 22.6,
+    "rpm": 5432
+   },
+   "stair_up 100 kg 60 %": {
+    "gives": 98.4,
+    "asks": 118.3,
+    "why": "voltage",
+    "short_ms": 143,
+    "copper_W": 45.1,
+    "rpm": 6122
+   },
+   "stair_up 100 kg 10 %": {
+    "gives": 80.0,
+    "asks": 118.3,
+    "why": "voltage",
+    "short_ms": 202,
+    "copper_W": 36.6,
+    "rpm": 6122
+   }
+  },
+  {
+   "crank_mm": 58.0,
+   "lead_mm": 4.4,
+   "eye_circle_adds_mm": 4.0,
+   "stroke_mm": 98.7,
+   "longest_mm": 236.5,
+   "shortest_mm": 137.9,
+   "swing_deg": [
+    -6.7,
+    6.0
+   ],
+   "arm_at_0_32_60_90_120": [
+    35.9,
+    52.6,
+    58.0,
+    47.7,
+    15.7
+   ],
+   "stumble_push_N": 3988,
+   "still_60_Nm": 103.7,
+   "level_1.25 100 kg 60 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 14.8,
+    "rpm": 4163
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 14.8,
+    "rpm": 4163
+   },
+   "level_1.6 100 kg 60 %": {
+    "gives": 81.9,
+    "asks": 81.9,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 27.9,
+    "rpm": 4938
+   },
+   "level_1.6 100 kg 10 %": {
+    "gives": 81.9,
+    "asks": 81.9,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 27.9,
+    "rpm": 4938
+   },
+   "stair_up 100 kg 60 %": {
+    "gives": 99.4,
+    "asks": 121.1,
+    "why": "voltage",
+    "short_ms": 107,
+    "copper_W": 53.7,
+    "rpm": 5565
+   },
+   "stair_up 100 kg 10 %": {
+    "gives": 83.5,
+    "asks": 121.1,
+    "why": "voltage",
+    "short_ms": 178,
+    "copper_W": 44.6,
+    "rpm": 5565
+   }
+  },
+  {
+   "crank_mm": 58.0,
+   "lead_mm": 5.0,
+   "eye_circle_adds_mm": 4.0,
+   "stroke_mm": 98.7,
+   "longest_mm": 236.5,
+   "shortest_mm": 137.9,
+   "swing_deg": [
+    -6.7,
+    6.0
+   ],
+   "arm_at_0_32_60_90_120": [
+    35.9,
+    52.6,
+    58.0,
+    47.7,
+    15.7
+   ],
+   "stumble_push_N": 3988,
+   "still_60_Nm": 92.8,
+   "level_1.25 100 kg 60 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 19.0,
+    "rpm": 3663
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 19.0,
+    "rpm": 3663
+   },
+   "level_1.6 100 kg 60 %": {
+    "gives": 74.7,
+    "asks": 81.9,
+    "why": "motor torque",
+    "short_ms": 39,
+    "copper_W": 34.7,
+    "rpm": 4345
+   },
+   "level_1.6 100 kg 10 %": {
+    "gives": 74.7,
+    "asks": 81.9,
+    "why": "motor torque",
+    "short_ms": 39,
+    "copper_W": 34.7,
+    "rpm": 4345
+   },
+   "stair_up 100 kg 60 %": {
+    "gives": 93.4,
+    "asks": 121.6,
+    "why": "motor torque",
+    "short_ms": 119,
+    "copper_W": 65.3,
+    "rpm": 4897
+   },
+   "stair_up 100 kg 10 %": {
+    "gives": 82.1,
+    "asks": 121.1,
+    "why": "voltage",
+    "short_ms": 143,
+    "copper_W": 56.3,
+    "rpm": 4897
+   }
+  },
+  {
+   "crank_mm": 62.0,
+   "lead_mm": 4.0,
+   "eye_circle_adds_mm": 8.0,
+   "stroke_mm": 105.7,
+   "longest_mm": 239.7,
+   "shortest_mm": 134.0,
+   "swing_deg": [
+    -7.4,
+    6.1
+   ],
+   "arm_at_0_32_60_90_120": [
+    37.9,
+    55.8,
+    62.0,
+    51.7,
+    17.3
+   ],
+   "stumble_push_N": 3761,
+   "still_60_Nm": 120.3,
+   "level_1.25 100 kg 60 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 11.0,
+    "rpm": 4853
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 11.0,
+    "rpm": 4853
+   },
+   "level_1.6 100 kg 60 %": {
+    "gives": 81.9,
+    "asks": 81.9,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 19.9,
+    "rpm": 5757
+   },
+   "level_1.6 100 kg 10 %": {
+    "gives": 0.0,
+    "asks": 18.5,
+    "why": "voltage",
+    "short_ms": 68,
+    "copper_W": 19.9,
+    "rpm": 5757
+   },
+   "stair_up 100 kg 60 %": {
+    "gives": 98.9,
+    "asks": 118.3,
+    "why": "voltage",
+    "short_ms": 143,
+    "copper_W": 39.0,
+    "rpm": 6526
+   },
+   "stair_up 100 kg 10 %": {
+    "gives": 78.9,
+    "asks": 118.3,
+    "why": "voltage",
+    "short_ms": 202,
+    "copper_W": 31.7,
+    "rpm": 6526
+   }
+  },
+  {
+   "crank_mm": 62.0,
+   "lead_mm": 4.4,
+   "eye_circle_adds_mm": 8.0,
+   "stroke_mm": 105.7,
+   "longest_mm": 239.7,
+   "shortest_mm": 134.0,
+   "swing_deg": [
+    -7.4,
+    6.1
+   ],
+   "arm_at_0_32_60_90_120": [
+    37.9,
+    55.8,
+    62.0,
+    51.7,
+    17.3
+   ],
+   "stumble_push_N": 3761,
+   "still_60_Nm": 110.9,
+   "level_1.25 100 kg 60 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 13.1,
+    "rpm": 4412
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 13.1,
+    "rpm": 4412
+   },
+   "level_1.6 100 kg 60 %": {
+    "gives": 81.9,
+    "asks": 81.9,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 24.3,
+    "rpm": 5234
+   },
+   "level_1.6 100 kg 10 %": {
+    "gives": 81.9,
+    "asks": 81.9,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 24.3,
+    "rpm": 5234
+   },
+   "stair_up 100 kg 60 %": {
+    "gives": 101.4,
+    "asks": 121.1,
+    "why": "voltage",
+    "short_ms": 119,
+    "copper_W": 47.7,
+    "rpm": 5932
+   },
+   "stair_up 100 kg 10 %": {
+    "gives": 81.0,
+    "asks": 118.3,
+    "why": "voltage",
+    "short_ms": 190,
+    "copper_W": 38.9,
+    "rpm": 5932
+   }
+  },
+  {
+   "crank_mm": 62.0,
+   "lead_mm": 5.0,
+   "eye_circle_adds_mm": 8.0,
+   "stroke_mm": 105.7,
+   "longest_mm": 239.7,
+   "shortest_mm": 134.0,
+   "swing_deg": [
+    -7.4,
+    6.1
+   ],
+   "arm_at_0_32_60_90_120": [
+    37.9,
+    55.8,
+    62.0,
+    51.7,
+    17.3
+   ],
+   "stumble_push_N": 3761,
+   "still_60_Nm": 99.2,
+   "level_1.25 100 kg 60 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 16.8,
+    "rpm": 3882
+   },
+   "level_1.25 100 kg 10 %": {
+    "gives": 55.7,
+    "asks": 55.7,
+    "why": "met",
+    "short_ms": 0,
+    "copper_W": 16.8,
+    "rpm": 3882
+   },
+   "level_1.6 100 kg 60 %": {
+    "gives": 79.1,
+    "asks": 81.9,
+    "why": "motor torque",
+    "short_ms": 19,
+    "copper_W": 31.8,
+    "rpm": 4606
+   },
+   "level_1.6 100 kg 10 %": {
+    "gives": 79.1,
+    "asks": 81.9,
+    "why": "motor torque",
+    "short_ms": 19,
+    "copper_W": 31.8,
+    "rpm": 4606
+   },
+   "stair_up 100 kg 60 %": {
+    "gives": 98.1,
+    "asks": 121.1,
+    "why": "voltage",
+    "short_ms": 119,
+    "copper_W": 59.4,
+    "rpm": 5220
+   },
+   "stair_up 100 kg 10 %": {
+    "gives": 83.6,
+    "asks": 121.1,
+    "why": "voltage",
+    "short_ms": 166,
+    "copper_W": 50.2,
+    "rpm": 5220
+   }
+  }
+ ]
+}

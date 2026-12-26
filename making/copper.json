@@ -1,0 +1,134 @@
+{
+ "part": "kdrive/coil",
+ "name": "Winding: copper wire and its varnish, polyamide-imide",
+ "steps": [
+  {
+   "scale": "atom",
+   "what": "Copper: each atom lends an electron that wanders. Sulphide ore is roasted and melted to raw copper.",
+   "why": "Foreign atoms are what the electrons bump into.",
+   "source": "common practice, not looked up"
+  },
+  {
+   "scale": "atom",
+   "what": "Raw copper goes atom by atom through an acid bath onto a clean plate, 99.99 % pure.",
+   "why": "The bath leaves the dirt behind.",
+   "source": "common practice, not looked up"
+  },
+  {
+   "scale": "rod",
+   "what": "Melted without air, cast and rolled to 8 mm rod.",
+   "why": "No oxygen, no steam cracks.",
+   "source": "common practice, not looked up"
+  },
+  {
+   "scale": "wire",
+   "what": "Drawn cold through ever smaller dies to .5 mm.",
+   "why": "Drawing makes it long, and hard.",
+   "source": "common practice, not looked up"
+  },
+  {
+   "scale": "grain",
+   "what": "Annealed in steam or nitrogen: new grains, soft wire.",
+   "why": "Must bend round a 3.3 mm tooth.",
+   "source": "common practice, not looked up"
+  },
+  {
+   "scale": "molecule",
+   "what": "Polyamide-imide, stiff rings joined by amide and imide bonds, dissolved in a solvent.",
+   "why": "The rings bear heat.",
+   "source": "https://link.springer.com/article/10.1007/s10973-010-0883-9"
+  },
+  {
+   "scale": "film",
+   "what": "Ten to twenty thin passes through varnish and oven; each pass bakes and links the last.",
+   "why": "One thick coat would blister; a pinhole in one pass is covered by the next. Under-baked varnish goes on curing in the motor.",
+   "source": "https://www.arxiv.org/pdf/2004.09187"
+  },
+  {
+   "scale": "part",
+   "what": "Wound on paper lined teeth, joined, then cast in resin.",
+   "why": "Wire must not rub on wire.",
+   "source": "common practice, not looked up"
+  },
+  {
+   "scale": "inspection",
+   "what": "Resistance of the three phases compared; a pulse sent through each.",
+   "why": "A short between two turns shows in the pulse, not in the resistance.",
+   "source": "common practice, not looked up"
+  },
+  {
+   "scale": "ageing",
+   "what": "In use heat breaks amide, then imide bonds; copper speeds it and wanders into the film.",
+   "why": "Life falls steeply with temperature.",
+   "source": "https://link.springer.com/article/10.1007/s10973-010-0883-9"
+  }
+ ],
+ "spoil": {
+  "step": 6,
+  "title": "One varnish pass instead of many",
+  "how": "A pinhole is left; where two turns cross, copper meets copper: one turn is a closed ring in the magnets' field.",
+  "changes": [
+   {
+    "parameter": "knee.motor_drag_Nm",
+    "right": 0.0,
+    "wrong": 0.017,
+    "when": "at 300 rad/s"
+   },
+   {
+    "parameter": "knee.motor_extra_heat_W",
+    "right": 0.0,
+    "wrong": 5.2,
+    "when": "at 300 rad/s"
+   },
+   {
+    "parameter": "copper.shorted_turn_warms_K_per_s",
+    "right": 0.0,
+    "wrong": 170,
+    "when": "at 300 rad/s, no heat led away"
+   }
+  ],
+  "felt": "The drag is far too small to feel. But the one ring takes all that heat: within some seconds of fast swing its neighbours' varnish cooks, then the coil fails and the board switches off in mid step.",
+  "computed_by": "making/materials.py, shorted()",
+  "assumed": "108 turns a phase, 45 mm a turn, no leakage inductance"
+ },
+ "checked": {
+  "by": "analysis/leg2/field.py, our own finite elements on a flat slice of the drawn motor, three meshes within .2 %",
+  "rows": [
+   {
+    "what": "resistance between two leads, 20 C",
+    "ours": 0.2098,
+    "makers_sheet": 0.193,
+    "unit": "ohm",
+    "miss_pct": 8.7
+   },
+   {
+    "what": "inductance between two leads, ends of the coils left out",
+    "ours": 137.1,
+    "makers_sheet": 213,
+    "unit": "uH",
+    "miss_pct": -35.6
+   }
+  ],
+  "source": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf",
+  "assumed": "magnet strength 1.29 T, steel curve, stack 95 % iron. Not tuned to the sheet: our drawn motor is a little weaker than his"
+ },
+ "spoil_table": {
+  "by": "making/materials.py from analysis/leg2/field.json; at the same current of 10.6 A",
+  "note": "per cent: use them on the maker's sheet values, not on our drawn motor's",
+  "rows": [
+   {
+    "id": "turn_missing",
+    "what": "One turn missing in one coil of 18",
+    "torque_pct": -0.3,
+    "copper_heat_for_the_same_torque_pct": 0.3
+   },
+   {
+    "id": "turn_shorted",
+    "what": "One turn shorted in one coil, at 300 rad/s",
+    "torque_pct": -3.5,
+    "copper_heat_for_the_same_torque_pct": 32.0,
+    "note": "against his rated .54 Nm and 16 W; the drag and heat fall to nothing standing still and grow with speed"
+   }
+  ]
+ }
+}

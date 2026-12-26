@@ -1,0 +1,8 @@
+
+/* in a post: the first sight is the leg and one line; words come when a part is touched */
+html,body{height:100%}
+#hint{white-space:nowrap}
+main:not(.walk) #hint,.walk #limits,.walk #whose,.walk #card,main:not(.up) #card,main:not(.up) header{display:none}
+#state{white-space:nowrap}
+@media (max-width:759px){main:not(.open):not(.stuck) #acts{display:flex;margin-top:4px}main:not(.open):not(.stuck) #acts:not(:has(.main)){display:none}#acts button{padding:7px 10px}}
+@media (max-width:759px){main:not(.open) h1{white-space:normal;overflow:visible}main:not(.open):not(.stuck) #text:not(.held){-webkit-line-clamp:5}}

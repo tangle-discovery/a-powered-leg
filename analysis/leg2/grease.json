@@ -1,0 +1,158 @@
+{
+ "about": "python analysis/leg2/grease.py     grease of the drives: how far and how often the screws turn, what makers say about regreasing, how much goes in, how the needle gets there. Half a minute; writes grease.json\nGait of analysis/gait (level_1.25, stairs), today's layout, no loss of grease measured by anybody. 1.5 million strides a year: assumed, a busy wearer.",
+ "strides_a_year": 1500000.0,
+ "travel": {
+  "knee": {
+   "level_0.8": {
+    "stroke_mm": 45.5,
+    "mm_a_stride": 97.5,
+    "turns_a_stride": 24.4
+   },
+   "level_1.25": {
+    "stroke_mm": 47.5,
+    "mm_a_stride": 112.3,
+    "turns_a_stride": 28.1
+   },
+   "stair_up": {
+    "stroke_mm": 74.4,
+    "mm_a_stride": 148.8,
+    "turns_a_stride": 37.2
+   },
+   "a_year": {
+    "km": 168,
+    "million_turns": 42
+   }
+  },
+  "ankle": {
+   "level_0.8": {
+    "stroke_mm": 24.0,
+    "mm_a_stride": 64.3,
+    "turns_a_stride": 16.1
+   },
+   "level_1.25": {
+    "stroke_mm": 24.5,
+    "mm_a_stride": 62.2,
+    "turns_a_stride": 15.5
+   },
+   "stair_up": {
+    "stroke_mm": 33.1,
+    "mm_a_stride": 67.1,
+    "turns_a_stride": 16.8
+   },
+   "a_year": {
+    "km": 93,
+    "million_turns": 23
+   }
+  }
+ },
+ "knee_bent_for_the_needle_deg": 3.8,
+ "dose": {
+  "rule": "a third of the free room in the nut when new; a third of that again when the old grease is still clean",
+  "free_ml": {
+   "knee": 0.6,
+   "ankle": 0.6
+  },
+  "first_ml": {
+   "knee": 0.2,
+   "ankle": 0.2
+  },
+  "yearly_ml": {
+   "knee": 0.07,
+   "ankle": 0.07
+  },
+  "bearings_ml": 0.1,
+  "bearings_note": "assumed; too much only makes them warm for an hour"
+ },
+ "makers": [
+  {
+   "who": "NSK, greases for ball screws and guides, page 9",
+   "says": "check every 3 to 6 months, new grease usually once a year; machines that travel more than 3,000 km a year every 3,000 km",
+   "ours": "168 and 93 km a year: the year counts",
+   "link": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e3317.pdf"
+  },
+  {
+   "who": "SKF, roller screws 4351, pages 13 and 14",
+   "says": "first new grease after about 50,000 turns under load, to take out what running-in rubbed off; afterwards by the look of a sample; no figure for later. A third of the free room; little and often",
+   "ours": "50,000 turns are 1779 strides of the knee: done on the bench before the drive goes into the leg",
+   "note": "written for roller screws; taken over for ball screws by us",
+   "link": "https://www.skf.com/skf/campaign/mechatronicsin/media/4351_EN.pdf"
+  },
+  {
+   "who": "SKF, Evolution 2/04, diagram 1",
+   "says": "ball bearings, turning speed times middle diameter up to 100,000: about 11,000 hours at 100 C for nine in ten, light load; a fifth of that at C/P 4; 99 in 100 last 1/2.7 of it; halved for every 15 degrees more",
+   "ours": "some 458 hours of walking a year; 814 hours at that heat and load for 99 in 100. Not said for needle thrust bearings",
+   "link": "https://cdn.skfmediahub.skf.com/api/public/0901d1968033a3ee/pdf_preview_medium/0901d1968033a3ee_pdf_preview_medium.pdf"
+  },
+  {
+   "who": "Kluber and Steinmeyer, seen only as lines of a search, their pages blocked",
+   "says": "Kluber: every 500,000 turns or 6 months, up to 70 C; Steinmeyer: two to four times a year by the kind of wiper",
+   "ours": "NOT OPENED, so it decides nothing; but if the 500,000 turns hold here, the knee would want grease every 17793 strides, within days. This contradiction is open",
+   "link": null
+  }
+ ],
+ "short_strokes": {
+  "knee": "stroke 48 mm, nut's track 6 mm long: every ball goes round through the return tube, grease moves",
+  "ankle": "stroke 24 mm, nut 28 long, three closed rows of one turn: the balls go round about 3 times in a stroke (they run at half the screw's speed), but the nut never leaves the stretch it has greased, so nothing fresh comes in by itself. The needle matters more here",
+  "limit": "no maker's sheet for short strokes could be opened"
+ },
+ "interval": {
+  "first": "after 50,000 turns on the bench",
+  "then": "every 6 months while nobody has looked at used grease from this leg; every 12 when two samples in a row come out clean",
+  "kind": "chosen by us between the makers' figures",
+  "where": "calf cover and rear wall off, needle straight from the rear or, at the ankle's nut, from the rear and right; the drive stays in",
+  "still_shut": "kdrive and adrive thrust discs on the trunnions: they come out with the drive; ball bearing at the motor's far end: shielded, greased by its maker"
+ },
+ "screw_life": {
+  "by_kg": {
+   "60": {
+    "ankle": {
+     "million_strides_L10": 20.1,
+     "years_L10": 13.4,
+     "out_after_years": 8.3
+    },
+    "knee": {
+     "years_L10": 52.6,
+     "out_after_years": 32.6
+    }
+   },
+   "70": {
+    "ankle": {
+     "million_strides_L10": 10.6,
+     "years_L10": 7.1,
+     "out_after_years": 4.4
+    },
+    "knee": {
+     "years_L10": 33.2,
+     "out_after_years": 20.6
+    }
+   },
+   "80": {
+    "ankle": {
+     "million_strides_L10": 6.3,
+     "years_L10": 4.2,
+     "out_after_years": 2.6
+    },
+    "knee": {
+     "years_L10": 22.2,
+     "out_after_years": 13.8
+    }
+   },
+   "100": {
+    "ankle": {
+     "million_strides_L10": 2.6,
+     "years_L10": 1.7,
+     "out_after_years": 1.1
+    },
+    "knee": {
+     "years_L10": 11.4,
+     "out_after_years": 7.0
+    }
+   }
+  },
+  "means": "out_after_years: one screw in 20 has pitted by then; at that time the drive comes out for a new screw and nut, whatever the grease",
+  "knee_rating_N": 3991,
+  "knee_note": "our own nut: rating scaled from the printed 4,500 N of the ankle's screw; 100 stairs a day counted, stumbles not",
+  "ankle_note": "helper spring as drawn, lasting; from ankle.json",
+  "signs": "rough or clicking when turned by hand, steel glitter in the grease sample: out at once"
+ }
+}

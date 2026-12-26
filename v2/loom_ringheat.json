@@ -1,0 +1,150 @@
+{
+ "built": false,
+ "assumed": {
+  "air_C": 60.0,
+  "terminals_C": 90.0,
+  "W_per_m2K": 12.0
+ },
+ "walker_kg": 110,
+ "steady": true,
+ "cases": [
+  {
+   "drive": "knee",
+   "case": "stair_up",
+   "lead_A": 12.5,
+   "layers_torn_0": {
+    "hottest_C": 115,
+    "phase": 1,
+    "where": "ribbon"
+   },
+   "layers_torn_1": {
+    "hottest_C": 123,
+    "phase": 1,
+    "where": "ribbon"
+   },
+   "layers_torn_2": {
+    "hottest_C": 137,
+    "phase": 1,
+    "where": "ribbon"
+   },
+   "without_notches_and_tails_C": 98,
+   "terminal_to_terminal_mohm_20C": 4.13,
+   "densest_A_per_mm2": 80
+  },
+  {
+   "drive": "knee",
+   "case": "ramp_down_15",
+   "lead_A": 12.8,
+   "layers_torn_0": {
+    "hottest_C": 116,
+    "phase": 1,
+    "where": "ribbon"
+   },
+   "layers_torn_1": {
+    "hottest_C": 125,
+    "phase": 1,
+    "where": "ribbon"
+   },
+   "layers_torn_2": {
+    "hottest_C": 139,
+    "phase": 1,
+    "where": "ribbon"
+   },
+   "without_notches_and_tails_C": 99,
+   "terminal_to_terminal_mohm_20C": 4.13,
+   "densest_A_per_mm2": 81
+  },
+  {
+   "drive": "knee",
+   "case": "level_1.25",
+   "lead_A": 6.6,
+   "layers_torn_0": {
+    "hottest_C": 90,
+    "phase": 1,
+    "where": "tail"
+   },
+   "layers_torn_1": {
+    "hottest_C": 90,
+    "phase": 1,
+    "where": "tail"
+   },
+   "layers_torn_2": {
+    "hottest_C": 91,
+    "phase": 1,
+    "where": "tail"
+   },
+   "without_notches_and_tails_C": 90,
+   "terminal_to_terminal_mohm_20C": 4.13,
+   "densest_A_per_mm2": 42
+  },
+  {
+   "drive": "ankle",
+   "case": "stair_up",
+   "lead_A": 14.0,
+   "layers_torn_0": {
+    "hottest_C": 121,
+    "phase": 1,
+    "where": "ribbon"
+   },
+   "layers_torn_1": {
+    "hottest_C": 129,
+    "phase": 1,
+    "where": "ribbon"
+   },
+   "layers_torn_2": {
+    "hottest_C": 142,
+    "phase": 1,
+    "where": "ribbon"
+   },
+   "without_notches_and_tails_C": 97,
+   "terminal_to_terminal_mohm_20C": 3.5,
+   "densest_A_per_mm2": 113
+  },
+  {
+   "drive": "ankle",
+   "case": "ramp_up_15",
+   "lead_A": 12.8,
+   "layers_torn_0": {
+    "hottest_C": 114,
+    "phase": 1,
+    "where": "ribbon"
+   },
+   "layers_torn_1": {
+    "hottest_C": 120,
+    "phase": 1,
+    "where": "ribbon"
+   },
+   "layers_torn_2": {
+    "hottest_C": 130,
+    "phase": 1,
+    "where": "ribbon"
+   },
+   "without_notches_and_tails_C": 95,
+   "terminal_to_terminal_mohm_20C": 3.5,
+   "densest_A_per_mm2": 103
+  },
+  {
+   "drive": "ankle",
+   "case": "level_1.25",
+   "lead_A": 11.7,
+   "layers_torn_0": {
+    "hottest_C": 108,
+    "phase": 1,
+    "where": "notch"
+   },
+   "layers_torn_1": {
+    "hottest_C": 113,
+    "phase": 1,
+    "where": "ribbon"
+   },
+   "layers_torn_2": {
+    "hottest_C": 121,
+    "phase": 1,
+    "where": "ribbon"
+   },
+   "without_notches_and_tails_C": 94,
+   "terminal_to_terminal_mohm_20C": 3.5,
+   "densest_A_per_mm2": 94
+  }
+ ]
+}

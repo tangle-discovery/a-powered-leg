@@ -1,0 +1,28 @@
+OpenFOAM 2412 from conda-forge: transpose of a temporary tensor field is wrong in one entry; laminar and turbulent flow solvers give wrong flow in the x-z plane
+
+Package    openfoam-2412-h946d6a9_1, linux-64, conda-forge. All five solvers named here and 132 shared libraries match the package's checksums.
+           Seen on two computers. Other builds and versions: not tested.
+
+What       Foam::T(const tmp<volTensorField>&), as compiled into libincompressibleTurbulenceModels.so and libcompressibleTurbulenceModels.so, reuses the storage of the field handed in.
+           Entry zx of the result comes out the same as entry xz, as if xz had been overwritten before it was read:
+             got       (4.3641  0.4409  0.7757  -0.7418  3.1867 -0.1716   0.7757  0.7821  3.1228)
+             should be (4.3641  0.4409  0.7757  -0.7418  3.1867 -0.1716  -0.4049  0.7821  3.1228)
+           Only entry zx, at half of all places (240 of 480 cells and wall faces). The same on 2 processes. T() of a field that is not temporary is right.
+           Probable reason, not proved: the in-place loop was compiled as if input and output could not be the same memory.
+
+Effect     linearViscousStress::divDevReff and divDevRhoReff contain dev2(T(fvc::grad(U))). Runs finish and look healthy.
+           Box with a sliding lid, Re 100, 20 x 20 cells, central schemes, strongest back flow on the middle line:
+                                             x-y       x-z       y-z
+             pisoFoam as shipped            -0.2005   -0.2193   -0.2005
+             pisoFoam, T() replaced         -0.2005   -0.2005   -0.2005
+             icoFoam (has no such term)     -0.1996   -0.1996   -0.1996
+           On 40 x 40 cells in x-z: pisoFoam family as shipped -0.2269, icoFoam -0.2102. It does not go away with finer cells.
+           Warm and cold square box (de Vahl Davis 1983), Ra 1e4, 40 x 40 cells, buoyantPimpleFoam in x-z: mean Nusselt number 2.141 as shipped, 2.257 with T() replaced, 2.243 published.
+           Seen in pisoFoam, pimpleFoam, buoyantPimpleFoam, buoyantBoussinesqPimpleFoam. Any solver using these two libraries should be suspected.
+           A case drawn in the x-y plane does not show it, which is the usual plane of the tutorials.
+
+Show it    fix/tensors.sh <case>      asks 52 tensor-field operations of the packaged libraries. Wrong: T(temporary) and what is built on it. Right, and really the package's own code: symm, twoSymm, devSymm, devTwoSymm,
+                                      skew, dev, dev2, inv, tr, det, mag, magSqr, sqr and the products and sums it exports. Not testable this way, since the package does not export them for these fields: cof, sph, &&.
+           guard.py <folder> full     the nine lid boxes above, under a minute.
+Until it is mended   put a correctly compiled T() in front: fix/transpose.C, fix/build.sh, LD_PRELOAD.
+pisoFoam built with g++ from the official v2412 source against the same packaged libraries is wrong in the same way, so the fault is in the libraries, not in the solvers.

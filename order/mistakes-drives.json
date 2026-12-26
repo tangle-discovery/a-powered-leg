@@ -1,0 +1,989 @@
+{
+ "about": "Made by analysis/leg2/drivejoints.py. Loads are for a wearer of 100 kg; capacities are computed from the drawn sizes, with friction and glue assumed. nothing=true: the mistake changes no number in the walk. Both drives.",
+ "loads": {
+  "mass_kg": 100.0,
+  "push_stumble": 4251.758047794046,
+  "push_stairs": 2252.328813690134,
+  "pull_stumble": 1702.537764522853,
+  "pull_stairs": 1150.6946818638144,
+  "arm32": 49.391333570581466
+ },
+ "right": {
+  "pull_lets_go_N": 5230,
+  "pull_lets_go_at": "rod eye held shut: the first piece on the pulling road that gives way for good; the small ball bearing is over its rating before that (pull_N), a dent of less than .001 mm by the usual square law, and carries on",
+  "pull_limit_N": 1850,
+  "pull_limit_as_motor_torque": {
+   "load_drives_the_screw_Nm": 0.99,
+   "motor_drives_the_screw_Nm": 1.37
+  },
+  "pull_limit_note": "Knee only, and only the pull: the motor bends the knee or holds it back from straightening. The small ball bearing (SKF 71900 ACD/P4A) is rated for 2,789 N along the shaft, published by its maker (link and pages: analysis/leg2/bearing_edge.py). The maker asks for a safety of at least 2. We have 1.5 at the program's limit, 1.6 in his own mean stumble, and below 1 in the hardest computed trip. In what he does every day it is met: 3.1 on the level, 2.4 on stairs, at 100 kg. A cure is known: the next larger bearing of the same series would hold 4,210 N; it needs 4 mm more in the neck and 2 mm in length and is not drawn. Not known, first: from somewhere between 200 and 1,450 N the balls may run over the edge of the ring's shoulder, so perhaps in every step; ball and groove are assumed, the sheet does not give them; how much life it costs is not known. The maker would have to be asked with our loads. The drive's program must hold two torques: 0.99 Nm while the load drives the screw and 1.37 Nm while the motor pulls, both 1,850 N. It is not written. What the bearing sees all the same, by computed trips: if the drive were stiff, up to 2,170 N at the worst of 400 events (walker/check/pull.mjs); with its springiness 2,062 to 3,984 N at the worst of 50 trips, over the rating in none to 10 of 50, stiffness and damping assumed (analysis/leg2/drivepull.mjs). Leads joined or main board dead: up to 2,735 and 2,744 N if the drive were stiff (walker/check/pull_out.mjs); higher with its springiness, by how much we do not know, and whether the rod's eye holds then is open. What it means: at the rating the dent is a ten-thousandth of the ball's diameter, .0003 mm; at 3,984 N about .0007 mm by the usual square law. That is too small to feel, may cost life and make noise; when to change the bearing is not known. The first piece that gives way for good stands at 5,230 N, 1.3 times above 3,984. Why not less than 1,850: 1,600 N would cut the wearer's own stumble at 100 kg, 1,703 N in the published mean. A stumble one spread harder asks 2,027 N (analysis/leg2/drive.py, spread assumed): there 1,850 already takes a tenth back",
+  "push_N": 7091,
+  "pull_N": 2789,
+  "motor_Nm": 1.75,
+  "brake_Nm": 3.316,
+  "brake_knee_Nm": 285.9,
+  "asked_brake_Nm": 2.44
+ },
+ "mistakes": [
+  {
+   "id": "one_nut_both",
+   "mistake": "Motor and brake held on the screw by friction only, under one small nut",
+   "part": "kdrive/lock_nut",
+   "drive": "knee",
+   "nothing": false,
+   "changes": [
+    {
+     "parameter": "knee.brake_torque_Nm",
+     "right": 3.316,
+     "wrong": 1.8
+    },
+    {
+     "parameter": "knee.motor_torque_max_Nm",
+     "right": 1.75,
+     "wrong": 0.0,
+     "when": "once the friction has let go; before that the nut passes the motor's 1.75"
+    }
+   ],
+   "what_happens": "Our own mistake, in the parent of this leg. Walking goes well. Then comes a stumble as hard as the mean of seven people in a published chart: the screw asks 2.4 Nm, the nut's friction passes 1.8, motor and brake let go together and the knee folds. That is for 100 kg; at 80 kg that stumble asks 1.95 and it folds as well, up to about 74 kg the nut would have held. Harder stumbles happen; in our own walk's trips it does not come to that.",
+   "source": "1.8 Nm: the parent's joint, one M6 x 0.5 nut, taken over unchanged into this leg (its sum: friction under that nut). 2.4 Nm: this file, 100 kg; the parent's own stumble asked 2.4. Not worked out anew for this leg's larger nut, for here neither torque runs through the nut: the rotor sits on a taper sleeve, the brake on a key",
+   "this_leg": "Here no torque runs through the nut: the motor holds the screw by a taper sleeve that passes 14 Nm where 1.75 is asked, the brake by its own key that passes 6.6 where a stumble asks 2.4, and the brake's lining slips at 3.3 before the key is in danger; all of it computed, nothing built."
+  },
+  {
+   "id": "nut_no_tab",
+   "mistake": "Lock nut without its tab washer",
+   "part": "kdrive/tab_washer",
+   "drive": "knee",
+   "changes": [],
+   "nothing": true,
+   "what_happens": "Nothing in this walk. Neither rotor torque nor brake torque runs through this nut, so nothing turns it; it can only creep loose over many hours, which nobody has computed. In the parent leg the same nut carried both torques."
+  },
+  {
+   "id": "nut_missing",
+   "mistake": "Lock nut left out",
+   "part": "kdrive/lock_nut",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.pull_capacity_N",
+     "right": 2789,
+     "wrong": 0
+    },
+    {
+     "parameter": "knee.motor_torque_max_Nm",
+     "right": 1.75,
+     "wrong": 0.0
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The sleeve is not pressed into the hub: the rotor turns on the screw, no motor torque. When the knee is pulled straight the screw slides forward. The brake still holds."
+  },
+  {
+   "id": "taper_missing",
+   "mistake": "Taper sleeve left out",
+   "part": "kdrive/taper_sleeve",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.motor_torque_max_Nm",
+     "right": 1.75,
+     "wrong": 0.0
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The rotor spins on the screw, the knee has no drive. The brake has its own key and still holds."
+  },
+  {
+   "id": "brake_key_missing",
+   "mistake": "Key of the brake hub left out",
+   "part": "kdrive/disc_key",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.brake_torque_Nm",
+     "right": 3.316,
+     "wrong": 0.0
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The motor works, so nobody notices until the power goes: then the brake grips a disc that is not joined to the screw. A knee that is bent under his weight at that moment folds; a straight one may carry him on."
+  },
+  {
+   "id": "thrust_swapped",
+   "mistake": "Ball bearing and needle bearing changed places",
+   "part": "kdrive/needle",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.push_capacity_N",
+     "right": 7091,
+     "wrong": null,
+     "not_known": "it does not go together by the drawn sizes"
+    },
+    {
+     "parameter": "knee.pull_capacity_N",
+     "right": 2789,
+     "wrong": null,
+     "not_known": "it does not go together by the drawn sizes"
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The push of a folding knee would then go through eleven small balls instead of twenty needles. They are rated for 2,789 N; stairs ask 2,252 at 100 kg, a stumble 4,252, as the mean of seven people, and harder ones happen. By the drawn sizes it does not go together: the ball bearing's bore of 10 mm does not pass over the 11.9 mm spacer that sits inside the needles."
+  },
+  {
+   "id": "ball_bearing_reversed",
+   "mistake": "Angular contact bearing turned round",
+   "part": "kdrive/pull_outer",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.pull_capacity_N",
+     "right": 2789,
+     "wrong": null,
+     "not_known": "the hub rubs on the housing's lip; what that bears nobody has worked out"
+    },
+    {
+     "parameter": "knee.axial_play_mm",
+     "right": 0.0,
+     "wrong": 0.24
+    }
+   ],
+   "nothing": false,
+   "what_happens": "Weight on the leg feels the same: the needles carry it. Pulled the other way, the bearing falls open: the screw slides forward 0.24 mm, until the hub meets the lip and rubs there, in every swing. How much that lip bears, and for how long, is not known."
+  },
+  {
+   "id": "disc_greased",
+   "mistake": "Grease on the brake disc",
+   "part": "kdrive/friction_disc",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.brake_torque_Nm",
+     "right": 3.316,
+     "wrong": 0.758
+    }
+   ],
+   "nothing": false,
+   "what_happens": "Holds with the motor on. With the battery dead the brake holds 65 of the 210 Nm that a stumble asks at 100 kg, as the mean of seven people; harder ones happen. The program must test the brake at each switch-on; it is not written."
+  },
+  {
+   "id": "springs_three",
+   "mistake": "Three of the six nests of brake springs left out",
+   "part": "kdrive/brake_spring",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.brake_torque_Nm",
+     "right": 3.316,
+     "wrong": 1.658
+    }
+   ],
+   "nothing": false,
+   "what_happens": "Half the brake."
+  },
+  {
+   "id": "spring_nest",
+   "mistake": "One of the six nests left out, both its springs",
+   "part": "kdrive/brake_spring",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.brake_torque_Nm",
+     "right": 3.316,
+     "wrong": 2.764
+    }
+   ],
+   "nothing": false,
+   "what_happens": "A new brake keeps 2.76 Nm: a stumble without supply is held up to 113 kg, if it is as hard as the mean of seven people; harder ones happen. The program must test the brake at each switch-on, it is not written; and that test may not see this one. analysis/leg2/braketest.py"
+  },
+  {
+   "id": "spring_one",
+   "mistake": "One outer brake spring left out or broken",
+   "part": "kdrive/brake_spring",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.brake_torque_Nm",
+     "right": 3.316,
+     "wrong": 2.913
+    }
+   ],
+   "nothing": false,
+   "what_happens": "A new brake keeps 2.91 of 3.32 Nm, enough for the stumble of 119 kg, if it is as hard as the mean of seven people; harder ones happen."
+  },
+  {
+   "id": "spring_inner_one",
+   "mistake": "One inner brake spring left out or broken",
+   "part": "kdrive/brake_spring_inner",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.brake_torque_Nm",
+     "right": 3.316,
+     "wrong": 3.167
+    }
+   ],
+   "nothing": false,
+   "what_happens": "A new brake keeps 3.17 Nm, enough for the stumble of 130 kg, if it is as hard as the mean of seven people; harder ones happen. The test that the program must make at switch-on, and that is not written, would not find it."
+  },
+  {
+   "id": "release_tight",
+   "mistake": "Release cable hooked in too short",
+   "part": "kdrive/release_pin",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.brake_torque_Nm",
+     "right": 3.316,
+     "wrong": 0.0
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The three balls stand on their ramps and hold the armature off the disc: no brake, no warning."
+  },
+  {
+   "id": "release_half",
+   "mistake": "Brake held half open: release cable set too tight, or the lining worn by more than the .15 mm the release leaves free",
+   "part": "kdrive/release_pin",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.brake_torque_Nm",
+     "right": 3.316,
+     "wrong": 1.658
+    }
+   ],
+   "nothing": false,
+   "what_happens": "Nobody feels it: with the motor on the knee walks, and stairs with a dead battery still pass. The first stumble without supply asks 2.44 Nm at 100 kg, as the mean of seven people, harder ones happen; and the brake slips at half of its 3.3. The program must test the brake at each switch-on; it is not written. With 1.5 Nm it would pass this as good, with 2.7 Nm (72 A for a tenth of a second) it would find it. Until this round our own drawing left only .03 mm. Sums: analysis/leg2/braketest.py"
+  },
+  {
+   "id": "gaiter_missing",
+   "mistake": "Knitted sleeve behind the knee left off",
+   "part": "kdrive/gaiter",
+   "drive": "knee",
+   "changes": [],
+   "nothing": true,
+   "what_happens": "Nothing today. Sawdust falls onto the push tube and wears its lips, a finger can get between drive and leg. It carries no cooling air: that goes through a duct of its own, decided on 24 December 2026."
+  },
+  {
+   "id": "gaiter_torn",
+   "mistake": "Knitted sleeve torn, or its hem out of the slot",
+   "part": "kdrive/gaiter",
+   "drive": "knee",
+   "changes": [],
+   "nothing": true,
+   "what_happens": "Nothing in the walk. Seen from behind; sew or change it."
+  },
+  {
+   "id": "brake_shim_missing",
+   "mistake": "Brass shim on the brake's inner pole left out",
+   "part": "kdrive/brake_shim",
+   "drive": "knee",
+   "changes": [],
+   "nothing": true,
+   "what_happens": "Iron lies on iron and sticks by what is left of the field: the brake closes late after the current is cut. How late was not computed, so the walk is not changed."
+  },
+  {
+   "id": "brake_shim_three",
+   "mistake": "Three brass shims in place of one",
+   "part": "kdrive/brake_shim",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.brake_stays_open",
+     "right": 1.0,
+     "wrong": 0.0
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The magnet pulls the brake open with its first 7 to 8 A, but the holding current of 2.1 A cannot keep it over .15 mm: it needs 3 A. The brake shuts by itself, also in mid swing, and the knee is stiff. Seen at the first switch-on."
+  },
+  {
+   "id": "balls_ten",
+   "mistake": "11 of the 18 balls left out",
+   "part": "kdrive/ball",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.push_capacity_N",
+     "right": 7091,
+     "wrong": null,
+     "not_known": "over its rating a ball track is dented by less than .001 mm and still carries; what it costs is not known"
+    }
+   ],
+   "nothing": false,
+   "what_happens": "Seven balls carry it all. Walking and stairs pass; a stumble presses them over their rating: at 100 kg it asks 4,252 N, as the mean of seven people, and they are rated for 2,758; harder ones happen. By the usual square law the dent is still less than a thousandth of a millimetre. What it costs in life is not known."
+  },
+  {
+   "id": "balls_three",
+   "mistake": "Two of the 18 balls left out",
+   "part": "kdrive/ball",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.push_capacity_N",
+     "right": 7091,
+     "wrong": 6303
+    }
+   ],
+   "nothing": false,
+   "what_happens": "A tenth of the reserve is gone. No load in this walk needs it.",
+   "felt": false
+  },
+  {
+   "id": "cross_pin_missing",
+   "mistake": "Cross pin of the rod eye left out",
+   "part": "kdrive/eye_pin",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.pull_capacity_N",
+     "right": 2789,
+     "wrong": 0
+    }
+   ],
+   "nothing": false,
+   "what_happens": "Standing on it presses the eye home. In the first swing the push tube pulls off."
+  },
+  {
+   "id": "flange_half",
+   "mistake": "Four of the eight flange screws left out",
+   "part": "kdrive/flange_screw",
+   "drive": "knee",
+   "changes": [],
+   "nothing": true,
+   "what_happens": "Nothing: push goes through the faces, and four M3 still hold five times the pull."
+  },
+  {
+   "id": "set_screws_missing",
+   "mistake": "Set screws of the nut left out",
+   "part": "kdrive/tube_set",
+   "drive": "knee",
+   "changes": [],
+   "nothing": true,
+   "what_happens": "Nothing in this walk: load presses nut and tube together, and that friction holds 1.4 times the screw's torque. A loose thread would wander over days; not computed."
+  },
+  {
+   "id": "magnet_9deg",
+   "mistake": "Encoder's magnet glued in half a pole out, 9 degrees",
+   "part": "kdrive/encoder_magnet",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 1.0,
+     "wrong": 0.0
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The controller now pushes along the rotor's field instead of across it: full current, no torque."
+  },
+  {
+   "id": "magnet_18deg",
+   "mistake": "Encoder's magnet glued in a whole pole out, 18 degrees",
+   "part": "kdrive/encoder_magnet",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 1.0,
+     "wrong": -1.0
+    }
+   ],
+   "nothing": false,
+   "what_happens": "Full torque the wrong way: the knee drives itself into the fall. On the level he falls within 5 to 16 seconds. The program's limit on the pull, once it is written, does not see it: the screw is pulled with more than the 2,789 N its small ball bearing is rated for, at the worst of 900 computed runs with 5,406. That leaves a dent of about a thousandth of a millimetre by the usual square law: no hand feels it. The two small screws that hold the rod's eye shut may stretch or let go: that begins at 5,230. The bench finds the mistake before anybody wears the leg: the drive lies free, a small torque outward is ordered, and the tube comes in. Then the magnet is glued in again by its mark. If the leg was walked on like this, even a few steps, the ball bearing and the eye's two screws are changed too, because nothing outside shows what they took."
+  },
+  {
+   "id": "magnet_3deg",
+   "mistake": "Encoder's magnet 3 degrees out",
+   "part": "kdrive/encoder_magnet",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 1.0,
+     "wrong": 0.87
+    }
+   ],
+   "nothing": false,
+   "what_happens": "Thirty degrees of the field's turn: 13 % less torque for the same current; for the same torque a third more heat."
+  },
+  {
+   "id": "rotor_magnet_flipped",
+   "mistake": "One of the 20 rotor magnets in the wrong way round",
+   "part": "kdrive/magnet",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 1.0,
+     "wrong": 0.9
+    }
+   ],
+   "nothing": false,
+   "what_happens": "It works against its neighbours: a tenth of the torque is gone and the motor catches eighteen times a turn."
+  },
+  {
+   "id": "phases_swapped",
+   "mistake": "Two motor leads changed over",
+   "part": "kdrive/phase_lead_1",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 1.0,
+     "wrong": 0.0
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The field turns backwards against the encoder: the rotor locks or jerks. No usable torque."
+  },
+  {
+   "id": "wound_delta",
+   "mistake": "Phases closed in a ring (delta) instead of star",
+   "part": "kdrive/star_ring",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.torque_per_ampere",
+     "right": 0.052,
+     "wrong": 0.03
+    },
+    {
+     "parameter": "knee.current_factor",
+     "right": 1.0,
+     "wrong": 1.73
+    }
+   ],
+   "nothing": false,
+   "what_happens": "Each ampere gives only 58 % of the torque, so the board needs 1.73 times the current for the same push. The motor is no hotter, the board's transistors are; on stairs the program must hold the current back, and it is not written. Standing feels the same."
+  },
+  {
+   "id": "star_end_swapped",
+   "mistake": "Near end of one phase crimped to the star ring instead of its far end",
+   "part": "kdrive/star_ring",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 1.0,
+     "wrong": 0.33
+    }
+   ],
+   "nothing": false,
+   "what_happens": "That phase pushes backwards. The mean torque falls to a third and swings between minus a third and all of it, twenty times a turn: the motor growls and shakes. Found on the bench by turning the rotor by hand and comparing the three voltages."
+  },
+  {
+   "id": "star_end_open",
+   "mistake": "One phase end not joined to the star ring",
+   "part": "kdrive/star_ring",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 1.0,
+     "wrong": 0.55
+    }
+   ],
+   "nothing": false,
+   "what_happens": "Two phases are left in series: no torque at twenty places of each turn, .55 of it in the mean. The knee may hang at one angle and jump at the next."
+  },
+  {
+   "id": "stator_unglued",
+   "mistake": "Stator not glued",
+   "part": "kdrive/lamination",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.motor_torque_max_Nm",
+     "right": 1.75,
+     "wrong": null,
+     "not_known": "only the three leads hold the stator; how much they bear nobody has worked out"
+    }
+   ],
+   "nothing": false,
+   "what_happens": "Nothing but the glue keeps the stator from turning in the can: without it the stator turns and pulls at its three leads. How long they hold, and what the motor still gives until then, is not known."
+  },
+  {
+   "id": "stator_spots",
+   "mistake": "Stator glued on a tenth of its face",
+   "part": "kdrive/lamination",
+   "drive": "knee",
+   "changes": [],
+   "nothing": true,
+   "what_happens": "Nothing in strength: a tenth still holds 25 times the peak torque. It does get hotter; that number belongs to the heat sum."
+  },
+  {
+   "id": "sensor_loose",
+   "mistake": "Temperature sensor not pressed on the winding",
+   "part": "kdrive/thermistor",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.winding_sensor",
+     "right": 1,
+     "wrong": 0
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The controller reads the air, not the copper, and does not slow down in time on the evening stairs."
+  },
+  {
+   "id": "knee_angle_data_swapped",
+   "mistake": "Two of the angle chip's data wires changed over",
+   "part": "kdrive/encoder_plug",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 1.0,
+     "wrong": 0.0
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The board sees one fixed angle. It pushes current into a field that does not turn: the motor grips one spot, buzzes and warms. The knee stays loose or stiff and does not help. Opened: the board's program reads the chip's word without checking it (fw/as5047.h, github.com/mjbots/moteus)."
+  },
+  {
+   "id": "knee_angle_power_swapped",
+   "mistake": "3.3 volts and ground of the angle chip changed over",
+   "part": "kdrive/encoder_plug",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 1.0,
+     "wrong": 0.0
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The chip is dead, probably for good; no angle. The knee stays loose or stiff and does not help."
+  },
+  {
+   "id": "knee_angle_magnet_loose",
+   "mistake": "The angle chip's magnet comes loose on the shaft",
+   "part": "kdrive/encoder_magnet",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 1.0,
+     "wrong": 0.71
+    }
+   ],
+   "nothing": false,
+   "what_happens": "It slips a little at every hard start. 4.5 degrees of slip cost 29 % of the torque, 9 degrees all of it, more than 9 turns the motor's push round."
+  },
+  {
+   "id": "ankle_angle_data_swapped",
+   "mistake": "Two of the angle chip's data wires changed over",
+   "part": "adrive/enc_conn",
+   "drive": "ankle",
+   "changes": [
+    {
+     "parameter": "ankle.torque_factor",
+     "right": 1.0,
+     "wrong": 0.0
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The board sees one fixed angle. It pushes current into a field that does not turn: the motor grips one spot, buzzes and warms. No push-off. Opened: the board's program reads the chip's word without checking it (fw/as5047.h, github.com/mjbots/moteus)."
+  },
+  {
+   "id": "ankle_angle_power_swapped",
+   "mistake": "3.3 volts and ground of the angle chip changed over",
+   "part": "adrive/enc_conn",
+   "drive": "ankle",
+   "changes": [
+    {
+     "parameter": "ankle.torque_factor",
+     "right": 1.0,
+     "wrong": 0.0
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The chip is dead, probably for good; no angle. No push-off."
+  },
+  {
+   "id": "ankle_angle_magnet_loose",
+   "mistake": "The angle chip's magnet comes loose on the shaft",
+   "part": "adrive/enc_magnet",
+   "drive": "ankle",
+   "changes": [
+    {
+     "parameter": "ankle.torque_factor",
+     "right": 1.0,
+     "wrong": 0.71
+    }
+   ],
+   "nothing": false,
+   "what_happens": "It slips a little at every hard start. 4.5 degrees of slip cost 29 % of the torque, 9 degrees all of it, more than 9 turns the motor's push round."
+  },
+  {
+   "id": "orders_stop_leads_joined",
+   "mistake": "No builder's mistake, a fault: the main board's program stops while both drives live; after 10 ms each drive joins its motor's three leads (moteus timeout mode 15)",
+   "part": "the drives' settings, timeout_mode",
+   "drive": "both",
+   "changes": [
+    {
+     "parameter": "ankle.leads_joined",
+     "right": 0,
+     "wrong": 1
+    },
+    {
+     "parameter": "knee.leads_joined",
+     "right": 0,
+     "wrong": 1
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The ankle turns stiff, not loose: it gives way slowly, with up to about 60 Nm against the motion (before losses), most at 1.3 rad/s with a cold winding, at 1.7 with a hot one; no push-off, and in swing the toes stay where they were and may catch. The knee does the same until its brake has closed.",
+   "kind": "fault",
+   "motor": {
+    "V_s_per_rad": 0.0347,
+    "phase_ohm_20C": 0.0965,
+    "phase_mH": 0.1065,
+    "pole_pairs": 10,
+    "peak_Nm_on_the_screw": 0.85,
+    "peak_at_rad_s": [
+     90,
+     119
+    ]
+   },
+   "not_for": [
+    "a broken lead or torn ribbon",
+    "a drive whose own processor is dead"
+   ],
+   "source": "maker's sheet of the motor (213 uH, .193 ohm lead to lead); moteus source, opened by the boards' owner; walker's owner found our first figure of 110 Nm wrong"
+  },
+  {
+   "id": "ball_ring_greased",
+   "mistake": "Grease wiped onto the dry ball rings on which both drives swing, or crept in from the thrust discs beside them",
+   "part": "kdrive/trunnion_race",
+   "drive": "both",
+   "changes": [],
+   "nothing": true,
+   "what_happens": "A kind hand does harm. The rings run dry: their sintered lining is meant to slide with nothing on it, and grease holds dust. The maker does not recommend lubricants for this pair. How much sooner the ring wears is not said; its sum of 24 million swings then no longer holds. Nobody notices at once. Later the drive knocks in its rings at every step. Nothing changes in the first walk.",
+   "source": "trunnions.py, tilt_by_the_makers_word: the maker's sentence and link",
+   "open": true,
+   "right": "grease only on the thrust discs, a pea's half each; the discs end 2 mm outside the ring's bore, nothing else keeps their grease away"
+  },
+  {
+   "id": "ankle_discs_dry",
+   "mistake": "Thrust discs of the ankle drive put in without grease",
+   "part": "adrive/trunnion_washer",
+   "drive": "ankle",
+   "changes": [
+    {
+     "parameter": "heat.ankle_winding_C",
+     "right": 95,
+     "wrong": null,
+     "not_known": "reckoned only with the older, thicker discs"
+    }
+   ],
+   "nothing": false,
+   "what_happens": "Nobody notices. After an hour the ankle's copper is hotter: by 12 degrees in an older sum with thicker discs. For the discs as drawn now it is not reckoned.",
+   "source": "analysis/leg2/heat.json, hour_rating_kg: one hour of walking at 71 kg, computed on an older drawing"
+  },
+  {
+   "id": "knee_discs_dry",
+   "mistake": "Thrust discs of the knee drive put in without grease",
+   "part": "kdrive/trunnion_washer",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "heat.knee_winding_C",
+     "right": 87,
+     "wrong": null,
+     "not_known": "reckoned only with the older, thicker discs"
+    }
+   ],
+   "nothing": false,
+   "what_happens": "Nobody notices. After an hour the knee's copper is hotter: by 8 degrees in an older sum with thicker discs. For the discs as drawn now it is not reckoned.",
+   "source": "analysis/leg2/heat.json, hour_rating_kg: one hour of walking at 71 kg, computed on an older drawing"
+  },
+  {
+   "id": "resin_missing",
+   "mistake": "Stator not cast in resin",
+   "part": "adrive/stator_resin",
+   "drive": "ankle",
+   "changes": [
+    {
+     "parameter": "heat.resin",
+     "right": 1,
+     "wrong": null,
+     "not_known": "reckoned only on an older drawing"
+    }
+   ],
+   "nothing": false,
+   "what_happens": "Air round the wires instead of resin: the copper is hotter after an hour, by 17 degrees in the ankle and 9 in the knee in an older sum (discs dry in both cases). For the leg as drawn now it is not reckoned.",
+   "source": "analysis/leg2/heat.json, hour_rating_kg: one hour of walking at 71 kg, computed on an older drawing"
+  },
+  {
+   "id": "resin_bubble",
+   "mistake": "A bubble in the resin over a quarter of the end turns",
+   "part": "adrive/stator_resin",
+   "drive": "ankle",
+   "changes": [
+    {
+     "parameter": "heat.resin",
+     "right": 1,
+     "wrong": null,
+     "not_known": "not reckoned"
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The wires in the bubble run hotter, by how much is not reckoned: somewhere between nothing and a stator without any resin. The temperature sensor may sit elsewhere. It may show in an X-ray, not in use."
+  },
+  {
+   "id": "ankle_keeper_missing",
+   "mistake": "Split keeper of the ankle screw left out",
+   "part": "adrive/keeper",
+   "drive": "ankle",
+   "changes": [
+    {
+     "parameter": "ankle.push_capacity_N",
+     "right": 2790,
+     "wrong": null,
+     "not_known": "the magnet stands on the chip; what that bears nobody has worked out"
+    }
+   ],
+   "nothing": false,
+   "what_happens": "At heel strike nothing holds the screw back: after 1 mm its magnet strikes the angle chip. What the chip bears, and whether it still reads the angle then, is not known."
+  },
+  {
+   "id": "ankle_bearing_reversed",
+   "mistake": "Ball bearing of the ankle turned round",
+   "part": "adrive/pull_outer",
+   "drive": "ankle",
+   "changes": [
+    {
+     "parameter": "ankle.push_capacity_N",
+     "right": 2790,
+     "wrong": null,
+     "not_known": "a washer rubs on the outer ring; what that bears nobody has worked out"
+    }
+   ],
+   "nothing": false,
+   "what_happens": "It falls open under the push of a landing heel: after 0.33 mm a turning washer lies on the bearing's standing ring and rubs there. What it bears so, and for how long, is not known."
+  },
+  {
+   "id": "ankle_nut_ring_missing",
+   "mistake": "Threaded ring behind the ankle's ball nut left out",
+   "part": "spring/nut_ring",
+   "drive": "ankle",
+   "changes": [
+    {
+     "parameter": "ankle.push_capacity_N",
+     "right": 2790,
+     "wrong": 0
+    }
+   ],
+   "nothing": false,
+   "what_happens": "At heel strike the push tube slides back over the nut, and the toes go down: by 1.25 degrees for each millimetre."
+  },
+  {
+   "id": "ankle_ball_row_missing",
+   "mistake": "One of the three rows of balls left out",
+   "part": "adrive/ball",
+   "drive": "ankle",
+   "changes": [
+    {
+     "parameter": "ankle.pull_capacity_N",
+     "right": 5500,
+     "wrong": null,
+     "not_known": "over its rating a ball track is dented by less than .001 mm and still carries; what it costs is not known"
+    }
+   ],
+   "nothing": false,
+   "what_happens": "Walking passes. A hard trip at 100 kg asks 3,900 N, and the balls that are left are rated for 3,667. By the usual square law the dent stays less than a thousandth of a millimetre; what it costs in life is not known."
+  },
+  {
+   "id": "ankle_key_missing",
+   "mistake": "Key of the ankle's push tube left out",
+   "part": "adrive/key",
+   "drive": "ankle",
+   "changes": [
+    {
+     "parameter": "ankle.torque_factor",
+     "right": 1.0,
+     "wrong": null,
+     "not_known": "the eye against its fork holds the tube and the foot is driven; what the eye bears so nobody has worked out"
+    }
+   ],
+   "nothing": false,
+   "what_happens": "Tube and rod eye twist about 12 degrees until the eye lies hard against its fork; only that holds them from then on. How long the eye bears it is not known."
+  },
+  {
+   "id": "ankle_stop_ring_missing",
+   "mistake": "Stop ring of the ankle left out",
+   "part": "adrive/stop_ring",
+   "drive": "ankle",
+   "changes": [],
+   "nothing": true,
+   "what_happens": "Nothing while the controller keeps its rule. If the toes are forced down hard, the tube strikes the lip, metal on metal."
+  },
+  {
+   "id": "cell_wires_swapped",
+   "mistake": "Two gauge wires of the load cell changed over",
+   "part": "spring/gauge_wire_red",
+   "drive": "ankle",
+   "changes": [
+    {
+     "parameter": "ankle.force_sign",
+     "right": 1,
+     "wrong": -1
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The leg reads push as pull. The controller answers the wrong way: it pushes harder the harder it is pushed, until its limit stops it."
+  },
+  {
+   "id": "ankle_phases_swapped",
+   "mistake": "Two motor leads of the ankle changed over",
+   "part": "adrive/lead_v",
+   "drive": "ankle",
+   "changes": [
+    {
+     "parameter": "ankle.torque_factor",
+     "right": 1.0,
+     "wrong": 0.0
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The field turns against the rotor: it locks or jerks. No push-off."
+  },
+  {
+   "id": "eye_nut_loose",
+   "mistake": "Lock nut of the ankle's rod eye left loose, no wire",
+   "part": "spring/jam_nut",
+   "drive": "ankle",
+   "changes": [
+    {
+     "parameter": "ankle.play_mm",
+     "right": 0.0,
+     "wrong": 0.1
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The eye cannot unscrew, for the fork holds it and the key holds the tube. It knocks in its thread at each step, about a tenth of a millimetre (assumed), .12 degrees at the ankle; the thread wears."
+  },
+  {
+   "id": "rod_forgotten",
+   "mistake": "Hold-back rod left in",
+   "part": "tool/hold-back rod",
+   "drive": "ankle",
+   "changes": [],
+   "nothing": true,
+   "what_happens": "The drive cannot swing in, its eye stays out of the fork and the fork pin finds no hole. The build stops there; no leg can walk with it."
+  },
+  {
+   "id": "stop_rule_fails_ankle_toes_walk",
+   "mistake": "Controller's rule near the end stop fails; push-off of 1.25 m/s",
+   "part": "adrive/stop_ring",
+   "drive": "ankle",
+   "rule": "last 2 degrees: torque towards the stop at most .74 Nm, screw at most 200 mm/s; the motor alone can brake its own rotor in .3 mm of screw travel",
+   "changes": [
+    {
+     "parameter": "ankle.stop_peak_N",
+     "right": 3870,
+     "wrong": 6477
+    }
+   ],
+   "nothing": false,
+   "breaks_first": "ball nut to screw, rolling balls, static rating",
+   "breaks_at_N": 5500,
+   "survives": false,
+   "what_happens": "The stop is met with 6,477 N; the balls between nut and screw are rated for 5,500. By the usual square law that dents their track by about 0.0003 mm, too small to feel; what it costs in life is not known. The next piece, screw to lip, takes 30,000 N."
+  },
+  {
+   "id": "stop_rule_fails_ankle_toes_free",
+   "mistake": "Controller's rule near the end stop fails; motor runs free, 12000 rpm",
+   "part": "adrive/stop_ring",
+   "drive": "ankle",
+   "rule": "last 2 degrees: torque towards the stop at most .74 Nm, screw at most 200 mm/s; the motor alone can brake its own rotor in .3 mm of screw travel",
+   "changes": [
+    {
+     "parameter": "ankle.stop_peak_N",
+     "right": 3870,
+     "wrong": 12425
+    }
+   ],
+   "nothing": false,
+   "breaks_first": "ball nut to screw, rolling balls, static rating",
+   "breaks_at_N": 5500,
+   "survives": false,
+   "what_happens": "The stop is met with 12,425 N; the balls between nut and screw are rated for 5,500. By the usual square law that dents their track by about 0.0012 mm, too small to feel; what it costs in life is not known. The next piece, screw to lip, takes 30,000 N."
+  },
+  {
+   "id": "trunnion_thread_1mm",
+   "mistake": "The M3 that keeps each trunnion pin of the ankle drive has only 1 mm of thread, as we ourselves had drawn it until 24 December 2026",
+   "part": "adrive/trunnion_screw",
+   "drive": "ankle",
+   "changes": [],
+   "nothing": true,
+   "what_happens": "Our own mistake. Tightened to the 1.1 Nm that our own order asked, it pulls 1.8 kN; the thread in the aluminium ear strips at 1.2. It would have failed in the builder's hand. Nothing changes in the walk: the pin carries the drive, the screw only keeps it in. Now a spigot in the bore gives 3.2 mm of thread: analysis/leg2/threads.py"
+  },
+  {
+   "id": "knee_lip_thin",
+   "mistake": "The lip in the knee drive's housing that takes the whole push made 2.2 mm thick with a sharp corner, as we ourselves had drawn it until 24 December 2026",
+   "part": "kdrive/upper",
+   "drive": "knee",
+   "changes": [],
+   "nothing": true,
+   "what_happens": "Our own mistake. The hand sum had looked at the lip as a plate and left out its corner and the thin wall it hangs on. Solved, the corner reaches 635 MPa in a stumble of 100 kg, and 336 at every stair step: it yields at 480 and cracks long before five million steps. Now 3.2 thick, the wall outside 4.7 instead of 2, the corner round with .7: 192 and 102 MPa, 2.5 and 2.1 times safe. The walk is the same until it breaks; then the screw drops and the knee folds.",
+   "open": false
+  },
+  {
+   "id": "knee_trunnion_thin",
+   "mistake": "The two stubs on which the knee drive swings made 8 mm thick with a sharp corner, as we ourselves had drawn them until 24 December 2026",
+   "part": "kdrive/can",
+   "drive": "knee",
+   "changes": [],
+   "nothing": true,
+   "what_happens": "Our own mistake, found by solving the root. The sum had taken the force 4.3 mm from the root; it acts 6 mm away, and the corner was sharp. In a stumble of 100 kg the corner reaches 1080 MPa on paper, the aluminium yields at 480; on stairs it would have cracked long before five million steps. Now the stub is 12 mm thick, stands in a ball ring and has a corner of .56: 180 MPa, 2.7 times safe, on stairs 2.2. The walk is the same until it breaks; then the knee folds.",
+   "open": false
+  },
+  {
+   "id": "trunnion_screw_loose",
+   "mistake": "One of the two trunnion screws of the ankle drive has worked loose",
+   "part": "adrive/trunnion_screw",
+   "drive": "ankle",
+   "changes": [],
+   "nothing": true,
+   "what_happens": "The pin still carries. It can creep out .7 mm, then it meets the frame's cap; in a hard trip the pressure in its ear rises from 276 to about 325 MPa of the 480 it takes. The ball ring's glue holds it as well. The sign is a broken paint line on the head, seen only with the frame's cap off; a tick at each step is our guess."
+  },
+  {
+   "id": "battery_cut_and_board_stops",
+   "mistake": "Battery cut off while a motor carries its largest current, and its drive board stops in the same instant",
+   "part": "boards/cap_can",
+   "drive": "both",
+   "changes": [],
+   "nothing": true,
+   "what_happens": "The .14 J in the windings run into the two cans of 560 uF that the boards' owner has drawn: from 41.5 to about 44 V with both, about 46 with one can and one board, up to 50 when aged, against the board's 54 V. His sum by hand; the size is assumed, nothing tested."
+  },
+  {
+   "id": "cap_can_wire_off",
+   "mistake": "Battery cut off as above, and the can's wire has come loose before",
+   "part": "boards/cap_can",
+   "drive": "knee",
+   "changes": [
+    {
+     "parameter": "supply_V",
+     "right": 44,
+     "wrong": 68.5
+    }
+   ],
+   "nothing": false,
+   "open": true,
+   "what_happens": "OPEN. Nothing drawn notices a can that has lost its wire. Then 42 A leave .14 J in the board's own 40 capacitors of 4.7 uF: 57 V if they keep their value, 68 V if voltage halves it (assumed), against 54 V. Capacitors read in the maker's board file: https://raw.githubusercontent.com/mjbots/moteus/main/hw/n1/moteus_n1.brd . What the board does above 54 V is not known."
+  },
+  {
+   "id": "wiper_missing",
+   "mistake": "Rod wiper left out",
+   "part": "kdrive/wiper",
+   "drive": "knee",
+   "changes": [],
+   "nothing": true,
+   "what_happens": "Nothing today. Dirt reaches the balls over weeks; not computed."
+  }
+ ]
+}

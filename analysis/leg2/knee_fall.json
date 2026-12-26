@@ -1,0 +1,224 @@
+{
+ "about": "how hard does the bent knee meet the floor, what does that do to its ball bearings, how thick a pad helps, and how is a fall told from kneeling? Writes knee_fall.json; states.py reads it. Computed; no leg was dropped.\nTwo ways, side by side. donors: published drops of 75 kg on donors' knees with skin, flesh and kneecap. own: two weights in a row over a hard floor. The lower one is what is hard above the knee's bearings (knee head, socket); it lands through bearings, frame and brow. The upper one is the wearer, who follows through the flesh of his stump.",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6637232/",
+ "source_says": "75 kg on donors' knees bent 100 degrees, no pad 5932 N (scatter 2472), knee pad 4210 N, highest 11600 N; force in a line with the speed; falls in real life meet the floor with up to 0.8 m/s",
+ "source_flesh": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8383143/",
+ "one_bearing_bears_N": 3650.0,
+ "share_of_the_blow_on_the_worse_bearing": 0.82,
+ "blow_that_dents_N": 4471,
+ "stiffness_taken": {
+  "donors": "none put in: what their flesh and kneecap gave, 75 kg",
+  "leg_N_per_mm": {
+   "soft": 3000.0,
+   "middle": 10000.0,
+   "stiff": 20000.0
+  },
+  "stump_mm_under_800_N": {
+   "soft": 23.0,
+   "middle": 16.0,
+   "stiff": 9.0
+  },
+  "hard_weight_above_the_bearings_kg": 2.2
+ },
+ "dents_from_m_s": {
+  "75 kg, middle knee": 0.53,
+  "75 kg, stiff knee (one scatter up)": 0.37,
+  "75 kg, soft knee (one scatter down)": 0.9,
+  "75 kg, knee pad": 0.74,
+  "60 kg": 0.59,
+  "100 kg": 0.46,
+  "100 kg, stiff knee": 0.32
+ },
+ "donors_at_100_kg_N": {
+  "0.5 m/s": {
+   "middle": 4890.0,
+   "scatter": [
+    2850.0,
+    6930.0
+   ],
+   "worse_bearing": 3990.0
+  },
+  "0.8 m/s": {
+   "middle": 7820.0,
+   "scatter": [
+    4560.0,
+    11080.0
+   ],
+   "worse_bearing": 6390.0
+  }
+ },
+ "own_leg": {
+  "0.5 m/s, 100 kg": {
+   "middle": {
+    "first_blow_N": 2230,
+    "first_blow_lasts_ms": 1.5,
+    "body_follows_N": 3580,
+    "body_peak_after_ms": 70,
+    "above_half_for_ms": 32,
+    "worse_bearing_N": 2920
+   },
+   "middle, flesh as a straight spring": {
+    "first_blow_N": 2230,
+    "first_blow_lasts_ms": 1.5,
+    "body_follows_N": 2260,
+    "body_peak_after_ms": 96,
+    "above_half_for_ms": 71,
+    "worse_bearing_N": 1840
+   },
+   "stiff leg, stiff flesh": {
+    "first_blow_N": 3140,
+    "first_blow_lasts_ms": 1.0,
+    "body_follows_N": 4310,
+    "body_peak_after_ms": 47,
+    "above_half_for_ms": 22,
+    "worse_bearing_N": 3520
+   },
+   "soft leg, soft flesh": {
+    "first_blow_N": 1240,
+    "first_blow_lasts_ms": 2.7,
+    "body_follows_N": 2140,
+    "body_peak_after_ms": 119,
+    "above_half_for_ms": 77,
+    "worse_bearing_N": 1750
+   }
+  },
+  "0.8 m/s, 100 kg": {
+   "middle": {
+    "first_blow_N": 3560,
+    "first_blow_lasts_ms": 1.5,
+    "body_follows_N": 5010,
+    "body_peak_after_ms": 58,
+    "above_half_for_ms": 26,
+    "worse_bearing_N": 4090
+   },
+   "middle, flesh as a straight spring": {
+    "first_blow_N": 3560,
+    "first_blow_lasts_ms": 1.5,
+    "body_follows_N": 2760,
+    "body_peak_after_ms": 86,
+    "above_half_for_ms": 68,
+    "worse_bearing_N": 2900
+   },
+   "stiff leg, stiff flesh": {
+    "first_blow_N": 5020,
+    "first_blow_lasts_ms": 1.0,
+    "body_follows_N": 6690,
+    "body_peak_after_ms": 38,
+    "above_half_for_ms": 17,
+    "worse_bearing_N": 5460
+   },
+   "soft leg, soft flesh": {
+    "first_blow_N": 1970,
+    "first_blow_lasts_ms": 2.7,
+    "body_follows_N": 2530,
+    "body_peak_after_ms": 108,
+    "above_half_for_ms": 82,
+    "worse_bearing_N": 2070
+   }
+  },
+  "0.5 m/s, 75 kg": {
+   "middle": {
+    "first_blow_N": 2230,
+    "first_blow_lasts_ms": 1.5,
+    "body_follows_N": 2610,
+    "body_peak_after_ms": 64,
+    "above_half_for_ms": 32,
+    "worse_bearing_N": 2130
+   },
+   "middle, flesh as a straight spring": {
+    "first_blow_N": 2230,
+    "first_blow_lasts_ms": 1.5,
+    "body_follows_N": 1780,
+    "body_peak_after_ms": 80,
+    "above_half_for_ms": 64,
+    "worse_bearing_N": 1820
+   },
+   "stiff leg, stiff flesh": {
+    "first_blow_N": 3140,
+    "first_blow_lasts_ms": 1.0,
+    "body_follows_N": 3180,
+    "body_peak_after_ms": 43,
+    "above_half_for_ms": 21,
+    "worse_bearing_N": 2590
+   },
+   "soft leg, soft flesh": {
+    "first_blow_N": 1240,
+    "first_blow_lasts_ms": 2.7,
+    "body_follows_N": 1670,
+    "body_peak_after_ms": 101,
+    "above_half_for_ms": 76,
+    "worse_bearing_N": 1360
+   }
+  },
+  "0.8 m/s, 75 kg": {
+   "middle": {
+    "first_blow_N": 3550,
+    "first_blow_lasts_ms": 1.5,
+    "body_follows_N": 3710,
+    "body_peak_after_ms": 54,
+    "above_half_for_ms": 26,
+    "worse_bearing_N": 3030
+   },
+   "middle, flesh as a straight spring": {
+    "first_blow_N": 3550,
+    "first_blow_lasts_ms": 1.5,
+    "body_follows_N": 2230,
+    "body_peak_after_ms": 71,
+    "above_half_for_ms": 60,
+    "worse_bearing_N": 2900
+   },
+   "stiff leg, stiff flesh": {
+    "first_blow_N": 5010,
+    "first_blow_lasts_ms": 1.0,
+    "body_follows_N": 4980,
+    "body_peak_after_ms": 35,
+    "above_half_for_ms": 17,
+    "worse_bearing_N": 4090
+   },
+   "soft leg, soft flesh": {
+    "first_blow_N": 1970,
+    "first_blow_lasts_ms": 2.7,
+    "body_follows_N": 2030,
+    "body_peak_after_ms": 88,
+    "above_half_for_ms": 73,
+    "worse_bearing_N": 1650
+   }
+  }
+ },
+ "own_leg_dents_from_m_s": {
+  "75 kg": {
+   "middle": 0.97,
+   "middle, flesh as a straight spring": 1.01,
+   "stiff leg, stiff flesh": 0.71,
+   "soft leg, soft flesh": 1.83
+  },
+  "100 kg": {
+   "middle": 0.7,
+   "middle, flesh as a straight spring": 1.01,
+   "stiff leg, stiff flesh": 0.52,
+   "soft leg, soft flesh": 1.83
+  }
+ },
+ "pad_for_0_8_m_s_100_kg": {
+  "middle": {
+   "mm": 13,
+   "stiffness_N_per_mm": 720,
+   "worse_bearing_N": 3650
+  },
+  "stiff leg, stiff flesh": {
+   "mm": 32,
+   "stiffness_N_per_mm": 278,
+   "worse_bearing_N": 3540
+  }
+ },
+ "pad_model": "straight spring up to half its thickness, then twenty times as stiff; no loss counted, a foam that eats the blow may be thinner",
+ "asks_from_m_s": 0.4,
+ "turning_deg_s_at_that_speed": 51,
+ "jolt_of_the_shank_g": 74,
+ "shank_kg_assumed": 3,
+ "lowered_knee_m_s": "0.1 to 0.3, assumed",
+ "lowered_knee_deg_s": [
+  13,
+  38
+ ]
+}

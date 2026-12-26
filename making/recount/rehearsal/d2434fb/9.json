@@ -1,0 +1,107 @@
+{
+ "solids_of": "d2434fb",
+ "name": "The smallest strength safety on the leg",
+ "unit": "times the test's highest load",
+ "load": "ISO 10328 as restated, wearer to 100 kg, once 4480 N heel or 4025 N toe",
+ "theirs": 0.66,
+ "low": 0.48,
+ "high": 1.53,
+ "where": "the four thin beams of the load cell between socket and knee",
+ "without_the_socket": {
+  "place": "the foot's upper blade where it leaves its clamp",
+  "kind": "gives way",
+  "theirs": 0.7,
+  "low": 0.5,
+  "high": 1.1,
+  "how": "8.0 thick, 51 wide, 368 Nm; woven cloth with fibres along and across, 500 to 800 MPa; high = all fibres along. A sharp edge makes it worse"
+ },
+ "all": [
+  {
+   "place": "the four thin beams of the load cell between socket and knee",
+   "kind": "gives way",
+   "theirs": 0.66,
+   "low": 0.48,
+   "high": 1.53,
+   "how": "beams 12.0 wide, 3.6 high, 8.1 long; 306 Nm on each pair; the straight sum gives 1520 MPa where 7075-T6 aluminium bears 503; high = hardened stainless steel, which the record names since 25 December, when the beams were made 12 wide. Then the ring tips 2.5 degrees and lands on the collar"
+  },
+  {
+   "place": "the foot's upper blade where it leaves its clamp",
+   "kind": "gives way",
+   "theirs": 0.7,
+   "low": 0.5,
+   "high": 1.1,
+   "how": "8.0 thick, 51 wide, 368 Nm; woven cloth with fibres along and across, 500 to 800 MPa; high = all fibres along. A sharp edge makes it worse"
+  },
+  {
+   "place": "the knee's two ball bearings",
+   "kind": "dents",
+   "theirs": 0.93,
+   "low": 0.79,
+   "high": 1.21,
+   "how": "3.9 kN on one side against a static rating of 3.65 kN (20 x 37 x 9, SKF 61904, shops' listings); the front stop takes 8.3 kN"
+  },
+  {
+   "place": "the ankle's needle bearings",
+   "kind": "dents",
+   "theirs": 1.59,
+   "low": 1.37,
+   "high": 2.13,
+   "how": "13.2 kN on one side against a static rating of 28 kN with all needles, about 21 with those drawn; dead ankle motor, the front stop takes 26.5 kN"
+  },
+  {
+   "place": "the neck of the titanium pyramid under the socket's clamp",
+   "kind": "gives way",
+   "theirs": 1.61,
+   "low": 1.05,
+   "high": 2.58,
+   "how": "at height 560: 167 mm2, 792 MPa by the straight sum if the neck takes the whole 383 Nm; low = first yield, middle = right through, high = a third of it goes over the dome"
+  },
+  {
+   "place": "the eight M3 screws of the load cell",
+   "kind": "gives way",
+   "theirs": 2.2,
+   "low": 1.33,
+   "high": 3.57,
+   "how": "steel 12.9 (assumed); pull 1893 to 3682 N on the worst one"
+  },
+  {
+   "place": "the four M5 screws under the pyramid",
+   "kind": "gives way",
+   "theirs": 3.09,
+   "low": 1.98,
+   "high": 4.54,
+   "how": "steel 12.9 (assumed); pull 4197 to 7010 N on the worst one"
+  },
+  {
+   "place": "the four M6 screws into the socket's anchor",
+   "kind": "gives way",
+   "theirs": 3.71,
+   "low": 2.14,
+   "high": 6.7,
+   "how": "steel 12.9 (assumed); pull 4027 to 9181 N on the worst one"
+  },
+  {
+   "place": "the two side frames between ankle and knee, taken as one beam",
+   "kind": "gives way",
+   "theirs": 4.48,
+   "low": 1.79,
+   "high": 4.48,
+   "how": "97 MPa at height 178, load II; low = 2.5 times the stress at a hole's edge"
+  }
+ ],
+ "load_cell": {
+  "beam_b": 12.0,
+  "beam_h": 3.599999999999909,
+  "beam_L": 8.099401128050419,
+  "hub_r": 12.6002539656945,
+  "moment_Nm": [
+   306,
+   -295
+  ],
+  "elastic_MPa": 1520,
+  "holds_Nm_per_pair": 201,
+  "walks_test_1380N_Nm": 94,
+  "yields_from_Nm": 101
+ },
+ "would_worry_me_percent": 30
+}

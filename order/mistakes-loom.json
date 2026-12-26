@@ -1,0 +1,78 @@
+{
+ "about": "Made by v2/loom_record.py. right and wrong are values of one parameter of the walk; wrong null: the sign is known, the size is not. New parameters are named where they are used; the walk's owner decides whether to take them. Undo the mistake and the value goes back to right. Nothing here has been built.",
+ "mistakes": [
+  {
+   "id": "loom_phases_swapped",
+   "mistake": "Two motor leads changed over at the knee stage",
+   "part": "kdrive/phase_lead_1",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 1.0,
+     "wrong": 0.0
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The same fault as in the drives' list, made at the joint in front of the leg or at the stage's solder holes instead of the motor. The field turns backwards against the encoder: the rotor locks or jerks. No usable torque.",
+   "same_as": "mistakes-drives.json: phases_swapped"
+  },
+  {
+   "id": "plug_not_seated",
+   "mistake": "Brake plug pushed in only half way: no click",
+   "part": "loom/v2a_plug",
+   "changes": [
+    {
+     "parameter": "knee.brake_opens",
+     "right": 1,
+     "wrong": 0
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The coil gets no current, so the springs keep the brake shut. The knee is locked from the first step: it cannot bend to swing. The wearer walks stiff-legged and must swing the leg out. Push the plug home and it bends again.",
+   "new_parameter": "knee.brake_opens: 1 the motor can turn the knee, 0 it stands locked"
+  },
+  {
+   "id": "sensor_lead_broken",
+   "mistake": "One wire of the thigh cable broken in the coil under the round cap",
+   "part": "loom/thigh_1",
+   "changes": [
+    {
+     "parameter": "knee.weight_signal",
+     "right": 1,
+     "wrong": 0
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The leg no longer feels the wearer's weight. What it then does is the controller's rule, not a law of nature. This walker takes no signal for no weight and does not notice the open wire: it lets the knee swing under a standing wearer. A controller that notices the open wire would hold the brake instead.",
+   "new_parameter": "knee.weight_signal: 1 load cell read, 0 no reading",
+   "cause": "the copper tires in the coil, 11.8 mm at its tightest (v2/loom_coil.py). How many bends it stands is unknown and to be tested"
+  },
+  {
+   "id": "wire_trapped",
+   "mistake": "Brake cable's sheath caught between the knee drive and the left frame, 8 mm from its seat",
+   "part": "loom/release_sheath",
+   "changes": [
+    {
+     "parameter": "knee.brake_torque_Nm",
+     "right": 3.316,
+     "wrong": 0.0
+    }
+   ],
+   "nothing": false,
+   "what_happens": "The drive swings on its trunnions and draws the sheath out of its seat by up to 1.84 mm. That pulls the release wire: after 0.45 mm the three balls carry the springs and the brake lets go. This happens only while the knee is bent between 12 and 94 degrees; outside that the brake holds in full.",
+   "knee_from_deg": 12,
+   "knee_to_deg": 94,
+   "lowest": 0.0,
+   "highest": 3.316,
+   "assumed": "Computed by v2/loom_trapped.py from the drawn shapes; the caught spot does not slip and the sheath is not crushed. Caught further than 40 mm from the seat, the sheath gives way by bending and the brake keeps its full 3.316 Nm. The play of 0.03 mm in the ramps is the drawn one; a worn brake has less. To be computed again when the sheath's way is final."
+  },
+  {
+   "id": "tie_forgotten",
+   "mistake": "One of the ties on the right trunk left out",
+   "part": "loom/tie_350",
+   "changes": [],
+   "nothing": true,
+   "what_happens": "Nothing in this walk. Clips and sleeve still hold the trunk. Over months it may chafe; nobody has worked that out."
+  }
+ ]
+}

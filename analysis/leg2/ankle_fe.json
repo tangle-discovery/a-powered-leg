@@ -1,0 +1,1227 @@
+{
+ "le10": {
+  "target": -5.38,
+  "sizes": [
+   0.3,
+   0.15,
+   0.08
+  ],
+  "got": [
+   -5.482,
+   -5.463,
+   -5.401
+  ],
+  "error_percent": [
+   1.9,
+   1.5,
+   0.4
+  ]
+ },
+ "shaft": {
+  "yield_": 1500.0,
+  "note": "hard steel, yield 1500 MPa assumed. Block and both needle bearings push with pressures in balance; held only against floating away",
+  "sizes": [
+   2.5,
+   1.5,
+   0.9
+  ],
+  "cases": {
+   "toe_walking": [
+    {
+     "size": 2.5,
+     "nodes": 19929,
+     "peak": 38,
+     "peak_at": [
+      1.8,
+      0.4,
+      84.7
+     ],
+     "one_mm3": 33,
+     "pull": 34,
+     "pull_at": [
+      -0.0,
+      9.5,
+      99.5
+     ],
+     "beside_supports": 46,
+     "beside_supports_at": [
+      0.4,
+      -30.4,
+      87.9
+     ],
+     "pull_beside_supports": 34,
+     "pull_beside_supports_at": [
+      -0.0,
+      9.5,
+      99.5
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.006,
+     "load_N": [
+      -19.0,
+      -4.0,
+      -32.0
+     ]
+    },
+    {
+     "size": 1.5,
+     "nodes": 40434,
+     "peak": 39,
+     "peak_at": [
+      1.8,
+      0.4,
+      84.7
+     ],
+     "one_mm3": 33,
+     "pull": 34,
+     "pull_at": [
+      0.3,
+      9.5,
+      99.5
+     ],
+     "beside_supports": 39,
+     "beside_supports_at": [
+      1.8,
+      0.4,
+      84.7
+     ],
+     "pull_beside_supports": 34,
+     "pull_beside_supports_at": [
+      0.3,
+      9.5,
+      99.5
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.005,
+     "load_N": [
+      -5.0,
+      -3.0,
+      -20.0
+     ]
+    },
+    {
+     "size": 0.9,
+     "nodes": 113381,
+     "peak": 39,
+     "peak_at": [
+      1.8,
+      0.4,
+      84.7
+     ],
+     "one_mm3": 33,
+     "pull": 34,
+     "pull_at": [
+      0.1,
+      9.4,
+      99.5
+     ],
+     "beside_supports": 39,
+     "beside_supports_at": [
+      1.8,
+      0.4,
+      84.7
+     ],
+     "pull_beside_supports": 34,
+     "pull_beside_supports_at": [
+      0.1,
+      9.4,
+      99.5
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.005,
+     "load_N": [
+      -5.0,
+      -0.0,
+      -15.0
+     ]
+    }
+   ],
+   "stumble": [
+    {
+     "size": 2.5,
+     "nodes": 19929,
+     "peak": 391,
+     "peak_at": [
+      -1.8,
+      -0.0,
+      84.7
+     ],
+     "one_mm3": 259,
+     "pull": 169,
+     "pull_at": [
+      -0.4,
+      3.1,
+      99.5
+     ],
+     "beside_supports": 391,
+     "beside_supports_at": [
+      -1.8,
+      -0.0,
+      84.7
+     ],
+     "pull_beside_supports": 169,
+     "pull_beside_supports_at": [
+      -0.4,
+      3.1,
+      99.5
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.04,
+     "load_N": [
+      -9.0,
+      -14.0,
+      52.0
+     ]
+    },
+    {
+     "size": 1.5,
+     "nodes": 40434,
+     "peak": 387,
+     "peak_at": [
+      -1.8,
+      -0.0,
+      84.7
+     ],
+     "one_mm3": 256,
+     "pull": 168,
+     "pull_at": [
+      -0.2,
+      3.7,
+      99.5
+     ],
+     "beside_supports": 387,
+     "beside_supports_at": [
+      -1.8,
+      -0.0,
+      84.7
+     ],
+     "pull_beside_supports": 168,
+     "pull_beside_supports_at": [
+      -0.2,
+      3.7,
+      99.5
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.04,
+     "load_N": [
+      -35.0,
+      -5.0,
+      -43.0
+     ]
+    },
+    {
+     "size": 0.9,
+     "nodes": 113381,
+     "peak": 391,
+     "peak_at": [
+      -1.8,
+      -0.0,
+      84.7
+     ],
+     "one_mm3": 256,
+     "pull": 168,
+     "pull_at": [
+      -0.1,
+      3.4,
+      99.5
+     ],
+     "beside_supports": 391,
+     "beside_supports_at": [
+      -1.8,
+      -0.0,
+      84.7
+     ],
+     "pull_beside_supports": 168,
+     "pull_beside_supports_at": [
+      -0.1,
+      3.4,
+      99.5
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.039,
+     "load_N": [
+      -6.0,
+      -1.0,
+      -28.0
+     ]
+    }
+   ],
+   "toe_proof": [
+    {
+     "size": 2.5,
+     "nodes": 19929,
+     "peak": 662,
+     "peak_at": [
+      -1.8,
+      -0.0,
+      84.7
+     ],
+     "one_mm3": 439,
+     "pull": 286,
+     "pull_at": [
+      -0.0,
+      2.2,
+      99.5
+     ],
+     "beside_supports": 662,
+     "beside_supports_at": [
+      -1.8,
+      -0.0,
+      84.7
+     ],
+     "pull_beside_supports": 286,
+     "pull_beside_supports_at": [
+      -0.0,
+      2.2,
+      99.5
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.068,
+     "load_N": [
+      -17.0,
+      -22.0,
+      82.0
+     ]
+    },
+    {
+     "size": 1.5,
+     "nodes": 40434,
+     "peak": 655,
+     "peak_at": [
+      -1.8,
+      -0.0,
+      84.7
+     ],
+     "one_mm3": 433,
+     "pull": 283,
+     "pull_at": [
+      0.1,
+      3.1,
+      99.5
+     ],
+     "beside_supports": 655,
+     "beside_supports_at": [
+      -1.8,
+      -0.0,
+      84.7
+     ],
+     "pull_beside_supports": 283,
+     "pull_beside_supports_at": [
+      0.1,
+      3.1,
+      99.5
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.068,
+     "load_N": [
+      -57.0,
+      -8.0,
+      -72.0
+     ]
+    },
+    {
+     "size": 0.9,
+     "nodes": 113381,
+     "peak": 662,
+     "peak_at": [
+      -1.8,
+      -0.0,
+      84.7
+     ],
+     "one_mm3": 434,
+     "pull": 284,
+     "pull_at": [
+      -0.1,
+      3.4,
+      99.5
+     ],
+     "beside_supports": 662,
+     "beside_supports_at": [
+      -1.8,
+      -0.0,
+      84.7
+     ],
+     "pull_beside_supports": 284,
+     "pull_beside_supports_at": [
+      -0.1,
+      3.4,
+      99.5
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.066,
+     "load_N": [
+      -10.0,
+      -1.0,
+      -47.0
+     ]
+    }
+   ],
+   "toe_ultimate": [
+    {
+     "size": 2.5,
+     "nodes": 19929,
+     "peak": 1325,
+     "peak_at": [
+      -1.8,
+      -0.0,
+      84.7
+     ],
+     "one_mm3": 878,
+     "pull": 572,
+     "pull_at": [
+      -0.0,
+      2.2,
+      99.5
+     ],
+     "beside_supports": 1325,
+     "beside_supports_at": [
+      -1.8,
+      -0.0,
+      84.7
+     ],
+     "pull_beside_supports": 572,
+     "pull_beside_supports_at": [
+      -0.0,
+      2.2,
+      99.5
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.137,
+     "load_N": [
+      -34.0,
+      -43.0,
+      165.0
+     ]
+    },
+    {
+     "size": 1.5,
+     "nodes": 40434,
+     "peak": 1311,
+     "peak_at": [
+      -1.8,
+      -0.0,
+      84.7
+     ],
+     "one_mm3": 866,
+     "pull": 565,
+     "pull_at": [
+      0.1,
+      3.1,
+      99.5
+     ],
+     "beside_supports": 1311,
+     "beside_supports_at": [
+      -1.8,
+      -0.0,
+      84.7
+     ],
+     "pull_beside_supports": 565,
+     "pull_beside_supports_at": [
+      0.1,
+      3.1,
+      99.5
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.136,
+     "load_N": [
+      -113.0,
+      -15.0,
+      -144.0
+     ]
+    },
+    {
+     "size": 0.9,
+     "nodes": 113381,
+     "peak": 1324,
+     "peak_at": [
+      -1.8,
+      -0.0,
+      84.7
+     ],
+     "one_mm3": 868,
+     "pull": 567,
+     "pull_at": [
+      -0.1,
+      3.4,
+      99.5
+     ],
+     "beside_supports": 1324,
+     "beside_supports_at": [
+      -1.8,
+      -0.0,
+      84.7
+     ],
+     "pull_beside_supports": 567,
+     "pull_beside_supports_at": [
+      -0.1,
+      3.4,
+      99.5
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.133,
+     "load_N": [
+      -21.0,
+      -2.0,
+      -94.0
+     ]
+    }
+   ]
+  },
+  "may_come_5_million_times_MPa": 851,
+  "verdict": {
+   "toe_walking": {
+    "peak": 39,
+    "last_mesh_percent": 0.0,
+    "settled": true,
+    "once_against_yield": 38.46,
+    "five_million_times": 21.82
+   },
+   "stumble": {
+    "peak": 391,
+    "last_mesh_percent": 1.0,
+    "settled": true,
+    "once_against_yield": 3.84
+   },
+   "toe_proof": {
+    "peak": 662,
+    "last_mesh_percent": 1.1,
+    "settled": true,
+    "once_against_yield": 2.27
+   },
+   "toe_ultimate": {
+    "peak": 1324,
+    "last_mesh_percent": 1.0,
+    "settled": true,
+    "once_against_yield": 1.13
+   }
+  }
+ },
+ "forkpin": {
+  "yield_": 1500.0,
+  "note": "fork pin 9 x 34 with its bore of 4 and the cross hole of 2 for grease; the rod eye pushes over the middle 9.6, bushes hold over 9.6 each, spread evenly: that bends it more than bushes that carry on their inner edges",
+  "sizes": [
+   1.2,
+   0.7,
+   0.4
+  ],
+  "cases": {
+   "toe_walking": [
+    {
+     "size": 1.2,
+     "nodes": 31144,
+     "peak": 150,
+     "peak_at": [
+      -44.0,
+      1.0,
+      91.8
+     ],
+     "one_mm3": 118,
+     "pull": 146,
+     "pull_at": [
+      -41.9,
+      -0.0,
+      93.0
+     ],
+     "beside_supports": 150,
+     "beside_supports_at": [
+      -44.0,
+      1.0,
+      91.8
+     ],
+     "pull_beside_supports": 146,
+     "pull_beside_supports_at": [
+      -41.9,
+      -0.0,
+      93.0
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.012,
+     "load_N": [
+      -24.0,
+      -0.0,
+      6.0
+     ]
+    },
+    {
+     "size": 0.7,
+     "nodes": 62367,
+     "peak": 153,
+     "peak_at": [
+      -44.0,
+      1.0,
+      91.8
+     ],
+     "one_mm3": 119,
+     "pull": 149,
+     "pull_at": [
+      -42.1,
+      0.1,
+      93.0
+     ],
+     "beside_supports": 153,
+     "beside_supports_at": [
+      -44.0,
+      1.0,
+      91.8
+     ],
+     "pull_beside_supports": 149,
+     "pull_beside_supports_at": [
+      -42.1,
+      0.1,
+      93.0
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.013,
+     "load_N": [
+      -27.0,
+      -0.0,
+      7.0
+     ]
+    },
+    {
+     "size": 0.4,
+     "nodes": 191572,
+     "peak": 152,
+     "peak_at": [
+      -44.0,
+      1.0,
+      91.8
+     ],
+     "one_mm3": 118,
+     "pull": 151,
+     "pull_at": [
+      -41.8,
+      0.1,
+      93.0
+     ],
+     "beside_supports": 152,
+     "beside_supports_at": [
+      -44.0,
+      1.0,
+      91.8
+     ],
+     "pull_beside_supports": 151,
+     "pull_beside_supports_at": [
+      -41.8,
+      0.1,
+      93.0
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.013,
+     "load_N": [
+      -22.0,
+      0.0,
+      5.0
+     ]
+    }
+   ],
+   "busy_step": [
+    {
+     "size": 1.2,
+     "nodes": 31144,
+     "peak": 174,
+     "peak_at": [
+      -44.0,
+      1.0,
+      91.8
+     ],
+     "one_mm3": 137,
+     "pull": 170,
+     "pull_at": [
+      -41.9,
+      -0.0,
+      93.0
+     ],
+     "beside_supports": 174,
+     "beside_supports_at": [
+      -44.0,
+      1.0,
+      91.8
+     ],
+     "pull_beside_supports": 170,
+     "pull_beside_supports_at": [
+      -41.9,
+      -0.0,
+      93.0
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.014,
+     "load_N": [
+      -27.0,
+      -0.0,
+      7.0
+     ]
+    },
+    {
+     "size": 0.7,
+     "nodes": 62367,
+     "peak": 177,
+     "peak_at": [
+      -44.0,
+      1.0,
+      91.8
+     ],
+     "one_mm3": 139,
+     "pull": 173,
+     "pull_at": [
+      -42.1,
+      0.1,
+      93.0
+     ],
+     "beside_supports": 177,
+     "beside_supports_at": [
+      -44.0,
+      1.0,
+      91.8
+     ],
+     "pull_beside_supports": 173,
+     "pull_beside_supports_at": [
+      -42.1,
+      0.1,
+      93.0
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.015,
+     "load_N": [
+      -31.0,
+      -0.0,
+      8.0
+     ]
+    },
+    {
+     "size": 0.4,
+     "nodes": 191572,
+     "peak": 177,
+     "peak_at": [
+      -44.0,
+      1.0,
+      91.8
+     ],
+     "one_mm3": 137,
+     "pull": 176,
+     "pull_at": [
+      -41.8,
+      0.1,
+      93.0
+     ],
+     "beside_supports": 177,
+     "beside_supports_at": [
+      -44.0,
+      1.0,
+      91.8
+     ],
+     "pull_beside_supports": 176,
+     "pull_beside_supports_at": [
+      -41.8,
+      0.1,
+      93.0
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.015,
+     "load_N": [
+      -26.0,
+      0.0,
+      6.0
+     ]
+    }
+   ],
+   "trip": [
+    {
+     "size": 1.2,
+     "nodes": 31144,
+     "peak": 273,
+     "peak_at": [
+      -44.0,
+      1.0,
+      91.8
+     ],
+     "one_mm3": 215,
+     "pull": 266,
+     "pull_at": [
+      -41.9,
+      -0.0,
+      93.0
+     ],
+     "beside_supports": 273,
+     "beside_supports_at": [
+      -44.0,
+      1.0,
+      91.8
+     ],
+     "pull_beside_supports": 266,
+     "pull_beside_supports_at": [
+      -41.9,
+      -0.0,
+      93.0
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.023,
+     "load_N": [
+      -43.0,
+      -0.0,
+      11.0
+     ]
+    },
+    {
+     "size": 0.7,
+     "nodes": 62367,
+     "peak": 278,
+     "peak_at": [
+      -44.0,
+      1.0,
+      91.8
+     ],
+     "one_mm3": 217,
+     "pull": 270,
+     "pull_at": [
+      -42.1,
+      0.1,
+      93.0
+     ],
+     "beside_supports": 278,
+     "beside_supports_at": [
+      -44.0,
+      1.0,
+      91.8
+     ],
+     "pull_beside_supports": 270,
+     "pull_beside_supports_at": [
+      -42.1,
+      0.1,
+      93.0
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.023,
+     "load_N": [
+      -49.0,
+      -0.0,
+      12.0
+     ]
+    },
+    {
+     "size": 0.4,
+     "nodes": 191572,
+     "peak": 276,
+     "peak_at": [
+      -44.0,
+      1.0,
+      91.8
+     ],
+     "one_mm3": 215,
+     "pull": 275,
+     "pull_at": [
+      -41.8,
+      0.1,
+      93.0
+     ],
+     "beside_supports": 276,
+     "beside_supports_at": [
+      -44.0,
+      1.0,
+      91.8
+     ],
+     "pull_beside_supports": 275,
+     "pull_beside_supports_at": [
+      -41.8,
+      0.1,
+      93.0
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.023,
+     "load_N": [
+      -40.0,
+      0.0,
+      10.0
+     ]
+    }
+   ]
+  },
+  "may_come_5_million_times_MPa": 851,
+  "verdict": {
+   "toe_walking": {
+    "peak": 152,
+    "last_mesh_percent": -0.7,
+    "settled": true,
+    "once_against_yield": 9.87,
+    "five_million_times": 5.6
+   },
+   "busy_step": {
+    "peak": 177,
+    "last_mesh_percent": 0.0,
+    "settled": true,
+    "once_against_yield": 8.47,
+    "five_million_times": 4.81
+   },
+   "trip": {
+    "peak": 276,
+    "last_mesh_percent": -0.7,
+    "settled": true,
+    "once_against_yield": 5.43
+   }
+  }
+ },
+ "trunnion": {
+  "yield_": 1500.0,
+  "note": "ankle drive's trunnion pin, half the drive's force on each: the frame pushes on the wide end, the housing's ear holds the thin one, the bending taken by an uneven push. The step between them has a radius of 0.5",
+  "sizes": [
+   1.0,
+   0.55,
+   0.3
+  ],
+  "cases": {
+   "toe_walking": [
+    {
+     "size": 1.0,
+     "nodes": 29445,
+     "peak": 366,
+     "peak_at": [
+      -1.5,
+      -2.1,
+      22.8
+     ],
+     "one_mm3": 270,
+     "pull": 196,
+     "pull_at": [
+      -4.0,
+      0.3,
+      23.6
+     ],
+     "beside_supports": 366,
+     "beside_supports_at": [
+      -1.5,
+      -2.1,
+      22.8
+     ],
+     "pull_beside_supports": 196,
+     "pull_beside_supports_at": [
+      -4.0,
+      0.3,
+      23.6
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.009,
+     "load_N": [
+      0.0,
+      -0.0,
+      -0.0
+     ]
+    },
+    {
+     "size": 0.55,
+     "nodes": 57765,
+     "peak": 366,
+     "peak_at": [
+      -1.7,
+      2.0,
+      22.8
+     ],
+     "one_mm3": 263,
+     "pull": 201,
+     "pull_at": [
+      -4.0,
+      -0.1,
+      23.5
+     ],
+     "beside_supports": 366,
+     "beside_supports_at": [
+      -1.7,
+      2.0,
+      22.8
+     ],
+     "pull_beside_supports": 201,
+     "pull_beside_supports_at": [
+      -4.0,
+      -0.1,
+      23.5
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.009,
+     "load_N": [
+      -0.0,
+      -0.0,
+      -0.0
+     ]
+    },
+    {
+     "size": 0.3,
+     "nodes": 185139,
+     "peak": 339,
+     "peak_at": [
+      -1.9,
+      1.8,
+      22.8
+     ],
+     "one_mm3": 237,
+     "pull": 181,
+     "pull_at": [
+      -4.0,
+      0.0,
+      23.5
+     ],
+     "beside_supports": 339,
+     "beside_supports_at": [
+      -1.9,
+      1.8,
+      22.8
+     ],
+     "pull_beside_supports": 181,
+     "pull_beside_supports_at": [
+      -4.0,
+      0.0,
+      23.5
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.008,
+     "load_N": [
+      -0.0,
+      0.0,
+      -0.0
+     ]
+    }
+   ],
+   "busy_step": [
+    {
+     "size": 1.0,
+     "nodes": 29445,
+     "peak": 426,
+     "peak_at": [
+      -1.5,
+      -2.1,
+      22.8
+     ],
+     "one_mm3": 314,
+     "pull": 228,
+     "pull_at": [
+      -4.0,
+      0.3,
+      23.6
+     ],
+     "beside_supports": 426,
+     "beside_supports_at": [
+      -1.5,
+      -2.1,
+      22.8
+     ],
+     "pull_beside_supports": 228,
+     "pull_beside_supports_at": [
+      -4.0,
+      0.3,
+      23.6
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.01,
+     "load_N": [
+      0.0,
+      0.0,
+      -0.0
+     ]
+    },
+    {
+     "size": 0.55,
+     "nodes": 57765,
+     "peak": 425,
+     "peak_at": [
+      -1.7,
+      2.0,
+      22.8
+     ],
+     "one_mm3": 305,
+     "pull": 234,
+     "pull_at": [
+      -4.0,
+      -0.1,
+      23.5
+     ],
+     "beside_supports": 425,
+     "beside_supports_at": [
+      -1.7,
+      2.0,
+      22.8
+     ],
+     "pull_beside_supports": 234,
+     "pull_beside_supports_at": [
+      -4.0,
+      -0.1,
+      23.5
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.011,
+     "load_N": [
+      -0.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "size": 0.3,
+     "nodes": 185139,
+     "peak": 394,
+     "peak_at": [
+      -1.9,
+      1.8,
+      22.8
+     ],
+     "one_mm3": 275,
+     "pull": 210,
+     "pull_at": [
+      -4.0,
+      0.0,
+      23.5
+     ],
+     "beside_supports": 394,
+     "beside_supports_at": [
+      -1.9,
+      1.8,
+      22.8
+     ],
+     "pull_beside_supports": 210,
+     "pull_beside_supports_at": [
+      -4.0,
+      0.0,
+      23.5
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.009,
+     "load_N": [
+      -0.0,
+      0.0,
+      -0.0
+     ]
+    }
+   ],
+   "trip": [
+    {
+     "size": 1.0,
+     "nodes": 29445,
+     "peak": 666,
+     "peak_at": [
+      -1.5,
+      -2.1,
+      22.8
+     ],
+     "one_mm3": 491,
+     "pull": 356,
+     "pull_at": [
+      -4.0,
+      0.3,
+      23.6
+     ],
+     "beside_supports": 666,
+     "beside_supports_at": [
+      -1.5,
+      -2.1,
+      22.8
+     ],
+     "pull_beside_supports": 356,
+     "pull_beside_supports_at": [
+      -4.0,
+      0.3,
+      23.6
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.016,
+     "load_N": [
+      0.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "size": 0.55,
+     "nodes": 57765,
+     "peak": 666,
+     "peak_at": [
+      -1.7,
+      2.0,
+      22.8
+     ],
+     "one_mm3": 478,
+     "pull": 366,
+     "pull_at": [
+      -4.0,
+      -0.1,
+      23.5
+     ],
+     "beside_supports": 666,
+     "beside_supports_at": [
+      -1.7,
+      2.0,
+      22.8
+     ],
+     "pull_beside_supports": 366,
+     "pull_beside_supports_at": [
+      -4.0,
+      -0.1,
+      23.5
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.016,
+     "load_N": [
+      -0.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "size": 0.3,
+     "nodes": 185139,
+     "peak": 617,
+     "peak_at": [
+      -1.9,
+      1.8,
+      22.8
+     ],
+     "one_mm3": 431,
+     "pull": 328,
+     "pull_at": [
+      -4.0,
+      0.0,
+      23.5
+     ],
+     "beside_supports": 617,
+     "beside_supports_at": [
+      -1.9,
+      1.8,
+      22.8
+     ],
+     "pull_beside_supports": 328,
+     "pull_beside_supports_at": [
+      -4.0,
+      0.0,
+      23.5
+     ],
+     "mm3_above_yield": 0.0,
+     "moves_mm": 0.015,
+     "load_N": [
+      -0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "may_come_5_million_times_MPa": 851,
+  "verdict": {
+   "toe_walking": {
+    "peak": 339,
+    "last_mesh_percent": -7.4,
+    "settled": false,
+    "once_against_yield": 4.42,
+    "five_million_times": 2.51
+   },
+   "busy_step": {
+    "peak": 394,
+    "last_mesh_percent": -7.3,
+    "settled": false,
+    "once_against_yield": 3.81,
+    "five_million_times": 2.16
+   },
+   "trip": {
+    "peak": 617,
+    "last_mesh_percent": -7.4,
+    "settled": false,
+    "once_against_yield": 2.43
+   }
+  }
+ }
+}

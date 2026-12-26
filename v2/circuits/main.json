@@ -1,0 +1,2997 @@
+{
+ "board": "main board of the leg",
+ "state": "Our own circuit, on paper: nothing built, simulated or measured. Every part is drawn at the place v2/place.py gave it. Tracks: v2/track.py, not checked by a board maker's program.",
+ "source": "data sheets linked in the netlist, v2/circuits/main.json",
+ "partial": true,
+ "copies": [
+  {
+   "name": "main",
+   "board": "boards/mb_pcb[0]"
+  }
+ ],
+ "ground": [ "GND" ],
+ "order": [ "battery in", "pack's wire", "brake", "permission", "processor", "sensors", "data lines", "fans and alarms", "12 V", "5 V", "3.3 V" ],
+ "nets": {
+  "VBAT": {
+   "V": [ 0, 73 ],
+   "usual": 42,
+   "A": 8,
+   "why": "42 V full, 54 V when the motors feed back, at most 72.7 V where D1 holds. 8 A for the few ms in which the brake opens, else under 0.5 A"
+  },
+  "GND": {
+   "V": [ 0, 0 ]
+  },
+  "+12V": {
+   "V": [ 12, 12 ],
+   "A": 0.4
+  },
+  "+5V": {
+   "V": [ 5, 5 ]
+  },
+  "+3V3": {
+   "V": [ 3.3, 3.3 ]
+  },
+  "COIL_A": {
+   "V": [ -1, 73 ],
+   "A": 8
+  },
+  "COIL_B": {
+   "V": [ -1, 74 ],
+   "A": 8
+  },
+  "COIL_P": {
+   "V": [ -1, 73 ],
+   "A": 8
+  },
+  "BOOT_B": {
+   "V": [ 11, 86 ]
+  },
+  "GATE_A": {
+   "V": [ 0, 73 ]
+  },
+  "PULL_A": {
+   "V": [ 0, 73 ]
+  },
+  "GATE_F": {
+   "V": [ -1, 86 ]
+  },
+  "U23_HO": {
+   "V": [ -1, 86 ]
+  },
+  "GATE_B": {
+   "V": [ 0, 12 ]
+  },
+  "U23_LO": {
+   "V": [ 0, 12 ]
+  },
+  "LINE": {
+   "V": [ 0, 54 ],
+   "usual": 3,
+   "why": "3 V in use; 42 V when the pack is off or the wire is chafed against plus"
+  },
+  "LINE_IN": {
+   "V": [ 0, 54 ]
+  },
+  "LINE_OUT": {
+   "V": [ 0, 54 ]
+  },
+  "+3V3_KNEE": {
+   "V": [ 3.3, 3.3 ]
+  },
+  "+3V3_ANKLE": {
+   "V": [ 3.3, 3.3 ]
+  },
+  "+3V3_LOAD": {
+   "V": [ 3.3, 3.3 ]
+  },
+  "X12_SW": {
+   "V": [ -1, 73 ]
+  },
+  "X5_SW": {
+   "V": [ -1, 73 ]
+  },
+  "X12_BOOT": {
+   "V": [ 0, 79 ]
+  },
+  "X5_BOOT": {
+   "V": [ 0, 79 ]
+  },
+  "BEEP_LOW": {
+   "V": [ 0, 6 ]
+  },
+  "SHAKE_LOW": {
+   "V": [ 0, 6 ]
+  },
+  "CAN_DRV_H": {
+   "V": [ -2, 7 ]
+  },
+  "CAN_DRV_L": {
+   "V": [ -2, 7 ]
+  },
+  "CAN_NODE_H": {
+   "V": [ -2, 7 ]
+  },
+  "CAN_NODE_L": {
+   "V": [ -2, 7 ]
+  }
+ },
+ "signal_V": [ 0, 3.3 ],
+ "parts": [
+  {
+   "ref": "J10",
+   "block": "battery in",
+   "does": "feed of this board, behind its own fuse at the pack socket, and the pack's thin wire",
+   "value": "3-way",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "plus", "VBAT" ],
+    [ "2", "minus", "GND" ],
+    [ "3", "pack's wire", "LINE" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "D1",
+   "block": "battery in",
+   "does": "holds the supply under 73 V when the coil empties into it with the pack gone or the feed's fuse blown",
+   "value": "45 V, one way, 600 W",
+   "maker": "Vishay",
+   "number": "SMBJ45A",
+   "fitted": true,
+   "pins": [
+    [ "K", "K", "VBAT" ],
+    [ "A", "A", "GND" ]
+   ],
+   "rated": {
+    "standoff": 45,
+    "clamp": 72.7,
+    "at": "sheet",
+    "link": "https://www.vishay.com/docs/88392/smbj.pdf"
+   },
+   "sees": {
+    "V": 54,
+    "why": "clamps at 72.7 V at 8.3 A: every part on VBAT must bear that"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "Q8",
+   "block": "pack's wire",
+   "does": "speaks: pulls the wire up",
+   "value": "small P-channel, 20 V or more",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "G", "G", "LINE_TX" ],
+    [ "S", "S", "+3V3" ],
+    [ "D", "D", "LINE_UP" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R100",
+   "block": "pack's wire",
+   "does": "silent while the processor starts",
+   "value": "100k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "LINE_TX" ],
+    [ "2", "2", "+3V3" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "D30",
+   "block": "pack's wire",
+   "does": "keeps 42 V on the wire away from the supply",
+   "value": "100 V",
+   "maker": "ST",
+   "number": "BAT41KFILM",
+   "fitted": true,
+   "pins": [
+    [ "A", "A", "LINE_UP" ],
+    [ "K", "K", "LINE_OUT" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "memory"
+   },
+   "sees": {
+    "V": 54,
+    "why": "wire touching battery plus"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R101",
+   "block": "pack's wire",
+   "does": "limits a short to 3 mA",
+   "value": "1k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "LINE_OUT" ],
+    [ "2", "2", "LINE" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "D31",
+   "block": "pack's wire",
+   "does": "listens; blocks when this side's ground floats up to 42 V because the pack is off",
+   "value": "100 V",
+   "maker": "ST",
+   "number": "BAT41KFILM",
+   "fitted": true,
+   "pins": [
+    [ "A", "A", "LINE" ],
+    [ "K", "K", "LINE_IN" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "memory"
+   },
+   "sees": {
+    "V": 54,
+    "why": "pack off"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R102",
+   "block": "pack's wire",
+   "does": "pulls the wire down between words",
+   "value": "47k 0805",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "LINE_IN" ],
+    [ "2", "2", "GND" ]
+   ],
+   "sees": {
+    "V": 54,
+    "why": "wire touching battery plus"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R103",
+   "block": "pack's wire",
+   "does": "into the processor",
+   "value": "100k 0805",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "LINE_IN" ],
+    [ "2", "2", "LINE_RX" ]
+   ],
+   "sees": {
+    "V": 54,
+    "why": "wire touching battery plus"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "D32",
+   "block": "pack's wire",
+   "does": "holds that pin under 3.6 V",
+   "value": "3.3 V zener",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "K", "K", "LINE_RX" ],
+    [ "A", "A", "GND" ]
+   ],
+   "rated": {
+    "across": 54,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "U20",
+   "block": "12 V",
+   "does": "converter, battery to 12 V, for two fans and the brake's gate drivers",
+   "value": "80 V, 1 A",
+   "maker": "TI",
+   "number": "LMR38010",
+   "fitted": true,
+   "pins": [
+    [ "1", "GND", "GND" ],
+    [ "2", "EN", "VBAT" ],
+    [ "3", "VIN", "VBAT" ],
+    [ "4", "RT/SYNC", "X12_RT" ],
+    [ "5", "FB", "X12_FB" ],
+    [ "6", "PG", null ],
+    [ "7", "BOOT", "X12_BOOT" ],
+    [ "8", "SW", "X12_SW" ],
+    [ "EP", "THERMAL PAD", "GND" ]
+   ],
+   "rated": {
+    "V": {
+     "VIN": 80,
+     "EN": 80
+    },
+    "at": "sheet",
+    "link": "https://www.ti.com/lit/ds/symlink/lmr38010.pdf"
+   },
+   "nc": {
+    "PG": "power good is not used: the processor measures the voltage itself"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "L3",
+   "block": "12 V",
+   "does": "coil of that converter",
+   "value": null,
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "X12_SW" ],
+    [ "2", "2", "+12V" ]
+   ],
+   "drawn": [
+    "boards/l_b[0]"
+   ]
+  },
+  {
+   "ref": "C20",
+   "block": "12 V",
+   "does": "input capacitor",
+   "value": "4.7uF 100V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "VBAT" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C21",
+   "block": "12 V",
+   "does": "its input against fast spikes",
+   "value": "0.1uF 100V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "VBAT" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C22",
+   "block": "12 V",
+   "does": "feeds its upper switch",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "X12_BOOT" ],
+    [ "2", "2", "X12_SW" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "sees": {
+    "V": 5.5,
+    "why": "boot voltage, about 5 V over the switch node"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C23",
+   "block": "12 V",
+   "does": "output capacitor",
+   "value": "22uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+12V" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C24",
+   "block": "12 V",
+   "does": "output capacitor",
+   "value": "22uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+12V" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R20",
+   "block": "12 V",
+   "does": "sets the output voltage: 1.00 V at FB",
+   "value": "100k 1%",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+12V" ],
+    [ "2", "2", "X12_FB" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R21",
+   "block": "12 V",
+   "does": "sets the output voltage",
+   "value": "9.09k 1%",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "X12_FB" ],
+    [ "2", "2", "GND" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R22",
+   "block": "12 V",
+   "does": "sets how fast it switches",
+   "value": "value open",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "X12_RT" ],
+    [ "2", "2", "GND" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "U21",
+   "block": "5 V",
+   "does": "converter, battery to 5 V, for 3.3 V, data lines, beeper, vibration motor",
+   "value": "80 V, 1 A",
+   "maker": "TI",
+   "number": "LMR38010",
+   "fitted": true,
+   "pins": [
+    [ "1", "GND", "GND" ],
+    [ "2", "EN", "VBAT" ],
+    [ "3", "VIN", "VBAT" ],
+    [ "4", "RT/SYNC", "X5_RT" ],
+    [ "5", "FB", "X5_FB" ],
+    [ "6", "PG", null ],
+    [ "7", "BOOT", "X5_BOOT" ],
+    [ "8", "SW", "X5_SW" ],
+    [ "EP", "THERMAL PAD", "GND" ]
+   ],
+   "rated": {
+    "V": {
+     "VIN": 80,
+     "EN": 80
+    },
+    "at": "sheet",
+    "link": "https://www.ti.com/lit/ds/symlink/lmr38010.pdf"
+   },
+   "nc": {
+    "PG": "power good is not used: the processor measures the voltage itself"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "L4",
+   "block": "5 V",
+   "does": "coil of that converter",
+   "value": null,
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "X5_SW" ],
+    [ "2", "2", "+5V" ]
+   ],
+   "drawn": [
+    "boards/l_b[1]"
+   ]
+  },
+  {
+   "ref": "C30",
+   "block": "5 V",
+   "does": "input capacitor",
+   "value": "4.7uF 100V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "VBAT" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C31",
+   "block": "5 V",
+   "does": "its input against fast spikes",
+   "value": "0.1uF 100V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "VBAT" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C32",
+   "block": "5 V",
+   "does": "feeds its upper switch",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "X5_BOOT" ],
+    [ "2", "2", "X5_SW" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "sees": {
+    "V": 5.5,
+    "why": "boot voltage, about 5 V over the switch node"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C33",
+   "block": "5 V",
+   "does": "output capacitor",
+   "value": "22uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+5V" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C34",
+   "block": "5 V",
+   "does": "output capacitor",
+   "value": "22uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+5V" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R30",
+   "block": "5 V",
+   "does": "sets the output voltage: 1.00 V at FB",
+   "value": "100k 1%",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+5V" ],
+    [ "2", "2", "X5_FB" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R31",
+   "block": "5 V",
+   "does": "sets the output voltage",
+   "value": "24.9k 1%",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "X5_FB" ],
+    [ "2", "2", "GND" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R32",
+   "block": "5 V",
+   "does": "sets how fast it switches",
+   "value": "value open",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "X5_RT" ],
+    [ "2", "2", "GND" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "U10",
+   "block": "3.3 V",
+   "does": "regulator for processor, sensors and chips",
+   "value": "3.3 V, 0.5 A",
+   "maker": "TI",
+   "number": "TLV75533PDBV",
+   "fitted": true,
+   "pins": [
+    [ "1", "IN", "+5V" ],
+    [ "2", "GND", "GND" ],
+    [ "3", "EN", "+5V" ],
+    [ "4", "NC", null ],
+    [ "5", "OUT", "+3V3" ]
+   ],
+   "rated": {
+    "V": {
+     "IN": 6
+    },
+    "at": "sheet",
+    "link": "https://www.ti.com/lit/ds/symlink/tlv755p.pdf"
+   },
+   "nc": {
+    "NC": "not connected inside"
+   },
+   "drawn": [
+    "boards/sot_b[0]"
+   ]
+  },
+  {
+   "ref": "C40",
+   "block": "3.3 V",
+   "does": "input capacitor",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+5V" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C41",
+   "block": "3.3 V",
+   "does": "output capacitor",
+   "value": "10uF 10V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 10,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "Q1",
+   "block": "brake",
+   "does": "upper switch: joins the coil's one end to plus as long as the watchdog agrees. It does not chop",
+   "value": "P-channel",
+   "maker": "Vishay",
+   "number": "SI7489DP",
+   "fitted": true,
+   "pins": [
+    [ "1", "S", "VBAT" ],
+    [ "2", "S", "VBAT" ],
+    [ "3", "S", "VBAT" ],
+    [ "4", "G", "GATE_A" ],
+    [ "5", "D", "COIL_A" ]
+   ],
+   "rated": {
+    "across": 100,
+    "A": 28,
+    "at": "sheet",
+    "link": "https://www.vishay.com/docs/73436/si7489dp.pdf"
+   },
+   "sees": {
+    "V": 73,
+    "why": "VBAT at the most, held by D1"
+   },
+   "drawn": [
+    "boards/q_b[0]"
+   ]
+  },
+  {
+   "ref": "Q7",
+   "block": "brake",
+   "does": "opens Q1: driven by the watchdog's output alone",
+   "value": "small N-channel, 100 V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "G", "G", "BRAKE_OK" ],
+    [ "S", "S", "GND" ],
+    [ "D", "D", "PULL_A" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R50",
+   "block": "brake",
+   "does": "closes Q1 within a tenth of a millisecond",
+   "value": "10k 0805",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "VBAT" ],
+    [ "2", "2", "GATE_A" ]
+   ],
+   "sees": {
+    "V": 12,
+    "why": "held by D23"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R51",
+   "block": "brake",
+   "does": "with R50: enough gate voltage at 30 V of battery",
+   "value": "22k 0805",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "GATE_A" ],
+    [ "2", "2", "PULL_A" ]
+   ],
+   "sees": {
+    "V": 61,
+    "why": "the rest above D23, only while D1 holds; 30 V in use"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "D23",
+   "block": "brake",
+   "does": "keeps Q1's gate under 12 V",
+   "value": "12 V zener",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "K", "K", "VBAT" ],
+    [ "A", "A", "GATE_A" ]
+   ],
+   "rated": {
+    "across": 60,
+    "at": "number"
+   },
+   "sees": {
+    "V": 12,
+    "why": "gate against source"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "Q2",
+   "block": "brake",
+   "does": "lower switch: joins the coil's other end to minus and chops the current",
+   "value": "3.3 x 3.3 mm",
+   "maker": "TI",
+   "number": "CSD19537Q3",
+   "fitted": true,
+   "pins": [
+    [ "1", "S", "GND" ],
+    [ "2", "S", "GND" ],
+    [ "3", "S", "GND" ],
+    [ "4", "G", "GATE_B" ],
+    [ "5", "D", "COIL_B" ]
+   ],
+   "rated": {
+    "across": 100,
+    "A": 50,
+    "at": "sheet",
+    "link": "https://www.ti.com/lit/ds/symlink/csd19537q3.pdf"
+   },
+   "sees": {
+    "V": 73,
+    "why": "VBAT at the most, held by D1"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "Q3",
+   "block": "brake",
+   "does": "lets the current run on through Q1 while Q2 is off: 0.1 W instead of 1.4 W in a diode. When all is off its own body diode leads the coil's energy back into the supply",
+   "value": "3.3 x 3.3 mm",
+   "maker": "TI",
+   "number": "CSD19537Q3",
+   "fitted": true,
+   "pins": [
+    [ "1", "S", "COIL_B" ],
+    [ "2", "S", "COIL_B" ],
+    [ "3", "S", "COIL_B" ],
+    [ "4", "G", "GATE_F" ],
+    [ "5", "D", "VBAT" ]
+   ],
+   "rated": {
+    "across": 100,
+    "A": 50,
+    "at": "sheet",
+    "link": "https://www.ti.com/lit/ds/symlink/csd19537q3.pdf"
+   },
+   "sees": {
+    "V": 73,
+    "why": "VBAT at the most, held by D1"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "D20",
+   "block": "brake",
+   "does": "with both switches off the coil empties through it and Q3: closes in 17.5 ms instead of 24.7",
+   "value": "100 V, 3 A",
+   "maker": "ST",
+   "number": "STPS3H100UF",
+   "fitted": true,
+   "pins": [
+    [ "K", "K", "COIL_A" ],
+    [ "A", "A", "GND" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "sheet",
+    "link": "https://www.st.com/resource/en/datasheet/stps3h100.pdf"
+   },
+   "sees": {
+    "V": 73,
+    "why": "VBAT at the most, held by D1"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "U23",
+   "block": "brake",
+   "does": "drives Q2 and Q3",
+   "value": "half bridge driver, 90 V",
+   "maker": "TI",
+   "number": "LM5109B",
+   "fitted": true,
+   "pins": [
+    [ "1", "VDD", "+12V" ],
+    [ "2", "HI", "Q3_ON" ],
+    [ "3", "LI", "Q2_ON" ],
+    [ "4", "VSS", "GND" ],
+    [ "5", "LO", "U23_LO" ],
+    [ "6", "HS", "COIL_B" ],
+    [ "7", "HO", "U23_HO" ],
+    [ "8", "HB", "BOOT_B" ]
+   ],
+   "rated": {
+    "V": {
+     "VDD": 14,
+     "HS": 90,
+     "HB": 108
+    },
+    "at": "sheet",
+    "link": "https://www.ti.com/lit/ds/symlink/lm5109b.pdf"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "D21",
+   "block": "brake",
+   "does": "fills C50 each time Q2 is on",
+   "value": "100 V",
+   "maker": "ST",
+   "number": "BAT41KFILM",
+   "fitted": true,
+   "pins": [
+    [ "K", "K", "BOOT_B" ],
+    [ "A", "A", "+12V" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "memory"
+   },
+   "sees": {
+    "V": 74,
+    "why": "boot voltage against 12 V"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C50",
+   "block": "brake",
+   "does": "holds Q3's gate supply",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "BOOT_B" ],
+    [ "2", "2", "COIL_B" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "sees": {
+    "V": 12,
+    "why": "12 V over the coil's end"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C51",
+   "block": "brake",
+   "does": "beside U23",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+12V" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C53",
+   "block": "brake",
+   "does": "takes the chopped current",
+   "value": "4.7uF 100V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "VBAT" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C54",
+   "block": "brake",
+   "does": "takes the chopped current",
+   "value": "4.7uF 100V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "VBAT" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 100,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R52",
+   "block": "brake",
+   "does": "slows Q2's gate",
+   "value": "10",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "U23_LO" ],
+    [ "2", "2", "GATE_B" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R53",
+   "block": "brake",
+   "does": "keeps Q2 off when its driver has no supply",
+   "value": "100k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "GATE_B" ],
+    [ "2", "2", "GND" ]
+   ],
+   "sees": {
+    "V": 12,
+    "why": "gate against source"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R54",
+   "block": "brake",
+   "does": "slows Q3's gate",
+   "value": "10",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "U23_HO" ],
+    [ "2", "2", "GATE_F" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R55",
+   "block": "brake",
+   "does": "keeps Q3 off when its driver has no supply",
+   "value": "100k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "GATE_F" ],
+    [ "2", "2", "COIL_B" ]
+   ],
+   "sees": {
+    "V": 12,
+    "why": "gate against source"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R56",
+   "block": "brake",
+   "does": "current shunt, in the coil's own line: it sees the current also while Q2 is off",
+   "value": "10 mohm 1 W",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "COIL_A" ],
+    [ "2", "2", "COIL_P" ]
+   ],
+   "rated": {
+    "W": 1,
+    "at": "number"
+   },
+   "sees": {
+    "W": 0.64,
+    "why": "8 A for some 15 ms; 0.06 W while the brake is held open"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "U24",
+   "block": "brake",
+   "does": "makes the shunt's voltage readable: 0.2 V for each ampere, unmoved by the coil's 42 V",
+   "value": "20 times, -4 to 80 V",
+   "maker": "TI",
+   "number": "INA240A1",
+   "fitted": true,
+   "pins": [
+    [ "1", "NC", null ],
+    [ "2", "IN+", "COIL_A" ],
+    [ "3", "IN-", "COIL_P" ],
+    [ "4", "GND", "GND" ],
+    [ "5", "VS", "+3V3" ],
+    [ "6", "REF2", "GND" ],
+    [ "7", "REF1", "GND" ],
+    [ "8", "OUT", "COIL_I_RAW" ]
+   ],
+   "rated": {
+    "V": {
+     "VS": 6,
+     "IN+": 80,
+     "IN-": 80
+    },
+    "at": "sheet",
+    "link": "https://www.ti.com/lit/ds/symlink/ina240.pdf"
+   },
+   "nc": {
+    "NC": "not connected inside"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C55",
+   "block": "brake",
+   "does": "beside U24",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R57",
+   "block": "brake",
+   "does": "calms the reading",
+   "value": "1k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "COIL_I_RAW" ],
+    [ "2", "2", "COIL_I" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "C56",
+   "block": "brake",
+   "does": "calms the reading",
+   "value": "1nF 50V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "COIL_I" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 50,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R58",
+   "block": "brake",
+   "does": "lets the processor see the coil's end A: the test of each switch by itself",
+   "value": "100k 0805",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "COIL_A" ],
+    [ "2", "2", "SEE_A" ]
+   ],
+   "sees": {
+    "V": 73,
+    "why": "0805, commonly allowed 150 V"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R59",
+   "block": "brake",
+   "does": "lower half of that divider",
+   "value": "4.02k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "SEE_A" ],
+    [ "2", "2", "GND" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R60",
+   "block": "brake",
+   "does": "lets the processor see the coil's end B: the test of each switch by itself",
+   "value": "100k 0805",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "COIL_B" ],
+    [ "2", "2", "SEE_B" ]
+   ],
+   "sees": {
+    "V": 73,
+    "why": "0805, commonly allowed 150 V"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R61",
+   "block": "brake",
+   "does": "lower half of that divider",
+   "value": "4.02k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "SEE_B" ],
+    [ "2", "2", "GND" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "J5",
+   "block": "brake",
+   "does": "brake coil",
+   "value": "2-way, pitch 2.5",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "coil, upper end", "COIL_P" ],
+    [ "2", "coil, chopped end", "COIL_B" ]
+   ],
+   "drawn": [
+    "boards/v2_b[0]"
+   ]
+  },
+  {
+   "ref": "U27",
+   "block": "permission",
+   "does": "watchdog: wants a pulse from the running program every 1.1 to 3.6 ms. Too early, too late or none: BRAKE_OK falls and stays down until the program pulses again. The program can also pull it down at once by CLOSE",
+   "value": "close 1 ms, open to 4 ms, output stays down",
+   "maker": "TI",
+   "number": "TPS3436CGBAJDDF",
+   "fitted": true,
+   "pins": [
+    [ "1", "SET0", "GND" ],
+    [ "2", "MR", "CLOSE" ],
+    [ "3", "WDI", "WD_PULSE" ],
+    [ "4", "GND", "GND" ],
+    [ "5", "SET1", "+3V3" ],
+    [ "6", "WD-EN", "+3V3" ],
+    [ "7", "WDO", "BRAKE_OK" ],
+    [ "8", "VDD", "+3V3" ]
+   ],
+   "rated": {
+    "V": {
+     "VDD": 6
+    },
+    "at": "sheet",
+    "link": "https://www.ti.com/lit/ds/symlink/tps3436.pdf"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C57",
+   "block": "permission",
+   "does": "beside U27",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R62",
+   "block": "permission",
+   "does": "no watchdog, no permission: holds the line down",
+   "value": "10k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "BRAKE_OK" ],
+    [ "2", "2", "GND" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "U26",
+   "block": "permission",
+   "does": "lower switch's own path: needs the program's order AND the watchdog. The upper switch does not pass this chip",
+   "value": "AND gate",
+   "maker": "TI",
+   "number": "SN74LVC1G08",
+   "fitted": true,
+   "pins": [
+    [ "1", "A", "BRAKE_B" ],
+    [ "2", "B", "BRAKE_OK" ],
+    [ "3", "GND", "GND" ],
+    [ "4", "Y", "Q2_ON" ],
+    [ "5", "VCC", "+3V3" ]
+   ],
+   "rated": {
+    "V": {
+     "VCC": 5.5
+    },
+    "at": "sheet",
+    "link": "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C58",
+   "block": "permission",
+   "does": "beside U26",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R63",
+   "block": "permission",
+   "does": "brake shut while the processor starts",
+   "value": "10k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "CLOSE" ],
+    [ "2", "2", "GND" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R64",
+   "block": "permission",
+   "does": "off while the processor starts",
+   "value": "10k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "BRAKE_B" ],
+    [ "2", "2", "GND" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R65",
+   "block": "permission",
+   "does": "off while the processor starts",
+   "value": "10k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "Q3_ON" ],
+    [ "2", "2", "GND" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R66",
+   "block": "permission",
+   "does": "off while the processor starts",
+   "value": "10k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "WD_PULSE" ],
+    [ "2", "2", "GND" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "U7",
+   "block": "data lines",
+   "does": "the line to both motor drives; this board sits in its middle, so no closing resistor here",
+   "value": "5 V, 3.3 V logic",
+   "maker": "TI",
+   "number": "TCAN1044AV",
+   "fitted": true,
+   "pins": [
+    [ "1", "TXD", "CAN_DRV_TX" ],
+    [ "2", "GND", "GND" ],
+    [ "3", "VCC", "+5V" ],
+    [ "4", "RXD", "CAN_DRV_RX" ],
+    [ "5", "VIO", "+3V3" ],
+    [ "6", "CANL", "CAN_DRV_L" ],
+    [ "7", "CANH", "CAN_DRV_H" ],
+    [ "8", "STB", "GND" ]
+   ],
+   "rated": {
+    "V": {
+     "VCC": 6,
+     "VIO": 6
+    },
+    "at": "sheet",
+    "link": "https://www.ti.com/lit/ds/symlink/tcan1044a-q1.pdf"
+   },
+   "drawn": [
+    "boards/tssop_b[0]"
+   ]
+  },
+  {
+   "ref": "C60",
+   "block": "data lines",
+   "does": "beside U7",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+5V" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C61",
+   "block": "data lines",
+   "does": "beside U7",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "U9",
+   "block": "data lines",
+   "does": "the line to the knee node",
+   "value": "5 V, 3.3 V logic",
+   "maker": "TI",
+   "number": "TCAN1044AV",
+   "fitted": true,
+   "pins": [
+    [ "1", "TXD", "CAN_NODE_TX" ],
+    [ "2", "GND", "GND" ],
+    [ "3", "VCC", "+5V" ],
+    [ "4", "RXD", "CAN_NODE_RX" ],
+    [ "5", "VIO", "+3V3" ],
+    [ "6", "CANL", "CAN_NODE_L" ],
+    [ "7", "CANH", "CAN_NODE_H" ],
+    [ "8", "STB", "GND" ]
+   ],
+   "rated": {
+    "V": {
+     "VCC": 6,
+     "VIO": 6
+    },
+    "at": "sheet",
+    "link": "https://www.ti.com/lit/ds/symlink/tcan1044a-q1.pdf"
+   },
+   "drawn": [
+    "boards/tssop_b[1]"
+   ]
+  },
+  {
+   "ref": "C62",
+   "block": "data lines",
+   "does": "beside U9",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+5V" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C63",
+   "block": "data lines",
+   "does": "beside U9",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R70",
+   "block": "data lines",
+   "does": "closes the node's line at this end",
+   "value": "120",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "CAN_NODE_H" ],
+    [ "2", "2", "CAN_NODE_L" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "J9",
+   "block": "data lines",
+   "does": "to both drives, three wires each",
+   "value": "6-way, pitch 1.25",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "knee high", "CAN_DRV_H" ],
+    [ "2", "knee low", "CAN_DRV_L" ],
+    [ "3", "knee ground", "GND" ],
+    [ "4", "ankle high", "CAN_DRV_H" ],
+    [ "5", "ankle low", "CAN_DRV_L" ],
+    [ "6", "ankle ground", "GND" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "J1",
+   "block": "data lines",
+   "does": "to the knee node",
+   "value": "5-way, pitch 1.25",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "5 V", "+5V" ],
+    [ "2", "ground", "GND" ],
+    [ "3", "high", "CAN_NODE_H" ],
+    [ "4", "low", "CAN_NODE_L" ],
+    [ "5", "pack's wire", "LINE" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "U12",
+   "block": "sensors",
+   "does": "supply of the knee plug alone: a cable chafed to ground dims only this sensor, not the board",
+   "value": "3.3 V, 0.5 A, current limit",
+   "maker": "TI",
+   "number": "TLV75533PDBV",
+   "fitted": true,
+   "pins": [
+    [ "1", "IN", "+5V" ],
+    [ "2", "GND", "GND" ],
+    [ "3", "EN", "+5V" ],
+    [ "4", "NC", null ],
+    [ "5", "OUT", "+3V3_KNEE" ]
+   ],
+   "rated": {
+    "V": {
+     "IN": 6
+    },
+    "at": "sheet",
+    "link": "https://www.ti.com/lit/ds/symlink/tlv755p.pdf"
+   },
+   "nc": {
+    "NC": "not connected inside"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C42",
+   "block": "sensors",
+   "does": "its input",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+5V" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C43",
+   "block": "sensors",
+   "does": "its output",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3_KNEE" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "U13",
+   "block": "sensors",
+   "does": "supply of the ankle plug alone: a cable chafed to ground dims only this sensor, not the board",
+   "value": "3.3 V, 0.5 A, current limit",
+   "maker": "TI",
+   "number": "TLV75533PDBV",
+   "fitted": true,
+   "pins": [
+    [ "1", "IN", "+5V" ],
+    [ "2", "GND", "GND" ],
+    [ "3", "EN", "+5V" ],
+    [ "4", "NC", null ],
+    [ "5", "OUT", "+3V3_ANKLE" ]
+   ],
+   "rated": {
+    "V": {
+     "IN": 6
+    },
+    "at": "sheet",
+    "link": "https://www.ti.com/lit/ds/symlink/tlv755p.pdf"
+   },
+   "nc": {
+    "NC": "not connected inside"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C44",
+   "block": "sensors",
+   "does": "its input",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+5V" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C45",
+   "block": "sensors",
+   "does": "its output",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3_ANKLE" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "U14",
+   "block": "sensors",
+   "does": "supply of the load plug alone: a cable chafed to ground dims only this sensor, not the board",
+   "value": "3.3 V, 0.5 A, current limit",
+   "maker": "TI",
+   "number": "TLV75533PDBV",
+   "fitted": true,
+   "pins": [
+    [ "1", "IN", "+5V" ],
+    [ "2", "GND", "GND" ],
+    [ "3", "EN", "+5V" ],
+    [ "4", "NC", null ],
+    [ "5", "OUT", "+3V3_LOAD" ]
+   ],
+   "rated": {
+    "V": {
+     "IN": 6
+    },
+    "at": "sheet",
+    "link": "https://www.ti.com/lit/ds/symlink/tlv755p.pdf"
+   },
+   "nc": {
+    "NC": "not connected inside"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C46",
+   "block": "sensors",
+   "does": "its input",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+5V" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C47",
+   "block": "sensors",
+   "does": "its output",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3_LOAD" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "J2",
+   "block": "sensors",
+   "does": "knee angle: the board with three chips and one processor",
+   "value": "4-way, pitch 1.25",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "3.3 V", "+3V3_KNEE" ],
+    [ "2", "from the sensor", "KNEE_RX" ],
+    [ "3", "to the sensor", "KNEE_TX" ],
+    [ "4", "ground", "GND" ]
+   ],
+   "drawn": [
+    "boards/v4_b[0]"
+   ]
+  },
+  {
+   "ref": "J6",
+   "block": "sensors",
+   "does": "ankle angle: the same kind of board",
+   "value": "6-way, pitch 1.25",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "3.3 V", "+3V3_ANKLE" ],
+    [ "2", "ground", "GND" ],
+    [ "3", "from the sensor", "ANKLE_RX" ],
+    [ "4", "to the sensor", "ANKLE_TX" ],
+    [ "5", "ground", "GND" ],
+    [ "6", "3.3 V", "+3V3_ANKLE" ]
+   ],
+   "drawn": [
+    "boards/v6_b[1]"
+   ]
+  },
+  {
+   "ref": "J3",
+   "block": "sensors",
+   "does": "load cell in the shank: two voltages that mirror each other; their sum stands still, so a torn wire shows",
+   "value": "4-way, pitch 1.25",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "supply", "+3V3_LOAD" ],
+    [ "2", "signal up", "LOAD_P" ],
+    [ "3", "signal down", "LOAD_N" ],
+    [ "4", "ground", "GND" ]
+   ],
+   "drawn": [
+    "boards/v4_b[1]"
+   ]
+  },
+  {
+   "ref": "J8",
+   "block": "sensors",
+   "does": "four warmth beads with one common ground",
+   "value": "6-way, pitch 1.25",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "frame left", "HEAT_1" ],
+    [ "2", "frame right", "HEAT_2" ],
+    [ "3", "ankle drive", "HEAT_3" ],
+    [ "4", "knee drive", "HEAT_4" ],
+    [ "5", "ground", "GND" ],
+    [ "6", "spare", null ]
+   ],
+   "nc": "spare",
+   "drawn": [
+    "boards/v6_b[2]"
+   ]
+  },
+  {
+   "ref": "R71",
+   "block": "sensors",
+   "does": "divider of bead 1",
+   "value": "10k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "HEAT_1" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "C71",
+   "block": "sensors",
+   "does": "calms that reading",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "HEAT_1" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R72",
+   "block": "sensors",
+   "does": "divider of bead 2",
+   "value": "10k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "HEAT_2" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "C72",
+   "block": "sensors",
+   "does": "calms that reading",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "HEAT_2" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R73",
+   "block": "sensors",
+   "does": "divider of bead 3",
+   "value": "10k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "HEAT_3" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "C73",
+   "block": "sensors",
+   "does": "calms that reading",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "HEAT_3" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R74",
+   "block": "sensors",
+   "does": "divider of bead 4",
+   "value": "10k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "HEAT_4" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "C74",
+   "block": "sensors",
+   "does": "calms that reading",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "HEAT_4" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "U4",
+   "block": "sensors",
+   "does": "motion sensor of the shank, up to 32 g",
+   "value": "1.71 to 3.6 V",
+   "maker": "ST",
+   "number": "LSM6DSO32",
+   "fitted": true,
+   "pins": [
+    [ "1", "SDO", "SPI_IN" ],
+    [ "2", "SDx", "GND" ],
+    [ "3", "SCx", "GND" ],
+    [ "4", "INT1", null ],
+    [ "5", "VDDIO", "+3V3" ],
+    [ "6", "GND", "GND" ],
+    [ "7", "GND", "GND" ],
+    [ "8", "VDD", "+3V3" ],
+    [ "9", "INT2", null ],
+    [ "10", "NC", null ],
+    [ "11", "NC", null ],
+    [ "12", "CS", "SEL_MOVE" ],
+    [ "13", "SCL", "SPI_CLK" ],
+    [ "14", "SDA", "SPI_OUT" ]
+   ],
+   "rated": {
+    "V": {
+     "VDDIO": 3.6,
+     "VDD": 3.6
+    },
+    "at": "sheet",
+    "link": "https://www.st.com/resource/en/datasheet/lsm6dso32.pdf"
+   },
+   "nc": {
+    "NC": "left free as the sheet asks",
+    "INT1": "not used: it is read every millisecond",
+    "INT2": "not used"
+   },
+   "drawn": [
+    "boards/imu_b[0]"
+   ]
+  },
+  {
+   "ref": "C48",
+   "block": "sensors",
+   "does": "beside U4",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "U11",
+   "block": "sensors",
+   "does": "air pressure in the duct: tells a closed inlet or a full filter",
+   "value": "1.7 to 3.6 V",
+   "maker": "ST",
+   "number": "LPS22HH",
+   "fitted": true,
+   "pins": [
+    [ "1", "Vdd_IO", "+3V3" ],
+    [ "2", "SCL", "SPI_CLK" ],
+    [ "3", "RES", "GND" ],
+    [ "4", "SDI", "SPI_OUT" ],
+    [ "5", "SDO", "SPI_IN" ],
+    [ "6", "CS", "SEL_AIR" ],
+    [ "7", "INT", null ],
+    [ "8", "GND", "GND" ],
+    [ "9", "GND", "GND" ],
+    [ "10", "VDD", "+3V3" ]
+   ],
+   "rated": {
+    "V": {
+     "VDD": 3.6,
+     "Vdd_IO": 3.6
+    },
+    "at": "sheet",
+    "link": "https://www.st.com/resource/en/datasheet/lps22hh.pdf"
+   },
+   "nc": {
+    "INT": "not used"
+   },
+   "drawn": [
+    "boards/ba_b[0]"
+   ]
+  },
+  {
+   "ref": "C49",
+   "block": "sensors",
+   "does": "beside U11",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "J4",
+   "block": "fans and alarms",
+   "does": "left fan",
+   "value": "4-way, pitch 1.25",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "12 V", "+12V" ],
+    [ "2", "ground", "GND" ],
+    [ "3", "speed signal", "FAN_LEFT_SPEED" ],
+    [ "4", "speed order, one for both fans", "FAN_ORDER" ]
+   ],
+   "drawn": [
+    "boards/v4_b[2]"
+   ]
+  },
+  {
+   "ref": "R80",
+   "block": "fans and alarms",
+   "does": "pulls the speed signal up; the fan only pulls it down",
+   "value": "10k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "FAN_LEFT_SPEED" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "J7",
+   "block": "fans and alarms",
+   "does": "right fan",
+   "value": "4-way, pitch 1.25",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "12 V", "+12V" ],
+    [ "2", "ground", "GND" ],
+    [ "3", "speed signal", "FAN_RIGHT_SPEED" ],
+    [ "4", "speed order, one for both fans", "FAN_ORDER" ]
+   ],
+   "drawn": [
+    "boards/v4_b[3]"
+   ]
+  },
+  {
+   "ref": "R81",
+   "block": "fans and alarms",
+   "does": "pulls the speed signal up; the fan only pulls it down",
+   "value": "10k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "FAN_RIGHT_SPEED" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "Q4",
+   "block": "fans and alarms",
+   "does": "switches the beeper",
+   "value": "small N-channel, 30 V or more",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "G", "BEEP" ],
+    [ "2", "S", "GND" ],
+    [ "3", "D", "BEEP_LOW" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R82",
+   "block": "fans and alarms",
+   "does": "off while the processor starts",
+   "value": "100k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "BEEP" ],
+    [ "2", "2", "GND" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "D24",
+   "block": "fans and alarms",
+   "does": "takes the beeper's kick when it is switched off",
+   "value": "30 V or more",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "K", "K", "+5V" ],
+    [ "A", "A", "BEEP_LOW" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "Q5",
+   "block": "fans and alarms",
+   "does": "switches the vibration motor",
+   "value": "small N-channel, 30 V or more",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "G", "SHAKE" ],
+    [ "2", "S", "GND" ],
+    [ "3", "D", "SHAKE_LOW" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "R83",
+   "block": "fans and alarms",
+   "does": "off while the processor starts",
+   "value": "100k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "SHAKE" ],
+    [ "2", "2", "GND" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "D25",
+   "block": "fans and alarms",
+   "does": "takes the vibration motor's kick when it is switched off",
+   "value": "30 V or more",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "K", "K", "+5V" ],
+    [ "A", "A", "SHAKE_LOW" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "BZ1",
+   "block": "fans and alarms",
+   "does": "beeper",
+   "value": null,
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "plus", "+5V" ],
+    [ "2", "minus", "BEEP_LOW" ]
+   ],
+   "drawn": [
+    "boards/bz_b[0]"
+   ]
+  },
+  {
+   "ref": "M1",
+   "block": "fans and alarms",
+   "does": "vibration motor, on two test pads",
+   "value": "coin, 8 x 2.7",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "red", "+5V" ],
+    [ "2", "black", "SHAKE_LOW" ]
+   ],
+   "drawn": [
+    "boards/buzz_motor[0]"
+   ]
+  },
+  {
+   "ref": "U1",
+   "block": "processor",
+   "does": "runs the leg. Chosen because 36 signals, two data lines (it has three), four serial ports, one fast port and ten voltage inputs fill its 48 legs exactly, and because both motor drives use the same family: one set of tools",
+   "value": "170 MHz, 512 KB, 7 x 7 mm",
+   "maker": "ST",
+   "number": "STM32G474CEU6",
+   "fitted": true,
+   "pins": [
+    [ "1", "VBAT", "+3V3" ],
+    [ "2", "PC13", "FAN_LEFT_SPEED" ],
+    [ "3", "PC14", "SHAKE" ],
+    [ "4", "PC15", "WD_PULSE" ],
+    [ "5", "PF0", "XTAL_IN" ],
+    [ "6", "PF1", "XTAL_OUT" ],
+    [ "7", "NRST", "RESET" ],
+    [ "8", "PA0", "HEAT_1" ],
+    [ "9", "PA1", "HEAT_2" ],
+    [ "10", "PA2", "RADIO_TX" ],
+    [ "11", "PA3", "RADIO_RX" ],
+    [ "12", "PA4", "LOAD_P" ],
+    [ "13", "PA5", "LOAD_N" ],
+    [ "14", "PA6", "BEEP" ],
+    [ "15", "PA7", "Q3_ON" ],
+    [ "16", "PC4", "COIL_I" ],
+    [ "17", "PB0", "SEE_A" ],
+    [ "18", "PB1", "SEE_B" ],
+    [ "19", "PB2", "VBAT_SEE" ],
+    [ "20", "VREF+", "+3V3" ],
+    [ "21", "VDDA", "+3V3" ],
+    [ "22", "PB10", "ANKLE_TX" ],
+    [ "23", "VDD", "+3V3" ],
+    [ "24", "PB11", "ANKLE_RX" ],
+    [ "25", "PB12", "CAN_NODE_RX" ],
+    [ "26", "PB13", "CAN_NODE_TX" ],
+    [ "27", "PB14", "HEAT_3" ],
+    [ "28", "PB15", "HEAT_4" ],
+    [ "29", "PC6", "BRAKE_B" ],
+    [ "30", "PA8", "CLOSE" ],
+    [ "31", "PA9", "KNEE_TX" ],
+    [ "32", "PA10", "KNEE_RX" ],
+    [ "33", "PA11", "CAN_DRV_RX" ],
+    [ "34", "PA12", "CAN_DRV_TX" ],
+    [ "35", "VDD", "+3V3" ],
+    [ "36", "PA13", "SWDIO" ],
+    [ "37", "PA14", "SWCLK" ],
+    [ "38", "PA15", "SEL_MOVE" ],
+    [ "39", "PC10", "LINE_TX" ],
+    [ "40", "PC11", "LINE_RX" ],
+    [ "41", "PB3", "SPI_CLK" ],
+    [ "42", "PB4", "SPI_IN" ],
+    [ "43", "PB5", "SPI_OUT" ],
+    [ "44", "PB6", "SEL_AIR" ],
+    [ "45", "PB7", "FAN_ORDER" ],
+    [ "46", "PB8-BOOT0", "BOOT" ],
+    [ "47", "PB9", "FAN_RIGHT_SPEED" ],
+    [ "48", "VDD", "+3V3" ],
+    [ "EP", "VSS", "GND" ]
+   ],
+   "rated": {
+    "V": {
+     "VDD": 3.6,
+     "VDDA": 3.6,
+     "VBAT": 3.6
+    },
+    "at": "sheet",
+    "link": "https://www.st.com/resource/en/datasheet/stm32g474re.pdf"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C80",
+   "block": "processor",
+   "does": "beside one supply leg of the processor",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C81",
+   "block": "processor",
+   "does": "beside one supply leg of the processor",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C82",
+   "block": "processor",
+   "does": "beside one supply leg of the processor",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C84",
+   "block": "processor",
+   "does": "beside the leg for the analog supply",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C85",
+   "block": "processor",
+   "does": "for the whole processor",
+   "value": "4.7uF 10V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 10,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "Y1",
+   "block": "processor",
+   "does": "clock: the data lines need one steadier than the chip's own",
+   "value": "24 MHz, 3.2 x 2.5",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "XTAL_IN" ],
+    [ "2", "case", "GND" ],
+    [ "3", "2", "XTAL_OUT" ],
+    [ "4", "case", "GND" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "C86",
+   "block": "processor",
+   "does": "load of the clock",
+   "value": "10pF 50V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "XTAL_IN" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 50,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C87",
+   "block": "processor",
+   "does": "load of the clock",
+   "value": "10pF 50V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "XTAL_OUT" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 50,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C88",
+   "block": "processor",
+   "does": "calms the reset",
+   "value": "0.1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "RESET" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R92",
+   "block": "processor",
+   "does": "starts from its own memory",
+   "value": "10k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "BOOT" ],
+    [ "2", "2", "GND" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "TP1",
+   "block": "processor",
+   "does": "five gold pads for loading the program; two of the pads drawn become the vibration motor's",
+   "value": "5 pads",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "3.3 V", "+3V3" ],
+    [ "2", "SWDIO", "SWDIO" ],
+    [ "3", "SWCLK", "SWCLK" ],
+    [ "4", "reset", "RESET" ],
+    [ "5", "ground", "GND" ]
+   ],
+   "copper": true
+  },
+  {
+   "ref": "R90",
+   "block": "processor",
+   "does": "battery voltage for the processor",
+   "value": "100k 0805",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "VBAT" ],
+    [ "2", "2", "VBAT_SEE" ]
+   ],
+   "sees": {
+    "V": 73,
+    "why": "0805, commonly allowed 150 V"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "R91",
+   "block": "processor",
+   "does": "lower half of that divider",
+   "value": "4.02k",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "VBAT_SEE" ],
+    [ "2", "2", "GND" ]
+   ],
+   "to_draw": true
+  },
+  {
+   "ref": "U3",
+   "block": "processor",
+   "does": "radio to the wearer's telephone and the workshop",
+   "value": "module with its aerial inside, 7.3 x 11 mm",
+   "maker": "ST",
+   "number": "STM32WB5MMG",
+   "fitted": true,
+   "pins": [
+    [ "v", "VDD", "+3V3" ],
+    [ "g", "VSS", "GND" ],
+    [ "s1", "in", "RADIO_TX" ],
+    [ "s2", "out", "RADIO_RX" ]
+   ],
+   "rated": {
+    "V": {
+     "VDD": 3.6
+    },
+    "at": "sheet",
+    "link": "https://www.st.com/resource/en/datasheet/stm32wb5mmg.pdf"
+   },
+   "to_draw": true
+  },
+  {
+   "ref": "C89",
+   "block": "processor",
+   "does": "beside the radio",
+   "value": "1uF 25V",
+   "maker": null,
+   "number": null,
+   "fitted": true,
+   "pins": [
+    [ "1", "1", "+3V3" ],
+    [ "2", "2", "GND" ]
+   ],
+   "rated": {
+    "across": 25,
+    "at": "number"
+   },
+   "to_draw": true
+  }
+ ],
+ "sockets": [
+  {
+   "ref": "J1",
+   "pin": "1",
+   "pieces": [
+    "boards/v5_c[0]"
+   ],
+   "rows": [ "knee node trunk, wire 1 of 5" ]
+  },
+  {
+   "ref": "J1",
+   "pin": "2",
+   "pieces": [
+    "boards/v5_c[0]"
+   ],
+   "rows": [ "knee node trunk, wire 2 of 5" ]
+  },
+  {
+   "ref": "J1",
+   "pin": "3",
+   "pieces": [
+    "boards/v5_c[0]"
+   ],
+   "rows": [ "knee node trunk, wire 3 of 5" ]
+  },
+  {
+   "ref": "J1",
+   "pin": "4",
+   "pieces": [
+    "boards/v5_c[0]"
+   ],
+   "rows": [ "knee node trunk, wire 4 of 5" ]
+  },
+  {
+   "ref": "J1",
+   "pin": "5",
+   "pieces": [
+    "boards/v5_c[0]"
+   ],
+   "rows": [ "knee node trunk, wire 5 of 5" ]
+  },
+  {
+   "ref": "J2",
+   "pin": "1",
+   "pieces": [
+    "boards/v4_c[0]"
+   ],
+   "rows": [ "knee angle sensor, wire 1 of 4" ]
+  },
+  {
+   "ref": "J2",
+   "pin": "2",
+   "pieces": [
+    "boards/v4_c[0]"
+   ],
+   "rows": [ "knee angle sensor, wire 2 of 4" ]
+  },
+  {
+   "ref": "J2",
+   "pin": "3",
+   "pieces": [
+    "boards/v4_c[0]"
+   ],
+   "rows": [ "knee angle sensor, wire 3 of 4" ]
+  },
+  {
+   "ref": "J2",
+   "pin": "4",
+   "pieces": [
+    "boards/v4_c[0]"
+   ],
+   "rows": [ "knee angle sensor, wire 4 of 4" ]
+  },
+  {
+   "ref": "J3",
+   "pin": "1",
+   "pieces": [
+    "boards/v4_c[1]"
+   ],
+   "rows": [ "load cell, wire 1 of 4" ]
+  },
+  {
+   "ref": "J3",
+   "pin": "2",
+   "pieces": [
+    "boards/v4_c[1]"
+   ],
+   "rows": [ "load cell, wire 2 of 4" ]
+  },
+  {
+   "ref": "J3",
+   "pin": "3",
+   "pieces": [
+    "boards/v4_c[1]"
+   ],
+   "rows": [ "load cell, wire 3 of 4" ]
+  },
+  {
+   "ref": "J3",
+   "pin": "4",
+   "pieces": [
+    "boards/v4_c[1]"
+   ],
+   "rows": [ "load cell, wire 4 of 4" ]
+  },
+  {
+   "ref": "J4",
+   "pin": "1",
+   "pieces": [
+    "boards/v4_c[2]"
+   ],
+   "rows": [ "left fan, wire 1 of 4" ]
+  },
+  {
+   "ref": "J4",
+   "pin": "2",
+   "pieces": [
+    "boards/v4_c[2]"
+   ],
+   "rows": [ "left fan, wire 2 of 4" ]
+  },
+  {
+   "ref": "J4",
+   "pin": "3",
+   "pieces": [
+    "boards/v4_c[2]"
+   ],
+   "rows": [ "left fan, wire 3 of 4" ]
+  },
+  {
+   "ref": "J4",
+   "pin": "4",
+   "pieces": [
+    "boards/v4_c[2]"
+   ],
+   "rows": [ "left fan, wire 4 of 4" ]
+  },
+  {
+   "ref": "J5",
+   "pin": "1",
+   "pieces": [
+    "boards/v2_c[0]"
+   ],
+   "rows": [ "brake coil, wire 1 of 2" ]
+  },
+  {
+   "ref": "J5",
+   "pin": "2",
+   "pieces": [
+    "boards/v2_c[0]"
+   ],
+   "rows": [ "brake coil, wire 2 of 2" ]
+  },
+  {
+   "ref": "J6",
+   "pin": "1",
+   "pieces": [
+    "boards/v6_c[1]"
+   ],
+   "rows": [ "ankle angle sensor, wire 1 of 6" ]
+  },
+  {
+   "ref": "J6",
+   "pin": "2",
+   "pieces": [
+    "boards/v6_c[1]"
+   ],
+   "rows": [ "ankle angle sensor, wire 2 of 6" ]
+  },
+  {
+   "ref": "J6",
+   "pin": "3",
+   "pieces": [
+    "boards/v6_c[1]"
+   ],
+   "rows": [ "ankle angle sensor, wire 3 of 6" ]
+  },
+  {
+   "ref": "J6",
+   "pin": "4",
+   "pieces": [
+    "boards/v6_c[1]"
+   ],
+   "rows": [ "ankle angle sensor, wire 4 of 6" ]
+  },
+  {
+   "ref": "J6",
+   "pin": "5",
+   "pieces": [
+    "boards/v6_c[1]"
+   ],
+   "rows": [ "ankle angle sensor, wire 5 of 6" ]
+  },
+  {
+   "ref": "J6",
+   "pin": "6",
+   "pieces": [
+    "boards/v6_c[1]"
+   ],
+   "rows": [ "ankle angle sensor, wire 6 of 6" ]
+  },
+  {
+   "ref": "J7",
+   "pin": "1",
+   "pieces": [
+    "boards/v4_c[3]"
+   ],
+   "rows": [ "right fan, wire 1 of 4" ]
+  },
+  {
+   "ref": "J7",
+   "pin": "2",
+   "pieces": [
+    "boards/v4_c[3]"
+   ],
+   "rows": [ "right fan, wire 2 of 4" ]
+  },
+  {
+   "ref": "J7",
+   "pin": "3",
+   "pieces": [
+    "boards/v4_c[3]"
+   ],
+   "rows": [ "right fan, wire 3 of 4" ]
+  },
+  {
+   "ref": "J7",
+   "pin": "4",
+   "pieces": [
+    "boards/v4_c[3]"
+   ],
+   "rows": [ "right fan, wire 4 of 4" ]
+  },
+  {
+   "ref": "J8",
+   "pin": "1",
+   "pieces": [
+    "boards/v6_c[2]"
+   ],
+   "rows": [ "frame and drive warmth, wire 1 of 6" ]
+  },
+  {
+   "ref": "J8",
+   "pin": "2",
+   "pieces": [
+    "boards/v6_c[2]"
+   ],
+   "rows": [ "frame and drive warmth, wire 2 of 6" ]
+  },
+  {
+   "ref": "J8",
+   "pin": "3",
+   "pieces": [
+    "boards/v6_c[2]"
+   ],
+   "rows": [ "frame and drive warmth, wire 3 of 6" ]
+  },
+  {
+   "ref": "J8",
+   "pin": "4",
+   "pieces": [
+    "boards/v6_c[2]"
+   ],
+   "rows": [ "frame and drive warmth, wire 4 of 6" ]
+  },
+  {
+   "ref": "J8",
+   "pin": "5",
+   "pieces": [
+    "boards/v6_c[2]"
+   ],
+   "rows": [ "frame and drive warmth, wire 5 of 6" ]
+  },
+  {
+   "ref": "J9",
+   "pin": "1",
+   "pieces": [
+    "boards/v6_c[0]"
+   ],
+   "rows": [ "drives' data line, wire 1 of 6" ]
+  },
+  {
+   "ref": "J9",
+   "pin": "2",
+   "pieces": [
+    "boards/v6_c[0]"
+   ],
+   "rows": [ "drives' data line, wire 2 of 6" ]
+  },
+  {
+   "ref": "J9",
+   "pin": "3",
+   "pieces": [
+    "boards/v6_c[0]"
+   ],
+   "rows": [ "drives' data line, wire 3 of 6" ]
+  },
+  {
+   "ref": "J9",
+   "pin": "4",
+   "pieces": [
+    "boards/v6_c[0]"
+   ],
+   "rows": [ "drives' data line, wire 4 of 6" ]
+  },
+  {
+   "ref": "J9",
+   "pin": "5",
+   "pieces": [
+    "boards/v6_c[0]"
+   ],
+   "rows": [ "drives' data line, wire 5 of 6" ]
+  },
+  {
+   "ref": "J9",
+   "pin": "6",
+   "pieces": [
+    "boards/v6_c[0]"
+   ],
+   "rows": [ "drives' data line, wire 6 of 6" ]
+  },
+  {
+   "ref": "J10",
+   "pin": "1",
+   "rows": [ "main board feed, plus" ]
+  },
+  {
+   "ref": "J10",
+   "pin": "2",
+   "rows": [ "main board feed, minus" ]
+  },
+  {
+   "ref": "J10",
+   "pin": "3",
+   "rows": [ "pack's thin wire at the socket" ]
+  }
+ ],
+ "loads": [
+  [ "12 V", "two fans at full speed", "4.0 W", "2.0 W each, from the fan sum in fans.json, at the most" ],
+  [ "12 V", "gate drivers", "0.1 W", "assumed" ],
+  [ "5 V", "3.3 V regulator", "1.7 W", "0.33 A: processor 0.2, three sensor boards 0.05, chips 0.08, all assumed" ],
+  [ "5 V", "two data lines", "0.5 W", "assumed" ],
+  [ "5 V", "beeper and vibration motor together", "0.9 W", "assumed, seconds at a time" ],
+  [ "5 V", "knee node through its trunk", "0 W", "the node has its own battery feed: see open" ],
+  [ "battery", "brake held open at 2.5 A", "2.9 W cold, 3.9 W at 100 C", "computed, coil only" ],
+  [ "battery", "all, converters at 88 %", "about 11 W, 0.27 A at 42 V, 0.37 A at 30 V", "the feed's fuse: 3 A slow, number open" ]
+ ],
+ "open": [ "Fuse of the feed: two fuses on the plate beside the pack socket, one for this board, one for the knee node. 60 V direct current or more, breaking 1000 A, 5 A2s or more to melt, about 3 A; type not chosen, no sheet opened.", "Watchdog and program together: if the watchdog chip itself fails with its output high AND the program dies with its order standing, the brake stays open. Two faults; the watchdog is tested at every switch-on by leaving out a pulse.", "Q2 and Q3 on together short the supply through the feed's fuse; only the processor's timer keeps them apart.", "Watchdog: the pulse must come from the walking loop itself, never from a timer. Its exact variant is spelled by the maker's own scheme; whether he sells it from stock is not known.", "Load cell: taken as a cell with its own amplifiers that give two mirrored voltages. To be confirmed by the cell's owner.", "Radio module: its leg numbers wait. Its aerial wants free air on one side: aluminium plate in front, frames beside. How far it reaches from there is not computed.", "Quartz, the small transistors, the zeners and the beeper: no maker's number chosen.", "Knee node's data line: the first of the two lines carries the drives; both run at the rate to be set with their owners.", "Brake coil's current, held at 2.5 A: 3 to 4 W whenever the knee is free, about as much as everything else on this board." ],
+ "missing": []
+}

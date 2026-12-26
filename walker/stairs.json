@@ -1,0 +1,1418 @@
+{
+ "what": "measured motion of people on stairs driving the walker's drives; no walk, nothing said about balance; computed, nothing built",
+ "boards": "the motor boards' limit is taken from the sums, the walker has no such temperature",
+ "battery": "10 % charge",
+ "sums_of": {
+  "analysis/leg2/full.py": "d1babc6",
+  "analysis/leg2/drive.json": "1878012",
+  "analysis/leg2/air_closed.json": "1878012",
+  "analysis/leg2/mass.json": "1878012"
+ },
+ "air": "provisional",
+ "cases": [
+  {
+   "kg": 60,
+   "start": "straight after an hour's walk",
+   "after_s": 15,
+   "knee": {
+    "asked_Nm": 73,
+    "walker_Nm": 73,
+    "sums_Nm": 73,
+    "most_short_Nm": 0.2,
+    "cut_by": null,
+    "copper_C": 92,
+    "sums_copper_C": 91,
+    "drives_alone": {
+     "walker_Nm": 73,
+     "sums_Nm": 73
+    }
+   },
+   "ankle": {
+    "asked_Nm": 71.3,
+    "walker_Nm": 71.1,
+    "sums_Nm": 70.7,
+    "most_short_Nm": 7,
+    "cut_by": null,
+    "copper_C": 77,
+    "sums_copper_C": 77,
+    "drives_alone": {
+     "walker_Nm": 71.1,
+     "sums_Nm": 70.7
+    }
+   },
+   "frame_C": 59,
+   "sums_frame_C": 59,
+   "voltage_percent": 86
+  },
+  {
+   "kg": 60,
+   "start": "straight after an hour's walk",
+   "after_s": 60,
+   "knee": {
+    "asked_Nm": 73,
+    "walker_Nm": 73,
+    "sums_Nm": 73,
+    "most_short_Nm": 0,
+    "cut_by": null,
+    "copper_C": 102,
+    "sums_copper_C": 98,
+    "drives_alone": {
+     "walker_Nm": 73,
+     "sums_Nm": 73
+    }
+   },
+   "ankle": {
+    "asked_Nm": 71.3,
+    "walker_Nm": 71.1,
+    "sums_Nm": 70.7,
+    "most_short_Nm": 7,
+    "cut_by": null,
+    "copper_C": 91,
+    "sums_copper_C": 89,
+    "drives_alone": {
+     "walker_Nm": 71.1,
+     "sums_Nm": 70.7
+    }
+   },
+   "frame_C": 60,
+   "sums_frame_C": 60,
+   "voltage_percent": 86
+  },
+  {
+   "kg": 60,
+   "start": "straight after an hour's walk",
+   "after_s": 120,
+   "knee": {
+    "asked_Nm": 73,
+    "walker_Nm": 73,
+    "sums_Nm": 73,
+    "most_short_Nm": 0,
+    "cut_by": null,
+    "copper_C": 109,
+    "sums_copper_C": 103,
+    "drives_alone": {
+     "walker_Nm": 73,
+     "sums_Nm": 73
+    }
+   },
+   "ankle": {
+    "asked_Nm": 71.3,
+    "walker_Nm": 71.1,
+    "sums_Nm": 70.7,
+    "most_short_Nm": 8.3,
+    "cut_by": null,
+    "copper_C": 102,
+    "sums_copper_C": 96,
+    "drives_alone": {
+     "walker_Nm": 71.1,
+     "sums_Nm": 70.7
+    }
+   },
+   "frame_C": 60,
+   "sums_frame_C": 61,
+   "voltage_percent": 85
+  },
+  {
+   "kg": 60,
+   "start": "straight after an hour's walk",
+   "after_s": 300,
+   "knee": {
+    "asked_Nm": 73,
+    "walker_Nm": 55.4,
+    "sums_Nm": 68.3,
+    "most_short_Nm": 17.6,
+    "cut_by": "copper",
+    "copper_C": 116,
+    "sums_copper_C": 114,
+    "drives_alone": {
+     "walker_Nm": 71.7,
+     "sums_Nm": 68.3
+    }
+   },
+   "ankle": {
+    "asked_Nm": 71.3,
+    "walker_Nm": 71.1,
+    "sums_Nm": 70.7,
+    "most_short_Nm": 21.4,
+    "cut_by": null,
+    "copper_C": 110,
+    "sums_copper_C": 104,
+    "drives_alone": {
+     "walker_Nm": 71.1,
+     "sums_Nm": 70.7
+    }
+   },
+   "frame_C": 63,
+   "sums_frame_C": 65,
+   "voltage_percent": 90
+  },
+  {
+   "kg": 70,
+   "start": "straight after an hour's walk",
+   "after_s": 15,
+   "knee": {
+    "asked_Nm": 85.2,
+    "walker_Nm": 81.7,
+    "sums_Nm": 85.1,
+    "most_short_Nm": 9.1,
+    "cut_by": "battery and voltage",
+    "copper_C": 102,
+    "sums_copper_C": 101,
+    "drives_alone": {
+     "walker_Nm": 83.2,
+     "sums_Nm": 85.1
+    }
+   },
+   "ankle": {
+    "asked_Nm": 83.1,
+    "walker_Nm": 83,
+    "sums_Nm": 82.5,
+    "most_short_Nm": 7,
+    "cut_by": null,
+    "copper_C": 88,
+    "sums_copper_C": 87,
+    "drives_alone": {
+     "walker_Nm": 83,
+     "sums_Nm": 82.5
+    }
+   },
+   "frame_C": 64,
+   "sums_frame_C": 64,
+   "voltage_percent": 83
+  },
+  {
+   "kg": 70,
+   "start": "straight after an hour's walk",
+   "after_s": 60,
+   "knee": {
+    "asked_Nm": 85.2,
+    "walker_Nm": 71,
+    "sums_Nm": 85.1,
+    "most_short_Nm": 14.2,
+    "cut_by": "copper",
+    "copper_C": 115,
+    "sums_copper_C": 110,
+    "drives_alone": {
+     "walker_Nm": 80.9,
+     "sums_Nm": 85.1
+    }
+   },
+   "ankle": {
+    "asked_Nm": 83.1,
+    "walker_Nm": 82,
+    "sums_Nm": 79.5,
+    "most_short_Nm": 26.2,
+    "cut_by": null,
+    "copper_C": 100,
+    "sums_copper_C": 95,
+    "drives_alone": {
+     "walker_Nm": 82.3,
+     "sums_Nm": 79.5
+    }
+   },
+   "frame_C": 64,
+   "sums_frame_C": 64,
+   "voltage_percent": 86
+  },
+  {
+   "kg": 70,
+   "start": "straight after an hour's walk",
+   "after_s": 120,
+   "knee": {
+    "asked_Nm": 85.2,
+    "walker_Nm": 49.6,
+    "sums_Nm": 63.3,
+    "most_short_Nm": 35.6,
+    "cut_by": "copper",
+    "copper_C": 117,
+    "sums_copper_C": 114,
+    "drives_alone": {
+     "walker_Nm": 66.4,
+     "sums_Nm": 63.3
+    }
+   },
+   "ankle": {
+    "asked_Nm": 83.1,
+    "walker_Nm": 76.4,
+    "sums_Nm": 74,
+    "most_short_Nm": 32,
+    "cut_by": "board",
+    "copper_C": 106,
+    "sums_copper_C": 97,
+    "drives_alone": {
+     "walker_Nm": 76.4,
+     "sums_Nm": 74
+    }
+   },
+   "frame_C": 65,
+   "sums_frame_C": 65,
+   "voltage_percent": 89
+  },
+  {
+   "kg": 70,
+   "start": "straight after an hour's walk",
+   "after_s": 300,
+   "knee": {
+    "asked_Nm": 85.2,
+    "walker_Nm": 42.1,
+    "sums_Nm": 44.2,
+    "most_short_Nm": 43.1,
+    "cut_by": "copper",
+    "copper_C": 118,
+    "sums_copper_C": 118,
+    "drives_alone": {
+     "walker_Nm": 46.8,
+     "sums_Nm": 44.2
+    }
+   },
+   "ankle": {
+    "asked_Nm": 83.1,
+    "walker_Nm": 70.2,
+    "sums_Nm": 68.3,
+    "most_short_Nm": 38,
+    "cut_by": "board",
+    "copper_C": 106,
+    "sums_copper_C": 100,
+    "drives_alone": {
+     "walker_Nm": 70.2,
+     "sums_Nm": 68.3
+    }
+   },
+   "frame_C": 67,
+   "sums_frame_C": 68,
+   "voltage_percent": 90
+  },
+  {
+   "kg": 80,
+   "start": "straight after an hour's walk",
+   "after_s": 15,
+   "knee": {
+    "asked_Nm": 97.4,
+    "walker_Nm": 76.9,
+    "sums_Nm": 72.9,
+    "most_short_Nm": 23,
+    "cut_by": "board",
+    "copper_C": 114,
+    "sums_copper_C": 113,
+    "drives_alone": {
+     "walker_Nm": 76,
+     "sums_Nm": 72.9
+    }
+   },
+   "ankle": {
+    "asked_Nm": 95,
+    "walker_Nm": 72.2,
+    "sums_Nm": 69,
+    "most_short_Nm": 46.7,
+    "cut_by": "board",
+    "copper_C": 103,
+    "sums_copper_C": 102,
+    "drives_alone": {
+     "walker_Nm": 71,
+     "sums_Nm": 69
+    }
+   },
+   "frame_C": 70,
+   "sums_frame_C": 70,
+   "voltage_percent": 85
+  },
+  {
+   "kg": 80,
+   "start": "straight after an hour's walk",
+   "after_s": 60,
+   "knee": {
+    "asked_Nm": 97.4,
+    "walker_Nm": 39,
+    "sums_Nm": 45.6,
+    "most_short_Nm": 58.4,
+    "cut_by": "copper",
+    "copper_C": 119,
+    "sums_copper_C": 114,
+    "drives_alone": {
+     "walker_Nm": 48.3,
+     "sums_Nm": 45.6
+    }
+   },
+   "ankle": {
+    "asked_Nm": 95,
+    "walker_Nm": 69.1,
+    "sums_Nm": 67.3,
+    "most_short_Nm": 50.3,
+    "cut_by": "board",
+    "copper_C": 106,
+    "sums_copper_C": 99,
+    "drives_alone": {
+     "walker_Nm": 69.1,
+     "sums_Nm": 67.3
+    }
+   },
+   "frame_C": 70,
+   "sums_frame_C": 70,
+   "voltage_percent": 90
+  },
+  {
+   "kg": 80,
+   "start": "straight after an hour's walk",
+   "after_s": 120,
+   "knee": {
+    "asked_Nm": 97.4,
+    "walker_Nm": 35.8,
+    "sums_Nm": 43.4,
+    "most_short_Nm": 61.6,
+    "cut_by": "copper",
+    "copper_C": 119,
+    "sums_copper_C": 116,
+    "drives_alone": {
+     "walker_Nm": 46,
+     "sums_Nm": 43.4
+    }
+   },
+   "ankle": {
+    "asked_Nm": 95,
+    "walker_Nm": 67.4,
+    "sums_Nm": 65.7,
+    "most_short_Nm": 52,
+    "cut_by": "board",
+    "copper_C": 106,
+    "sums_copper_C": 99,
+    "drives_alone": {
+     "walker_Nm": 67.4,
+     "sums_Nm": 65.7
+    }
+   },
+   "frame_C": 71,
+   "sums_frame_C": 71,
+   "voltage_percent": 90
+  },
+  {
+   "kg": 80,
+   "start": "straight after an hour's walk",
+   "after_s": 300,
+   "knee": {
+    "asked_Nm": 97.4,
+    "walker_Nm": 33.1,
+    "sums_Nm": 35,
+    "most_short_Nm": 64.3,
+    "cut_by": "copper",
+    "copper_C": 120,
+    "sums_copper_C": 119,
+    "drives_alone": {
+     "walker_Nm": 37.2,
+     "sums_Nm": 35
+    }
+   },
+   "ankle": {
+    "asked_Nm": 95,
+    "walker_Nm": 64.3,
+    "sums_Nm": 63.1,
+    "most_short_Nm": 54.8,
+    "cut_by": "board",
+    "copper_C": 103,
+    "sums_copper_C": 97,
+    "drives_alone": {
+     "walker_Nm": 64.6,
+     "sums_Nm": 63.1
+    }
+   },
+   "frame_C": 72,
+   "sums_frame_C": 72,
+   "voltage_percent": 91
+  },
+  {
+   "kg": 90,
+   "start": "straight after an hour's walk",
+   "after_s": 15,
+   "knee": {
+    "asked_Nm": 109.6,
+    "walker_Nm": 34.2,
+    "sums_Nm": 30.6,
+    "most_short_Nm": 75.4,
+    "cut_by": "board",
+    "copper_C": 119,
+    "sums_copper_C": 117,
+    "drives_alone": {
+     "walker_Nm": 32.9,
+     "sums_Nm": 30.6
+    }
+   },
+   "ankle": {
+    "asked_Nm": 106.9,
+    "walker_Nm": 70.5,
+    "sums_Nm": 68.7,
+    "most_short_Nm": 59.3,
+    "cut_by": "board",
+    "copper_C": 98,
+    "sums_copper_C": 96,
+    "drives_alone": {
+     "walker_Nm": 70.6,
+     "sums_Nm": 68.7
+    }
+   },
+   "frame_C": 73,
+   "sums_frame_C": 73,
+   "voltage_percent": 89
+  },
+  {
+   "kg": 90,
+   "start": "straight after an hour's walk",
+   "after_s": 60,
+   "knee": {
+    "asked_Nm": 109.6,
+    "walker_Nm": 25.9,
+    "sums_Nm": 34.2,
+    "most_short_Nm": 83.6,
+    "cut_by": "copper",
+    "copper_C": 121,
+    "sums_copper_C": 118,
+    "drives_alone": {
+     "walker_Nm": 36.5,
+     "sums_Nm": 34.2
+    }
+   },
+   "ankle": {
+    "asked_Nm": 106.9,
+    "walker_Nm": 63.3,
+    "sums_Nm": 62.2,
+    "most_short_Nm": 67,
+    "cut_by": "board",
+    "copper_C": 100,
+    "sums_copper_C": 95,
+    "drives_alone": {
+     "walker_Nm": 63.6,
+     "sums_Nm": 62.2
+    }
+   },
+   "frame_C": 73,
+   "sums_frame_C": 73,
+   "voltage_percent": 91
+  },
+  {
+   "kg": 90,
+   "start": "straight after an hour's walk",
+   "after_s": 120,
+   "knee": {
+    "asked_Nm": 109.6,
+    "walker_Nm": 27,
+    "sums_Nm": 33.1,
+    "most_short_Nm": 82.6,
+    "cut_by": "copper",
+    "copper_C": 121,
+    "sums_copper_C": 119,
+    "drives_alone": {
+     "walker_Nm": 35.3,
+     "sums_Nm": 33.1
+    }
+   },
+   "ankle": {
+    "asked_Nm": 106.9,
+    "walker_Nm": 62.5,
+    "sums_Nm": 61.4,
+    "most_short_Nm": 67.8,
+    "cut_by": "board",
+    "copper_C": 100,
+    "sums_copper_C": 94,
+    "drives_alone": {
+     "walker_Nm": 62.8,
+     "sums_Nm": 61.4
+    }
+   },
+   "frame_C": 74,
+   "sums_frame_C": 73,
+   "voltage_percent": 91
+  },
+  {
+   "kg": 90,
+   "start": "straight after an hour's walk",
+   "after_s": 300,
+   "knee": {
+    "asked_Nm": 109.6,
+    "walker_Nm": 28,
+    "sums_Nm": 29.2,
+    "most_short_Nm": 81.6,
+    "cut_by": "copper",
+    "copper_C": 120,
+    "sums_copper_C": 120,
+    "drives_alone": {
+     "walker_Nm": 31.2,
+     "sums_Nm": 29.2
+    }
+   },
+   "ankle": {
+    "asked_Nm": 106.9,
+    "walker_Nm": 61.3,
+    "sums_Nm": 60.4,
+    "most_short_Nm": 68.7,
+    "cut_by": "board",
+    "copper_C": 100,
+    "sums_copper_C": 94,
+    "drives_alone": {
+     "walker_Nm": 61.6,
+     "sums_Nm": 60.4
+    }
+   },
+   "frame_C": 74,
+   "sums_frame_C": 74,
+   "voltage_percent": 92
+  },
+  {
+   "kg": 100,
+   "start": "straight after an hour's walk",
+   "after_s": 15,
+   "knee": {
+    "asked_Nm": 121.7,
+    "walker_Nm": 30.6,
+    "sums_Nm": 26.4,
+    "most_short_Nm": 91.1,
+    "cut_by": "board",
+    "copper_C": 119,
+    "sums_copper_C": 117,
+    "drives_alone": {
+     "walker_Nm": 28.4,
+     "sums_Nm": 26.4
+    }
+   },
+   "ankle": {
+    "asked_Nm": 118.8,
+    "walker_Nm": 59.2,
+    "sums_Nm": 57.4,
+    "most_short_Nm": 81.7,
+    "cut_by": "board",
+    "copper_C": 96,
+    "sums_copper_C": 94,
+    "drives_alone": {
+     "walker_Nm": 58.4,
+     "sums_Nm": 57.4
+    }
+   },
+   "frame_C": 74,
+   "sums_frame_C": 74,
+   "voltage_percent": 92
+  },
+  {
+   "kg": 100,
+   "start": "straight after an hour's walk",
+   "after_s": 60,
+   "knee": {
+    "asked_Nm": 121.7,
+    "walker_Nm": 23.6,
+    "sums_Nm": 30.4,
+    "most_short_Nm": 98.2,
+    "cut_by": "copper",
+    "copper_C": 121,
+    "sums_copper_C": 118,
+    "drives_alone": {
+     "walker_Nm": 32.6,
+     "sums_Nm": 30.4
+    }
+   },
+   "ankle": {
+    "asked_Nm": 118.8,
+    "walker_Nm": 60.7,
+    "sums_Nm": 59.7,
+    "most_short_Nm": 80.6,
+    "cut_by": "board",
+    "copper_C": 99,
+    "sums_copper_C": 94,
+    "drives_alone": {
+     "walker_Nm": 60.8,
+     "sums_Nm": 59.7
+    }
+   },
+   "frame_C": 74,
+   "sums_frame_C": 74,
+   "voltage_percent": 92
+  },
+  {
+   "kg": 100,
+   "start": "straight after an hour's walk",
+   "after_s": 120,
+   "knee": {
+    "asked_Nm": 121.7,
+    "walker_Nm": 25,
+    "sums_Nm": 29.9,
+    "most_short_Nm": 96.7,
+    "cut_by": "copper",
+    "copper_C": 121,
+    "sums_copper_C": 119,
+    "drives_alone": {
+     "walker_Nm": 32,
+     "sums_Nm": 29.9
+    }
+   },
+   "ankle": {
+    "asked_Nm": 118.8,
+    "walker_Nm": 60.2,
+    "sums_Nm": 59.3,
+    "most_short_Nm": 81,
+    "cut_by": "board",
+    "copper_C": 99,
+    "sums_copper_C": 93,
+    "drives_alone": {
+     "walker_Nm": 60.5,
+     "sums_Nm": 59.3
+    }
+   },
+   "frame_C": 74,
+   "sums_frame_C": 74,
+   "voltage_percent": 92
+  },
+  {
+   "kg": 100,
+   "start": "straight after an hour's walk",
+   "after_s": 300,
+   "knee": {
+    "asked_Nm": 121.7,
+    "walker_Nm": 26.5,
+    "sums_Nm": 27.5,
+    "most_short_Nm": 95.3,
+    "cut_by": "copper",
+    "copper_C": 121,
+    "sums_copper_C": 120,
+    "drives_alone": {
+     "walker_Nm": 29.5,
+     "sums_Nm": 27.5
+    }
+   },
+   "ankle": {
+    "asked_Nm": 118.8,
+    "walker_Nm": 59.4,
+    "sums_Nm": 58.7,
+    "most_short_Nm": 81.5,
+    "cut_by": "board",
+    "copper_C": 98,
+    "sums_copper_C": 92,
+    "drives_alone": {
+     "walker_Nm": 59.7,
+     "sums_Nm": 58.7
+    }
+   },
+   "frame_C": 74,
+   "sums_frame_C": 74,
+   "voltage_percent": 92
+  },
+  {
+   "kg": 60,
+   "start": "rested, all at 30 C",
+   "after_s": 15,
+   "knee": {
+    "asked_Nm": 73,
+    "walker_Nm": 73,
+    "sums_Nm": 73,
+    "most_short_Nm": 0.2,
+    "cut_by": null,
+    "copper_C": 37,
+    "sums_copper_C": 37,
+    "drives_alone": {
+     "walker_Nm": 73,
+     "sums_Nm": 73
+    }
+   },
+   "ankle": {
+    "asked_Nm": 71.3,
+    "walker_Nm": 71.1,
+    "sums_Nm": 70.7,
+    "most_short_Nm": 7,
+    "cut_by": null,
+    "copper_C": 39,
+    "sums_copper_C": 39,
+    "drives_alone": {
+     "walker_Nm": 71.1,
+     "sums_Nm": 70.7
+    }
+   },
+   "frame_C": 30,
+   "sums_frame_C": 30,
+   "voltage_percent": 87
+  },
+  {
+   "kg": 60,
+   "start": "rested, all at 30 C",
+   "after_s": 60,
+   "knee": {
+    "asked_Nm": 73,
+    "walker_Nm": 73,
+    "sums_Nm": 73,
+    "most_short_Nm": 0,
+    "cut_by": null,
+    "copper_C": 47,
+    "sums_copper_C": 45,
+    "drives_alone": {
+     "walker_Nm": 73,
+     "sums_Nm": 73
+    }
+   },
+   "ankle": {
+    "asked_Nm": 71.3,
+    "walker_Nm": 71.1,
+    "sums_Nm": 70.7,
+    "most_short_Nm": 7,
+    "cut_by": null,
+    "copper_C": 52,
+    "sums_copper_C": 51,
+    "drives_alone": {
+     "walker_Nm": 71.1,
+     "sums_Nm": 70.7
+    }
+   },
+   "frame_C": 30,
+   "sums_frame_C": 31,
+   "voltage_percent": 87
+  },
+  {
+   "kg": 60,
+   "start": "rested, all at 30 C",
+   "after_s": 120,
+   "knee": {
+    "asked_Nm": 73,
+    "walker_Nm": 73,
+    "sums_Nm": 73,
+    "most_short_Nm": 0,
+    "cut_by": null,
+    "copper_C": 56,
+    "sums_copper_C": 52,
+    "drives_alone": {
+     "walker_Nm": 73,
+     "sums_Nm": 73
+    }
+   },
+   "ankle": {
+    "asked_Nm": 71.3,
+    "walker_Nm": 71.1,
+    "sums_Nm": 70.7,
+    "most_short_Nm": 7,
+    "cut_by": null,
+    "copper_C": 63,
+    "sums_copper_C": 62,
+    "drives_alone": {
+     "walker_Nm": 71.1,
+     "sums_Nm": 70.7
+    }
+   },
+   "frame_C": 31,
+   "sums_frame_C": 32,
+   "voltage_percent": 87
+  },
+  {
+   "kg": 60,
+   "start": "rested, all at 30 C",
+   "after_s": 300,
+   "knee": {
+    "asked_Nm": 73,
+    "walker_Nm": 73,
+    "sums_Nm": 73,
+    "most_short_Nm": 0.2,
+    "cut_by": null,
+    "copper_C": 72,
+    "sums_copper_C": 69,
+    "drives_alone": {
+     "walker_Nm": 73,
+     "sums_Nm": 73
+    }
+   },
+   "ankle": {
+    "asked_Nm": 71.3,
+    "walker_Nm": 71.1,
+    "sums_Nm": 70.7,
+    "most_short_Nm": 7,
+    "cut_by": null,
+    "copper_C": 79,
+    "sums_copper_C": 86,
+    "drives_alone": {
+     "walker_Nm": 71.1,
+     "sums_Nm": 70.7
+    }
+   },
+   "frame_C": 36,
+   "sums_frame_C": 38,
+   "voltage_percent": 86
+  },
+  {
+   "kg": 70,
+   "start": "rested, all at 30 C",
+   "after_s": 15,
+   "knee": {
+    "asked_Nm": 85.2,
+    "walker_Nm": 85.2,
+    "sums_Nm": 85.1,
+    "most_short_Nm": 0.2,
+    "cut_by": null,
+    "copper_C": 39,
+    "sums_copper_C": 38,
+    "drives_alone": {
+     "walker_Nm": 85.2,
+     "sums_Nm": 85.1
+    }
+   },
+   "ankle": {
+    "asked_Nm": 83.1,
+    "walker_Nm": 83,
+    "sums_Nm": 82.5,
+    "most_short_Nm": 7,
+    "cut_by": null,
+    "copper_C": 40,
+    "sums_copper_C": 40,
+    "drives_alone": {
+     "walker_Nm": 83,
+     "sums_Nm": 82.5
+    }
+   },
+   "frame_C": 30,
+   "sums_frame_C": 30,
+   "voltage_percent": 84
+  },
+  {
+   "kg": 70,
+   "start": "rested, all at 30 C",
+   "after_s": 60,
+   "knee": {
+    "asked_Nm": 85.2,
+    "walker_Nm": 85.2,
+    "sums_Nm": 85.1,
+    "most_short_Nm": 0,
+    "cut_by": null,
+    "copper_C": 52,
+    "sums_copper_C": 49,
+    "drives_alone": {
+     "walker_Nm": 85.2,
+     "sums_Nm": 85.1
+    }
+   },
+   "ankle": {
+    "asked_Nm": 83.1,
+    "walker_Nm": 83,
+    "sums_Nm": 82.5,
+    "most_short_Nm": 7,
+    "cut_by": null,
+    "copper_C": 54,
+    "sums_copper_C": 53,
+    "drives_alone": {
+     "walker_Nm": 83,
+     "sums_Nm": 82.5
+    }
+   },
+   "frame_C": 31,
+   "sums_frame_C": 31,
+   "voltage_percent": 84
+  },
+  {
+   "kg": 70,
+   "start": "rested, all at 30 C",
+   "after_s": 120,
+   "knee": {
+    "asked_Nm": 85.2,
+    "walker_Nm": 85.2,
+    "sums_Nm": 85.1,
+    "most_short_Nm": 1.7,
+    "cut_by": null,
+    "copper_C": 63,
+    "sums_copper_C": 58,
+    "drives_alone": {
+     "walker_Nm": 85.2,
+     "sums_Nm": 85.1
+    }
+   },
+   "ankle": {
+    "asked_Nm": 83.1,
+    "walker_Nm": 83,
+    "sums_Nm": 82.5,
+    "most_short_Nm": 7,
+    "cut_by": null,
+    "copper_C": 66,
+    "sums_copper_C": 64,
+    "drives_alone": {
+     "walker_Nm": 83,
+     "sums_Nm": 82.5
+    }
+   },
+   "frame_C": 32,
+   "sums_frame_C": 32,
+   "voltage_percent": 83
+  },
+  {
+   "kg": 70,
+   "start": "rested, all at 30 C",
+   "after_s": 300,
+   "knee": {
+    "asked_Nm": 85.2,
+    "walker_Nm": 85.2,
+    "sums_Nm": 85.1,
+    "most_short_Nm": 5.9,
+    "cut_by": null,
+    "copper_C": 85,
+    "sums_copper_C": 79,
+    "drives_alone": {
+     "walker_Nm": 85.2,
+     "sums_Nm": 85.1
+    }
+   },
+   "ankle": {
+    "asked_Nm": 83.1,
+    "walker_Nm": 83,
+    "sums_Nm": 82.5,
+    "most_short_Nm": 7,
+    "cut_by": null,
+    "copper_C": 85,
+    "sums_copper_C": 90,
+    "drives_alone": {
+     "walker_Nm": 83,
+     "sums_Nm": 82.5
+    }
+   },
+   "frame_C": 37,
+   "sums_frame_C": 39,
+   "voltage_percent": 83
+  },
+  {
+   "kg": 80,
+   "start": "rested, all at 30 C",
+   "after_s": 15,
+   "knee": {
+    "asked_Nm": 97.4,
+    "walker_Nm": 96.7,
+    "sums_Nm": 97.3,
+    "most_short_Nm": 8.7,
+    "cut_by": null,
+    "copper_C": 41,
+    "sums_copper_C": 41,
+    "drives_alone": {
+     "walker_Nm": 97.4,
+     "sums_Nm": 97.3
+    }
+   },
+   "ankle": {
+    "asked_Nm": 95,
+    "walker_Nm": 94.8,
+    "sums_Nm": 94.3,
+    "most_short_Nm": 7,
+    "cut_by": null,
+    "copper_C": 42,
+    "sums_copper_C": 41,
+    "drives_alone": {
+     "walker_Nm": 94.9,
+     "sums_Nm": 94.3
+    }
+   },
+   "frame_C": 30,
+   "sums_frame_C": 30,
+   "voltage_percent": 81
+  },
+  {
+   "kg": 80,
+   "start": "rested, all at 30 C",
+   "after_s": 60,
+   "knee": {
+    "asked_Nm": 97.4,
+    "walker_Nm": 92.7,
+    "sums_Nm": 97,
+    "most_short_Nm": 12.4,
+    "cut_by": "battery and voltage",
+    "copper_C": 57,
+    "sums_copper_C": 54,
+    "drives_alone": {
+     "walker_Nm": 93.3,
+     "sums_Nm": 97
+    }
+   },
+   "ankle": {
+    "asked_Nm": 95,
+    "walker_Nm": 94.9,
+    "sums_Nm": 94.3,
+    "most_short_Nm": 7,
+    "cut_by": null,
+    "copper_C": 58,
+    "sums_copper_C": 56,
+    "drives_alone": {
+     "walker_Nm": 94.9,
+     "sums_Nm": 94.3
+    }
+   },
+   "frame_C": 31,
+   "sums_frame_C": 31,
+   "voltage_percent": 80
+  },
+  {
+   "kg": 80,
+   "start": "rested, all at 30 C",
+   "after_s": 120,
+   "knee": {
+    "asked_Nm": 97.4,
+    "walker_Nm": 89.5,
+    "sums_Nm": 95.2,
+    "most_short_Nm": 15.2,
+    "cut_by": "battery and voltage",
+    "copper_C": 71,
+    "sums_copper_C": 66,
+    "drives_alone": {
+     "walker_Nm": 90.6,
+     "sums_Nm": 95.2
+    }
+   },
+   "ankle": {
+    "asked_Nm": 95,
+    "walker_Nm": 94.9,
+    "sums_Nm": 94.3,
+    "most_short_Nm": 7,
+    "cut_by": null,
+    "copper_C": 72,
+    "sums_copper_C": 69,
+    "drives_alone": {
+     "walker_Nm": 94.9,
+     "sums_Nm": 94.3
+    }
+   },
+   "frame_C": 32,
+   "sums_frame_C": 32,
+   "voltage_percent": 79
+  },
+  {
+   "kg": 80,
+   "start": "rested, all at 30 C",
+   "after_s": 300,
+   "knee": {
+    "asked_Nm": 97.4,
+    "walker_Nm": 82.8,
+    "sums_Nm": 91,
+    "most_short_Nm": 19.7,
+    "cut_by": "battery and voltage",
+    "copper_C": 96,
+    "sums_copper_C": 93,
+    "drives_alone": {
+     "walker_Nm": 84.5,
+     "sums_Nm": 91
+    }
+   },
+   "ankle": {
+    "asked_Nm": 95,
+    "walker_Nm": 94.8,
+    "sums_Nm": 94.3,
+    "most_short_Nm": 7,
+    "cut_by": null,
+    "copper_C": 94,
+    "sums_copper_C": 98,
+    "drives_alone": {
+     "walker_Nm": 94.9,
+     "sums_Nm": 94.3
+    }
+   },
+   "frame_C": 38,
+   "sums_frame_C": 41,
+   "voltage_percent": 77
+  },
+  {
+   "kg": 90,
+   "start": "rested, all at 30 C",
+   "after_s": 15,
+   "knee": {
+    "asked_Nm": 109.6,
+    "walker_Nm": 94.8,
+    "sums_Nm": 98.8,
+    "most_short_Nm": 20.9,
+    "cut_by": "battery and voltage",
+    "copper_C": 43,
+    "sums_copper_C": 43,
+    "drives_alone": {
+     "walker_Nm": 96.1,
+     "sums_Nm": 98.8
+    }
+   },
+   "ankle": {
+    "asked_Nm": 106.9,
+    "walker_Nm": 106.7,
+    "sums_Nm": 106.1,
+    "most_short_Nm": 7,
+    "cut_by": null,
+    "copper_C": 44,
+    "sums_copper_C": 43,
+    "drives_alone": {
+     "walker_Nm": 106.7,
+     "sums_Nm": 106.1
+    }
+   },
+   "frame_C": 30,
+   "sums_frame_C": 30,
+   "voltage_percent": 75
+  },
+  {
+   "kg": 90,
+   "start": "rested, all at 30 C",
+   "after_s": 60,
+   "knee": {
+    "asked_Nm": 109.6,
+    "walker_Nm": 91.6,
+    "sums_Nm": 96.2,
+    "most_short_Nm": 25.2,
+    "cut_by": "battery and voltage",
+    "copper_C": 62,
+    "sums_copper_C": 59,
+    "drives_alone": {
+     "walker_Nm": 92.2,
+     "sums_Nm": 96.2
+    }
+   },
+   "ankle": {
+    "asked_Nm": 106.9,
+    "walker_Nm": 106.7,
+    "sums_Nm": 106.1,
+    "most_short_Nm": 8.5,
+    "cut_by": null,
+    "copper_C": 63,
+    "sums_copper_C": 59,
+    "drives_alone": {
+     "walker_Nm": 106.7,
+     "sums_Nm": 106.1
+    }
+   },
+   "frame_C": 31,
+   "sums_frame_C": 31,
+   "voltage_percent": 75
+  },
+  {
+   "kg": 90,
+   "start": "rested, all at 30 C",
+   "after_s": 120,
+   "knee": {
+    "asked_Nm": 109.6,
+    "walker_Nm": 88,
+    "sums_Nm": 94.1,
+    "most_short_Nm": 28.3,
+    "cut_by": "battery and voltage",
+    "copper_C": 77,
+    "sums_copper_C": 73,
+    "drives_alone": {
+     "walker_Nm": 89,
+     "sums_Nm": 94.1
+    }
+   },
+   "ankle": {
+    "asked_Nm": 106.9,
+    "walker_Nm": 106.7,
+    "sums_Nm": 106.1,
+    "most_short_Nm": 12,
+    "cut_by": null,
+    "copper_C": 80,
+    "sums_copper_C": 74,
+    "drives_alone": {
+     "walker_Nm": 106.7,
+     "sums_Nm": 106.1
+    }
+   },
+   "frame_C": 32,
+   "sums_frame_C": 33,
+   "voltage_percent": 76
+  },
+  {
+   "kg": 90,
+   "start": "rested, all at 30 C",
+   "after_s": 300,
+   "knee": {
+    "asked_Nm": 109.6,
+    "walker_Nm": 80.7,
+    "sums_Nm": 89.3,
+    "most_short_Nm": 33.4,
+    "cut_by": "battery and voltage",
+    "copper_C": 106,
+    "sums_copper_C": 104,
+    "drives_alone": {
+     "walker_Nm": 82.1,
+     "sums_Nm": 89.3
+    }
+   },
+   "ankle": {
+    "asked_Nm": 106.9,
+    "walker_Nm": 106.7,
+    "sums_Nm": 106.1,
+    "most_short_Nm": 18.5,
+    "cut_by": null,
+    "copper_C": 106,
+    "sums_copper_C": 109,
+    "drives_alone": {
+     "walker_Nm": 106.7,
+     "sums_Nm": 106.1
+    }
+   },
+   "frame_C": 39,
+   "sums_frame_C": 42,
+   "voltage_percent": 77
+  },
+  {
+   "kg": 100,
+   "start": "rested, all at 30 C",
+   "after_s": 15,
+   "knee": {
+    "asked_Nm": 121.7,
+    "walker_Nm": 94.2,
+    "sums_Nm": 98.5,
+    "most_short_Nm": 33.2,
+    "cut_by": "battery and voltage",
+    "copper_C": 45,
+    "sums_copper_C": 45,
+    "drives_alone": {
+     "walker_Nm": 95.5,
+     "sums_Nm": 98.5
+    }
+   },
+   "ankle": {
+    "asked_Nm": 118.8,
+    "walker_Nm": 118.6,
+    "sums_Nm": 117.9,
+    "most_short_Nm": 16.9,
+    "cut_by": null,
+    "copper_C": 47,
+    "sums_copper_C": 46,
+    "drives_alone": {
+     "walker_Nm": 118.6,
+     "sums_Nm": 117.9
+    }
+   },
+   "frame_C": 30,
+   "sums_frame_C": 30,
+   "voltage_percent": 74
+  },
+  {
+   "kg": 100,
+   "start": "rested, all at 30 C",
+   "after_s": 60,
+   "knee": {
+    "asked_Nm": 121.7,
+    "walker_Nm": 90.5,
+    "sums_Nm": 95.6,
+    "most_short_Nm": 38,
+    "cut_by": "battery and voltage",
+    "copper_C": 66,
+    "sums_copper_C": 63,
+    "drives_alone": {
+     "walker_Nm": 91.1,
+     "sums_Nm": 95.6
+    }
+   },
+   "ankle": {
+    "asked_Nm": 118.8,
+    "walker_Nm": 118.6,
+    "sums_Nm": 117.9,
+    "most_short_Nm": 20.8,
+    "cut_by": null,
+    "copper_C": 70,
+    "sums_copper_C": 64,
+    "drives_alone": {
+     "walker_Nm": 118.6,
+     "sums_Nm": 117.9
+    }
+   },
+   "frame_C": 31,
+   "sums_frame_C": 31,
+   "voltage_percent": 75
+  },
+  {
+   "kg": 100,
+   "start": "rested, all at 30 C",
+   "after_s": 120,
+   "knee": {
+    "asked_Nm": 121.7,
+    "walker_Nm": 86.5,
+    "sums_Nm": 93.3,
+    "most_short_Nm": 41.4,
+    "cut_by": "battery and voltage",
+    "copper_C": 84,
+    "sums_copper_C": 78,
+    "drives_alone": {
+     "walker_Nm": 87.6,
+     "sums_Nm": 93.3
+    }
+   },
+   "ankle": {
+    "asked_Nm": 118.8,
+    "walker_Nm": 118.6,
+    "sums_Nm": 117.9,
+    "most_short_Nm": 24.9,
+    "cut_by": null,
+    "copper_C": 89,
+    "sums_copper_C": 82,
+    "drives_alone": {
+     "walker_Nm": 118.6,
+     "sums_Nm": 117.9
+    }
+   },
+   "frame_C": 32,
+   "sums_frame_C": 33,
+   "voltage_percent": 76
+  },
+  {
+   "kg": 100,
+   "start": "rested, all at 30 C",
+   "after_s": 300,
+   "knee": {
+    "asked_Nm": 121.7,
+    "walker_Nm": 73.7,
+    "sums_Nm": 80.9,
+    "most_short_Nm": 48,
+    "cut_by": "copper",
+    "copper_C": 113,
+    "sums_copper_C": 111,
+    "drives_alone": {
+     "walker_Nm": 80.6,
+     "sums_Nm": 80.9
+    }
+   },
+   "ankle": {
+    "asked_Nm": 118.8,
+    "walker_Nm": 97,
+    "sums_Nm": 91,
+    "most_short_Nm": 43.7,
+    "cut_by": "copper",
+    "copper_C": 113,
+    "sums_copper_C": 113,
+    "drives_alone": {
+     "walker_Nm": 94.9,
+     "sums_Nm": 91
+    }
+   },
+   "frame_C": 40,
+   "sums_frame_C": 43,
+   "voltage_percent": 80
+  }
+ ],
+ "worst_misses_drives": [
+  {
+   "walker_minus_sums_Nm": -7.2,
+   "where": "90 kg knee 300 s, rested, all at 30 C"
+  },
+  {
+   "walker_minus_sums_Nm": -6.5,
+   "where": "80 kg knee 300 s, rested, all at 30 C"
+  },
+  {
+   "walker_minus_sums_Nm": -5.7,
+   "where": "100 kg knee 120 s, rested, all at 30 C"
+  },
+  {
+   "walker_minus_sums_Nm": -5.1,
+   "where": "90 kg knee 120 s, rested, all at 30 C"
+  },
+  {
+   "walker_minus_sums_Nm": -4.6,
+   "where": "80 kg knee 120 s, rested, all at 30 C"
+  }
+ ],
+ "worst_misses_climb": [
+  {
+   "walker_minus_sums_Nm": -14.1,
+   "where": "70 kg knee 60 s, straight after an hour's walk"
+  },
+  {
+   "walker_minus_sums_Nm": -13.7,
+   "where": "70 kg knee 120 s, straight after an hour's walk"
+  },
+  {
+   "walker_minus_sums_Nm": -12.9,
+   "where": "60 kg knee 300 s, straight after an hour's walk"
+  },
+  {
+   "walker_minus_sums_Nm": -8.6,
+   "where": "90 kg knee 300 s, rested, all at 30 C"
+  },
+  {
+   "walker_minus_sums_Nm": -8.3,
+   "where": "90 kg knee 60 s, straight after an hour's walk"
+  }
+ ]
+}

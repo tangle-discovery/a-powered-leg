@@ -1,0 +1,1854 @@
+{
+ "solids_of_commit": "6a0df59",
+ "made_from": "f74634b0b088",
+ "kind": "computed; nothing built",
+ "wiring": "star-parallel",
+ "crank_mm": 46,
+ "known": {
+  "ankle_rms_Nm_60kg": 38.3,
+  "ours_by_hand_W_cold": 20.5,
+  "same_walk_on_Open_Source_Leg_W": 12.7,
+  "osl": "motor constant 0.265 printed; ratio 50 taken from its range, 0.9 a stage: https://pmc.ncbi.nlm.nih.gov/articles/PMC7581510/; no helper spring",
+  "vanderbilt": "ankle with a 4.2 Nm/deg helper from 1.6 deg up, 85.7 kg, drew 40.7, 69.8, 88.2 W from the battery at slow, normal, fast: measured, whole ankle, https://pmc.ncbi.nlm.nih.gov/articles/PMC4627943/",
+  "mit": "ankle with helper: 30 J in, 20 J out a step, 80 kg, 1.75 m/s: 10 J lost, https://pmc.ncbi.nlm.nih.gov/articles/PMC3234569/",
+  "ours_1_6_m_s_80kg_helper": {
+   "in_J": 81.1,
+   "out_J": 29.0,
+   "lost_J": 52.1
+  },
+  "our_model_with_vanderbilts_spring_and_wearer": [
+   {
+    "speed": "0.8",
+    "ours_W": 59.9,
+    "measured_W": 40.7,
+    "miss_pct": 47
+   },
+   {
+    "speed": "1.25",
+    "ours_W": 77.9,
+    "measured_W": 69.8,
+    "miss_pct": 12
+   },
+   {
+    "speed": "1.6",
+    "ours_W": 90.3,
+    "measured_W": 88.2,
+    "miss_pct": 2
+   }
+  ]
+ },
+ "grid": {
+  "ball 10x4 | none": {
+   "ankle_C": [
+    201,
+    203,
+    205
+   ],
+   "knee_C": [
+    73,
+    68,
+    69
+   ],
+   "ankle_copper_W": [
+    42.8,
+    53.2,
+    63.7
+   ],
+   "cool_for_an_hour_kg": 37,
+   "strong_kg": {
+    "level_1.25": 55,
+    "stair_up": 67,
+    "ramp_up_10": 45
+   }
+  },
+  "ball 10x4 | A 21 discs from -6": {
+   "ankle_C": [
+    119,
+    200,
+    201
+   ],
+   "knee_C": [
+    101,
+    135,
+    84
+   ],
+   "ankle_copper_W": [
+    13.4,
+    23.1,
+    47.7
+   ],
+   "cool_for_an_hour_kg": 0,
+   "strong_kg": {
+    "level_1.25": 98,
+    "stair_up": null,
+    "ramp_up_10": 88
+   }
+  },
+  "ball 10x4 | A from -3": {
+   "ankle_C": [
+    103,
+    200,
+    202
+   ],
+   "knee_C": [
+    96,
+    126,
+    86
+   ],
+   "ankle_copper_W": [
+    10.2,
+    24.5,
+    49.2
+   ],
+   "cool_for_an_hour_kg": 65,
+   "strong_kg": {
+    "level_1.25": 84,
+    "stair_up": null,
+    "ramp_up_10": 83
+   }
+  },
+  "ball 10x4 | A from 0": {
+   "ankle_C": [
+    107,
+    201,
+    202
+   ],
+   "knee_C": [
+    97,
+    100,
+    86
+   ],
+   "ankle_copper_W": [
+    11.0,
+    31.1,
+    50.4
+   ],
+   "cool_for_an_hour_kg": 62,
+   "strong_kg": {
+    "level_1.25": 74,
+    "stair_up": 72,
+    "ramp_up_10": 77
+   }
+  },
+  "ball 10x4 | A from -2": {
+   "ankle_C": [
+    111,
+    201,
+    202
+   ],
+   "knee_C": [
+    98,
+    95,
+    86
+   ],
+   "ankle_copper_W": [
+    11.9,
+    33.4,
+    50.8
+   ],
+   "cool_for_an_hour_kg": 62,
+   "strong_kg": {
+    "level_1.25": 74,
+    "stair_up": 72,
+    "ramp_up_10": 75
+   }
+  },
+  "ball 10x4 | A from +2": {
+   "ankle_C": [
+    124,
+    200,
+    202
+   ],
+   "knee_C": [
+    102,
+    85,
+    84
+   ],
+   "ankle_copper_W": [
+    14.4,
+    39.0,
+    51.6
+   ],
+   "cool_for_an_hour_kg": 58,
+   "strong_kg": {
+    "level_1.25": 69,
+    "stair_up": 72,
+    "ramp_up_10": 74
+   }
+  },
+  "ball 10x4 | B 15 pairs from -6": {
+   "ankle_C": [
+    140,
+    192,
+    200
+   ],
+   "knee_C": [
+    106,
+    135,
+    93
+   ],
+   "ankle_copper_W": [
+    17.3,
+    22.0,
+    39.3
+   ],
+   "cool_for_an_hour_kg": 0,
+   "strong_kg": {
+    "level_1.25": 104,
+    "stair_up": null,
+    "ramp_up_10": 96
+   }
+  },
+  "ball 10x4 | B from 0": {
+   "ankle_C": [
+    97,
+    200,
+    202
+   ],
+   "knee_C": [
+    94,
+    127,
+    90
+   ],
+   "ankle_copper_W": [
+    8.7,
+    24.5,
+    48.9
+   ],
+   "cool_for_an_hour_kg": 67,
+   "strong_kg": {
+    "level_1.25": 74,
+    "stair_up": null,
+    "ramp_up_10": 84
+   }
+  },
+  "ball 10x4 | C 24 thin discs from -6": {
+   "ankle_C": [
+    129,
+    201,
+    203
+   ],
+   "knee_C": [
+    103,
+    86,
+    81
+   ],
+   "ankle_copper_W": [
+    15.1,
+    38.8,
+    51.8
+   ],
+   "cool_for_an_hour_kg": 57,
+   "strong_kg": {
+    "level_1.25": 81,
+    "stair_up": 77,
+    "ramp_up_10": 70
+   }
+  },
+  "ball 10x4 | C from 0": {
+   "ankle_C": [
+    160,
+    200,
+    202
+   ],
+   "knee_C": [
+    110,
+    78,
+    79
+   ],
+   "ankle_copper_W": [
+    19.6,
+    45.5,
+    54.2
+   ],
+   "cool_for_an_hour_kg": 53,
+   "strong_kg": {
+    "level_1.25": 74,
+    "stair_up": 72,
+    "ramp_up_10": 64
+   }
+  },
+  "planetary 10x3, wished | none": {
+   "ankle_C": [
+    200,
+    201,
+    202
+   ],
+   "knee_C": [
+    99,
+    80,
+    84
+   ],
+   "ankle_copper_W": [
+    26.2,
+    43.3,
+    49.5
+   ],
+   "cool_for_an_hour_kg": 43,
+   "strong_kg": {
+    "level_1.25": 68,
+    "stair_up": 70,
+    "ramp_up_10": 55
+   }
+  },
+  "planetary 10x3, wished | A 21 discs from -6": {
+   "ankle_C": [
+    105,
+    146,
+    200
+   ],
+   "knee_C": [
+    98,
+    126,
+    122
+   ],
+   "ankle_copper_W": [
+    8.5,
+    14.4,
+    27.8
+   ],
+   "cool_for_an_hour_kg": 69,
+   "strong_kg": {
+    "level_1.25": 101,
+    "stair_up": 71,
+    "ramp_up_10": 98
+   }
+  },
+  "planetary 10x3, wished | A from -3": {
+   "ankle_C": [
+    97,
+    150,
+    201
+   ],
+   "knee_C": [
+    95,
+    127,
+    107
+   ],
+   "ankle_copper_W": [
+    6.7,
+    15.0,
+    32.9
+   ],
+   "cool_for_an_hour_kg": 71,
+   "strong_kg": {
+    "level_1.25": 82,
+    "stair_up": 71,
+    "ramp_up_10": 93
+   }
+  },
+  "planetary 10x3, wished | A from 0": {
+   "ankle_C": [
+    99,
+    176,
+    201
+   ],
+   "knee_C": [
+    96,
+    133,
+    98
+   ],
+   "ankle_copper_W": [
+    7.2,
+    18.3,
+    40.7
+   ],
+   "cool_for_an_hour_kg": 67,
+   "strong_kg": {
+    "level_1.25": 74,
+    "stair_up": 72,
+    "ramp_up_10": 88
+   }
+  },
+  "planetary 10x3, wished | A from -2": {
+   "ankle_C": [
+    101,
+    188,
+    201
+   ],
+   "knee_C": [
+    97,
+    135,
+    97
+   ],
+   "ankle_copper_W": [
+    7.7,
+    19.4,
+    42.0
+   ],
+   "cool_for_an_hour_kg": 67,
+   "strong_kg": {
+    "level_1.25": 74,
+    "stair_up": 72,
+    "ramp_up_10": 86
+   }
+  },
+  "planetary 10x3, wished | A from +2": {
+   "ankle_C": [
+    108,
+    200,
+    200
+   ],
+   "knee_C": [
+    99,
+    131,
+    94
+   ],
+   "ankle_copper_W": [
+    9.1,
+    22.4,
+    44.3
+   ],
+   "cool_for_an_hour_kg": 64,
+   "strong_kg": {
+    "level_1.25": 72,
+    "stair_up": 72,
+    "ramp_up_10": 84
+   }
+  },
+  "planetary 10x3, wished | B 15 pairs from -6": {
+   "ankle_C": [
+    115,
+    142,
+    200
+   ],
+   "knee_C": [
+    100,
+    125,
+    145
+   ],
+   "ankle_copper_W": [
+    10.7,
+    13.7,
+    23.4
+   ],
+   "cool_for_an_hour_kg": 0,
+   "strong_kg": {
+    "level_1.25": 101,
+    "stair_up": null,
+    "ramp_up_10": 106
+   }
+  },
+  "planetary 10x3, wished | B from 0": {
+   "ankle_C": [
+    93,
+    149,
+    201
+   ],
+   "knee_C": [
+    94,
+    126,
+    108
+   ],
+   "ankle_copper_W": [
+    5.8,
+    14.9,
+    33.4
+   ],
+   "cool_for_an_hour_kg": 72,
+   "strong_kg": {
+    "level_1.25": 74,
+    "stair_up": 71,
+    "ramp_up_10": 93
+   }
+  },
+  "planetary 10x3, wished | C 24 thin discs from -6": {
+   "ankle_C": [
+    111,
+    200,
+    201
+   ],
+   "knee_C": [
+    99,
+    131,
+    93
+   ],
+   "ankle_copper_W": [
+    9.5,
+    22.0,
+    42.7
+   ],
+   "cool_for_an_hour_kg": 62,
+   "strong_kg": {
+    "level_1.25": 95,
+    "stair_up": 80,
+    "ramp_up_10": 81
+   }
+  },
+  "planetary 10x3, wished | C from 0": {
+   "ankle_C": [
+    123,
+    200,
+    200
+   ],
+   "knee_C": [
+    102,
+    102,
+    91
+   ],
+   "ankle_copper_W": [
+    12.1,
+    28.6,
+    46.0
+   ],
+   "cool_for_an_hour_kg": 58,
+   "strong_kg": {
+    "level_1.25": 74,
+    "stair_up": 72,
+    "ramp_up_10": 75
+   }
+  },
+  "planetary 10x2, wished | none": {
+   "ankle_C": [
+    149,
+    201,
+    201
+   ],
+   "knee_C": [
+    111,
+    106,
+    95
+   ],
+   "ankle_copper_W": [
+    12.7,
+    24.7,
+    41.0
+   ],
+   "cool_for_an_hour_kg": 48,
+   "strong_kg": {
+    "level_1.25": 68,
+    "stair_up": 71,
+    "ramp_up_10": 72
+   }
+  },
+  "planetary 10x2, wished | A 21 discs from -6": {
+   "ankle_C": [
+    104,
+    129,
+    186
+   ],
+   "knee_C": [
+    99,
+    123,
+    169
+   ],
+   "ankle_copper_W": [
+    4.7,
+    7.9,
+    14.4
+   ],
+   "cool_for_an_hour_kg": 74,
+   "strong_kg": {
+    "level_1.25": 92,
+    "stair_up": 72,
+    "ramp_up_10": 119
+   }
+  },
+  "planetary 10x2, wished | A from -3": {
+   "ankle_C": [
+    100,
+    132,
+    200
+   ],
+   "knee_C": [
+    97,
+    124,
+    170
+   ],
+   "ankle_copper_W": [
+    4.1,
+    8.6,
+    17.0
+   ],
+   "cool_for_an_hour_kg": 74,
+   "strong_kg": {
+    "level_1.25": 74,
+    "stair_up": 72,
+    "ramp_up_10": 97
+   }
+  },
+  "planetary 10x2, wished | A from 0": {
+   "ankle_C": [
+    102,
+    142,
+    200
+   ],
+   "knee_C": [
+    98,
+    127,
+    154
+   ],
+   "ankle_copper_W": [
+    4.5,
+    10.5,
+    20.3
+   ],
+   "cool_for_an_hour_kg": 71,
+   "strong_kg": {
+    "level_1.25": 68,
+    "stair_up": 72,
+    "ramp_up_10": 82
+   }
+  },
+  "planetary 10x2, wished | A from -2": {
+   "ankle_C": [
+    103,
+    145,
+    200
+   ],
+   "knee_C": [
+    98,
+    127,
+    149
+   ],
+   "ankle_copper_W": [
+    4.8,
+    11.0,
+    21.1
+   ],
+   "cool_for_an_hour_kg": 69,
+   "strong_kg": {
+    "level_1.25": 68,
+    "stair_up": 72,
+    "ramp_up_10": 82
+   }
+  },
+  "planetary 10x2, wished | A from +2": {
+   "ankle_C": [
+    107,
+    157,
+    201
+   ],
+   "knee_C": [
+    99,
+    131,
+    141
+   ],
+   "ankle_copper_W": [
+    5.4,
+    12.5,
+    23.1
+   ],
+   "cool_for_an_hour_kg": 67,
+   "strong_kg": {
+    "level_1.25": 68,
+    "stair_up": 72,
+    "ramp_up_10": 82
+   }
+  },
+  "planetary 10x2, wished | B 15 pairs from -6": {
+   "ankle_C": [
+    108,
+    127,
+    171
+   ],
+   "knee_C": [
+    100,
+    122,
+    165
+   ],
+   "ankle_copper_W": [
+    5.7,
+    7.6,
+    12.6
+   ],
+   "cool_for_an_hour_kg": 74,
+   "strong_kg": {
+    "level_1.25": 92,
+    "stair_up": 71,
+    "ramp_up_10": 127
+   }
+  },
+  "planetary 10x2, wished | B from 0": {
+   "ankle_C": [
+    98,
+    133,
+    200
+   ],
+   "knee_C": [
+    97,
+    124,
+    172
+   ],
+   "ankle_copper_W": [
+    3.8,
+    9.0,
+    17.7
+   ],
+   "cool_for_an_hour_kg": 74,
+   "strong_kg": {
+    "level_1.25": 68,
+    "stair_up": 72,
+    "ramp_up_10": 82
+   }
+  },
+  "planetary 10x2, wished | C 24 thin discs from -6": {
+   "ankle_C": [
+    108,
+    149,
+    200
+   ],
+   "knee_C": [
+    100,
+    129,
+    136
+   ],
+   "ankle_copper_W": [
+    5.4,
+    11.4,
+    21.7
+   ],
+   "cool_for_an_hour_kg": 67,
+   "strong_kg": {
+    "level_1.25": 92,
+    "stair_up": 80,
+    "ramp_up_10": 101
+   }
+  },
+  "planetary 10x2, wished | C from 0": {
+   "ankle_C": [
+    114,
+    173,
+    201
+   ],
+   "knee_C": [
+    101,
+    135,
+    117
+   ],
+   "ankle_copper_W": [
+    6.8,
+    14.7,
+    27.9
+   ],
+   "cool_for_an_hour_kg": 62,
+   "strong_kg": {
+    "level_1.25": 68,
+    "stair_up": 72,
+    "ramp_up_10": 82
+   }
+  }
+ },
+ "free_spring_copper_W_80kg_ball_10x4": {
+  "24 Nm, 7 Nm/deg, from -2": 12.8,
+  "12 Nm, 7 Nm/deg, from -4": 13.0,
+  "0 Nm, 7 Nm/deg, from -6": 13.4,
+  "0 Nm, 7 Nm/deg, from -4": 13.9,
+  "12 Nm, 7 Nm/deg, from -2": 14.4,
+  "24 Nm, 7 Nm/deg, from 0": 15.6,
+  "24 Nm, 5 Nm/deg, from -4": 15.9,
+  "0 Nm, 5 Nm/deg, from -8": 16.2,
+  "12 Nm, 5 Nm/deg, from -6": 16.4,
+  "24 Nm, 5 Nm/deg, from -2": 16.6,
+  "24 Nm, 7 Nm/deg, from -4": 17.0,
+  "12 Nm, 5 Nm/deg, from -4": 17.2
+ },
+ "designs": {
+  "ball 10x4 | A from -2": {
+   "ankle_C": [
+    111,
+    201,
+    202
+   ],
+   "knee_C": [
+    98,
+    95,
+    86
+   ],
+   "ankle_copper_W": [
+    11.9,
+    33.4,
+    50.8
+   ],
+   "cool_for_an_hour_kg": 62,
+   "strong_kg": {
+    "level_1.25": 74,
+    "stair_up": 72,
+    "ramp_up_10": 75
+   },
+   "screw": {
+    "lead": 4.0,
+    "d0": 10.0,
+    "mu": 0.006,
+    "nd": 50000,
+    "Ca": 4500,
+    "C0": 5500,
+    "nut": "21 x 28",
+    "fits": true,
+    "source": "SKF precision rolled ball screws, pages 16-17 and 50-51 (the parent leg's list of screws, in the history of this repository; read by the parent, its host refuses today)",
+    "efficiency_pushing": 0.859,
+    "efficiency_pushed": 0.858
+   },
+   "rpm": {
+    "0.8": 2320,
+    "1.25": 3333,
+    "1.6": 3923
+   },
+   "rpm_allowed": 5000.0,
+   "speed_ok": true,
+   "rpm_the_motor_can_do": {
+    "0.3 Nm": 14324,
+    "0.8 Nm": 6064,
+    "1.2 Nm": 3724
+   },
+   "bus_V_at_10pct_12A": 29.0,
+   "life": {
+    "60": {
+     "peak_N": 1328,
+     "cubic_mean_N": 678,
+     "turns_a_stride": 14.5,
+     "million_strides": 20.1,
+     "years_at_2000_strides_a_day": 27.5
+    },
+    "80": {
+     "peak_N": 1800,
+     "cubic_mean_N": 1000,
+     "turns_a_stride": 14.5,
+     "million_strides": 6.3,
+     "years_at_2000_strides_a_day": 8.6
+    },
+    "100": {
+     "peak_N": 2492,
+     "cubic_mean_N": 1333,
+     "turns_a_stride": 14.5,
+     "million_strides": 2.6,
+     "years_at_2000_strides_a_day": 3.6
+    }
+   },
+   "trip": {
+    "60": {
+     "pull_N": 2323,
+     "heel_blow_N": 468,
+     "static_safety": 2.37
+    },
+    "80": {
+     "pull_N": 3098,
+     "heel_blow_N": 468,
+     "static_safety": 1.78
+    },
+    "100": {
+     "pull_N": 3872,
+     "heel_blow_N": 468,
+     "static_safety": 1.42
+    }
+   },
+   "rotor_felt_as_kg_on_the_screw": 24.3,
+   "copper_W_80kg_with_and_without_rotor_inertia": [
+    33.4,
+    32.1
+   ],
+   "swing": {
+    "copper_W_mean_in_swing_80kg": 0.1,
+    "spring_Nm_most_in_swing": 0.0,
+    "ankle_deg_most_in_swing": -1.1
+   },
+   "all_strong_kg": {
+    "level_0.8": 96,
+    "level_1.25": 74,
+    "level_1.6": 58,
+    "stair_up": 72,
+    "stair_down": 134,
+    "ramp_up_10": 75,
+    "ramp_up_15": 77,
+    "ramp_down_10": 102,
+    "ramp_down_15": 135
+   },
+   "hour_kg": {
+    "level_0.8": 76,
+    "level_1.25": 62,
+    "level_1.6": 50,
+    "stair_up": 0,
+    "stair_down": 0,
+    "ramp_up_10": 58,
+    "ramp_down_10": 74
+   }
+  },
+  "ball 10x4 | A 21 discs from -6": {
+   "ankle_C": [
+    119,
+    200,
+    201
+   ],
+   "knee_C": [
+    101,
+    135,
+    84
+   ],
+   "ankle_copper_W": [
+    13.4,
+    23.1,
+    47.7
+   ],
+   "cool_for_an_hour_kg": 0,
+   "strong_kg": {
+    "level_1.25": 98,
+    "stair_up": null,
+    "ramp_up_10": 88
+   },
+   "screw": {
+    "lead": 4.0,
+    "d0": 10.0,
+    "mu": 0.006,
+    "nd": 50000,
+    "Ca": 4500,
+    "C0": 5500,
+    "nut": "21 x 28",
+    "fits": true,
+    "source": "SKF precision rolled ball screws, pages 16-17 and 50-51 (the parent leg's list of screws, in the history of this repository; read by the parent, its host refuses today)",
+    "efficiency_pushing": 0.859,
+    "efficiency_pushed": 0.858
+   },
+   "rpm": {
+    "0.8": 2320,
+    "1.25": 3333,
+    "1.6": 3923
+   },
+   "rpm_allowed": 5000.0,
+   "speed_ok": true,
+   "rpm_the_motor_can_do": {
+    "0.3 Nm": 14324,
+    "0.8 Nm": 6064,
+    "1.2 Nm": 3724
+   },
+   "bus_V_at_10pct_12A": 29.0,
+   "life": {
+    "60": {
+     "peak_N": 879,
+     "cubic_mean_N": 548,
+     "turns_a_stride": 14.5,
+     "million_strides": 38.1,
+     "years_at_2000_strides_a_day": 52.2
+    },
+    "80": {
+     "peak_N": 1335,
+     "cubic_mean_N": 767,
+     "turns_a_stride": 14.5,
+     "million_strides": 13.9,
+     "years_at_2000_strides_a_day": 19.0
+    },
+    "100": {
+     "peak_N": 2021,
+     "cubic_mean_N": 1067,
+     "turns_a_stride": 14.5,
+     "million_strides": 5.2,
+     "years_at_2000_strides_a_day": 7.1
+    }
+   },
+   "trip": {
+    "60": {
+     "pull_N": 2323,
+     "heel_blow_N": 468,
+     "static_safety": 2.37
+    },
+    "80": {
+     "pull_N": 3098,
+     "heel_blow_N": 468,
+     "static_safety": 1.78
+    },
+    "100": {
+     "pull_N": 3872,
+     "heel_blow_N": 468,
+     "static_safety": 1.42
+    }
+   },
+   "rotor_felt_as_kg_on_the_screw": 24.3,
+   "copper_W_80kg_with_and_without_rotor_inertia": [
+    23.1,
+    22.7
+   ],
+   "swing": {
+    "copper_W_mean_in_swing_80kg": 14.2,
+    "spring_Nm_most_in_swing": 38.7,
+    "ankle_deg_most_in_swing": -1.1
+   },
+   "all_strong_kg": {
+    "level_0.8": 112,
+    "level_1.25": 98,
+    "level_1.6": 72,
+    "stair_up": null,
+    "stair_down": 157,
+    "ramp_up_10": 88,
+    "ramp_up_15": 90,
+    "ramp_down_10": 119,
+    "ramp_down_15": 157
+   },
+   "hour_kg": {
+    "level_0.8": 83,
+    "level_1.25": 0,
+    "level_1.6": 0,
+    "stair_up": 0,
+    "stair_down": 0,
+    "ramp_up_10": 0,
+    "ramp_down_10": 88
+   }
+  },
+  "ball 10x4 | A from 0": {
+   "ankle_C": [
+    107,
+    201,
+    202
+   ],
+   "knee_C": [
+    97,
+    100,
+    86
+   ],
+   "ankle_copper_W": [
+    11.0,
+    31.1,
+    50.4
+   ],
+   "cool_for_an_hour_kg": 62,
+   "strong_kg": {
+    "level_1.25": 74,
+    "stair_up": 72,
+    "ramp_up_10": 77
+   },
+   "screw": {
+    "lead": 4.0,
+    "d0": 10.0,
+    "mu": 0.006,
+    "nd": 50000,
+    "Ca": 4500,
+    "C0": 5500,
+    "nut": "21 x 28",
+    "fits": true,
+    "source": "SKF precision rolled ball screws, pages 16-17 and 50-51 (the parent leg's list of screws, in the history of this repository; read by the parent, its host refuses today)",
+    "efficiency_pushing": 0.859,
+    "efficiency_pushed": 0.858
+   },
+   "rpm": {
+    "0.8": 2320,
+    "1.25": 3333,
+    "1.6": 3923
+   },
+   "rpm_allowed": 5000.0,
+   "speed_ok": true,
+   "rpm_the_motor_can_do": {
+    "0.3 Nm": 14324,
+    "0.8 Nm": 6064,
+    "1.2 Nm": 3724
+   },
+   "bus_V_at_10pct_12A": 29.0,
+   "life": {
+    "60": {
+     "peak_N": 1328,
+     "cubic_mean_N": 666,
+     "turns_a_stride": 14.5,
+     "million_strides": 21.2,
+     "years_at_2000_strides_a_day": 29.1
+    },
+    "80": {
+     "peak_N": 1771,
+     "cubic_mean_N": 984,
+     "turns_a_stride": 14.5,
+     "million_strides": 6.6,
+     "years_at_2000_strides_a_day": 9.0
+    },
+    "100": {
+     "peak_N": 2437,
+     "cubic_mean_N": 1315,
+     "turns_a_stride": 14.5,
+     "million_strides": 2.8,
+     "years_at_2000_strides_a_day": 3.8
+    }
+   },
+   "trip": {
+    "60": {
+     "pull_N": 2323,
+     "heel_blow_N": 468,
+     "static_safety": 2.37
+    },
+    "80": {
+     "pull_N": 3098,
+     "heel_blow_N": 468,
+     "static_safety": 1.78
+    },
+    "100": {
+     "pull_N": 3872,
+     "heel_blow_N": 468,
+     "static_safety": 1.42
+    }
+   },
+   "rotor_felt_as_kg_on_the_screw": 24.3,
+   "copper_W_80kg_with_and_without_rotor_inertia": [
+    31.1,
+    29.9
+   ],
+   "swing": {
+    "copper_W_mean_in_swing_80kg": 0.1,
+    "spring_Nm_most_in_swing": 0.0,
+    "ankle_deg_most_in_swing": -1.1
+   },
+   "all_strong_kg": {
+    "level_0.8": 98,
+    "level_1.25": 74,
+    "level_1.6": 58,
+    "stair_up": 72,
+    "stair_down": 142,
+    "ramp_up_10": 77,
+    "ramp_up_15": 81,
+    "ramp_down_10": 104,
+    "ramp_down_15": 140
+   },
+   "hour_kg": {
+    "level_0.8": 78,
+    "level_1.25": 62,
+    "level_1.6": 50,
+    "stair_up": 0,
+    "stair_down": 0,
+    "ramp_up_10": 58,
+    "ramp_down_10": 76
+   }
+  },
+  "ball 10x4 | B from 0": {
+   "ankle_C": [
+    97,
+    200,
+    202
+   ],
+   "knee_C": [
+    94,
+    127,
+    90
+   ],
+   "ankle_copper_W": [
+    8.7,
+    24.5,
+    48.9
+   ],
+   "cool_for_an_hour_kg": 67,
+   "strong_kg": {
+    "level_1.25": 74,
+    "stair_up": null,
+    "ramp_up_10": 84
+   },
+   "screw": {
+    "lead": 4.0,
+    "d0": 10.0,
+    "mu": 0.006,
+    "nd": 50000,
+    "Ca": 4500,
+    "C0": 5500,
+    "nut": "21 x 28",
+    "fits": true,
+    "source": "SKF precision rolled ball screws, pages 16-17 and 50-51 (the parent leg's list of screws, in the history of this repository; read by the parent, its host refuses today)",
+    "efficiency_pushing": 0.859,
+    "efficiency_pushed": 0.858
+   },
+   "rpm": {
+    "0.8": 2320,
+    "1.25": 3333,
+    "1.6": 3923
+   },
+   "rpm_allowed": 5000.0,
+   "speed_ok": true,
+   "rpm_the_motor_can_do": {
+    "0.3 Nm": 14324,
+    "0.8 Nm": 6064,
+    "1.2 Nm": 3724
+   },
+   "bus_V_at_10pct_12A": 29.0,
+   "life": {
+    "60": {
+     "peak_N": 1328,
+     "cubic_mean_N": 626,
+     "turns_a_stride": 14.5,
+     "million_strides": 25.6,
+     "years_at_2000_strides_a_day": 35.1
+    },
+    "80": {
+     "peak_N": 1771,
+     "cubic_mean_N": 929,
+     "turns_a_stride": 14.5,
+     "million_strides": 7.8,
+     "years_at_2000_strides_a_day": 10.7
+    },
+    "100": {
+     "peak_N": 2251,
+     "cubic_mean_N": 1252,
+     "turns_a_stride": 14.5,
+     "million_strides": 3.2,
+     "years_at_2000_strides_a_day": 4.4
+    }
+   },
+   "trip": {
+    "60": {
+     "pull_N": 2323,
+     "heel_blow_N": 468,
+     "static_safety": 2.37
+    },
+    "80": {
+     "pull_N": 3098,
+     "heel_blow_N": 468,
+     "static_safety": 1.78
+    },
+    "100": {
+     "pull_N": 3872,
+     "heel_blow_N": 468,
+     "static_safety": 1.42
+    }
+   },
+   "rotor_felt_as_kg_on_the_screw": 24.3,
+   "copper_W_80kg_with_and_without_rotor_inertia": [
+    24.5,
+    23.5
+   ],
+   "swing": {
+    "copper_W_mean_in_swing_80kg": 0.1,
+    "spring_Nm_most_in_swing": 0.0,
+    "ankle_deg_most_in_swing": -1.1
+   },
+   "all_strong_kg": {
+    "level_0.8": 105,
+    "level_1.25": 74,
+    "level_1.6": 58,
+    "stair_up": null,
+    "stair_down": 156,
+    "ramp_up_10": 84,
+    "ramp_up_15": 88,
+    "ramp_down_10": 112,
+    "ramp_down_15": 152
+   },
+   "hour_kg": {
+    "level_0.8": 83,
+    "level_1.25": 67,
+    "level_1.6": 51,
+    "stair_up": 0,
+    "stair_down": 0,
+    "ramp_up_10": 0,
+    "ramp_down_10": 81
+   }
+  },
+  "planetary 8x4 | A from 0": {
+   "ankle_C": [
+    121,
+    200,
+    202
+   ],
+   "knee_C": [
+    101,
+    86,
+    86
+   ],
+   "ankle_copper_W": [
+    13.0,
+    38.3,
+    49.7
+   ],
+   "cool_for_an_hour_kg": 58,
+   "strong_kg": {
+    "level_1.25": 68,
+    "stair_up": null,
+    "ramp_up_10": 74
+   },
+   "screw": {
+    "lead": 4.0,
+    "d0": 8.0,
+    "mu": 0.023279999999999988,
+    "nd": 160000,
+    "Ca": 11240,
+    "C0": 19590,
+    "nut": "25 x 44",
+    "fits": false,
+    "source": "https://www.skf.com/skf/campaign/mechatronicsin/media/4351_EN.pdf pages 38, 39, 84",
+    "efficiency_pushing": 0.785,
+    "efficiency_pushed": 0.768
+   },
+   "rpm": {
+    "0.8": 2320,
+    "1.25": 3333,
+    "1.6": 3923
+   },
+   "rpm_allowed": 20000.0,
+   "speed_ok": true,
+   "rpm_the_motor_can_do": {
+    "0.3 Nm": 14324,
+    "0.8 Nm": 6064,
+    "1.2 Nm": 3724
+   },
+   "bus_V_at_10pct_12A": 29.0,
+   "life": {
+    "60": {
+     "peak_N": 1328,
+     "cubic_mean_N": 666,
+     "turns_a_stride": 14.5,
+     "million_strides": 330.9,
+     "years_at_2000_strides_a_day": 453.3
+    },
+    "80": {
+     "peak_N": 1771,
+     "cubic_mean_N": 984,
+     "turns_a_stride": 14.5,
+     "million_strides": 102.5,
+     "years_at_2000_strides_a_day": 140.4
+    },
+    "100": {
+     "peak_N": 2437,
+     "cubic_mean_N": 1315,
+     "turns_a_stride": 14.5,
+     "million_strides": 42.9,
+     "years_at_2000_strides_a_day": 58.8
+    }
+   },
+   "trip": {
+    "60": {
+     "pull_N": 2323,
+     "heel_blow_N": 456,
+     "static_safety": 8.43
+    },
+    "80": {
+     "pull_N": 3098,
+     "heel_blow_N": 456,
+     "static_safety": 6.32
+    },
+    "100": {
+     "pull_N": 3872,
+     "heel_blow_N": 456,
+     "static_safety": 5.06
+    }
+   },
+   "rotor_felt_as_kg_on_the_screw": 23.1,
+   "copper_W_80kg_with_and_without_rotor_inertia": [
+    38.3,
+    37.1
+   ],
+   "swing": {
+    "copper_W_mean_in_swing_80kg": 0.1,
+    "spring_Nm_most_in_swing": 0.0,
+    "ankle_deg_most_in_swing": -1.1
+   },
+   "all_strong_kg": {
+    "level_0.8": 93,
+    "level_1.25": 68,
+    "level_1.6": 53,
+    "stair_up": null,
+    "stair_down": 136,
+    "ramp_up_10": 74,
+    "ramp_up_15": 77,
+    "ramp_down_10": 99,
+    "ramp_down_15": 134
+   },
+   "hour_kg": {
+    "level_0.8": 74,
+    "level_1.25": 58,
+    "level_1.6": 46,
+    "stair_up": 0,
+    "stair_down": 0,
+    "ramp_up_10": 53,
+    "ramp_down_10": 74
+   }
+  },
+  "recirculating roller 10x2 | A from 0": {
+   "ankle_C": [
+    102,
+    142,
+    200
+   ],
+   "knee_C": [
+    98,
+    127,
+    154
+   ],
+   "ankle_copper_W": [
+    4.5,
+    10.5,
+    20.3
+   ],
+   "cool_for_an_hour_kg": 71,
+   "strong_kg": {
+    "level_1.25": 68,
+    "stair_up": 72,
+    "ramp_up_10": 82
+   },
+   "screw": {
+    "lead": 2.0,
+    "d0": 10.0,
+    "mu": 0.01,
+    "nd": 30000,
+    "Ca": 8900,
+    "C0": 11400,
+    "nut": "22 x 40",
+    "fits": false,
+    "source": "https://www.skf.com/skf/campaign/mechatronicsin/media/4351_EN.pdf pages 64, 84",
+    "efficiency_pushing": 0.778,
+    "efficiency_pushed": 0.759
+   },
+   "rpm": {
+    "0.8": 4641,
+    "1.25": 6665,
+    "1.6": 7845
+   },
+   "rpm_allowed": 3000.0,
+   "speed_ok": false,
+   "rpm_the_motor_can_do": {
+    "0.3 Nm": 14324,
+    "0.8 Nm": 6064,
+    "1.2 Nm": 3724
+   },
+   "bus_V_at_10pct_12A": 29.0,
+   "life": {
+    "60": {
+     "peak_N": 1328,
+     "cubic_mean_N": 666,
+     "turns_a_stride": 29.1,
+     "million_strides": 82.1,
+     "years_at_2000_strides_a_day": 112.5
+    },
+    "80": {
+     "peak_N": 1771,
+     "cubic_mean_N": 984,
+     "turns_a_stride": 29.1,
+     "million_strides": 25.4,
+     "years_at_2000_strides_a_day": 34.8
+    },
+    "100": {
+     "peak_N": 2437,
+     "cubic_mean_N": 1315,
+     "turns_a_stride": 29.1,
+     "million_strides": 10.7,
+     "years_at_2000_strides_a_day": 14.6
+    }
+   },
+   "trip": {
+    "60": {
+     "pull_N": 2323,
+     "heel_blow_N": 935,
+     "static_safety": 4.91
+    },
+    "80": {
+     "pull_N": 3098,
+     "heel_blow_N": 935,
+     "static_safety": 3.68
+    },
+    "100": {
+     "pull_N": 3872,
+     "heel_blow_N": 935,
+     "static_safety": 2.94
+    }
+   },
+   "rotor_felt_as_kg_on_the_screw": 97.2,
+   "copper_W_80kg_with_and_without_rotor_inertia": [
+    10.5,
+    9.1
+   ],
+   "swing": {
+    "copper_W_mean_in_swing_80kg": 0.2,
+    "spring_Nm_most_in_swing": 0.0,
+    "ankle_deg_most_in_swing": -1.1
+   },
+   "all_strong_kg": {
+    "level_0.8": 133,
+    "level_1.25": 68,
+    "level_1.6": 49,
+    "stair_up": 72,
+    "stair_down": 179,
+    "ramp_up_10": 82,
+    "ramp_up_15": 88,
+    "ramp_down_10": 146,
+    "ramp_down_15": 179
+   },
+   "hour_kg": {
+    "level_0.8": 96,
+    "level_1.25": 68,
+    "level_1.6": 49,
+    "stair_up": 0,
+    "stair_down": 0,
+    "ramp_up_10": 67,
+    "ramp_down_10": 88
+   }
+  },
+  "ball 10x2 | A from 0": {
+   "ankle_C": [
+    98,
+    132,
+    200
+   ],
+   "knee_C": [
+    96,
+    123,
+    168
+   ],
+   "ankle_copper_W": [
+    4.1,
+    9.4,
+    18.6
+   ],
+   "cool_for_an_hour_kg": 74,
+   "strong_kg": {
+    "level_1.25": 72,
+    "stair_up": 72,
+    "ramp_up_10": 86
+   },
+   "screw": {
+    "lead": 2.0,
+    "d0": 10.0,
+    "mu": 0.006,
+    "nd": 70000,
+    "Ca": 1500,
+    "C0": 2900,
+    "nut": "not read",
+    "fits": null,
+    "source": "THK BNK1002-3, read only in a search result: not opened, not to be quoted",
+    "efficiency_pushing": 0.822,
+    "efficiency_pushed": 0.815
+   },
+   "rpm": {
+    "0.8": 4641,
+    "1.25": 6665,
+    "1.6": 7845
+   },
+   "rpm_allowed": 7000.0,
+   "speed_ok": false,
+   "rpm_the_motor_can_do": {
+    "0.3 Nm": 14324,
+    "0.8 Nm": 6064,
+    "1.2 Nm": 3724
+   },
+   "bus_V_at_10pct_12A": 29.0,
+   "life": {
+    "60": {
+     "peak_N": 1328,
+     "cubic_mean_N": 666,
+     "turns_a_stride": 29.1,
+     "million_strides": 0.4,
+     "years_at_2000_strides_a_day": 0.5
+    },
+    "80": {
+     "peak_N": 1771,
+     "cubic_mean_N": 984,
+     "turns_a_stride": 29.1,
+     "million_strides": 0.1,
+     "years_at_2000_strides_a_day": 0.2
+    },
+    "100": {
+     "peak_N": 2437,
+     "cubic_mean_N": 1315,
+     "turns_a_stride": 29.1,
+     "million_strides": 0.1,
+     "years_at_2000_strides_a_day": 0.1
+    }
+   },
+   "trip": {
+    "60": {
+     "pull_N": 2323,
+     "heel_blow_N": 935,
+     "static_safety": 1.25
+    },
+    "80": {
+     "pull_N": 3098,
+     "heel_blow_N": 935,
+     "static_safety": 0.94
+    },
+    "100": {
+     "pull_N": 3872,
+     "heel_blow_N": 935,
+     "static_safety": 0.75
+    }
+   },
+   "rotor_felt_as_kg_on_the_screw": 97.2,
+   "copper_W_80kg_with_and_without_rotor_inertia": [
+    9.4,
+    8.2
+   ],
+   "swing": {
+    "copper_W_mean_in_swing_80kg": 0.2,
+    "spring_Nm_most_in_swing": 0.0,
+    "ankle_deg_most_in_swing": -1.1
+   },
+   "all_strong_kg": {
+    "level_0.8": 141,
+    "level_1.25": 72,
+    "level_1.6": 52,
+    "stair_up": 72,
+    "stair_down": 179,
+    "ramp_up_10": 86,
+    "ramp_up_15": 93,
+    "ramp_down_10": 151,
+    "ramp_down_15": 179
+   },
+   "hour_kg": {
+    "level_0.8": 101,
+    "level_1.25": 72,
+    "level_1.6": 52,
+    "stair_up": 0,
+    "stair_down": 0,
+    "ramp_up_10": 69,
+    "ramp_down_10": 91
+   }
+  },
+  "planetary 10x2.5, wished | A from 0": {
+   "ankle_C": [
+    98,
+    149,
+    201
+   ],
+   "knee_C": [
+    96,
+    127,
+    119
+   ],
+   "ankle_copper_W": [
+    5.5,
+    13.5,
+    28.3
+   ],
+   "cool_for_an_hour_kg": 71,
+   "strong_kg": {
+    "level_1.25": 72,
+    "stair_up": 72,
+    "ramp_up_10": 89
+   },
+   "screw": {
+    "lead": 2.5,
+    "d0": 10.0,
+    "mu": 0.01,
+    "nd": 160000,
+    "Ca": null,
+    "C0": null,
+    "nut": "unknown",
+    "fits": null,
+    "source": "no catalogue opened: what such a screw would give",
+    "efficiency_pushing": 0.8,
+    "efficiency_pushed": 0.787
+   },
+   "rpm": {
+    "0.8": 3713,
+    "1.25": 5332,
+    "1.6": 6276
+   },
+   "rpm_allowed": 16000.0,
+   "speed_ok": true,
+   "rpm_the_motor_can_do": {
+    "0.3 Nm": 14324,
+    "0.8 Nm": 6064,
+    "1.2 Nm": 3724
+   },
+   "bus_V_at_10pct_12A": 29.0,
+   "life": {
+    "60": {
+     "peak_N": 1328,
+     "cubic_mean_N": 666,
+     "turns_a_stride": 23.3,
+     "million_strides": null,
+     "years_at_2000_strides_a_day": null
+    },
+    "80": {
+     "peak_N": 1771,
+     "cubic_mean_N": 984,
+     "turns_a_stride": 23.3,
+     "million_strides": null,
+     "years_at_2000_strides_a_day": null
+    },
+    "100": {
+     "peak_N": 2437,
+     "cubic_mean_N": 1315,
+     "turns_a_stride": 23.3,
+     "million_strides": null,
+     "years_at_2000_strides_a_day": null
+    }
+   },
+   "trip": {
+    "60": {
+     "pull_N": 2323,
+     "heel_blow_N": 748,
+     "static_safety": null
+    },
+    "80": {
+     "pull_N": 3098,
+     "heel_blow_N": 748,
+     "static_safety": null
+    },
+    "100": {
+     "pull_N": 3872,
+     "heel_blow_N": 748,
+     "static_safety": null
+    }
+   },
+   "rotor_felt_as_kg_on_the_screw": 62.2,
+   "copper_W_80kg_with_and_without_rotor_inertia": [
+    13.5,
+    12.4
+   ],
+   "swing": {
+    "copper_W_mean_in_swing_80kg": 0.2,
+    "spring_Nm_most_in_swing": 0.0,
+    "ankle_deg_most_in_swing": -1.1
+   },
+   "all_strong_kg": {
+    "level_0.8": 125,
+    "level_1.25": 72,
+    "level_1.6": 55,
+    "stair_up": 72,
+    "stair_down": 178,
+    "ramp_up_10": 89,
+    "ramp_up_15": 98,
+    "ramp_down_10": 130,
+    "ramp_down_15": 171
+   },
+   "hour_kg": {
+    "level_0.8": 92,
+    "level_1.25": 71,
+    "level_1.6": 53,
+    "stair_up": 0,
+    "stair_down": 0,
+    "ramp_up_10": 67,
+    "ramp_down_10": 86
+   }
+  }
+ },
+ "proposal": {
+  "screw": "ball 10x4",
+  "spring": "A, 21 discs, engaged from 2 toes-down",
+  "activities": {
+   "level_0.8": {
+    "hour_from_to_kg": [
+     30,
+     75
+    ],
+    "minutes_to_limit": {
+     "60": null,
+     "80": 36.8,
+     "100": 5.3
+    },
+    "strong_kg": 96
+   },
+   "level_1.25": {
+    "hour_from_to_kg": [
+     30,
+     60
+    ],
+    "minutes_to_limit": {
+     "60": null,
+     "80": 8.3,
+     "100": 3.7
+    },
+    "strong_kg": 74
+   },
+   "level_1.6": {
+    "hour_from_to_kg": [
+     30,
+     50
+    ],
+    "minutes_to_limit": {
+     "60": 21.7,
+     "80": 4.5,
+     "100": 3.4
+    },
+    "strong_kg": 58
+   },
+   "stair_up": {
+    "hour_from_to_kg": null,
+    "minutes_to_limit": {
+     "60": 6.7,
+     "80": 4.8,
+     "100": 3.1
+    },
+    "strong_kg": 72
+   },
+   "stair_down": {
+    "hour_from_to_kg": null,
+    "minutes_to_limit": {
+     "60": 31.6,
+     "80": 15.3,
+     "100": 8.1
+    },
+    "strong_kg": 120
+   },
+   "ramp_up_10": {
+    "hour_from_to_kg": [
+     30,
+     55
+    ],
+    "minutes_to_limit": {
+     "60": 49.2,
+     "80": 7.6,
+     "100": 4.5
+    },
+    "strong_kg": 75
+   },
+   "ramp_down_10": {
+    "hour_from_to_kg": [
+     30,
+     75
+    ],
+    "minutes_to_limit": {
+     "60": null,
+     "80": 37.9,
+     "100": 8.2
+    },
+    "strong_kg": 102
+   }
+  }
+ },
+ "heat_paths": {
+  "ball 10x4 | A from -2": {
+   "as drawn": {
+    "ankle_C": {
+     "60": 111,
+     "80": 201
+    },
+    "cool_for_an_hour_kg": 62,
+    "cool_if_pushing_off_with_1_2_Nm_kg": 62
+   },
+   "covers joined to the frame, 2 W/K": {
+    "ankle_C": {
+     "60": 98,
+     "80": 201
+    },
+    "cool_for_an_hour_kg": 65,
+    "cool_if_pushing_off_with_1_2_Nm_kg": 65
+   },
+   "windings potted to their housings, half the resistance": {
+    "ankle_C": {
+     "60": 100,
+     "80": 200
+    },
+    "cool_for_an_hour_kg": 65,
+    "cool_if_pushing_off_with_1_2_Nm_kg": 65
+   },
+   "both, and housings to the frame doubled": {
+    "ankle_C": {
+     "60": 78,
+     "80": 152
+    },
+    "cool_for_an_hour_kg": 74,
+    "cool_if_pushing_off_with_1_2_Nm_kg": 74
+   }
+  },
+  "planetary 10x2, wished | A from -2": {
+   "as drawn": {
+    "ankle_C": {
+     "60": 103,
+     "80": 145
+    },
+    "cool_for_an_hour_kg": 69,
+    "cool_if_pushing_off_with_1_2_Nm_kg": 69
+   },
+   "covers joined to the frame, 2 W/K": {
+    "ankle_C": {
+     "60": 91,
+     "80": 127
+    },
+    "cool_for_an_hour_kg": 76,
+    "cool_if_pushing_off_with_1_2_Nm_kg": 76
+   },
+   "windings potted to their housings, half the resistance": {
+    "ankle_C": {
+     "60": 97,
+     "80": 131
+    },
+    "cool_for_an_hour_kg": 74,
+    "cool_if_pushing_off_with_1_2_Nm_kg": 74
+   },
+   "both, and housings to the frame doubled": {
+    "ankle_C": {
+     "60": 76,
+     "80": 98
+    },
+    "cool_for_an_hour_kg": 92,
+    "cool_if_pushing_off_with_1_2_Nm_kg": 92
+   }
+  }
+ }
+}

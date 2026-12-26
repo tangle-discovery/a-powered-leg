@@ -1,0 +1,726 @@
+{
+ "made_from": "18600cc1ece6",
+ "source": "https://github.com/mjbots/moteus/tree/5d9c6693123a68a71894b2b1acdaa12868313307",
+ "limit_C": 140.0,
+ "heat_path": {
+  "ankle": {
+   "top_W_K": 0.0291,
+   "comb_to_frame_K_W": 3.59
+  },
+  "knee": {
+   "top_W_K": 0.0291,
+   "comb_to_frame_K_W": 5.1
+  }
+ },
+ "steady_peak_of_sine_A": {
+  "ankle": {
+   "40": {
+    "comb": 29.7,
+    "comb_as_good_as_the_makers": 35.8
+   },
+   "60": {
+    "comb": 25.6,
+    "comb_as_good_as_the_makers": 31.1
+   },
+   "80": {
+    "comb": 21.0,
+    "comb_as_good_as_the_makers": 25.7
+   },
+   "100": {
+    "comb": 15.5,
+    "comb_as_good_as_the_makers": 19.4
+   }
+  },
+  "knee": {
+   "40": {
+    "comb": 28.4,
+    "comb_as_good_as_the_makers": 33.1
+   },
+   "60": {
+    "comb": 24.5,
+    "comb_as_good_as_the_makers": 28.6
+   },
+   "80": {
+    "comb": 20.0,
+    "comb_as_good_as_the_makers": 23.6
+   },
+   "100": {
+    "comb": 14.7,
+    "comb_as_good_as_the_makers": 17.6
+   }
+  }
+ },
+ "bare_board_still_air_A": {
+  "25": 18.7,
+  "40": 16.8,
+  "60": 14.1
+ },
+ "strides_frame_and_air_60C": {
+  "stair_up|80|60": {
+   "knee": {
+    "peak_A": 35.0,
+    "rms_as_peak_of_sine_A": 13.3,
+    "peak_W": 612.0,
+    "regen_W": 37.0,
+    "junction_after_0.25_min_C": 84.4,
+    "stage_W": 3.6,
+    "junction_after_10_min_C": 95.8,
+    "short_Nm": 0.0,
+    "peak_ask_Nm": 97.3,
+    "why": "met"
+   },
+   "ankle": {
+    "peak_A": 35.5,
+    "rms_as_peak_of_sine_A": 17.2,
+    "peak_W": 536.0,
+    "regen_W": 12.0,
+    "junction_after_0.25_min_C": 92.9,
+    "stage_W": 5.2,
+    "junction_after_10_min_C": 107.1,
+    "short_Nm": 0.0,
+    "peak_ask_Nm": 94.3,
+    "why": "met"
+   },
+   "V_min": 31.2,
+   "both_peak_W": 618.0,
+   "pack_peak_A": 19.8,
+   "pack_rms_A": 8.0
+  },
+  "stair_up|80|10": {
+   "knee": {
+    "peak_A": 36.1,
+    "rms_as_peak_of_sine_A": 13.5,
+    "peak_W": 605.0,
+    "regen_W": 37.0,
+    "junction_after_0.25_min_C": 83.0,
+    "stage_W": 3.4,
+    "junction_after_10_min_C": 93.7,
+    "short_Nm": 4.7,
+    "peak_ask_Nm": 97.3,
+    "why": "battery sag"
+   },
+   "ankle": {
+    "peak_A": 34.9,
+    "rms_as_peak_of_sine_A": 17.2,
+    "peak_W": 524.0,
+    "regen_W": 12.0,
+    "junction_after_0.25_min_C": 90.4,
+    "stage_W": 4.8,
+    "junction_after_10_min_C": 103.5,
+    "short_Nm": 11.6,
+    "peak_ask_Nm": 94.3,
+    "why": "battery sag"
+   },
+   "V_min": 25.0,
+   "both_peak_W": 606.0,
+   "pack_peak_A": 24.3,
+   "pack_rms_A": 9.7
+  },
+  "stair_up|100|60": {
+   "knee": {
+    "peak_A": 42.1,
+    "rms_as_peak_of_sine_A": 16.9,
+    "peak_W": 768.0,
+    "regen_W": 47.0,
+    "junction_after_0.25_min_C": 93.5,
+    "stage_W": 4.9,
+    "junction_after_10_min_C": 108.9,
+    "short_Nm": 13.7,
+    "peak_ask_Nm": 121.6,
+    "why": "voltage"
+   },
+   "ankle": {
+    "peak_A": 42.1,
+    "rms_as_peak_of_sine_A": 19.0,
+    "peak_W": 702.0,
+    "regen_W": 3.0,
+    "junction_after_0.25_min_C": 95.7,
+    "stage_W": 5.8,
+    "junction_after_10_min_C": 111.7,
+    "short_Nm": 10.6,
+    "peak_ask_Nm": 117.9,
+    "why": "motor torque"
+   },
+   "V_min": 28.5,
+   "both_peak_W": 819.0,
+   "pack_peak_A": 28.7,
+   "pack_rms_A": 10.5
+  },
+  "stair_up|100|10": {
+   "knee": {
+    "peak_A": 40.1,
+    "rms_as_peak_of_sine_A": 16.0,
+    "peak_W": 604.0,
+    "regen_W": 47.0,
+    "junction_after_0.25_min_C": 88.7,
+    "stage_W": 4.2,
+    "junction_after_10_min_C": 101.9,
+    "short_Nm": 28.9,
+    "peak_ask_Nm": 121.6,
+    "why": "battery sag"
+   },
+   "ankle": {
+    "peak_A": 38.7,
+    "rms_as_peak_of_sine_A": 18.6,
+    "peak_W": 501.0,
+    "regen_W": 3.0,
+    "junction_after_0.25_min_C": 92.4,
+    "stage_W": 5.2,
+    "junction_after_10_min_C": 106.7,
+    "short_Nm": 24.5,
+    "peak_ask_Nm": 117.9,
+    "why": "battery sag"
+   },
+   "V_min": 25.0,
+   "both_peak_W": 606.0,
+   "pack_peak_A": 24.2,
+   "pack_rms_A": 11.9
+  },
+  "level_1.25|80|60": {
+   "knee": {
+    "peak_A": 18.0,
+    "rms_as_peak_of_sine_A": 6.6,
+    "peak_W": 92.0,
+    "regen_W": 51.0,
+    "junction_after_10_min_C": 77.7,
+    "stage_W": 1.9,
+    "short_Nm": 0.0,
+    "peak_ask_Nm": 44.6,
+    "why": "met"
+   },
+   "ankle": {
+    "peak_A": 34.6,
+    "rms_as_peak_of_sine_A": 12.3,
+    "peak_W": 616.0,
+    "regen_W": 9.0,
+    "junction_after_10_min_C": 90.5,
+    "stage_W": 3.1,
+    "short_Nm": 0.0,
+    "peak_ask_Nm": 120.6,
+    "why": "met"
+   },
+   "V_min": 31.5,
+   "both_peak_W": 599.0,
+   "pack_peak_A": 19.0,
+   "pack_rms_A": 4.4
+  },
+  "level_1.25|80|10": {
+   "knee": {
+    "peak_A": 18.0,
+    "rms_as_peak_of_sine_A": 6.6,
+    "peak_W": 92.0,
+    "regen_W": 51.0,
+    "junction_after_10_min_C": 76.0,
+    "stage_W": 1.7,
+    "short_Nm": 0.0,
+    "peak_ask_Nm": 44.6,
+    "why": "met"
+   },
+   "ankle": {
+    "peak_A": 36.4,
+    "rms_as_peak_of_sine_A": 12.3,
+    "peak_W": 623.0,
+    "regen_W": 9.0,
+    "junction_after_10_min_C": 88.5,
+    "stage_W": 2.9,
+    "short_Nm": 3.9,
+    "peak_ask_Nm": 120.6,
+    "why": "battery sag"
+   },
+   "V_min": 25.0,
+   "both_peak_W": 606.0,
+   "pack_peak_A": 24.2,
+   "pack_rms_A": 5.3
+  },
+  "level_1.25|100|60": {
+   "knee": {
+    "peak_A": 22.9,
+    "rms_as_peak_of_sine_A": 8.2,
+    "peak_W": 135.0,
+    "regen_W": 64.0,
+    "junction_after_10_min_C": 81.6,
+    "stage_W": 2.3,
+    "short_Nm": 0.0,
+    "peak_ask_Nm": 55.7,
+    "why": "met"
+   },
+   "ankle": {
+    "peak_A": 42.1,
+    "rms_as_peak_of_sine_A": 16.4,
+    "peak_W": 764.0,
+    "regen_W": 12.0,
+    "junction_after_10_min_C": 105.1,
+    "stage_W": 4.4,
+    "short_Nm": 18.3,
+    "peak_ask_Nm": 150.8,
+    "why": "motor torque"
+   },
+   "V_min": 29.8,
+   "both_peak_W": 739.0,
+   "pack_peak_A": 24.8,
+   "pack_rms_A": 6.3
+  },
+  "level_1.25|100|10": {
+   "knee": {
+    "peak_A": 22.9,
+    "rms_as_peak_of_sine_A": 8.2,
+    "peak_W": 134.0,
+    "regen_W": 64.0,
+    "junction_after_10_min_C": 79.5,
+    "stage_W": 2.0,
+    "short_Nm": 0.0,
+    "peak_ask_Nm": 55.7,
+    "why": "met"
+   },
+   "ankle": {
+    "peak_A": 42.1,
+    "rms_as_peak_of_sine_A": 16.3,
+    "peak_W": 671.0,
+    "regen_W": 12.0,
+    "junction_after_10_min_C": 101.6,
+    "stage_W": 4.1,
+    "short_Nm": 23.3,
+    "peak_ask_Nm": 150.8,
+    "why": "battery sag"
+   },
+   "V_min": 25.0,
+   "both_peak_W": 636.0,
+   "pack_peak_A": 25.4,
+   "pack_rms_A": 7.5
+  },
+  "level_1.6|80|60": {
+   "knee": {
+    "peak_A": 26.4,
+    "rms_as_peak_of_sine_A": 8.8,
+    "peak_W": 196.0,
+    "regen_W": 91.0,
+    "junction_after_10_min_C": 82.6,
+    "stage_W": 2.4,
+    "short_Nm": 0.0,
+    "peak_ask_Nm": 65.5,
+    "why": "met"
+   },
+   "ankle": {
+    "peak_A": 42.1,
+    "rms_as_peak_of_sine_A": 14.9,
+    "peak_W": 752.0,
+    "regen_W": 19.0,
+    "junction_after_10_min_C": 97.6,
+    "stage_W": 3.8,
+    "short_Nm": 15.8,
+    "peak_ask_Nm": 128.0,
+    "why": "voltage"
+   },
+   "V_min": 29.6,
+   "both_peak_W": 721.0,
+   "pack_peak_A": 24.1,
+   "pack_rms_A": 6.4
+  },
+  "level_1.6|80|10": {
+   "knee": {
+    "peak_A": 26.4,
+    "rms_as_peak_of_sine_A": 8.8,
+    "peak_W": 195.0,
+    "regen_W": 91.0,
+    "junction_after_10_min_C": 80.6,
+    "stage_W": 2.2,
+    "short_Nm": 0.0,
+    "peak_ask_Nm": 65.5,
+    "why": "met"
+   },
+   "ankle": {
+    "peak_A": 42.1,
+    "rms_as_peak_of_sine_A": 14.5,
+    "peak_W": 633.0,
+    "regen_W": 19.0,
+    "junction_after_10_min_C": 93.8,
+    "stage_W": 3.4,
+    "short_Nm": 26.2,
+    "peak_ask_Nm": 128.0,
+    "why": "battery sag"
+   },
+   "V_min": 25.0,
+   "both_peak_W": 610.0,
+   "pack_peak_A": 24.4,
+   "pack_rms_A": 7.4
+  },
+  "level_1.6|100|60": {
+   "knee": {
+    "peak_A": 34.8,
+    "rms_as_peak_of_sine_A": 11.3,
+    "peak_W": 300.0,
+    "regen_W": 112.0,
+    "junction_after_10_min_C": 89.3,
+    "stage_W": 3.0,
+    "short_Nm": 0.0,
+    "peak_ask_Nm": 81.9,
+    "why": "met"
+   },
+   "ankle": {
+    "peak_A": 42.1,
+    "rms_as_peak_of_sine_A": 16.6,
+    "peak_W": 817.0,
+    "regen_W": 23.0,
+    "junction_after_10_min_C": 103.9,
+    "stage_W": 4.5,
+    "short_Nm": 42.2,
+    "peak_ask_Nm": 160.0,
+    "why": "voltage"
+   },
+   "V_min": 29.5,
+   "both_peak_W": 752.0,
+   "pack_peak_A": 24.9,
+   "pack_rms_A": 6.7
+  },
+  "level_1.6|100|10": {
+   "knee": {
+    "peak_A": 34.8,
+    "rms_as_peak_of_sine_A": 11.3,
+    "peak_W": 299.0,
+    "regen_W": 112.0,
+    "junction_after_10_min_C": 86.9,
+    "stage_W": 2.8,
+    "short_Nm": 0.0,
+    "peak_ask_Nm": 81.9,
+    "why": "met"
+   },
+   "ankle": {
+    "peak_A": 42.1,
+    "rms_as_peak_of_sine_A": 16.2,
+    "peak_W": 645.0,
+    "regen_W": 23.0,
+    "junction_after_10_min_C": 99.8,
+    "stage_W": 4.0,
+    "short_Nm": 52.4,
+    "peak_ask_Nm": 160.0,
+    "why": "battery sag"
+   },
+   "V_min": 25.0,
+   "both_peak_W": 605.0,
+   "pack_peak_A": 24.2,
+   "pack_rms_A": 7.7
+  }
+ },
+ "peak_73A": {
+  "100 ms from 60 C": 86.9,
+  "100 ms from 100 C": 128.2,
+  "200 ms from 60 C": 109.1,
+  "200 ms from 100 C": 151.3,
+  "400 ms from 60 C": 142.5,
+  "400 ms from 100 C": 186.0
+ },
+ "power_limits": {
+  "one_stage_at_10pct_W": 1333,
+  "one_stage_full_pack_W": 877,
+  "pack_at_10pct_down_to_26V_W": 550,
+  "pack_at_10pct_A": 21.2,
+  "full_pack_35A_W": 1022,
+  "note": "the pack binds before either stage in the evening; the stage's own cap falls to its lowest with a full pack"
+ },
+ "bus_capacitors": {
+  "count": 38,
+  "uF_marked": 179,
+  "uF_at_36V": 80,
+  "note": "45 % left at 36 V: assumed for 100 V 1206 parts",
+  "ripple_V_at_20A": 1.56,
+  "ripple_V_at_73A": 5.71,
+  "ripple_A_each_at_20A_rms": 0.32
+ },
+ "wires": {
+  "nickel links between cells": {
+   "section_mm2": 1.24,
+   "mohm": 13.27,
+   "rms_A": 11.9,
+   "A_per_mm2": 9.6,
+   "W": 1.88
+  },
+  "end tabs": {
+   "section_mm2": 1.0,
+   "mohm": 2.59,
+   "rms_A": 11.9,
+   "A_per_mm2": 11.9,
+   "W": 0.37
+  },
+  "bridge between storeys": {
+   "section_mm2": 2.5,
+   "mohm": 0.06,
+   "rms_A": 11.9,
+   "A_per_mm2": 4.8,
+   "W": 0.01
+  },
+  "leads inside the pack, 2.2 over the sleeve": {
+   "section_mm2": 2.0,
+   "mohm": 5.57,
+   "rms_A": 11.9,
+   "A_per_mm2": 6.0,
+   "W": 0.79
+  },
+  "bus bars of the protection board": {
+   "section_mm2": 1.52,
+   "mohm": 0.75,
+   "rms_A": 11.9,
+   "A_per_mm2": 7.8,
+   "W": 0.11
+  },
+  "sprung contacts and blades": {
+   "section_mm2": 2.4,
+   "mohm": 0.78,
+   "rms_A": 11.9,
+   "A_per_mm2": 5.0,
+   "W": 0.11
+  },
+  "battery leads to the ankle's stage, both ways": {
+   "section_mm2": 2.0,
+   "mohm": 3.78,
+   "rms_A": 11.9,
+   "A_per_mm2": 6.0,
+   "W": 0.54
+  },
+  "battery leads to the knee's stage, both ways": {
+   "section_mm2": 2.0,
+   "mohm": 1.89,
+   "rms_A": 11.9,
+   "A_per_mm2": 6.0,
+   "W": 0.27
+  },
+  "three motor wires, each, knee": {
+   "section_mm2": 2.5,
+   "mohm": 2.1,
+   "rms_A": 13.4,
+   "A_per_mm2": 5.4,
+   "W": 0.38
+  },
+  "three motor wires, each, ankle": {
+   "section_mm2": 2.5,
+   "mohm": 1.68,
+   "rms_A": 13.4,
+   "A_per_mm2": 5.4,
+   "W": 0.3
+  }
+ },
+ "pack_resistance": {
+  "cells_at_10pct_mohm": 294,
+  "bars_wires_transistors_fuse_mohm": 24.8,
+  "assumed_in_drive_py_mohm": 30.0,
+  "protection_board_W_at_35A": 0.92
+ },
+ "cells": {
+  "max_A": 35,
+  "V_open_10pct": 32.9,
+  "V_at_35A_10pct": 21.5,
+  "heat_W_at_rms": 41.7
+ },
+ "charging": {
+  "A": 2.6,
+  "V": 42.0,
+  "W": 109,
+  "hours": 1.25,
+  "supply_lead": {
+   "section_mm2": 0.5,
+   "length_m": 0.62,
+   "mohm": 26.0,
+   "W": 0.18,
+   "A_per_mm2": 5.2
+  },
+  "verdict": "0.5 mm2 is enough for charging at 1 C (2.6 A) and for the node's own watt; the charge fuse is 4 A; both boards must refuse to walk while the charger is on"
+ },
+ "battery_dead": {
+  "short_circuit_A": 56.3,
+  "motor_drag_shorted_Nm": {
+   "50": 0.098,
+   "200": 0.373,
+   "500": 0.734,
+   "1000": 0.836,
+   "2000": 0.614,
+   "3500": 0.392
+  },
+  "knee_Nm_shorted_at_30_deg_s": 41.3,
+  "knee_Nm_shorted_at_300_deg_s": 27.4,
+  "answer": "Without power the stage's transistors are open: it cannot short the windings (its brake state needs its supply). The wearer is held by the spring-closed brake, which needs no current. Open windings leave the swing nearly free once the brake is lifted by hand; shorted ones would drag as listed. So no relay: brake closed, windings open. While the bus still has 10 V or more the stage can be told to short them, and the main board does so before it lets go.",
+  "cannot": "It cannot drive the brake: that is Q1 on the main board, so the brake falls shut when that board loses its supply, whatever the stages do."
+ },
+ "encoders": {
+  "reads": "AS5047x, AS5048B, AS5600, AksIM-2, AMT21x, AMT22x, MA600, MA732, BiSS-C, iC-PZ, Orbis, quadrature, sine/cosine, Hall (docs/reference/encoders.md)",
+  "drawn": "chip 4 x 4 over a 6 mm magnet on the shaft, 4 wires",
+  "verdict": "An MA600 or MA732 (3 x 3, SPI) or an AS5047P suits the magnet, but SPI needs 6 wires: 3.3 V, ground, clock, data out, data in, select. With 4 wires only the slow I2C chips work, too slow for 5,700 turns a minute. The drives' owner must draw 6 wires and a 3 x 3 chip; the stage's 8-way port has the pins."
+ },
+ "cannot": [
+  "hold 100 A for long: see steady_peak_of_sine_A",
+  "let its board pass 75 C: by the maker's defaults (servo.fault_temperature 75, margin 25, derate_current_A -20) current is cut from 50 C, none is left from 70.8 C, and it faults at 75. steady_peak_of_sine_A counts the transistors only, not this limit: see stage_choice.py",
+  "give more than 1333 W, 667 W above 44 V",
+  "survive swapped battery leads or being plugged in live: the pack must charge the bus gently first",
+  "take back energy with a full pack when the protection board refuses: it then heats the motor's windings, and stops at 54 V",
+  "work in daylight: a regulator on it is upset by light, so the covers must be dark",
+  "short the windings or lift the brake once its supply is gone"
+ ],
+ "spoiled_cell": {
+  "resistance_x": 1.47,
+  "capacity_x": 0.906,
+  "source": "Fenske 2025, https://publikationen.bibliothek.kit.edu/1000181067/171211165, laboratory cells with graphite and NMC622, ceramic separator, dew point -20 C against -40 C, read off the figures",
+  "carried_over": "to an 18650 with a nickel-rich cathode: assumed",
+  "stairs": {
+   "60": {
+    "good": {
+     "charge_left_pct": 30.0,
+     "pack_mohm": 312,
+     "V_min": 30.9,
+     "knee": {
+      "gives_Nm": 73.0,
+      "asks_Nm": 73.0,
+      "short_Nm": 0.0,
+      "peak_given_Nm": 73.0
+     },
+     "ankle": {
+      "gives_Nm": 70.7,
+      "asks_Nm": 70.7,
+      "short_Nm": 0.0,
+      "peak_given_Nm": 70.7
+     }
+    },
+    "damp": {
+     "charge_left_pct": 22.7,
+     "pack_mohm": 442,
+     "V_min": 27.7,
+     "knee": {
+      "gives_Nm": 73.0,
+      "asks_Nm": 73.0,
+      "short_Nm": 0.0,
+      "peak_given_Nm": 73.0
+     },
+     "ankle": {
+      "gives_Nm": 70.7,
+      "asks_Nm": 70.7,
+      "short_Nm": 0.0,
+      "peak_given_Nm": 70.7
+     }
+    }
+   },
+   "70": {
+    "good": {
+     "charge_left_pct": 30.0,
+     "pack_mohm": 312,
+     "V_min": 29.9,
+     "knee": {
+      "gives_Nm": 85.1,
+      "asks_Nm": 85.1,
+      "short_Nm": 0.0,
+      "peak_given_Nm": 85.1
+     },
+     "ankle": {
+      "gives_Nm": 82.5,
+      "asks_Nm": 82.5,
+      "short_Nm": 0.0,
+      "peak_given_Nm": 82.5
+     }
+    },
+    "damp": {
+     "charge_left_pct": 22.7,
+     "pack_mohm": 442,
+     "V_min": 25.7,
+     "knee": {
+      "gives_Nm": 85.1,
+      "asks_Nm": 85.1,
+      "short_Nm": 0.0,
+      "peak_given_Nm": 85.1
+     },
+     "ankle": {
+      "gives_Nm": 82.5,
+      "asks_Nm": 82.5,
+      "short_Nm": 0.0,
+      "peak_given_Nm": 82.5
+     }
+    }
+   },
+   "80": {
+    "good": {
+     "charge_left_pct": 30.0,
+     "pack_mohm": 312,
+     "V_min": 28.4,
+     "knee": {
+      "gives_Nm": 97.3,
+      "asks_Nm": 97.3,
+      "short_Nm": 0.0,
+      "peak_given_Nm": 97.3
+     },
+     "ankle": {
+      "gives_Nm": 94.3,
+      "asks_Nm": 94.3,
+      "short_Nm": 0.0,
+      "peak_given_Nm": 94.3
+     }
+    },
+    "damp": {
+     "charge_left_pct": 22.7,
+     "pack_mohm": 442,
+     "V_min": 25.0,
+     "knee": {
+      "gives_Nm": 87.7,
+      "asks_Nm": 96.9,
+      "short_Nm": 9.1,
+      "peak_given_Nm": 93.5
+     },
+     "ankle": {
+      "gives_Nm": 72.4,
+      "asks_Nm": 60.9,
+      "short_Nm": 11.6,
+      "peak_given_Nm": 94.3
+     }
+    }
+   },
+   "100": {
+    "good": {
+     "charge_left_pct": 30.0,
+     "pack_mohm": 312,
+     "V_min": 25.4,
+     "knee": {
+      "gives_Nm": 101.7,
+      "asks_Nm": 121.1,
+      "short_Nm": 19.4,
+      "peak_given_Nm": 109.5
+     },
+     "ankle": {
+      "gives_Nm": 91.7,
+      "asks_Nm": 102.6,
+      "short_Nm": 10.9,
+      "peak_given_Nm": 117.9
+     }
+    },
+    "damp": {
+     "charge_left_pct": 22.7,
+     "pack_mohm": 442,
+     "V_min": 25.0,
+     "knee": {
+      "gives_Nm": 87.8,
+      "asks_Nm": 121.1,
+      "short_Nm": 33.3,
+      "peak_given_Nm": 101.5
+     },
+     "ankle": {
+      "gives_Nm": 71.3,
+      "asks_Nm": 102.6,
+      "short_Nm": 31.3,
+      "peak_given_Nm": 117.9
+     }
+    }
+   }
+  },
+  "empty_at_pct_of_a_good_pack": 9.4
+ },
+ "for_evening": {
+  "name": "moteus n1",
+  "Ipk": 100.0,
+  "I_cooled": 25.6,
+  "I_uncooled": 16.8,
+  "P_peak_W": 1333.0,
+  "Rds": 0.00467,
+  "t_sw": 2.623e-07,
+  "f_sw": 20000.0,
+  "P_idle": 1.25,
+  "check": {
+   "10": 2.99,
+   "20": 6.86,
+   "40": 19.51,
+   "73": 54.68
+  }
+ }
+}

@@ -1,0 +1,754 @@
+{
+ "solids_of_commit": "6a0df59",
+ "made_from": "f74634b0b088",
+ "kind": "computed",
+ "what": "as drawn: back of the knee open, no air over the stages' plate, guards swept by room air",
+ "draws": 160,
+ "air_l_s": {
+  "middle": 2.01
+ },
+ "rows": {
+  "heaviest for an hour, 1.51 Nm/kg": {
+   "middle": 0.0,
+   "ended_by": "board",
+   "of_95_in_100": 0.0,
+   "sure_between": [
+    0,
+    0
+   ],
+   "first": {
+    "board": 160
+   }
+  },
+  "heaviest for an hour, 1.2 Nm/kg": {
+   "middle": 0.0,
+   "ended_by": "board",
+   "of_95_in_100": 0.0,
+   "sure_between": [
+    0,
+    0
+   ],
+   "first": {
+    "board": 160
+   }
+  },
+  "minutes, 60 kg, 1.51 Nm/kg": {
+   "middle": 7.0,
+   "ended_by": "board",
+   "of_95_in_100": 4.0,
+   "sure_between": [
+    3,
+    4
+   ],
+   "first": {
+    "board": 160
+   }
+  },
+  "minutes, 60 kg, 1.2 Nm/kg": {
+   "middle": 10.5,
+   "ended_by": "board",
+   "of_95_in_100": 7.5,
+   "sure_between": [
+    6,
+    7
+   ],
+   "first": {
+    "board": 160
+   }
+  },
+  "minutes, 70 kg, 1.51 Nm/kg": {
+   "middle": 4.0,
+   "ended_by": "board",
+   "of_95_in_100": 1.5,
+   "sure_between": [
+    0,
+    1
+   ],
+   "first": {
+    "board": 160
+   }
+  },
+  "minutes, 70 kg, 1.2 Nm/kg": {
+   "middle": 7.5,
+   "ended_by": "board",
+   "of_95_in_100": 5.0,
+   "sure_between": [
+    4,
+    5
+   ],
+   "first": {
+    "board": 160
+   }
+  },
+  "minutes, 80 kg, 1.51 Nm/kg": {
+   "middle": 1.5,
+   "ended_by": "board",
+   "of_95_in_100": 0.0,
+   "sure_between": [
+    0,
+    0
+   ],
+   "first": {
+    "board": 160
+   }
+  },
+  "minutes, 80 kg, 1.2 Nm/kg": {
+   "middle": 5.5,
+   "ended_by": "board",
+   "of_95_in_100": 3.0,
+   "sure_between": [
+    2,
+    3
+   ],
+   "first": {
+    "board": 160
+   }
+  },
+  "minutes, 90 kg, 1.51 Nm/kg": {
+   "middle": 0.0,
+   "ended_by": "board",
+   "of_95_in_100": 0.0,
+   "sure_between": [
+    0,
+    0
+   ],
+   "first": {
+    "board": 160
+   }
+  },
+  "minutes, 90 kg, 1.2 Nm/kg": {
+   "middle": 3.5,
+   "ended_by": "board",
+   "of_95_in_100": 1.0,
+   "sure_between": [
+    0,
+    1
+   ],
+   "first": {
+    "board": 160
+   }
+  },
+  "minutes, 100 kg, 1.51 Nm/kg": {
+   "middle": 0.0,
+   "ended_by": "board",
+   "of_95_in_100": 0.0,
+   "sure_between": [
+    0,
+    0
+   ],
+   "first": {
+    "board": 160
+   }
+  },
+  "minutes, 100 kg, 1.2 Nm/kg": {
+   "middle": 1.5,
+   "ended_by": "board",
+   "of_95_in_100": 0.0,
+   "sure_between": [
+    0,
+    0
+   ],
+   "first": {
+    "board": 160
+   }
+  }
+ },
+ "by_what_went_before": {
+  "stood an hour without air: 60 kg, 1.51 Nm/kg": {
+   "min": 7.0,
+   "first": "board",
+   "plate_C_at_the_start": 53
+  },
+  "stood an hour without air: 60 kg, 1.2 Nm/kg": {
+   "min": 10.5,
+   "first": "board",
+   "plate_C_at_the_start": 53
+  },
+  "stood an hour without air: 80 kg, 1.51 Nm/kg": {
+   "min": 1.5,
+   "first": "board",
+   "plate_C_at_the_start": 53
+  },
+  "stood an hour without air: 80 kg, 1.2 Nm/kg": {
+   "min": 5.5,
+   "first": "board",
+   "plate_C_at_the_start": 53
+  },
+  "stood an hour without air: 100 kg, 1.51 Nm/kg": {
+   "min": 0.0,
+   "first": "board",
+   "plate_C_at_the_start": 53
+  },
+  "stood an hour without air: 100 kg, 1.2 Nm/kg": {
+   "min": 1.5,
+   "first": "board",
+   "plate_C_at_the_start": 53
+  },
+  "stood an hour in good air: 60 kg, 1.51 Nm/kg": {
+   "min": 15.0,
+   "first": "board",
+   "plate_C_at_the_start": 38
+  },
+  "stood an hour in good air: 60 kg, 1.2 Nm/kg": {
+   "min": 19.5,
+   "first": "board",
+   "plate_C_at_the_start": 38
+  },
+  "stood an hour in good air: 80 kg, 1.51 Nm/kg": {
+   "min": 7.5,
+   "first": "board",
+   "plate_C_at_the_start": 38
+  },
+  "stood an hour in good air: 80 kg, 1.2 Nm/kg": {
+   "min": 12.5,
+   "first": "board",
+   "plate_C_at_the_start": 38
+  },
+  "stood an hour in good air: 100 kg, 1.51 Nm/kg": {
+   "min": 4.5,
+   "first": "board",
+   "plate_C_at_the_start": 38
+  },
+  "stood an hour in good air: 100 kg, 1.2 Nm/kg": {
+   "min": 7.5,
+   "first": "board",
+   "plate_C_at_the_start": 38
+  },
+  "walked an hour in good air: 60 kg, 1.51 Nm/kg": {
+   "min": 8.5,
+   "first": "board",
+   "plate_C_at_the_start": 46
+  },
+  "walked an hour in good air: 60 kg, 1.2 Nm/kg": {
+   "min": 12.5,
+   "first": "board",
+   "plate_C_at_the_start": 45
+  },
+  "walked an hour in good air: 80 kg, 1.51 Nm/kg": {
+   "min": 3.0,
+   "first": "board",
+   "plate_C_at_the_start": 48
+  },
+  "walked an hour in good air: 80 kg, 1.2 Nm/kg": {
+   "min": 6.0,
+   "first": "board",
+   "plate_C_at_the_start": 47
+  },
+  "walked an hour in good air: 100 kg, 1.51 Nm/kg": {
+   "min": 1.0,
+   "first": "board",
+   "plate_C_at_the_start": 48
+  },
+  "walked an hour in good air: 100 kg, 1.2 Nm/kg": {
+   "min": 3.0,
+   "first": "board",
+   "plate_C_at_the_start": 48
+  }
+ },
+ "stairs_without_end": {
+  "80 kg, stood an hour in good air, then good air": {
+   "plate_C_at_the_start": 38,
+   "0.25 min": {
+    "knee": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 50,
+     "winding_C": 40,
+     "Nm": 97.3,
+     "asked": 97.3
+    },
+    "ankle": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 51,
+     "winding_C": 40,
+     "Nm": 94.3,
+     "asked": 94.3
+    }
+   },
+   "1 min": {
+    "knee": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 57,
+     "winding_C": 53,
+     "Nm": 97.3,
+     "asked": 97.3
+    },
+    "ankle": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 60,
+     "winding_C": 55,
+     "Nm": 94.3,
+     "asked": 94.3
+    }
+   },
+   "4 min": {
+    "knee": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 65,
+     "winding_C": 74,
+     "Nm": 97.3,
+     "asked": 97.3
+    },
+    "ankle": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 68,
+     "winding_C": 80,
+     "Nm": 94.3,
+     "asked": 94.3
+    }
+   }
+  },
+  "80 kg, stood an hour in good air, then no air": {
+   "plate_C_at_the_start": 38,
+   "0.25 min": {
+    "knee": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 50,
+     "winding_C": 40,
+     "Nm": 97.3,
+     "asked": 97.3
+    },
+    "ankle": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 51,
+     "winding_C": 40,
+     "Nm": 94.3,
+     "asked": 94.3
+    }
+   },
+   "1 min": {
+    "knee": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 58,
+     "winding_C": 53,
+     "Nm": 97.3,
+     "asked": 97.3
+    },
+    "ankle": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 60,
+     "winding_C": 55,
+     "Nm": 94.3,
+     "asked": 94.3
+    }
+   },
+   "4 min": {
+    "knee": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 70,
+     "winding_C": 75,
+     "Nm": 97.3,
+     "asked": 97.3
+    },
+    "ankle": {
+     "share_board_leaves": 0.37,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 73,
+     "winding_C": 80,
+     "Nm": 89.3,
+     "asked": 94.3
+    }
+   }
+  },
+  "80 kg, walked an hour in good air, then good air": {
+   "plate_C_at_the_start": 47,
+   "0.25 min": {
+    "knee": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 62,
+     "winding_C": 92,
+     "Nm": 97.3,
+     "asked": 97.3
+    },
+    "ankle": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 0.74,
+     "board_reads_C": 64,
+     "winding_C": 96,
+     "Nm": 94.3,
+     "asked": 94.3
+    }
+   },
+   "1 min": {
+    "knee": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 67,
+     "winding_C": 103,
+     "Nm": 97.3,
+     "asked": 97.3
+    },
+    "ankle": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 0.64,
+     "board_reads_C": 69,
+     "winding_C": 107,
+     "Nm": 90.8,
+     "asked": 94.3
+    }
+   },
+   "4 min": {
+    "knee": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 0.71,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 68,
+     "winding_C": 113,
+     "Nm": 72.9,
+     "asked": 97.3
+    },
+    "ankle": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 0.0,
+     "board_reads_C": 57,
+     "winding_C": 88,
+     "Nm": 34.5,
+     "asked": 94.3
+    }
+   }
+  },
+  "80 kg, walked an hour in good air, then no air": {
+   "plate_C_at_the_start": 47,
+   "0.25 min": {
+    "knee": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 63,
+     "winding_C": 92,
+     "Nm": 97.3,
+     "asked": 97.3
+    },
+    "ankle": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 0.74,
+     "board_reads_C": 64,
+     "winding_C": 96,
+     "Nm": 94.3,
+     "asked": 94.3
+    }
+   },
+   "1 min": {
+    "knee": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 69,
+     "winding_C": 104,
+     "Nm": 97.3,
+     "asked": 97.3
+    },
+    "ankle": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 0.63,
+     "board_reads_C": 71,
+     "winding_C": 107,
+     "Nm": 89.9,
+     "asked": 94.3
+    }
+   },
+   "4 min": {
+    "knee": {
+     "share_board_leaves": 0.34,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 73,
+     "winding_C": 103,
+     "Nm": 36.8,
+     "asked": 97.3
+    },
+    "ankle": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 0.0,
+     "board_reads_C": 65,
+     "winding_C": 86,
+     "Nm": 34.5,
+     "asked": 94.3
+    }
+   }
+  },
+  "100 kg, stood an hour in good air, then good air": {
+   "plate_C_at_the_start": 38,
+   "0.25 min": {
+    "knee": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 53,
+     "winding_C": 44,
+     "Nm": 112.0,
+     "asked": 121.6
+    },
+    "ankle": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 53,
+     "winding_C": 43,
+     "Nm": 117.9,
+     "asked": 117.9
+    }
+   },
+   "1 min": {
+    "knee": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 63,
+     "winding_C": 65,
+     "Nm": 109.0,
+     "asked": 121.6
+    },
+    "ankle": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 64,
+     "winding_C": 64,
+     "Nm": 117.9,
+     "asked": 117.9
+    }
+   },
+   "4 min": {
+    "knee": {
+     "share_board_leaves": 0.83,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 72,
+     "winding_C": 95,
+     "Nm": 94.7,
+     "asked": 121.6
+    },
+    "ankle": {
+     "share_board_leaves": 0.66,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 72,
+     "winding_C": 96,
+     "Nm": 99.1,
+     "asked": 117.9
+    }
+   }
+  },
+  "100 kg, stood an hour in good air, then no air": {
+   "plate_C_at_the_start": 38,
+   "0.25 min": {
+    "knee": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 53,
+     "winding_C": 44,
+     "Nm": 112.0,
+     "asked": 121.6
+    },
+    "ankle": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 53,
+     "winding_C": 43,
+     "Nm": 117.9,
+     "asked": 117.9
+    }
+   },
+   "1 min": {
+    "knee": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 64,
+     "winding_C": 65,
+     "Nm": 109.0,
+     "asked": 121.6
+    },
+    "ankle": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 64,
+     "winding_C": 64,
+     "Nm": 117.9,
+     "asked": 117.9
+    }
+   },
+   "4 min": {
+    "knee": {
+     "share_board_leaves": 0.47,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 73,
+     "winding_C": 81,
+     "Nm": 61.5,
+     "asked": 121.6
+    },
+    "ankle": {
+     "share_board_leaves": 0.42,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 73,
+     "winding_C": 80,
+     "Nm": 78.2,
+     "asked": 117.9
+    }
+   }
+  },
+  "100 kg, walked an hour in good air, then good air": {
+   "plate_C_at_the_start": 48,
+   "0.25 min": {
+    "knee": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 67,
+     "winding_C": 105,
+     "Nm": 103.1,
+     "asked": 121.6
+    },
+    "ankle": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 0.32,
+     "board_reads_C": 60,
+     "winding_C": 88,
+     "Nm": 65.5,
+     "asked": 117.9
+    }
+   },
+   "1 min": {
+    "knee": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 0.57,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 69,
+     "winding_C": 114,
+     "Nm": 68.8,
+     "asked": 121.6
+    },
+    "ankle": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 0.26,
+     "board_reads_C": 62,
+     "winding_C": 90,
+     "Nm": 61.1,
+     "asked": 117.9
+    }
+   },
+   "4 min": {
+    "knee": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 0.52,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 68,
+     "winding_C": 114,
+     "Nm": 61.9,
+     "asked": 121.6
+    },
+    "ankle": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 0.0,
+     "board_reads_C": 55,
+     "winding_C": 81,
+     "Nm": 34.5,
+     "asked": 117.9
+    }
+   }
+  },
+  "100 kg, walked an hour in good air, then no air": {
+   "plate_C_at_the_start": 48,
+   "0.25 min": {
+    "knee": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 0.99,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 67,
+     "winding_C": 105,
+     "Nm": 103.0,
+     "asked": 121.6
+    },
+    "ankle": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 0.32,
+     "board_reads_C": 60,
+     "winding_C": 88,
+     "Nm": 65.5,
+     "asked": 117.9
+    }
+   },
+   "1 min": {
+    "knee": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 0.55,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 71,
+     "winding_C": 114,
+     "Nm": 66.9,
+     "asked": 121.6
+    },
+    "ankle": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 0.25,
+     "board_reads_C": 64,
+     "winding_C": 90,
+     "Nm": 59.9,
+     "asked": 117.9
+    }
+   },
+   "4 min": {
+    "knee": {
+     "share_board_leaves": 0.3,
+     "share_copper_leaves": 0.88,
+     "share_warm_frame_or_guard_leaves": 1.0,
+     "board_reads_C": 73,
+     "winding_C": 107,
+     "Nm": 37.3,
+     "asked": 121.6
+    },
+    "ankle": {
+     "share_board_leaves": 1.0,
+     "share_copper_leaves": 1.0,
+     "share_warm_frame_or_guard_leaves": 0.0,
+     "board_reads_C": 63,
+     "winding_C": 81,
+     "Nm": 34.5,
+     "asked": 117.9
+    }
+   }
+  }
+ }
+}

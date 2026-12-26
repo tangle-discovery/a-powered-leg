@@ -1,0 +1,246 @@
+{
+ "part": "battery/cell_can and what is wound inside it",
+ "name": "The battery cell: ten Molicel P26A, 18650, 2600 mAh, 35 A",
+ "not_known": "The maker does not publish what is inside. A nickel-rich cathode and a graphite anode with some silicon are assumed from the capacity; coatings and lengths in the drawing are assumed. Nothing here was opened by us.",
+ "published": {
+  "capacity_mAh": 2600,
+  "max_A": 35,
+  "empty_V": 2.5,
+  "source": "published: maker's data sheet version 1.4, https://www.molicel.com/wp-content/uploads/INR18650P26A_1.4_Product-Data-Sheet-of-INR-18650-P26A-80087.pdf ; curves read from the drawing's own lines, 23 C, new cell (read by the parent; the host is refused today)"
+ },
+ "scales": [
+  {
+   "size": "65 mm",
+   "what": "steel can, 18 mm across, minus; button on top, plus; under it a scored disc that bursts before the can does",
+   "how": "drawn from sheet, rim crimped over a rubber ring",
+   "from_": "textbook"
+  },
+  {
+   "size": "1 m",
+   "what": "two metal foils, aluminium and copper, coated on both sides, with a plastic film between, wound to a roll",
+   "how": "slurry through a slot die onto the moving foil, solvent dried off, pressed between rollers, slit, wound",
+   "from_": "published",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8050716/"
+  },
+  {
+   "size": "0.01 mm",
+   "what": "grains of cathode powder, glued by a fluoroplastic and blackened with carbon so that electrons reach them; the pores between are full of electrolyte",
+   "how": "rolling sets how much pore is left: too little and ions queue, too much and electrons do",
+   "from_": "published",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8050716/"
+  },
+  {
+   "size": "0.0000005 mm (0.47 nm)",
+   "what": "inside a grain: flat sheets of nickel, cobalt, aluminium and oxygen, lithium between them. One sheet every 0.473 nm (c = 1.41879 nm, three sheets), metal atoms 0.287 nm apart",
+   "how": "lithium hydroxide and nickel-cobalt-aluminium hydroxide baked in oxygen; each atom finds its layer in the heat",
+   "from_": "published, computed from the measured lattice",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8912114/"
+  },
+  {
+   "size": "one atom",
+   "what": "a lithium atom leaves its electron to the foil and walks as an ion through the electrolyte into the graphite. One ampere is 6.2 billion billion of them a second",
+   "how": "that is all a battery does: discharging is the way back",
+   "from_": "computed: 1 A / 1.602e-19 C"
+  },
+  {
+   "size": "a few nm",
+   "what": "on the graphite a skin, grown in the first charge from electrolyte that fell apart there. It lets lithium through and stops the electrolyte. It eats some lithium for good",
+   "how": "first charge very slow, then rest on shelves",
+   "from_": "published",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8050716/"
+  }
+ ],
+ "flaw": {
+  "what": "taking lithium out shrinks a grain; at full strokes grains of this family crack, and the capacity goes",
+  "from_": "published",
+  "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6091452/",
+  "also": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9182550/"
+ },
+ "steps": [
+  {
+   "id": "mix",
+   "does": "stirs powder, carbon and glue to a slurry: with an organic solvent for the cathode, with water for the anode",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8050716/"
+  },
+  {
+   "id": "coat",
+   "does": "slot die lays it on both sides of the foil",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8050716/"
+  },
+  {
+   "id": "dry",
+   "does": "solvent driven off and caught; with the dry room the biggest energy user",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8050716/"
+  },
+  {
+   "id": "press",
+   "does": "rollers set thickness and pores",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8050716/"
+  },
+  {
+   "id": "slit",
+   "does": "cut to width",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8050716/"
+  },
+  {
+   "id": "vacuum_dry",
+   "does": "12 to 30 hours in a vacuum oven take the last water out",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12268664/"
+  },
+  {
+   "id": "dry_room",
+   "does": "from here to the closed can everything happens in air so dry that dew forms only below about -40 C",
+   "link": "https://publikationen.bibliothek.kit.edu/1000181067/171211165",
+   "spoilable": true
+  },
+  {
+   "id": "wind",
+   "does": "two foils and two films wound on a pin, tabs welded with ultrasound",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8050716/"
+  },
+  {
+   "id": "can",
+   "does": "roll into the can, tab welded to its floor and to the lid",
+   "from_": "textbook"
+  },
+  {
+   "id": "fill",
+   "does": "electrolyte sucked into the pores under vacuum, then rest",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8050716/"
+  },
+  {
+   "id": "crimp",
+   "does": "rim rolled over the seal",
+   "from_": "textbook"
+  },
+  {
+   "id": "form",
+   "does": "first charge at about a twentieth of full current, building the skin; gas let off",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8050716/"
+  },
+  {
+   "id": "age",
+   "does": "up to three weeks on a shelf; cells that lose voltage are thrown out",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12268664/"
+  },
+  {
+   "id": "match",
+   "does": "capacity and resistance of each cell measured; ten alike go into one pack",
+   "from_": "a workshop could"
+  }
+ ],
+ "spoil": {
+  "step": "dry_room",
+  "slider": "somebody leaves the door of the dry room open: dew point -40 C becomes -20 C",
+  "chemistry": "Textbook chemistry: water meets the electrolyte's salt: LiPF6 + H2O -> LiF + POF3 + 2 HF. The acid and the water itself feed side reactions on the graphite; its skin grows thick and swallows lithium.",
+  "changes": {
+   "resistance": {
+    "from_": 1.0,
+    "to": 1.47,
+    "read": "12.5 to 18.3 ohm, figure 5b"
+   },
+   "capacity": {
+    "from_": 1.0,
+    "to": 0.906,
+    "read": "168.7 to 152.9 mAh/g, figure 3b"
+   }
+  },
+  "link": "https://publikationen.bibliothek.kit.edu/1000181067/171211165",
+  "cells_measured": "small laboratory cells, graphite against NMC622, ceramic separator, at least three each; with a plain plastic separator only 1.17 and 0.96",
+  "carried_over": "to our 18650: assumed",
+  "critical": "below -40 C (ceramic separator) or -30 C (plain) more dryness gains nothing",
+  "in_the_walk": {
+   "when": "evening stairs, a good pack at 30 % charge; the damp one has used the same ampere-hours and stands at 23 %",
+   "computed_by": "analysis/leg2/electric.py",
+   "counts": "the battery alone: what its voltage still lets the motor give, with windings held at 90 C. Not final as a figure for stairs: after an hour's walk the knee is limited by its copper's warmth and gives much less, damp cell or not",
+   "knee_gives_and_asks_Nm": {
+    "60": {
+     "good": {
+      "gives_Nm": 73.0,
+      "asks_Nm": 73.0,
+      "short_Nm": 0.0,
+      "peak_given_Nm": 73.0
+     },
+     "damp": {
+      "gives_Nm": 73.0,
+      "asks_Nm": 73.0,
+      "short_Nm": 0.0,
+      "peak_given_Nm": 73.0
+     },
+     "V_min": {
+      "good": 30.3,
+      "damp": 26.6
+     }
+    },
+    "70": {
+     "good": {
+      "gives_Nm": 85.1,
+      "asks_Nm": 85.1,
+      "short_Nm": 0.0,
+      "peak_given_Nm": 85.1
+     },
+     "damp": {
+      "gives_Nm": 85.1,
+      "asks_Nm": 85.1,
+      "short_Nm": 0.0,
+      "peak_given_Nm": 85.1
+     },
+     "V_min": {
+      "good": 29.3,
+      "damp": 25.0
+     }
+    },
+    "80": {
+     "good": {
+      "gives_Nm": 97.3,
+      "asks_Nm": 97.3,
+      "short_Nm": 0.0,
+      "peak_given_Nm": 97.3
+     },
+     "damp": {
+      "gives_Nm": 87.5,
+      "asks_Nm": 96.9,
+      "short_Nm": 9.3,
+      "peak_given_Nm": 93.2
+     },
+     "V_min": {
+      "good": 27.9,
+      "damp": 25.0
+     }
+    },
+    "100": {
+     "good": {
+      "gives_Nm": 110.1,
+      "asks_Nm": 121.6,
+      "short_Nm": 11.6,
+      "peak_given_Nm": 110.4
+     },
+     "damp": {
+      "gives_Nm": 87.5,
+      "asks_Nm": 121.1,
+      "short_Nm": 33.5,
+      "peak_given_Nm": 100.9
+     },
+     "V_min": {
+      "good": 25.0,
+      "damp": 25.0
+     }
+    }
+   }
+  }
+ },
+ "checks": [
+  "weight before and after filling shows whether the electrolyte is in",
+  "a formed cell whose voltage sinks on the shelf has a leak inside and is scrap"
+ ],
+ "considered": {
+  "cell": "Molicel P30B, 3.0 Ah, 30 A, 47 g, 18.6 x 65.2 mm, DC 17 milliohm",
+  "link": "https://www.molicel.com/wp-content/uploads/Product-Data-Sheet-of-INR-18650-P30B-80111-2.pdf",
+  "from_": "published",
+  "good": "ten of them hold 108 Wh instead of 94: about one part in eight more walking, and less heat inside",
+  "why_not": "Many airlines let a pack up to 100 Wh into the cabin without asking. Above that, up to 160 Wh, the airline must agree, and only two spares may come along. 94 Wh passes, 108 Wh does not.",
+  "why_link": "https://www.faa.gov/hazmat/packsafe/lithium-batteries",
+  "who_should_take_it": "somebody who never flies: it is the first thing to change",
+  "but": "its limit is 30 A, not 35: the pack's fuse, the current limit in the settings and the charger must be set to it. It is 0.2 mm longer, so the crush pads must be thinner"
+ }
+}

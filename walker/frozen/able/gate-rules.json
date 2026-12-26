@@ -1,0 +1,8 @@
+{
+ "written": "24 December 2026, before any held-out trip was run",
+ "hash": { "files": ["src/core.js", "src/index.js", "src/leg.js", "src/net.js", "src/gaitdata.js", "rig.mjs", "count.mjs"], "powered_too": ["src/legdata.js"], "and": "the numbers of the walking network of that body, from src/nets.js", "rule": "sha256, first 12 hex digits" },
+ "freeze": { "trips": 1000, "line": 0.9, "seeds": [9101, 9102, 9103, 9104, 9105, 9106], "how": "node freeze.mjs able. Each seed is used for one candidate and struck off, passed or not. Trips the guard in rig.mjs throws out count as lost and are printed with the reason. The first candidate at or over the line is frozen: frozen/able.json is committed, then the gate is run." },
+ "gate": { "seed": 7303, "trips": 40, "needs": 36, "beside_it": { "seed": 7311, "trips": 190 }, "speed_mps": { "able": 1.1, "powered": 0.8 }, "how": "node gate.mjs able, once, only for the frozen candidate. The number is reported whatever it is, with all sixths and the worst one." },
+ "if_it_fails": { "then": "the 40 are spent and the count stays in the README. A later try takes the next pair of seeds, in this order, and is called a second, third or fourth try", "next_seeds": [[8401, 8411], [8402, 8412], [8403, 8413]] },
+ "powered": "the powered leg is frozen and counted apart by the same rules, on the same people and trips; the outcomes of the sound body on them will be known by then"
+}

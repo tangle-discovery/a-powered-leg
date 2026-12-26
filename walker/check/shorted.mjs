@@ -1,0 +1,2 @@
+// torque of a drive's motor whose leads are joined, against its turning (rad/s of the motor): the same numbers as in src/core.js, copper taken as cold
+import { createCore } from '../src/core.js'; import { fill } from '../src/leg.js'; const C = createCore(), P = C.arrays.p, X = C.ix; fill(P, X, {}, 'powered'); export const shorted = w => 1.5 * P[X.P_KE] ** 2 / P[X.P_RES] * w / (1 + w * w * P[X.P_ELC]);

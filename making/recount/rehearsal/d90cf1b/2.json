@@ -1,0 +1,41 @@
+{
+ "solids_of": "d90cf1b",
+ "name": "The most the knee's motor can give and hold",
+ "unit": "Nm",
+ "give": {
+  "theirs": 134,
+  "low": 120,
+  "high": 142
+ },
+ "hold": {
+  "theirs": 165,
+  "low": 150,
+  "high": 178
+ },
+ "at": {
+  "theirs": 57.0,
+  "unit": "degrees of bend",
+  "within_1_percent": [
+   49.0,
+   65.0
+  ]
+ },
+ "lever_mm": 54.0,
+ "lever_at": {
+  "0": 33.9,
+  "20": 44.6,
+  "40": 51.8,
+  "60": 53.9,
+  "80": 49.2,
+  "100": 36.0,
+  "120": 14.3
+ },
+ "lead_mm": 4.0,
+ "push_give_N": 2474,
+ "push_hold_N": 3054,
+ "frictionless": 148.4,
+ "travel_mm": 91.7,
+ "copper_heat_at_peak_W": 260,
+ "would_worry_me_percent": 8,
+ "source": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+}

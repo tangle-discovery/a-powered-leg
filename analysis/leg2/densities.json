@@ -1,0 +1,373 @@
+{
+ "about": "g/cm3 for each material name in v2/kit.py. kind: published = the page in 'link' was opened on 24 December 2026 and prints this value or a range around it; assumed = our choice, reason given",
+ "al_milled": [
+  2.81,
+  "published",
+  "7075 aluminium",
+  "https://en.wikipedia.org/wiki/7075_aluminium_alloy"
+ ],
+ "al_black": [
+  2.81,
+  "published",
+  "7075 aluminium, anodised",
+  "https://en.wikipedia.org/wiki/7075_aluminium_alloy"
+ ],
+ "al_bead": [
+  2.7,
+  "published",
+  "6061 aluminium",
+  "https://en.wikipedia.org/wiki/6061_aluminium_alloy"
+ ],
+ "ti": [
+  4.43,
+  "published",
+  "Ti-6Al-4V, 4.429 to 4.512",
+  "https://en.wikipedia.org/wiki/Ti-6Al-4V"
+ ],
+ "steel": [
+  7.85,
+  "published",
+  "7.75 to 8.05",
+  "https://en.wikipedia.org/wiki/Steel"
+ ],
+ "steel_ground": [
+  7.85,
+  "published",
+  "7.75 to 8.05",
+  "https://en.wikipedia.org/wiki/Steel"
+ ],
+ "steel_black": [
+  7.85,
+  "published",
+  "7.75 to 8.05",
+  "https://en.wikipedia.org/wiki/Steel"
+ ],
+ "braid_steel": [
+  4.7,
+  "assumed",
+  "steel wires with 40 % air between them",
+  ""
+ ],
+ "laminations": [
+  7.65,
+  "published",
+  "3 % silicon steel",
+  "https://en.wikipedia.org/wiki/Electrical_steel"
+ ],
+ "magnet": [
+  7.5,
+  "published",
+  "neodymium, 7.3 to 7.7",
+  "https://en.wikipedia.org/wiki/Neodymium_magnet"
+ ],
+ "brass": [
+  8.6,
+  "published",
+  "",
+  "https://en.wikipedia.org/wiki/Density"
+ ],
+ "bronze": [
+  8.8,
+  "assumed",
+  "tin bronze, a little above brass",
+  ""
+ ],
+ "copper_bar": [
+  8.94,
+  "published",
+  "solid copper",
+  "https://en.wikipedia.org/wiki/Copper"
+ ],
+ "copper_wire": [
+  5.5,
+  "assumed",
+  "a wound bundle: 55 % copper, the rest varnish and air",
+  ""
+ ],
+ "nickel": [
+  8.9,
+  "published",
+  "",
+  "https://en.wikipedia.org/wiki/Nickel"
+ ],
+ "solder": [
+  7.3,
+  "published",
+  "taken as tin, 7.289",
+  "https://en.wikipedia.org/wiki/Tin"
+ ],
+ "pcb_gold": [
+  8.9,
+  "assumed",
+  "gold flash on copper or brass",
+  ""
+ ],
+ "carbon": [
+  1.55,
+  "assumed",
+  "laminate with 55 to 60 % fibre (fibre 1.8, resin 1.2)",
+  ""
+ ],
+ "paint_titan": [
+  1.55,
+  "assumed",
+  "painted laminate, reckoned as laminate with 55 to 60 % fibre (fibre 1.8, resin 1.2)",
+  ""
+ ],
+ "carbon_satin": [
+  1.55,
+  "assumed",
+  "as carbon",
+  ""
+ ],
+ "carbon_edge": [
+  1.55,
+  "assumed",
+  "as carbon",
+  ""
+ ],
+ "glass": [
+  1.21,
+  "published",
+  "polycarbonate, 1.20 to 1.22: the windows are clear plastic, not glass",
+  "https://en.wikipedia.org/wiki/Polycarbonate"
+ ],
+ "pcb": [
+  1.85,
+  "assumed",
+  "FR-4 at 1.80 (published) and its copper layers",
+  "https://en.wikipedia.org/wiki/FR-4"
+ ],
+ "chip": [
+  1.9,
+  "assumed",
+  "silica-filled epoxy package",
+  ""
+ ],
+ "ceramic": [
+  3.99,
+  "published",
+  "alumina",
+  "https://en.wikipedia.org/wiki/Aluminium_oxide"
+ ],
+ "plastic_black": [
+  1.21,
+  "published",
+  "polycarbonate",
+  "https://en.wikipedia.org/wiki/Polycarbonate"
+ ],
+ "plastic_white": [
+  1.15,
+  "published",
+  "nylon",
+  "https://en.wikipedia.org/wiki/Nylon"
+ ],
+ "nylon": [
+  1.35,
+  "assumed",
+  "nylon with a third of glass fibre; plain nylon is 1.15 (published)",
+  "https://en.wikipedia.org/wiki/Nylon"
+ ],
+ "braid_nylon": [
+  0.8,
+  "assumed",
+  "woven sleeve, 30 % air",
+  ""
+ ],
+ "rubber": [
+  1.1,
+  "assumed",
+  "EPDM can be 0.90 to over 2.0 (published)",
+  "https://en.wikipedia.org/wiki/EPDM_rubber"
+ ],
+ "rubber_orange": [
+  1.1,
+  "assumed",
+  "as rubber",
+  ""
+ ],
+ "silicone": [
+  1.1,
+  "published",
+  "0.95 to 1.20",
+  "https://en.wikipedia.org/wiki/Silicone_rubber"
+ ],
+ "foam": [
+  0.15,
+  "assumed",
+  "soft polyurethane foam",
+  ""
+ ],
+ "fabric": [
+  0.6,
+  "assumed",
+  "knitted textile with air",
+  ""
+ ],
+ "cell_wrap": [
+  1.38,
+  "published",
+  "PET",
+  "https://en.wikipedia.org/wiki/Polyethylene_terephthalate"
+ ],
+ "label": [
+  1.38,
+  "published",
+  "PET",
+  "https://en.wikipedia.org/wiki/Polyethylene_terephthalate"
+ ],
+ "heatshrink": [
+  1.38,
+  "published",
+  "PET",
+  "https://en.wikipedia.org/wiki/Polyethylene_terephthalate"
+ ],
+ "kapton": [
+  1.42,
+  "assumed",
+  "the usual figure for polyimide; no page opened that prints it",
+  ""
+ ],
+ "cable_black": [
+  3.0,
+  "assumed",
+  "insulated wire: a fifth copper, the rest silicone",
+  ""
+ ],
+ "cable_white": [3.0, "assumed", "as cable_black; also stands for the white plug housings, which are lighter plastic: kept heavy", ""],
+  "cable_red": [
+  3.0,
+  "assumed",
+  "as cable_black",
+  ""
+ ],
+ "cable_blue": [
+  3.0,
+  "assumed",
+  "as cable_black",
+  ""
+ ],
+ "cable_orange": [
+  3.0,
+  "assumed",
+  "as cable_black",
+  ""
+ ],
+ "ptfe": [
+  2.2,
+  "published",
+  "",
+  "https://en.wikipedia.org/wiki/Polytetrafluoroethylene"
+ ],
+ "spring_paint": [
+  1.2,
+  "assumed",
+  "",
+  ""
+ ],
+ "paint_orange": [
+  2.81,
+  "assumed",
+  "a painted aluminium part",
+  ""
+ ],
+ "led": [
+  1.9,
+  "assumed",
+  "as chip",
+  ""
+ ],
+ "grease": [
+  0.9,
+  "assumed",
+  "",
+  ""
+ ],
+ "al_titan": [
+  2.81,
+  "published",
+  "7075 aluminium, anodised titanium grey: the frame's alloy, as al_black",
+  "https://en.wikipedia.org/wiki/7075_aluminium_alloy"
+ ],
+ "silicone_dark": [
+  1.1,
+  "published",
+  "0.95 to 1.20",
+  "https://en.wikipedia.org/wiki/Silicone_rubber"
+ ],
+ "_emissivity": {
+  "about": "share of a black body's heat radiation near room temperature, for finishes that face the cooling air: [value, kind, note, link]. The colour of an anodised layer hardly matters in the infrared, its thickness does",
+  "al_black": [
+   0.8,
+   "assumed inside a published range",
+   "anodised 0.56 to 0.88; dyed black samples measured 0.91 to 0.93 at room temperature: NASA TN D-4116, https://ntrs.nasa.gov/citations/19670026400",
+   "https://en.wikipedia.org/wiki/Emissivity"
+  ],
+  "al_titan": [
+   0.77,
+   "assumed inside a published range",
+   "anodised 0.56 to 0.88; the same oxide as black, a thin layer would sit lower",
+   "https://en.wikipedia.org/wiki/Emissivity"
+  ],
+  "al_bead": [
+   0.2,
+   "assumed",
+   "blasted, not anodised: taken as the table's rough oxidised aluminium, 0.2; fresh metal is lower",
+   "https://en.wikipedia.org/wiki/Emissivity"
+  ],
+  "al_milled": [
+   0.1,
+   "assumed",
+   "between polished 0.04 and rough oxidised 0.2",
+   "https://en.wikipedia.org/wiki/Emissivity"
+  ],
+  "carbon": [
+   0.85,
+   "assumed",
+   "epoxy surface, like paint 0.9",
+   "https://en.wikipedia.org/wiki/Emissivity"
+  ],
+  "paint_titan": [
+   0.85,
+   "assumed",
+   "epoxy surface, like paint 0.9",
+   "https://en.wikipedia.org/wiki/Emissivity"
+  ],
+  "carbon_satin": [
+   0.85,
+   "assumed",
+   "as carbon",
+   "https://en.wikipedia.org/wiki/Emissivity"
+  ],
+  "carbon_edge": [
+   0.85,
+   "assumed",
+   "as carbon",
+   "https://en.wikipedia.org/wiki/Emissivity"
+  ],
+  "silicone": [
+   0.9,
+   "assumed",
+   "like paint 0.9",
+   "https://en.wikipedia.org/wiki/Emissivity"
+  ],
+  "silicone_dark": [
+   0.9,
+   "assumed",
+   "like paint 0.9",
+   "https://en.wikipedia.org/wiki/Emissivity"
+  ],
+  "plastic_black": [
+   0.9,
+   "assumed",
+   "like paint 0.9",
+   "https://en.wikipedia.org/wiki/Emissivity"
+  ],
+  "glass": [
+   0.95,
+   "published",
+   "smooth, uncoated",
+   "https://en.wikipedia.org/wiki/Emissivity"
+  ]
+ }
+}

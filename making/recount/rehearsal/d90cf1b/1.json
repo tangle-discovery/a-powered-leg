@@ -1,0 +1,232 @@
+{
+ "solids_of": "d90cf1b",
+ "name": "Weight of the leg",
+ "unit": "kg",
+ "without_socket": {
+  "theirs": 6.64,
+  "spread": 0.21
+ },
+ "with_socket": {
+  "theirs": 8.1,
+  "spread": 0.3
+ },
+ "sections_g": {
+  "adrive": [
+   460,
+   470,
+   481
+  ],
+  "ankle": [
+   849,
+   860,
+   866
+  ],
+  "battery": [
+   568,
+   591,
+   618
+  ],
+  "boards": [
+   180,
+   191,
+   206
+  ],
+  "covers": [
+   488,
+   508,
+   527
+  ],
+  "foot": [
+   551,
+   614,
+   723
+  ],
+  "frame": [
+   1068,
+   1077,
+   1084
+  ],
+  "kdrive": [
+   965,
+   989,
+   1009
+  ],
+  "knee": [
+   976,
+   986,
+   993
+  ],
+  "loom": [
+   69,
+   85,
+   100
+  ],
+  "socket": [
+   1360,
+   1450,
+   1580
+  ],
+  "spring": [
+   197,
+   200,
+   202
+  ]
+ },
+ "bought_whole": {
+  "motor adrive": {
+   "drawn_solids_would_weigh_g": 112,
+   "sheet_g": 135
+  },
+  "ten cells": {
+   "drawn_solids_would_weigh_g": 583,
+   "sheet_g": 470
+  },
+  "two drive boards": {
+   "drawn_solids_would_weigh_g": 22,
+   "sheet_g": 29.2
+  },
+  "motor kdrive": {
+   "drawn_solids_would_weigh_g": 112,
+   "sheet_g": 135
+  }
+ },
+ "kinds_of_stuff_g": {
+  "al7": [
+   759.1,
+   2133
+  ],
+  "steel": [
+   271.9,
+   2126
+  ],
+  "carbon": [
+   622.2,
+   964
+  ],
+  "silicone": [
+   542.1,
+   607
+  ],
+  "ti": [
+   99.8,
+   442
+  ],
+  "al6": [
+   65.3,
+   176
+  ],
+  "rubber": [
+   101.3,
+   117
+  ],
+  "pagf": [
+   75.2,
+   101
+  ],
+  "pa": [
+   76.0,
+   80
+  ],
+  "pc": [
+   64.0,
+   77
+  ],
+  "bronze": [
+   7.5,
+   66
+  ],
+  "fabric": [
+   73.4,
+   59
+  ],
+  "cable": [
+   13.5,
+   57
+  ],
+  "foam": [
+   466.2,
+   56
+  ],
+  "pcb": [
+   13.4,
+   28
+  ],
+  "brass": [
+   2.5,
+   22
+  ],
+  "epoxyfill": [
+   12.5,
+   20
+  ],
+  "plastic": [
+   15.4,
+   19
+  ],
+  "coil_wound": [
+   2.7,
+   16
+  ],
+  "copper": [
+   1.4,
+   12
+  ],
+  "magnet": [
+   1.6,
+   12
+  ],
+  "pufoam": [
+   46.8,
+   12
+  ],
+  "cap": [
+   6.5,
+   11
+  ],
+  "nickel": [
+   0.9,
+   8
+  ],
+  "friction": [
+   3.5,
+   7
+  ],
+  "glass": [
+   2.0,
+   5
+  ],
+  "fanmotor": [
+   0.8,
+   4
+  ],
+  "solder": [
+   0.4,
+   3
+  ],
+  "ptfe": [
+   1.4,
+   3
+  ],
+  "kapton": [
+   1.9,
+   3
+  ],
+  "chip": [
+   1.0,
+   2
+  ],
+  "lace": [
+   0.6,
+   2
+  ],
+  "ceramic": [
+   0.3,
+   1
+  ],
+  "label": [
+   0.3,
+   0
+  ]
+ },
+ "would_worry_me_percent": 5
+}

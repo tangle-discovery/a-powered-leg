@@ -1,0 +1,936 @@
+{
+ "about": "python analysis/leg2/ribbon_way.py [knee ankle]     can a new ribbon be drawn in with the old one while the frame stands? about 15 minutes; writes ribbon_way.json\nA stiff sleeve (8 long, 8.2 wide, 2.4 thick, the thickest that the service text allows: the ribbon's three lugs one behind the other) is set down at places along the way; at each place the best of several heights, tilts and side shifts counts. Straight ways for the\nkey to the screws and for the grease needle are tried too. Covers, battery and boards are off, the loom left out (its owner moves the ankle's wires). Both drives are built with their ribbon blocks in a copy, not in the folder.\nCoarse: single places, not a sweep; places are not joined to one path. What is not drawn yet stands in as a box with its owner's numbers (NEW ...). At the knee the right side frame is left out: its new rim, a box, is given |y| 35.6 free by its owner.",
+ "sleeve_mm": [
+  8,
+  8.2,
+  2.4
+ ],
+ "knee": {
+  "way": [
+   {
+    "place": "in x-60",
+    "free": 168,
+    "tried": 168,
+    "best": [
+     -60.0,
+     284.0,
+     0.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "in x-57",
+    "free": 168,
+    "tried": 168,
+    "best": [
+     -57.0,
+     284.0,
+     0.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "in x-54",
+    "free": 168,
+    "tried": 168,
+    "best": [
+     -54.0,
+     284.0,
+     0.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "in x-51",
+    "free": 168,
+    "tried": 168,
+    "best": [
+     -51.0,
+     284.0,
+     0.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "in x-48",
+    "free": 168,
+    "tried": 168,
+    "best": [
+     -48.0,
+     284.0,
+     0.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "in x-45",
+    "free": 168,
+    "tried": 168,
+    "best": [
+     -45.0,
+     284.0,
+     0.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "in x-42",
+    "free": 166,
+    "tried": 168,
+    "best": [
+     -42.0,
+     284.0,
+     0.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "in x-39",
+    "free": 50,
+    "tried": 168,
+    "best": [
+     -39.0,
+     292.0,
+     0.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "in x-36",
+    "free": 30,
+    "tried": 168,
+    "best": [
+     -36.0,
+     292.5,
+     0.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "in x-33",
+    "free": 28,
+    "tried": 168,
+    "best": [
+     -33.0,
+     292.5,
+     0.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 262 degrees",
+    "free": 2,
+    "tried": 18,
+    "best": [
+     -32.2,
+     292.7,
+     352.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 268 degrees",
+    "free": 2,
+    "tried": 18,
+    "best": [
+     -30.5,
+     292.5,
+     358.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 274 degrees",
+    "free": 2,
+    "tried": 18,
+    "best": [
+     -28.9,
+     292.5,
+     364.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 280 degrees",
+    "free": 8,
+    "tried": 18,
+    "best": [
+     -27.3,
+     292.7,
+     370.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 286 degrees",
+    "free": 8,
+    "tried": 18,
+    "best": [
+     -25.7,
+     293.1,
+     376.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 292 degrees",
+    "free": 10,
+    "tried": 18,
+    "best": [
+     -24.2,
+     293.6,
+     382.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 298 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -22.7,
+     294.3,
+     388.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 304 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -21.3,
+     295.1,
+     394.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 310 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -20.0,
+     296.1,
+     400.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 316 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -18.9,
+     297.2,
+     406.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 322 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -17.8,
+     298.5,
+     412.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 328 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -16.9,
+     299.8,
+     418.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 334 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -16.1,
+     301.2,
+     424.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 340 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -15.4,
+     302.7,
+     430.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 346 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -15.0,
+     304.3,
+     436.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 352 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -14.7,
+     305.8,
+     442.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 358 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -14.5,
+     307.5,
+     448.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 4 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -14.5,
+     309.1,
+     454.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 10 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -14.7,
+     310.7,
+     460.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 16 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -15.1,
+     312.3,
+     466.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 22 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -15.6,
+     313.8,
+     472.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 28 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -16.3,
+     315.3,
+     478.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 34 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -17.1,
+     316.7,
+     484.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 40 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -18.1,
+     318.0,
+     490.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 46 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -19.2,
+     319.1,
+     496.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 52 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -20.5,
+     320.2,
+     502.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 58 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -21.8,
+     321.1,
+     508.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 64 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -23.2,
+     321.9,
+     514.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 70 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -24.7,
+     322.6,
+     520.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 76 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -26.3,
+     323.0,
+     526.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 82 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -27.8,
+     323.3,
+     532.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "ring 88 degrees",
+    "free": 18,
+    "tried": 18,
+    "best": [
+     -29.5,
+     323.5,
+     538.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "out x-30",
+    "free": 26,
+    "tried": 36,
+    "best": [
+     -30.0,
+     321.5,
+     0.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "out x-33",
+    "free": 26,
+    "tried": 36,
+    "best": [
+     -33.0,
+     321.5,
+     0.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "out x-36",
+    "free": 26,
+    "tried": 36,
+    "best": [
+     -36.0,
+     321.5,
+     0.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "out x-39",
+    "free": 30,
+    "tried": 36,
+    "best": [
+     -39.0,
+     320.5,
+     0.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "out x-42",
+    "free": 36,
+    "tried": 36,
+    "best": [
+     -42.0,
+     319.0,
+     0.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "out x-45",
+    "free": 36,
+    "tried": 36,
+    "best": [
+     -45.0,
+     319.0,
+     0.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "out x-48",
+    "free": 36,
+    "tried": 36,
+    "best": [
+     -48.0,
+     319.0,
+     0.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "out x-51",
+    "free": 36,
+    "tried": 36,
+    "best": [
+     -51.0,
+     319.0,
+     0.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "out x-54",
+    "free": 36,
+    "tried": 36,
+    "best": [
+     -54.0,
+     319.0,
+     0.0,
+     31.4
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "out x-57",
+    "free": 36,
+    "tried": 36,
+    "best": [
+     -57.0,
+     319.0,
+     0.0,
+     31.4
+    ],
+    "in_the_way": {}
+   }
+  ],
+  "straight": {
+   "key |y| 29.4 z 279.2": {},
+   "key |y| 29.4 z 274.6": {},
+   "key |y| 29.4 z 269.0": {},
+   "key |y| 33.8 z 284.6": {},
+   "needle to the nut, neck's hole": {},
+   "needle to the bearings": {}
+  }
+ },
+ "ankle": {
+  "way": [
+   {
+    "place": "x30",
+    "free": 168,
+    "tried": 168,
+    "best": [
+     30.0,
+     178.0,
+     0.0,
+     20.3
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "x26",
+    "free": 168,
+    "tried": 168,
+    "best": [
+     26.0,
+     178.0,
+     0.0,
+     20.3
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "x22",
+    "free": 142,
+    "tried": 168,
+    "best": [
+     22.0,
+     178.0,
+     0.0,
+     20.3
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "x18",
+    "free": 65,
+    "tried": 168,
+    "best": [
+     18.0,
+     184.0,
+     0.0,
+     18.3
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "x14",
+    "free": 61,
+    "tried": 168,
+    "best": [
+     14.0,
+     184.0,
+     0.0,
+     18.3
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "x10",
+    "free": 77,
+    "tried": 168,
+    "best": [
+     10.0,
+     191.0,
+     15.0,
+     20.3
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "x6",
+    "free": 100,
+    "tried": 168,
+    "best": [
+     6.0,
+     185.0,
+     0.0,
+     20.3
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "x2",
+    "free": 100,
+    "tried": 168,
+    "best": [
+     2.0,
+     185.0,
+     0.0,
+     20.3
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "x-2",
+    "free": 96,
+    "tried": 168,
+    "best": [
+     -2.0,
+     185.0,
+     0.0,
+     20.3
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "x-6",
+    "free": 82,
+    "tried": 168,
+    "best": [
+     -6.0,
+     185.0,
+     0.0,
+     20.3
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "x-10",
+    "free": 63,
+    "tried": 168,
+    "best": [
+     -10.0,
+     185.0,
+     0.0,
+     20.3
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "x-14",
+    "free": 29,
+    "tried": 168,
+    "best": [
+     -14.0,
+     178.0,
+     0.0,
+     20.3
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "x-18",
+    "free": 27,
+    "tried": 168,
+    "best": [
+     -18.0,
+     178.0,
+     0.0,
+     20.3
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "x-22",
+    "free": 84,
+    "tried": 168,
+    "best": [
+     -22.0,
+     178.0,
+     0.0,
+     20.3
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "x-26",
+    "free": 70,
+    "tried": 168,
+    "best": [
+     -26.0,
+     178.0,
+     0.0,
+     20.3
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "x-30",
+    "free": 11,
+    "tried": 168,
+    "best": [
+     -30.0,
+     186.0,
+     0.0,
+     20.3
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "x-34",
+    "free": 0,
+    "tried": 168,
+    "best": [
+     -34.0,
+     191.0,
+     -15.0,
+     19.3
+    ],
+    "in_the_way": {
+     "frame/frame_right": 0.11
+    }
+   },
+   {
+    "place": "x-38",
+    "free": 41,
+    "tried": 168,
+    "best": [
+     -38.0,
+     185.0,
+     0.0,
+     18.3
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "x-42",
+    "free": 26,
+    "tried": 168,
+    "best": [
+     -42.0,
+     178.0,
+     0.0,
+     18.3
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "x-46",
+    "free": 28,
+    "tried": 168,
+    "best": [
+     -46.0,
+     191.0,
+     15.0,
+     20.3
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "x-50",
+    "free": 142,
+    "tried": 168,
+    "best": [
+     -50.0,
+     178.0,
+     0.0,
+     20.3
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "x-54",
+    "free": 168,
+    "tried": 168,
+    "best": [
+     -54.0,
+     178.0,
+     0.0,
+     20.3
+    ],
+    "in_the_way": {}
+   },
+   {
+    "place": "x-58",
+    "free": 168,
+    "tried": 168,
+    "best": [
+     -58.0,
+     178.0,
+     0.0,
+     20.3
+    ],
+    "in_the_way": {}
+   }
+  ],
+  "straight": {
+   "key |y| 23.4 z 204.6": {},
+   "key |y| 23.4 z 209.2": {},
+   "key |y| 23.4 z 214.8": {},
+   "key |y| 23.4 z 199.4": {
+    "frame/frame_right": 0.94
+   },
+   "needle to the nut": {},
+   "needle to the bearings": {}
+  }
+ }
+}

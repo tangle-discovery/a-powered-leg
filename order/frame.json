@@ -1,0 +1,1845 @@
+{
+ "kinds": {
+  "frame_left": {
+   "does": "carries the wearer from knee to ankle together with its twin on the right, holds the bearings, both drives and the battery",
+   "without": "the leg folds at the first step",
+   "made": [
+    "plate of 7075-T7351 aluminium, 60 thick, sawn 480 x 110",
+    "left a day after sawing, then faced on both sides so that the stress in the plate shows before the part is cut",
+    "five-axis mill, inside first: pockets 3 deep, every inner corner left by a ball cutter of radius 2, pads and lands thicker than the wall and running out softly (v2/sideframe.py is the map the cutter follows)",
+    "turned over onto a vacuum block of the inside shape: outside outline, windows with one rib each, the ledge behind the rear edge",
+    "holes drilled, threads cut, all edges rounded 0.4",
+    "shot peened all over with fine ceramic beads, full coverage; intensity set on an almen strip, a strip peened beside every pair (intensity assumed, no figure from a sheet); threads, bearing seats and the bores for pins plugged or left with metal on",
+    "laid on the surface plate after peening: flat within 0.1, otherwise peened again on the hollow side",
+    "thin sulphuric anodising, clear, at most 0.008 thick, sealed: aluminium grey, not titanium. No published fatigue figure for just this thin layer was found; peening before it is there because hard layers alone cost strength (275 bare, 180 hard anodised, 300 to 400 peened first, MPa)",
+    "after the layer: both bearing seats, the four seats of the drives' ball rings, the ring round each joint and the engraving cut last, in one setting, so that they stay in line",
+    "both frames clamped on one bar: arch pockets, bar windows and all dowel holes of the rear wall reamed as one matched set and numbered",
+    "inspection: seats with an air gauge to 0.005, distance knee to ankle axis on a coordinate measuring machine, dye test for cracks round seats and windows, the peened strip kept with the pair"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "wall, ribs and screws checked in analysis/leg2/frame.py; the outline is the leg's own (v2/layout.py)",
+    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9945567/"
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "frame_right": {
+   "does": "carries the wearer from knee to ankle together with its twin on the left, holds the bearings, both drives and both angle sensors",
+   "without": "the leg folds at the first step",
+   "made": [
+    "plate of 7075-T7351 aluminium, 60 thick, sawn 480 x 110",
+    "left a day after sawing, then faced on both sides so that the stress in the plate shows before the part is cut",
+    "five-axis mill, inside first: pockets 3 deep, every inner corner left by a ball cutter of radius 2, pads and lands thicker than the wall and running out softly (v2/sideframe.py is the map the cutter follows)",
+    "turned over onto a vacuum block of the inside shape: outside outline, windows with one rib each, the ledge behind the rear edge",
+    "holes drilled, threads cut, all edges rounded 0.4",
+    "shot peened all over with fine ceramic beads, full coverage; intensity set on an almen strip, a strip peened beside every pair (intensity assumed, no figure from a sheet); threads, bearing seats and the bores for pins plugged or left with metal on",
+    "laid on the surface plate after peening: flat within 0.1, otherwise peened again on the hollow side",
+    "thin sulphuric anodising, clear, at most 0.008 thick, sealed: aluminium grey, not titanium. No published fatigue figure for just this thin layer was found; peening before it is there because hard layers alone cost strength (275 bare, 180 hard anodised, 300 to 400 peened first, MPa)",
+    "after the layer: both bearing seats, the four seats of the drives' ball rings, the ring round each joint and the engraving cut last, in one setting, so that they stay in line",
+    "both frames clamped on one bar: arch pockets, bar windows and all dowel holes of the rear wall reamed as one matched set and numbered",
+    "inspection: seats with an air gauge to 0.005, distance knee to ankle axis on a coordinate measuring machine, dye test for cracks round seats and windows, the peened strip kept with the pair"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "wall, ribs and screws checked in analysis/leg2/frame.py; the outline is the leg's own (v2/layout.py)",
+    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9945567/"
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "shelf_top": {
+   "does": "ties the frames above the battery, guides its top rails and holds the two keepers its latches catch behind",
+   "without": "the pack rattles, tips forward at a heel strike and the plug at its foot lets go: the leg switches off",
+   "made": [
+    "block of 7075-T7351 aluminium, 90 x 45 x 20",
+    "milled from two sides on a three-axis machine: outer curve and pockets first, then the inner curve; the finishing cuts run across the leg and leave fine steps in that direction (drawn as smooth faces)",
+    "threads cut at right angles to the end faces in a tilting vice",
+    "edges broken 0.3",
+    "shot peened all over with fine ceramic beads, full coverage; intensity set on an almen strip, a strip peened beside every pair (intensity assumed, no figure from a sheet); threads, bearing seats and the bores for pins plugged or left with metal on",
+    "laid on the surface plate after peening: flat within 0.1, otherwise peened again on the hollow side",
+    "black anodised, thin, threads plugged",
+    "inspection: gap over the rails 0.25, threads with a go and no-go plug"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "ring_mid": {
+   "does": "ties the frames in the middle in front of the knee drive and carries the battery's foot in two grooves",
+   "without": "the pack hangs on its latches alone and the frames twist against each other",
+   "made": [
+    "block of 7075-T7351 aluminium, 90 x 45 x 22",
+    "milled from two sides on a three-axis machine: outer curve and pockets first, then the inner curve; the finishing cuts run across the leg and leave fine steps in that direction (drawn as smooth faces)",
+    "threads cut at right angles to the end faces in a tilting vice",
+    "edges broken 0.3",
+    "shot peened all over with fine ceramic beads, full coverage; intensity set on an almen strip, a strip peened beside every pair (intensity assumed, no figure from a sheet); threads, bearing seats and the bores for pins plugged or left with metal on",
+    "laid on the surface plate after peening: flat within 0.1, otherwise peened again on the hollow side",
+    "black anodised, thin, threads plugged",
+    "inspection: grooves with a 4.2 block, threads with a go and no-go plug"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "rear_wall": {
+   "does": "closes the box between the two side frames behind the drives, so that the leg does not twist and the drives' pins stay in line; six slots let the cooling air through, two small holes a grease needle",
+   "without": "walked on without it, the leg twists several times as far at every step, the frames' lower blades are overloaded and the ball rings of the drives stand askew: change the rings, look for cracks at the frames",
+   "made": [
+    "sheet of 7075-T7351 aluminium, 40 thick, sawn 260 x 90",
+    "milled in two settings to 2 thick, the flange stepped out by 1.6; a dent of 27 by 32 for the knee drive left 1.2 thick",
+    "slots and holes milled, edges rounded 0.3",
+    "shot peened all over with fine ceramic beads, full coverage; intensity set on an almen strip, a strip peened beside every pair (intensity assumed, no figure from a sheet); threads, bearing seats and the bores for pins plugged or left with metal on",
+    "laid on the surface plate after peening: flat within 0.1, otherwise peened again on the hollow side",
+    "outer face left bright under a clear, thin conversion layer: bright metal passes less heat on to the calf shell",
+    "dowel holes reamed together with the two side frames, same number on all three",
+    "inspection: on the two frames of its set it lies without rocking, light gap under 0.05"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "wall, ribs and screws checked in analysis/leg2/frame.py; the outline is the leg's own (v2/layout.py)",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "wall_screw": {
+   "does": "clamps the rear wall to the ledges of the side frames",
+   "without": "the wall chatters on its dowels, then the holes wear",
+   "made": [
+    "bought",
+    "cold headed from alloy steel wire",
+    "socket punched",
+    "thread rolled",
+    "hardened to class 10.9",
+    "blackened",
+    "the maker gauges the thread and pulls samples until they break",
+    "here: thread run by hand into its hole once, dry, before the glue goes on"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "wall_dowel": {
+   "does": "carries the shear between rear wall and side frame; stands 0.8 proud under the calf shell, so that pliers can draw it",
+   "without": "the wall slides by the play of its screws at each step",
+   "made": [
+    "bought",
+    "ground from hardened steel rod to 3 m6",
+    "ends chamfered",
+    "sorted by diameter"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "bar_shoe_inside_left": {
+   "does": "steel under which the ankle's cross bar presses upwards when a drive fails or the toes meet a stop; its lip keeps it from sliding out",
+   "without": "the bar's edge digs into the aluminium window; a crack starts there",
+   "made": [
+    "bar of hardened tool steel, 16 x 6",
+    "milled after a gauge of the window",
+    "bearing face ground, edges rounded 0.3",
+    "zinc-nickel plated except the bearing face",
+    "bonded into the window with structural adhesive, the bar with a wax film as the gauge",
+    "inspection: feeler 0.05 between bar and both shoes"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "pressure and place of the bar: the ankle's owner, analysis/leg2",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "bar_shoe_inside_right": {
+   "does": "as on the left",
+   "without": "as on the left",
+   "made": [
+    "bar of hardened tool steel, 16 x 6",
+    "milled after a gauge of the window",
+    "bearing face ground, edges rounded 0.3",
+    "zinc-nickel plated except the bearing face",
+    "bonded into the window with structural adhesive, the bar with a wax film as the gauge",
+    "inspection: feeler 0.05 between bar and both shoes"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "bar_shoe_outside_left": {
+   "does": "the outer half of the same shoe",
+   "without": "the outer edge of the window is bare aluminium: the bar digs in there",
+   "made": [
+    "bar of hardened tool steel, 16 x 6",
+    "milled after a gauge of the window",
+    "bearing face ground, edges rounded 0.3",
+    "zinc-nickel plated except the bearing face",
+    "bonded into the window with structural adhesive, the bar with a wax film as the gauge",
+    "inspection: feeler 0.05 between bar and both shoes"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "bar_shoe_outside_right": {
+   "does": "as on the left",
+   "without": "as on the left",
+   "made": [
+    "bar of hardened tool steel, 16 x 6",
+    "milled after a gauge of the window",
+    "bearing face ground, edges rounded 0.3",
+    "zinc-nickel plated except the bearing face",
+    "bonded into the window with structural adhesive, the bar with a wax film as the gauge",
+    "inspection: feeler 0.05 between bar and both shoes"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "arch_screw_m5": {
+   "does": "clamps the feet of the knee arch into their pockets; the push itself goes into the pocket's walls",
+   "without": "the foot opens at every step and hammers its pocket",
+   "made": [
+    "bought",
+    "cold headed from alloy steel wire",
+    "socket punched",
+    "thread rolled",
+    "hardened to class 10.9",
+    "blackened",
+    "the maker gauges the thread and pulls samples until they break",
+    "here: the bought screw's head, 9.4 across or more, is turned down to 8.5 for the drawn hole, the bare rim oiled",
+    "here: thread run by hand into its hole once, dry, before the glue goes on"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "forces per foot in analysis/leg2/frame_seats.py",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "arch_screw_m4": {
+   "does": "the second screw of each foot of the knee arch: keeps the foot from tipping about the first",
+   "without": "the foot rocks about one screw, the pocket's walls are hammered at every step and the knee's stop gets play",
+   "made": [
+    "bought",
+    "cold headed from alloy steel wire",
+    "socket punched",
+    "thread rolled",
+    "hardened to class 10.9",
+    "blackened",
+    "the maker gauges the thread and pulls samples until they break",
+    "here: the bought screw's head, 7.5 across or more, is turned down to 7.0 for the drawn hole, the bare rim oiled",
+    "here: thread run by hand into its hole once, dry, before the glue goes on"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "forces per foot in analysis/leg2/frame_seats.py",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "arch_dowel": {
+   "does": "puts the knee arch in the same place every time and helps the pocket's walls",
+   "without": "after a service the knee's stop no longer meets both sides at once",
+   "made": [
+    "bought",
+    "ground from hardened steel rod to 5 m6",
+    "ends chamfered",
+    "sorted by diameter"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "bridge_rear": {
+   "does": "ties the frames low, behind the neck of the ankle drive",
+   "without": "the ears at the ankle twist, the seals and needle bearings run skew",
+   "made": [
+    "block of 7075-T7351 aluminium, 70 x 35 x 22",
+    "milled from two sides on a three-axis machine: outer curve and pockets first, then the inner curve; the finishing cuts run across the leg and leave fine steps in that direction (drawn as smooth faces)",
+    "threads cut at right angles to the end faces in a tilting vice",
+    "edges broken 0.3",
+    "shot peened all over with fine ceramic beads, full coverage; intensity set on an almen strip, a strip peened beside every pair (intensity assumed, no figure from a sheet); threads, bearing seats and the bores for pins plugged or left with metal on",
+    "laid on the surface plate after peening: flat within 0.1, otherwise peened again on the hollow side",
+    "black anodised, thin, threads plugged",
+    "inspection: width over the end faces 0.05, threads with a go and no-go plug"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "wall, ribs and screws checked in analysis/leg2/frame.py; the outline is the leg's own (v2/layout.py)",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "knee_cap_left": {
+   "does": "closes the knee bearing seat on the left, keeps the bearing in and carries the seal",
+   "without": "the bearing walks out of its seat sideways and the knee tilts",
+   "made": [
+    "bar of 6082-T6 aluminium, 50 round",
+    "turned: pocket, bore, domed face, thread M45 x 1 cut with a single point, a groove at its end for the tool to run out, its first turn blunted",
+    "four spanner holes and twelve notches milled on a dividing head",
+    "black anodised",
+    "inspection: depth to the bearing with a depth micrometer; the shim is chosen from it"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "knee_cap_right": {
+   "does": "closes the knee bearing seat on the right, keeps the bearing in and carries the seal",
+   "without": "as on the left",
+   "made": [
+    "bar of 6082-T6 aluminium, 50 round",
+    "turned: pocket, bore, domed face, thread M45 x 1 cut with a single point, a groove at its end for the tool to run out, its first turn blunted",
+    "four spanner holes and twelve notches milled on a dividing head",
+    "black anodised",
+    "inspection: depth to the bearing with a depth micrometer; the shim is chosen from it"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "lock_screw_m3": {
+   "does": "its head stands in one of twelve notches in the ring nut's rim, so the nut cannot turn back",
+   "without": "the seal's drag and the creeping bearing turn the nut a little at every step; after weeks the bearing knocks and the leg gets side play",
+   "made": [
+    "bought",
+    "cold headed from alloy steel wire",
+    "socket punched",
+    "thread rolled",
+    "hardened to class 10.9",
+    "blackened",
+    "the maker gauges the thread and pulls samples until they break",
+    "here: thread run by hand into its hole once, dry, before the glue goes on"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "holds 2.5 Nm at radius 22 without friction: 114 N across the screw, a hand sum; the 2.5 Nm are assumed by the knee's owner",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "knee_shim": {
+   "does": "takes up what is left between bearing and cap",
+   "without": "the bearing can shift by the sum of the tolerances: a click at each step",
+   "made": [
+    "bought",
+    "steel foil 0.2",
+    "etched to shape",
+    "thickness certified by the mill",
+    "chosen at assembly from the measured depth"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "knee_seal": {
+   "does": "keeps rain and dust out of the knee bearing",
+   "without": "the bearing rusts in the first wet winter",
+   "made": [
+    "bought",
+    "nitrile rubber pressed in a hot mould on its shell",
+    "lip trimmed",
+    "the maker runs samples on a shaft in slurry"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "knee_seal_edge": {
+   "does": "the visible steel edge that keeps the lip round",
+   "without": "the lip folds under when mud is wiped off",
+   "made": [
+    "bought",
+    "deep drawn from steel strip",
+    "trimmed",
+    "plated",
+    "roundness checked with a ring gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "knee_trunnion_cap_left": {
+   "does": "covers the end of the knee drive's pin, keeps dirt out and stands behind the pressed ball ring",
+   "without": "grit works into the dry ball ring and the ring can walk out of its seat; the drive gets play",
+   "made": [
+    "bar of 6082-T6, 20 round",
+    "turned, three-axis milled on the outside",
+    "black anodised",
+    "inspection: a ring gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "knee_trunnion_cap_right": {
+   "does": "covers the end of the knee drive's pin, keeps dirt out and stands behind the pressed ball ring",
+   "without": "as on the left",
+   "made": [
+    "bar of 6082-T6, 20 round",
+    "turned, three-axis milled on the outside",
+    "black anodised",
+    "inspection: a ring gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "ankle_trunnion_cap_left": {
+   "does": "covers the end of the ankle drive's pin, keeps dirt out and stands behind the pressed ball ring",
+   "without": "grit works into the dry ball ring and the ring can walk out of its seat; the push-off gets a knock",
+   "made": [
+    "bar of 6082-T6, 16 round",
+    "turned, three-axis milled on the outside",
+    "black anodised",
+    "inspection: a ring gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "ankle_trunnion_cap_right": {
+   "does": "covers the end of the ankle drive's pin, keeps dirt out and stands behind the pressed ball ring",
+   "without": "as on the left",
+   "made": [
+    "bar of 6082-T6, 16 round",
+    "turned, three-axis milled on the outside",
+    "black anodised",
+    "inspection: a ring gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "made"
+   }
+  },
+  "knee_trunnion_oring": {
+   "does": "holds the cover of the knee drive's pin and keeps water out",
+   "without": "the cover falls out on the road",
+   "made": [
+    "bought",
+    "nitrile rubber pressed in a hot mould",
+    "flash frozen and tumbled off",
+    "the maker measures the cord on samples"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "ankle_trunnion_oring": {
+   "does": "holds the cover of the ankle drive's pin and keeps water out",
+   "without": "the cover falls out on the road",
+   "made": [
+    "bought",
+    "nitrile rubber pressed in a hot mould",
+    "flash frozen and tumbled off",
+    "the maker measures the cord on samples"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "clip_insert": {
+   "does": "steel thread for a cable clip in the soft frame",
+   "without": "after the third service the clip's screw turns without holding, a cable reaches the ball screw",
+   "made": [
+    "bought",
+    "rolled from stainless wire or turned",
+    "thread gauged by the maker",
+    "the maker checks samples of each batch",
+    "screwed in with a drop of thread lock"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "member_screw_m4": {
+   "does": "clamps the feet of shelf and middle member to the frames",
+   "without": "the member rattles, then falls against a drive",
+   "made": [
+    "bought",
+    "cold headed from alloy steel wire",
+    "socket punched",
+    "thread rolled",
+    "hardened to class 10.9",
+    "blackened",
+    "the maker gauges the thread and pulls samples until they break",
+    "here: the bought screw's head, 7.5 across or more, is turned down to 7.0 for the drawn hole, the bare rim oiled",
+    "here: thread run by hand into its hole once, dry, before the glue goes on"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "force per screw in analysis/leg2/frame.py",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "member_screw_m4_rear": {
+   "does": "draws the frames shut on the rear bridge's flat feet and holds it",
+   "without": "the ears at the ankle twist",
+   "made": [
+    "bought",
+    "cold headed from alloy steel wire",
+    "socket punched",
+    "thread rolled",
+    "hardened to class 10.9",
+    "blackened",
+    "the maker gauges the thread and pulls samples until they break",
+    "here: the bought screw's head, 7.5 across or more, is turned down to 7.0 for the drawn hole, the bare rim oiled",
+    "here: thread run by hand into its hole once, dry, before the glue goes on"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "force per screw in analysis/leg2/frame.py",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "bridge_screw_m5": {
+   "does": "clamps the frames to the ankle's stop bridge; the push itself goes into the cross bar",
+   "without": "the bridge shifts under its bar and the ankle's front stop knocks",
+   "made": [
+    "bought",
+    "cold headed from alloy steel wire",
+    "socket punched",
+    "thread rolled",
+    "hardened to class 10.9",
+    "blackened",
+    "the maker gauges the thread and pulls samples until they break",
+    "here: the bought screw's head, 9.4 across or more, is turned down to 8.5 for the drawn hole, the bare rim oiled",
+    "here: thread run by hand into its hole once, dry, before the glue goes on"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "force per screw in analysis/leg2/frame.py",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "member_dowel": {
+   "does": "puts a cross member with only one screw a side always back in the same place, and keeps it from turning",
+   "without": "after a service the battery's rails no longer line up",
+   "made": [
+    "bought",
+    "ground from hardened steel rod to 3 m6",
+    "ends chamfered",
+    "sorted by diameter"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "supply": {
+    "as": "bought"
+   }
+  }
+ },
+ "steps": [
+  {
+   "id": "frame.100",
+   "bench": "frame right",
+   "add": [
+    "frame/frame_right"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "flat on a felt cradle, inside face up",
+   "torque_Nm": null,
+   "why": "everything else on this bench is carried by it",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "frame.102",
+   "bench": "frame right",
+   "add": [
+    "frame/bar_shoe_inside_right"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "two fingers, adhesive on five faces",
+   "torque_Nm": null,
+   "why": "the bar's seat is bonded before anything stands in the way",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "frame.103",
+   "bench": "frame right",
+   "add": [
+    "frame/bar_shoe_outside_right"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "from outside, the waxed gauge holds both halves against the window's roof until the adhesive is hard",
+   "torque_Nm": null,
+   "why": "closes the seat from the other side",
+   "source": "a workshop could",
+   "along": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "frame.105",
+   "bench": "frame right",
+   "add": [
+    "bench:knee trunnion ring right",
+    "bench:ankle trunnion ring right"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "a drop of retaining compound in the seat, thumb starts the ring, an arbor press with a sleeve on the OUTER ring finishes it, against the shoulder",
+   "torque_Nm": null,
+   "why": "pressed in before anything else can be hit by chips; no grease, the rings run dry",
+   "source": "a workshop could",
+   "along": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "frame.110",
+   "bench": "frame right",
+   "add": [
+    "frame/clip_insert[0:5]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "insert on its driver",
+   "torque_Nm": null,
+   "why": "the clips follow at once and the holes are still in sight",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "frame.116",
+   "bench": "frame right",
+   "add": [
+    "frame/arch_dowel[2:4]"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, then a light tap with a brass drift",
+   "torque_Nm": null,
+   "why": "the arch slides over them; blind holes, so they go in from inside",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "frame.115",
+   "bench": "frame right",
+   "add": [
+    "frame/member_dowel[2:4]"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, then a light tap with a brass drift",
+   "torque_Nm": null,
+   "why": "members slide over them; they cannot be put in later, their holes are blind",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "frame.200",
+   "bench": "frame left",
+   "add": [
+    "frame/frame_left"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "flat on a felt cradle, inside face up",
+   "torque_Nm": null,
+   "why": "everything else on this bench is carried by it",
+   "source": "a workshop could",
+   "along": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "frame.202",
+   "bench": "frame left",
+   "add": [
+    "frame/bar_shoe_inside_left"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "two fingers, adhesive on five faces",
+   "torque_Nm": null,
+   "why": "the bar's seat is bonded before anything stands in the way",
+   "source": "a workshop could",
+   "along": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "frame.203",
+   "bench": "frame left",
+   "add": [
+    "frame/bar_shoe_outside_left"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "from outside, the waxed gauge holds both halves against the window's roof until the adhesive is hard",
+   "torque_Nm": null,
+   "why": "closes the seat from the other side",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "frame.205",
+   "bench": "frame left",
+   "add": [
+    "bench:knee trunnion ring left",
+    "bench:ankle trunnion ring left"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "a drop of retaining compound in the seat, thumb starts the ring, an arbor press with a sleeve on the OUTER ring finishes it, against the shoulder",
+   "torque_Nm": null,
+   "why": "pressed in before anything else can be hit by chips; no grease, the rings run dry",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "frame.210",
+   "bench": "frame left",
+   "add": [
+    "frame/clip_insert[5:7]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "insert on its driver",
+   "torque_Nm": null,
+   "why": "the clips follow at once and the holes are still in sight",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "frame.216",
+   "bench": "frame left",
+   "add": [
+    "frame/arch_dowel[0:2]"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, then a light tap with a brass drift",
+   "torque_Nm": null,
+   "why": "the arch slides over them; blind holes, so they go in from inside",
+   "source": "a workshop could",
+   "along": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "frame.215",
+   "bench": "frame left",
+   "add": [
+    "frame/member_dowel[0:2]"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, then a light tap with a brass drift",
+   "torque_Nm": null,
+   "why": "members slide over them; they cannot be put in later, their holes are blind",
+   "source": "a workshop could",
+   "along": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "frame.290",
+   "bench": "leg",
+   "add": [
+    "bench:right frame fitted"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "laid flat, inside face up, on the leg bench",
+   "torque_Nm": null,
+   "why": "everything between the frames comes down onto it",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "frame.298",
+   "bench": "leg",
+   "add": [
+    "frame/arch_screw_m5[1]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from below, through the frame's outside",
+   "torque_Nm": 5.5,
+   "why": "follows knee.305, which lays the arch on its two dowels with the stop bar already on it",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 3.2, flush head M5",
+    "d": 3.8,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "frame.298b",
+   "bench": "leg",
+   "add": [
+    "frame/arch_screw_m4[1]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from below, through the frame's outside",
+   "torque_Nm": 2.9,
+   "why": "the second screw of the right foot",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 2.4, flush head M4",
+    "d": 2.9,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "frame.134",
+   "bench": "frame right",
+   "add": [
+    "frame/shelf_top"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "held at the front rim",
+   "torque_Nm": null,
+   "why": "open from above only before the left frame is on",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "frame.136",
+   "bench": "frame right",
+   "add": [
+    "frame/member_screw_m4[2]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from outside",
+   "torque_Nm": 2.9,
+   "why": "holds the shelf",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 2.4, flush head M4",
+    "d": 2.9,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "frame.308",
+   "bench": "leg",
+   "add": [
+    "bench:pack shelf"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "by its left foot",
+   "torque_Nm": null,
+   "why": "its left foot would stop the knee drive if it were there before; the trunk already lies in its notch",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "frame.310",
+   "bench": "leg",
+   "add": [
+    "frame/member_screw_m4[3]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from outside",
+   "torque_Nm": 2.9,
+   "why": "holds it",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 2.4, flush head M4",
+    "d": 2.9,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "frame.320",
+   "bench": "leg",
+   "add": [
+    "bench:left frame fitted"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "two hands, one at each joint; a thin film of medium retaining compound on both left pins, none on the balls; both shafts, both pins and four dowels find their holes from the knee end down",
+   "torque_Nm": null,
+   "why": "everything that goes in between the frames is in; the compound holds the inner rings on their pins, so that only the dry ball moves",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "frame.322",
+   "bench": "leg",
+   "add": [
+    "frame/member_screw_m4[0:2]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from outside, crosswise, first all to half the torque",
+   "torque_Nm": 2.9,
+   "why": "ties the frames; the bearings go in only when the two seats stand still",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 2.4, flush head M4",
+    "d": 2.9,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "frame.323",
+   "bench": "leg",
+   "add": [
+    "frame/arch_screw_m5[0]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from outside, first to half the torque",
+   "torque_Nm": 5.5,
+   "why": "draws the left foot of the arch into its pocket",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 3.2, flush head M5",
+    "d": 3.8,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "frame.323b",
+   "bench": "leg",
+   "add": [
+    "frame/arch_screw_m4[0]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from outside",
+   "torque_Nm": 2.9,
+   "why": "the second screw of the left foot",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 2.4, flush head M4",
+    "d": 2.9,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "frame.304",
+   "bench": "leg",
+   "add": [
+    "frame/bridge_rear"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "by its back, from behind, feet level",
+   "torque_Nm": null,
+   "why": "after the ankle drive hangs in its place (adrive.901) and its fork pin is in: before, the push tube would strike it. The frames stand closed; 0.08 mm is free on each side. The box is closed without it only on the bench: nobody stands on the leg before it is in, so the strength run holds",
+   "source": "a workshop could",
+   "along": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "frame.306",
+   "bench": "leg",
+   "add": [
+    "frame/member_screw_m4_rear"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from outside, left and right in turn, first all to half the torque",
+   "torque_Nm": 2.9,
+   "why": "draws the frames shut on the feet, 0.08 mm a side",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 2.4, flush head M4",
+    "d": 2.9,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "frame.330",
+   "bench": "leg",
+   "add": [
+    "frame/bridge_screw_m5"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from outside",
+   "torque_Nm": 5.5,
+   "why": "after the ankle's spring bridge, which comes in from the front and stands under the cross bar",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 3.2, flush head M5",
+    "d": 3.8,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "frame.350",
+   "bench": "leg",
+   "add": [
+    "frame/knee_shim"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "dropped off the end of a sleeve",
+   "torque_Nm": null,
+   "why": "chosen after the bearing is home and its depth measured; right side only, the left bearing has 0.4 of air on both sides and slides",
+   "source": "a workshop could",
+   "along": [
+    0,
+    1,
+    0
+   ],
+   "tool": {
+    "name": "sleeve",
+    "d": 36,
+    "l": 60,
+    "at": "end",
+    "bore": 32
+   }
+  },
+  {
+   "id": "frame.351",
+   "bench": "leg",
+   "add": [
+    "frame/knee_cap_right"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "started by hand, a quarter turn backwards first until the thread drops in, then the pin socket in the four holes, its bar turned all the way round: nothing stands above the skin there",
+   "torque_Nm": 8.0,
+   "why": "keeps the bearing in; lithium grease on the thread, wiped off outside. If it goes stiff in the first two turns it is crossed: back off and start again, because a crossed fine thread in aluminium tears out and costs the whole side frame",
+   "source": "a workshop could",
+   "along": [
+    0,
+    1,
+    0
+   ],
+   "tool": {
+    "name": "pin socket for ring nut M45, with a cross bar",
+    "d": 43,
+    "l": 70,
+    "at": "end",
+    "bore": 24
+   }
+  },
+  {
+   "id": "frame.352",
+   "bench": "leg",
+   "add": [
+    "frame/lock_screw_m3[1]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from outside",
+   "torque_Nm": 0.8,
+   "why": "the nut is turned on, never back, to the next of its twelve notches, at most 0.08 mm of travel",
+   "source": "a workshop could",
+   "along": [
+    0,
+    1,
+    0
+   ],
+   "tool": {
+    "name": "hex key 2",
+    "d": 2.3,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "frame.354",
+   "bench": "leg",
+   "add": [
+    "frame/knee_seal[1]",
+    "frame/knee_seal_edge[1]"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed in flat with a turned ring",
+   "torque_Nm": null,
+   "why": "over the nut's ground collar, last",
+   "source": "a workshop could",
+   "along": [
+    0,
+    1,
+    0
+   ],
+   "tool": {
+    "name": "sleeve",
+    "d": 25.4,
+    "l": 60,
+    "at": "end",
+    "bore": 21
+   }
+  },
+  {
+   "id": "frame.361",
+   "bench": "leg",
+   "add": [
+    "frame/knee_cap_left"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "started by hand, a quarter turn backwards first until the thread drops in, then the pin socket in the four holes, its bar turned all the way round: nothing stands above the skin there",
+   "torque_Nm": 8.0,
+   "why": "keeps the bearing in; lithium grease on the thread, wiped off outside. If it goes stiff in the first two turns it is crossed: back off and start again, because a crossed fine thread in aluminium tears out and costs the whole side frame",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "tool": {
+    "name": "pin socket for ring nut M45, with a cross bar",
+    "d": 43,
+    "l": 70,
+    "at": "end",
+    "bore": 24
+   }
+  },
+  {
+   "id": "frame.362",
+   "bench": "leg",
+   "add": [
+    "frame/lock_screw_m3[0]"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from outside",
+   "torque_Nm": 0.8,
+   "why": "the nut is turned on, never back, to the next of its twelve notches, at most 0.08 mm of travel",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "tool": {
+    "name": "hex key 2",
+    "d": 2.3,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "frame.364",
+   "bench": "leg",
+   "add": [
+    "frame/knee_seal[0]",
+    "frame/knee_seal_edge[0]"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed in flat with a turned ring",
+   "torque_Nm": null,
+   "why": "over the nut's ground collar, last",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "tool": {
+    "name": "sleeve",
+    "d": 25.4,
+    "l": 60,
+    "at": "end",
+    "bore": 21
+   }
+  },
+  {
+   "id": "frame.70",
+   "bench": "knee pin cover right",
+   "add": [
+    "frame/knee_trunnion_cap_right"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "two fingers",
+   "torque_Nm": null,
+   "why": "the ring goes round it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "frame.71",
+   "bench": "knee pin cover right",
+   "add": [
+    "frame/knee_trunnion_oring[1]"
+   ],
+   "way": "laid",
+   "because": "a rubber ring is stretched over the cover's rim into its groove",
+   "hand": "stretched over the rim with the fingers",
+   "torque_Nm": null,
+   "why": "seals and holds the cover",
+   "source": "a workshop could"
+  },
+  {
+   "id": "frame.370",
+   "bench": "leg",
+   "add": [
+    "bench:knee pin cover right"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "a thumb, until the edge is level with the frame",
+   "torque_Nm": null,
+   "why": "the pin is in, dry; keeps grit out of the ball ring and stands behind it",
+   "source": "a workshop could",
+   "along": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "frame.72",
+   "bench": "ankle pin cover right",
+   "add": [
+    "frame/ankle_trunnion_cap_right"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "two fingers",
+   "torque_Nm": null,
+   "why": "the ring goes round it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "frame.73",
+   "bench": "ankle pin cover right",
+   "add": [
+    "frame/ankle_trunnion_oring[1]"
+   ],
+   "way": "laid",
+   "because": "a rubber ring is stretched over the cover's rim into its groove",
+   "hand": "stretched over the rim with the fingers",
+   "torque_Nm": null,
+   "why": "seals and holds the cover",
+   "source": "a workshop could"
+  },
+  {
+   "id": "frame.371",
+   "bench": "leg",
+   "add": [
+    "bench:ankle pin cover right"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "a thumb, until the edge is level with the frame",
+   "torque_Nm": null,
+   "why": "the pin is in, dry; keeps grit out of the ball ring and stands behind it",
+   "source": "a workshop could",
+   "along": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "frame.76",
+   "bench": "knee pin cover left",
+   "add": [
+    "frame/knee_trunnion_cap_left"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "two fingers",
+   "torque_Nm": null,
+   "why": "the ring goes round it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "frame.77",
+   "bench": "knee pin cover left",
+   "add": [
+    "frame/knee_trunnion_oring[0]"
+   ],
+   "way": "laid",
+   "because": "a rubber ring is stretched over the cover's rim into its groove",
+   "hand": "stretched over the rim with the fingers",
+   "torque_Nm": null,
+   "why": "seals and holds the cover",
+   "source": "a workshop could"
+  },
+  {
+   "id": "frame.376",
+   "bench": "leg",
+   "add": [
+    "bench:knee pin cover left"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "a thumb, until the edge is level with the frame",
+   "torque_Nm": null,
+   "why": "the pin is in, dry; keeps grit out of the ball ring and stands behind it",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "frame.78",
+   "bench": "ankle pin cover left",
+   "add": [
+    "frame/ankle_trunnion_cap_left"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "two fingers",
+   "torque_Nm": null,
+   "why": "the ring goes round it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "frame.79",
+   "bench": "ankle pin cover left",
+   "add": [
+    "frame/ankle_trunnion_oring[0]"
+   ],
+   "way": "laid",
+   "because": "a rubber ring is stretched over the cover's rim into its groove",
+   "hand": "stretched over the rim with the fingers",
+   "torque_Nm": null,
+   "why": "seals and holds the cover",
+   "source": "a workshop could"
+  },
+  {
+   "id": "frame.377",
+   "bench": "leg",
+   "add": [
+    "bench:ankle pin cover left"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "a thumb, until the edge is level with the frame",
+   "torque_Nm": null,
+   "why": "the pin is in, dry; keeps grit out of the ball ring and stands behind it",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "frame.380",
+   "bench": "leg",
+   "add": [
+    "frame/rear_wall"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "two hands, straight from behind; check that no cable lies on a ledge and that wall and frames carry the same number",
+   "torque_Nm": null,
+   "why": "last of the metal: both drives, all plugs behind and the rear bridge are in. Until it is on, nobody stands on the leg",
+   "source": "a workshop could",
+   "along": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "frame.381",
+   "bench": "leg",
+   "add": [
+    "frame/wall_dowel"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "by hand, a light tap at the end, from the knee downwards on both sides in turn",
+   "torque_Nm": null,
+   "why": "they find the matched holes before a screw pulls",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "frame.382",
+   "bench": "leg",
+   "add": [
+    "frame/wall_screw"
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "key from outside, from the middle outwards, first all to half the torque",
+   "torque_Nm": 1.1,
+   "why": "holds the wall on its dowels",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "hex key 2, flush head M3",
+    "d": 2.3,
+    "l": 60,
+    "at": "head"
+   }
+  }
+ ],
+ "fits": [
+  {
+   "a": "frame/knee_trunnion_oring",
+   "b": "frame/frame_left",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "squeezed ring"
+  },
+  {
+   "a": "frame/ankle_trunnion_oring",
+   "b": "frame/frame_left",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "squeezed ring"
+  },
+  {
+   "a": "frame/knee_trunnion_oring",
+   "b": "frame/frame_right",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "squeezed ring"
+  },
+  {
+   "a": "frame/ankle_trunnion_oring",
+   "b": "frame/frame_right",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "squeezed ring"
+  },
+  {
+   "a": "frame/knee_trunnion_oring",
+   "b": "frame/knee_trunnion_cap_left",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "squeezed ring"
+  },
+  {
+   "a": "frame/ankle_trunnion_oring",
+   "b": "frame/ankle_trunnion_cap_left",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "squeezed ring"
+  },
+  {
+   "a": "frame/knee_trunnion_oring",
+   "b": "frame/knee_trunnion_cap_right",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "squeezed ring"
+  },
+  {
+   "a": "frame/ankle_trunnion_oring",
+   "b": "frame/ankle_trunnion_cap_right",
+   "kind": "soft",
+   "max_mm3": 4,
+   "why": "squeezed ring"
+  },
+  {
+   "a": "frame/arch_screw_m5",
+   "b": "knee/stop_arch",
+   "kind": "thread",
+   "max_mm3": 29,
+   "why": "M5 in the foot"
+  },
+  {
+   "a": "frame/arch_screw_m4",
+   "b": "knee/stop_arch",
+   "kind": "thread",
+   "max_mm3": 16,
+   "why": "M4 in the foot"
+  },
+  {
+   "a": "frame/wall_screw",
+   "b": "frame/frame_left",
+   "kind": "thread",
+   "max_mm3": 4,
+   "why": "M3 in the ledge"
+  },
+  {
+   "a": "frame/wall_screw",
+   "b": "frame/frame_right",
+   "kind": "thread",
+   "max_mm3": 4,
+   "why": "M3 in the ledge"
+  },
+  {
+   "a": "frame/member_screw_m4",
+   "b": "frame/shelf_top",
+   "kind": "thread",
+   "max_mm3": 12,
+   "why": "M4 in the foot"
+  },
+  {
+   "a": "frame/member_screw_m4",
+   "b": "frame/ring_mid",
+   "kind": "thread",
+   "max_mm3": 12,
+   "why": "M4 in the foot"
+  },
+  {
+   "a": "frame/member_screw_m4_rear",
+   "b": "frame/bridge_rear",
+   "kind": "thread",
+   "max_mm3": 16,
+   "why": "M4 in the foot"
+  },
+  {
+   "a": "frame/bridge_screw_m5",
+   "b": "ankle/stop_bridge",
+   "kind": "thread",
+   "max_mm3": 16,
+   "why": "M5 in the stop bridge"
+  },
+  {
+   "a": "ankle/cup_screw",
+   "b": "frame/frame_right",
+   "kind": "thread",
+   "max_mm3": 3,
+   "why": "M2 in the right ear"
+  },
+  {
+   "a": "boards/bat_screw",
+   "b": "frame/ring_mid",
+   "kind": "thread",
+   "max_mm3": 2.0,
+   "why": "M2 in the shelf"
+  },
+  {
+   "a": "frame/knee_cap_left",
+   "b": "frame/frame_left",
+   "kind": "thread",
+   "max_mm3": 90,
+   "why": "M45 x 1, ring nut in the side frame"
+  },
+  {
+   "a": "frame/knee_cap_right",
+   "b": "frame/frame_right",
+   "kind": "thread",
+   "max_mm3": 90,
+   "why": "M45 x 1, ring nut in the side frame"
+  },
+  {
+   "a": "frame/lock_screw_m3",
+   "b": "frame/frame_left",
+   "kind": "thread",
+   "max_mm3": 6,
+   "why": "M3 in the side frame"
+  },
+  {
+   "a": "frame/lock_screw_m3",
+   "b": "frame/frame_right",
+   "kind": "thread",
+   "max_mm3": 6,
+   "why": "M3 in the side frame"
+  },
+  {
+   "a": "kdrive/trunnion_race",
+   "b": "frame/frame_left",
+   "kind": "press",
+   "max_mm3": 8,
+   "why": "ball ring pressed into the side frame, M7"
+  },
+  {
+   "a": "kdrive/trunnion_race",
+   "b": "frame/frame_right",
+   "kind": "press",
+   "max_mm3": 8,
+   "why": "ball ring pressed into the side frame, M7"
+  },
+  {
+   "a": "adrive/trunnion_race",
+   "b": "frame/frame_left",
+   "kind": "press",
+   "max_mm3": 8,
+   "why": "ball ring pressed into the side frame, M7"
+  },
+  {
+   "a": "adrive/trunnion_race",
+   "b": "frame/frame_right",
+   "kind": "press",
+   "max_mm3": 8,
+   "why": "ball ring pressed into the side frame, M7"
+  }
+ ]
+}

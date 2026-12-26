@@ -1,0 +1,17 @@
+# Rules for the next walker, fixed before its results (24 December 2026; the commit carries the time)
+
+PREDICTION.md (aefbbed) is not edited. Newest committed walker while this is written: d527bd5. A later one, with the mid-swing landing fixed, is not committed and I have not run it.
+
+**What I already know, so nobody mistakes it for foresight.** I was told that unfinished runs of that walker survive 23 of 28 able trips at 1.1 m/s. I have seen the gate on 878e825 (able 12 of 40, passive 4 of 36, powered 28 of 40; with the clairvoyant body 39 of 40), nearly all of the gate on f655af9, and the 4-fall pilot on 878e825, where the leg alone and the body alone each saved all four falls and the luck control none.
+
+1. **The prediction still applies, whole and with its numbers**, because it is about falls, not about one version. Each walker is scored against it separately. One line is void as foresight for the next walker: gate 1 (40% expected), since I have been told roughly what to expect. The pilot already makes my 35% for "the leg alone saves" look too low. It stays as written and may be scored wrong.
+2. **The gate stays: 36 of 40 able trips, same 40 people and trips as before**, never shown to whoever tunes the walker. People fell in 0 of 190, which allows a true rate of at most about 2%. So 36 of 40 is a permit to speak, not proof of likeness, and the able walker will then also be run on 190 fresh trips (seed 7311) and that count printed beside the people's.
+3. **New, stricter: a hole is not hidden by an average.** If the able walker falls in more than 20% of its trips in early (under 35%), mid (35 to 54%) or late swing, no blame is given for trips in that part of swing.
+4. **New, stricter: the able twin.** For every fall that enters the verdict, the able walker of the same build, speed and reflexes gets the same shove or a trip at the same point of swing. If the able twin falls too, the fall is listed as "the model's own" and is not blamed on the leg.
+5. **The ceiling is weaker than I and others said.** We took it to be independent of the tuned reflexes. It is not: the search acts for 1.25 s, then the walker's own reflexes must carry on. The same body with better gains went from under half to 39 of 40. So a rescue found is evidence that the mechanics allow it; a rescue not found says nothing.
+6. **Early warning may have too little to work on.** It is only tested on falls the leg cannot save. If fewer than 15 of those exist, that table is reported as "cannot say", and the only answer on lead is the causal pair: own sensors against own sensors told 100 ms sooner, on held-out falls.
+7. **A reflex that saves falls but breaks recoveries is no help.** Falls saved and recoveries broken are printed together. It counts as help only if it breaks at most 5 of the 24 disturbances already survived.
+8. **All walkers are published**: f655af9, 878e825 and the next, whatever they show.
+9. **If the next walker fails the gate**, the 48 falls are not run, and the answer is: this model cannot say whose fall it was, and here is what a model would need. No further walker is tried for this question without a new dated rule.
+
+*Correction, 24 December 2026, text above left as written:* "0 of 190" is what King 2024 says of King 2019. King 2019 itself, read since, names one: of its 190 stumbles two were set aside, "the other due to the subject falling during the attempted recovery", caught by the harness. Eveld 2022 counts none in 214. So people fell in one of 190 at most (95% limit 2.9%, not 2%), and no rule changes.

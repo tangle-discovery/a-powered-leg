@@ -1,0 +1,396 @@
+{
+ "about": "python analysis/leg2/drivenotch.py     where the drives' own parts bend or change size: stress at the stumble and for five million steps on stairs. About a minute; writes drivenotch.json\nRound parts are cut lengthwise and solved with six-node triangles in finite rings; a load to one side goes round as a cosine. Three meshes each, the finest named; the root's true fillet is in the outline.\nLoads: knee push 4252 N at the 100 kg stumble, 2252 N on every stair step; pull 1703 and 1151. Ankle pull 3900 N in a hard trip, 2300 N on every step.\nASSUMED: fatigue amplitude for 5 million steps 130 MPa for 7075-T6 and 450 for hardened ground steel (unnotched, no sheet opened), tearing strength 540 and 1500, yield 480 and 1200. Step loads go from nought to full, so half is amplitude and half is middle: amplitude/limit + middle/tearing strength. Hand sums use notch factor 2.5 where nothing was solved.\nNot in it: hard anodising lowers the fatigue strength of aluminium, by how much was not looked up. Nothing was built or tested.",
+ "test": {
+  "tube_hoop": [
+   1.6684,
+   1.6667
+  ],
+  "bar_bending": [
+   0.3904,
+   0.378
+  ]
+ },
+ "by_hand": [
+  {
+   "place": "knee screw, journal d 10 beside its collar",
+   "sum": "push goes through the collar's face; twist only",
+   "stumble_MPa": 24,
+   "step_MPa": 13,
+   "stumble_safety": 20.1,
+   "five_million_steps_safety": 21.9
+  },
+  {
+   "place": "knee screw, key slot at the brake, d 9",
+   "sum": "twist in what the slot leaves",
+   "stumble_MPa": 47,
+   "step_MPa": 25,
+   "stumble_safety": 10.3,
+   "five_million_steps_safety": 11.2
+  },
+  {
+   "place": "knee screw, thread M10 x .75 under the lock nut",
+   "sum": "4000 N of tightening stay; the pull adds a third of itself",
+   "stumble_MPa": 9,
+   "step_MPa": 6,
+   "stumble_safety": 55.0,
+   "five_million_steps_safety": 46.9
+  },
+  {
+   "place": "knee push tube at its cross pin, 20 / 16 with a hole d 3",
+   "sum": "pull",
+   "stumble_MPa": 17,
+   "step_MPa": 11,
+   "stumble_safety": 28.5,
+   "five_million_steps_safety": 24.3
+  },
+  {
+   "place": "knee push tube, wall of 2",
+   "sum": "push",
+   "stumble_MPa": 38,
+   "step_MPa": 20,
+   "stumble_safety": 12.8,
+   "five_million_steps_safety": 13.9
+  },
+  {
+   "place": "knee rod eye, shank d 15.9 with the hole d 3",
+   "sum": "push goes over its shoulder, pull through the pin",
+   "stumble_MPa": 11,
+   "step_MPa": 8,
+   "stumble_safety": 29.4,
+   "five_million_steps_safety": 26.4
+  },
+  {
+   "place": "knee neck, d 30.4 outside, 27.2 inside, windows and ribs left out",
+   "sum": "push",
+   "stumble_MPa": 29,
+   "step_MPa": 16,
+   "stumble_safety": 6.5,
+   "five_million_steps_safety": 5.4
+  },
+  {
+   "place": "knee rod eye, ring 3.55 thick, 18 wide, split",
+   "sum": "half the pull bends the open side as if the two M2 screws were not there",
+   "stumble_MPa": 90,
+   "step_MPa": 61,
+   "stumble_safety": 3.7,
+   "five_million_steps_safety": 3.3
+  },
+  {
+   "place": "knee eye pin d 3",
+   "sum": "pull bends it over .4 of play and half the lengths on which it bears at 400 MPa in the tube and 500 in the eye; a plain pin has no notch, so no notch factor",
+   "stumble_MPa": 334,
+   "step_MPa": 181,
+   "stumble_safety": 3.6,
+   "five_million_steps_safety": 3.8
+  },
+  {
+   "place": "ankle screw, step from journal d 10 to its collar",
+   "sum": "pull and twist",
+   "stumble_MPa": 54,
+   "step_MPa": 32,
+   "stumble_safety": 8.8,
+   "five_million_steps_safety": 8.7
+  },
+  {
+   "place": "ankle screw, thread root d 7.4",
+   "sum": "pull and twist",
+   "stumble_MPa": 106,
+   "step_MPa": 62,
+   "stumble_safety": 4.5,
+   "five_million_steps_safety": 4.4
+  },
+  {
+   "place": "ankle screw, groove d 8.4 of the split keeper",
+   "sum": "carries only the push of a landing heel",
+   "stumble_MPa": 23,
+   "step_MPa": 11,
+   "stumble_safety": 21.1,
+   "five_million_steps_safety": 25.6
+  },
+  {
+   "place": "ankle trunnion pin d 8, smooth, bored 3.2",
+   "sum": "half the pull, 4.2 beside the ear; no notch, the factor 2.5 is on the safe side",
+   "stumble_MPa": 167,
+   "step_MPa": 99,
+   "stumble_safety": 2.9,
+   "five_million_steps_safety": 2.8
+  },
+  {
+   "place": "ankle push tube, thread M23.5 x .75 in a wall of 2.3",
+   "sum": "pull",
+   "stumble_MPa": 23,
+   "step_MPa": 13,
+   "stumble_safety": 21.3,
+   "five_million_steps_safety": 20.9
+  },
+  {
+   "place": "ankle rod end, thread end d 6.8 of M8 x .75",
+   "sum": "pull; the ball joint bends nothing into it",
+   "stumble_MPa": 107,
+   "step_MPa": 63,
+   "stumble_safety": 4.5,
+   "five_million_steps_safety": 4.4
+  },
+  {
+   "place": "ankle load cell, four posts of 11.2 mm2",
+   "sum": "pull; windows with round corners 1.2",
+   "stumble_MPa": 87,
+   "step_MPa": 51,
+   "stumble_safety": 5.5,
+   "five_million_steps_safety": 5.4
+  }
+ ],
+ "solved": [
+  {
+   "place": "knee trunnion stub d 8, corner .1: as it was",
+   "peaks_per_N": [
+    2.01726,
+    0.53808,
+    0.50707
+   ],
+   "settles_pct": -5.8,
+   "at_r_z": [
+    4.02,
+    0.04
+   ],
+   "stumble_MPa": 1078,
+   "stumble_safety": 0.45,
+   "step_MPa": 571,
+   "five_million_steps_safety": 0.37
+  },
+  {
+   "place": "knee trunnion stub d 11.2, corner .6: until 24 December, evening",
+   "peaks_per_N": [
+    0.28977,
+    0.10263,
+    0.10483
+   ],
+   "settles_pct": 2.1,
+   "at_r_z": [
+    5.67,
+    0.32
+   ],
+   "stumble_MPa": 223,
+   "stumble_safety": 2.15,
+   "step_MPa": 118,
+   "five_million_steps_safety": 1.78
+  },
+  {
+   "place": "knee trunnion stub d 12 in a ball ring, corner .56: as drawn now",
+   "peaks_per_N": [
+    0.09974,
+    0.08602,
+    0.08483
+   ],
+   "settles_pct": -1.4,
+   "at_r_z": [
+    6.08,
+    0.27
+   ],
+   "stumble_MPa": 180,
+   "stumble_safety": 2.66,
+   "step_MPa": 96,
+   "five_million_steps_safety": 2.19
+  },
+  {
+   "place": "knee, right frame: the ribbon's room leaves a ring 3 thick, free over 7 mm",
+   "wall_mm": 3.0,
+   "stumble_MPa_three_meshes": [
+    116.0,
+    115.9,
+    115.8
+   ],
+   "settles_pct": -0.1,
+   "at_r_z": [
+    11.0,
+    31.23
+   ],
+   "degrees_from_the_push": 0,
+   "press_fit_mm": 0.028,
+   "press_fit_MPa": 68,
+   "load_alone_each_step_MPa": 38,
+   "stumble_MPa": 116,
+   "stumble_safety": 4.15,
+   "five_million_steps_safety": 3.98,
+   "ring_loose_when_warm_mm": 0.013
+  },
+  {
+   "place": "knee, left frame: the wall grows outwards",
+   "wall_mm": 3.0,
+   "stumble_MPa_three_meshes": [
+    93.0,
+    92.6,
+    93.0
+   ],
+   "settles_pct": 0.4,
+   "at_r_z": [
+    11.03,
+    30.42
+   ],
+   "degrees_from_the_push": 0,
+   "press_fit_mm": 0.028,
+   "press_fit_MPa": 57,
+   "load_alone_each_step_MPa": 21,
+   "stumble_MPa": 93,
+   "stumble_safety": 5.16,
+   "five_million_steps_safety": 4.96,
+   "ring_loose_when_warm_mm": 0.013
+  },
+  {
+   "place": "ankle, both frames",
+   "wall_mm": 3.0,
+   "stumble_MPa_three_meshes": [
+    127.0,
+    130.5,
+    129.7
+   ],
+   "settles_pct": -0.6,
+   "at_r_z": [
+    8.04,
+    28.52
+   ],
+   "degrees_from_the_push": 0,
+   "press_fit_mm": 0.023,
+   "press_fit_MPa": 63,
+   "load_alone_each_step_MPa": 41,
+   "stumble_MPa": 130,
+   "stumble_safety": 3.7,
+   "five_million_steps_safety": 3.21,
+   "ring_loose_when_warm_mm": 0.009
+  },
+  {
+   "place": "knee bearing lip 2.2 thick, corner .15: as it was",
+   "peaks_per_N": [
+    0.14445,
+    0.14169,
+    0.1493
+   ],
+   "settles_pct": 5.4,
+   "at_r_z": [
+    12.99,
+    3.26
+   ],
+   "stumble_MPa": 635,
+   "stumble_safety": 0.76,
+   "step_MPa": 336,
+   "five_million_steps_safety": 0.62
+  },
+  {
+   "place": "knee bearing lip 3.2 thick from r 8.9 out, wall outside r 17.7, corner .7 undercut into the wall: as drawn now",
+   "peaks_per_N": [
+    0.04711,
+    0.04411,
+    0.04513
+   ],
+   "settles_pct": 2.3,
+   "at_r_z": [
+    13.3,
+    3.37
+   ],
+   "stumble_MPa": 192,
+   "stumble_safety": 2.5,
+   "step_MPa": 102,
+   "five_million_steps_safety": 2.06
+  },
+  {
+   "place": "ankle bearing lip 3 thick, corner .15: as it was",
+   "peaks_per_N": [
+    0.07356,
+    0.07247,
+    0.07673
+   ],
+   "settles_pct": 5.9,
+   "at_r_z": [
+    12.96,
+    -8.33
+   ],
+   "stumble_MPa": 299,
+   "stumble_safety": 1.6,
+   "step_MPa": 176,
+   "five_million_steps_safety": 1.19
+  },
+  {
+   "place": "ankle bearing lip 3 thick, relief .4: as drawn now",
+   "peaks_per_N": [
+    0.05502,
+    0.05141,
+    0.05302
+   ],
+   "settles_pct": 3.1,
+   "at_r_z": [
+    13.26,
+    -8.38
+   ],
+   "stumble_MPa": 207,
+   "stumble_safety": 2.32,
+   "step_MPa": 122,
+   "five_million_steps_safety": 1.72
+  },
+  {
+   "place": "ankle push tube, shoulder 1.8 thick, corner .15: as drawn",
+   "peaks_per_N": [
+    0.11372,
+    0.13204,
+    0.12954
+   ],
+   "settles_pct": -1.9,
+   "at_r_z": [
+    10.47,
+    15.03
+   ],
+   "stumble_MPa": 505,
+   "stumble_safety": 2.38,
+   "step_MPa": 298,
+   "five_million_steps_safety": 2.32
+  },
+  {
+   "place": "knee bearing nut 1.5 thick: as it was until 24 December, night",
+   "peaks_per_N": [
+    0.42807,
+    0.42819,
+    0.42823
+   ],
+   "settles_pct": 0.0,
+   "at_r_z": [
+    9.75,
+    1.5
+   ],
+   "stumble_MPa": 1372,
+   "stumble_safety": 0.51,
+   "step_MPa": 493,
+   "five_million_steps_safety": 0.91
+  },
+  {
+   "place": "knee bearing nut 3 thick: as drawn now",
+   "peaks_per_N": [
+    0.10678,
+    0.1068,
+    0.10681
+   ],
+   "settles_pct": 0.0,
+   "at_r_z": [
+    9.75,
+    3.0
+   ],
+   "stumble_MPa": 342,
+   "stumble_safety": 2.05,
+   "step_MPa": 123,
+   "five_million_steps_safety": 3.66
+  },
+  {
+   "place": "ankle bearing nut 1.65 thick: as drawn now",
+   "peaks_per_N": [
+    0.35373,
+    0.35382,
+    0.35386
+   ],
+   "settles_pct": 0.0,
+   "at_r_z": [
+    9.75,
+    1.65
+   ],
+   "stumble_MPa": 446,
+   "stumble_safety": 1.57
+  }
+ ]
+}

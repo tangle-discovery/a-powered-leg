@@ -1,0 +1,346 @@
+{
+ "solids_of_commit": "6a0df59",
+ "condition": "with the space behind the knee closed; that part is drawn, its leak not yet measured; limits count the air behind the guards as in the leg with its knee top shut, which is decided but not drawn; the leg as drawn today (open there) carries less, 4 to 13 kg by a quick sum",
+ "made_from": "f74634b0b088",
+ "kind": "computed",
+ "limits": {
+  "short": {
+   "metal_no_coating_C": {
+    "1 min or longer": 44,
+    "4 s to under 1 min": 51,
+    "1 to 4 s": 58,
+    "under 1 s": 64
+   },
+   "plastics_general_C": {
+    "1 min or longer": 44,
+    "4 s to under 1 min": 60,
+    "1 to 4 s": 76,
+    "under 1 s": 85
+   },
+   "kind": "published, second hand",
+   "source": "US Consumer Product Safety Commission, notice on ATVs, 2023, table quoting ISO 13732-1: https://www.cpsc.gov/s3fs-public/Federal-Register-Notice-Amendment-to-Standard-for-All-Terrain-Vehicles-Notice-of-Proposed-Rulemaking.pdf",
+   "rubber_and_carbon": "not named in this table: only 'metal, no coatings' and 'plastics, general'"
+  },
+  "long_C": {
+   "ISO_a_minute_or_longer": 44.0,
+   "IEC_1_to_10_min": 48.0,
+   "IEC_10_min_or_longer": 43.0
+  },
+  "IEC": {
+   "moulded_material_plastic_or_rubber_C": {
+    "under 1 min": 60,
+    "1 to under 10 min": 48,
+    "10 min or longer": 43
+   },
+   "kind": "published, second hand",
+   "source": "IEC 60601-1 as quoted in https://pmc.ncbi.nlm.nih.gov/articles/PMC9677811/",
+   "carbon": "not named"
+  }
+ },
+ "rows": {
+  "69 kg, trousers, fans at full while sitting": {
+   "guard_at_the_last_step_C": 53.2,
+   "guard_warmest_while_sitting_C": 53.2,
+   "guard_after": {
+    "1 min": 52.9,
+    "5 min": 50.3,
+    "10 min": 47.3,
+    "20 min": 43.3,
+    "30 min": 41.0,
+    "60 min": 38.2
+   },
+   "frame_after_10_min_C": 58,
+   "minutes_until_the_guard_is_under": {
+    "48": 9.0,
+    "44": 18.0,
+    "43": 21.5
+   },
+   "skin_C_resting_on_it_from_the_moment_of_sitting": {
+    "bare skin": {
+     "1 min": 39.2,
+     "10 min": 41.5,
+     "30 min": 39.9,
+     "highest": 41.9
+    },
+    "one layer of cloth": {
+     "1 min": 37.4,
+     "10 min": 40.2,
+     "30 min": 39.3,
+     "highest": 40.3
+    },
+    "two layers": {
+     "1 min": 36.3,
+     "10 min": 39.3,
+     "30 min": 38.9,
+     "highest": 39.5
+    }
+   }
+  },
+  "69 kg, trousers, fans off while sitting": {
+   "guard_at_the_last_step_C": 53.2,
+   "guard_warmest_while_sitting_C": 56.1,
+   "guard_after": {
+    "1 min": 56.1,
+    "5 min": 54.7,
+    "10 min": 52.6,
+    "20 min": 49.2,
+    "30 min": 46.6,
+    "60 min": 41.6
+   },
+   "frame_after_10_min_C": 63,
+   "minutes_until_the_guard_is_under": {
+    "48": 24.5,
+    "44": 43.5,
+    "43": 49.5
+   },
+   "skin_C_resting_on_it_from_the_moment_of_sitting": {
+    "bare skin": {
+     "1 min": 39.8,
+     "10 min": 43.1,
+     "30 min": 42.6,
+     "highest": 43.5
+    },
+    "one layer of cloth": {
+     "1 min": 38.1,
+     "10 min": 41.9,
+     "30 min": 41.8,
+     "highest": 42.4
+    },
+    "two layers": {
+     "1 min": 36.8,
+     "10 min": 41.0,
+     "30 min": 41.2,
+     "highest": 41.6
+    }
+   }
+  },
+  "69 kg, shorts, fans at full while sitting": {
+   "guard_at_the_last_step_C": 44.8,
+   "guard_warmest_while_sitting_C": 46.6,
+   "guard_after": {
+    "1 min": 46.2,
+    "5 min": 44.1,
+    "10 min": 41.7,
+    "20 min": 38.3,
+    "30 min": 36.4,
+    "60 min": 33.9
+   },
+   "frame_after_10_min_C": 54,
+   "minutes_until_the_guard_is_under": {
+    "48": 0.0,
+    "44": 5.5,
+    "43": 7.5
+   },
+   "skin_C_resting_on_it_from_the_moment_of_sitting": {
+    "bare skin": {
+     "1 min": 37.6,
+     "10 min": 39.4,
+     "30 min": 37.8,
+     "highest": 39.4
+    },
+    "one layer of cloth": {
+     "1 min": 36.3,
+     "10 min": 38.7,
+     "30 min": 37.7,
+     "highest": 38.7
+    },
+    "two layers": {
+     "1 min": 35.6,
+     "10 min": 38.1,
+     "30 min": 37.6,
+     "highest": 38.2
+    }
+   }
+  },
+  "69 kg, shorts, fans off while sitting": {
+   "guard_at_the_last_step_C": 44.8,
+   "guard_warmest_while_sitting_C": 48.5,
+   "guard_after": {
+    "1 min": 48.5,
+    "5 min": 47.3,
+    "10 min": 45.6,
+    "20 min": 43.0,
+    "30 min": 41.0,
+    "60 min": 37.2
+   },
+   "frame_after_10_min_C": 58,
+   "minutes_until_the_guard_is_under": {
+    "48": 3.0,
+    "44": 16.0,
+    "43": 20.0
+   },
+   "skin_C_resting_on_it_from_the_moment_of_sitting": {
+    "bare skin": {
+     "1 min": 38.2,
+     "10 min": 41.6,
+     "30 min": 41.1,
+     "highest": 42.0
+    },
+    "one layer of cloth": {
+     "1 min": 36.9,
+     "10 min": 40.7,
+     "30 min": 40.6,
+     "highest": 41.2
+    },
+    "two layers": {
+     "1 min": 36.0,
+     "10 min": 40.0,
+     "30 min": 40.1,
+     "highest": 40.6
+    }
+   }
+  },
+  "80 kg, trousers, fans at full while sitting": {
+   "guard_at_the_last_step_C": 58.7,
+   "guard_warmest_while_sitting_C": 58.7,
+   "guard_after": {
+    "1 min": 58.4,
+    "5 min": 55.0,
+    "10 min": 51.0,
+    "20 min": 45.4,
+    "30 min": 42.4,
+    "60 min": 38.6
+   },
+   "frame_after_10_min_C": 64,
+   "minutes_until_the_guard_is_under": {
+    "48": 15.0,
+    "44": 24.5,
+    "43": 28.0
+   },
+   "skin_C_resting_on_it_from_the_moment_of_sitting": {
+    "bare skin": {
+     "1 min": 40.6,
+     "10 min": 42.9,
+     "30 min": 40.7,
+     "highest": 44.2
+    },
+    "one layer of cloth": {
+     "1 min": 38.4,
+     "10 min": 41.3,
+     "30 min": 39.9,
+     "highest": 41.3
+    },
+    "two layers": {
+     "1 min": 37.0,
+     "10 min": 40.2,
+     "30 min": 39.4,
+     "highest": 40.4
+    }
+   }
+  },
+  "80 kg, trousers, fans off while sitting": {
+   "guard_at_the_last_step_C": 58.7,
+   "guard_warmest_while_sitting_C": 62.4,
+   "guard_after": {
+    "1 min": 62.4,
+    "5 min": 60.6,
+    "10 min": 57.9,
+    "20 min": 53.5,
+    "30 min": 50.2,
+    "60 min": 43.8
+   },
+   "frame_after_10_min_C": 71,
+   "minutes_until_the_guard_is_under": {
+    "48": 38.5,
+    "44": 59.0,
+    "43": 65.5
+   },
+   "skin_C_resting_on_it_from_the_moment_of_sitting": {
+    "bare skin": {
+     "1 min": 41.5,
+     "10 min": 45.3,
+     "30 min": 44.4,
+     "highest": 45.8
+    },
+    "one layer of cloth": {
+     "1 min": 39.3,
+     "10 min": 43.8,
+     "30 min": 43.3,
+     "highest": 44.3
+    },
+    "two layers": {
+     "1 min": 37.7,
+     "10 min": 42.6,
+     "30 min": 42.5,
+     "highest": 43.2
+    }
+   }
+  },
+  "80 kg, shorts, fans at full while sitting": {
+   "guard_at_the_last_step_C": 48.5,
+   "guard_warmest_while_sitting_C": 50.6,
+   "guard_after": {
+    "1 min": 50.1,
+    "5 min": 47.4,
+    "10 min": 44.4,
+    "20 min": 40.1,
+    "30 min": 37.5,
+    "60 min": 34.3
+   },
+   "frame_after_10_min_C": 59,
+   "minutes_until_the_guard_is_under": {
+    "48": 4.5,
+    "44": 11.0,
+    "43": 13.0
+   },
+   "skin_C_resting_on_it_from_the_moment_of_sitting": {
+    "bare skin": {
+     "1 min": 38.7,
+     "10 min": 40.7,
+     "30 min": 38.4,
+     "highest": 40.8
+    },
+    "one layer of cloth": {
+     "1 min": 37.1,
+     "10 min": 39.6,
+     "30 min": 38.2,
+     "highest": 39.6
+    },
+    "two layers": {
+     "1 min": 36.1,
+     "10 min": 38.9,
+     "30 min": 38.0,
+     "highest": 39.0
+    }
+   }
+  },
+  "80 kg, shorts, fans off while sitting": {
+   "guard_at_the_last_step_C": 48.5,
+   "guard_warmest_while_sitting_C": 53.1,
+   "guard_after": {
+    "1 min": 53.0,
+    "5 min": 51.5,
+    "10 min": 49.4,
+    "20 min": 45.9,
+    "30 min": 43.4,
+    "60 min": 38.6
+   },
+   "frame_after_10_min_C": 65,
+   "minutes_until_the_guard_is_under": {
+    "48": 14.0,
+    "44": 27.5,
+    "43": 32.0
+   },
+   "skin_C_resting_on_it_from_the_moment_of_sitting": {
+    "bare skin": {
+     "1 min": 39.5,
+     "10 min": 43.6,
+     "30 min": 42.6,
+     "highest": 43.9
+    },
+    "one layer of cloth": {
+     "1 min": 37.8,
+     "10 min": 42.3,
+     "30 min": 41.9,
+     "highest": 42.8
+    },
+    "two layers": {
+     "1 min": 36.6,
+     "10 min": 41.4,
+     "30 min": 41.3,
+     "highest": 42.0
+    }
+   }
+  }
+ }
+}

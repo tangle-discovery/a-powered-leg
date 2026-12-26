@@ -1,0 +1,40 @@
+{"who":"able","i":0,"side":"trip prosthetic","at":0.6769342609099113,"base":{"ok":true,"fell":false,"t":10,"err":0.002820638817639276,"cause":"","hit":true}}
+{"who":"able","i":1,"side":"trip sound","at":0.3451466018427164,"base":{"ok":true,"fell":false,"t":10,"err":0.007217086618663271,"cause":"","hit":true}}
+{"who":"able","i":2,"side":"trip prosthetic","at":0.3603899685014039,"base":{"ok":true,"fell":false,"t":10,"err":0.004809835440961363,"cause":"","hit":true}}
+{"who":"able","i":3,"side":"trip sound","at":0.378262172441464,"base":{"ok":true,"fell":false,"t":10,"err":0.00002081818268229174,"cause":"","hit":true}}
+{"who":"able","i":4,"side":"trip prosthetic","at":0.5449475094117224,"base":{"ok":false,"fell":true,"t":3.0304999999992726,"cause":"the foot slipped"}}
+{"who":"able","i":5,"side":"trip sound","at":0.3684419831261039,"base":{"ok":true,"fell":false,"t":10,"err":0.0031332518735370796,"cause":"","hit":true}}
+{"who":"able","i":6,"side":"trip prosthetic","at":0.4188569755479694,"base":{"ok":true,"fell":false,"t":10,"err":0.001493057235755546,"cause":"","hit":true}}
+{"who":"able","i":7,"side":"trip sound","at":0.4036821456090548,"base":{"ok":true,"fell":false,"t":10,"err":0.009480594415832821,"cause":"","hit":true}}
+{"who":"able","i":8,"side":"trip prosthetic","at":0.6421401387080551,"base":{"ok":true,"fell":false,"t":10,"err":0.005374353100202733,"cause":"","hit":true}}
+{"who":"able","i":9,"side":"trip sound","at":0.3092665119399317,"base":{"ok":true,"fell":false,"t":10,"err":0.00187011509357915,"cause":"","hit":true}}
+{"who":"able","i":10,"side":"trip prosthetic","at":0.4194832045561634,"base":{"ok":true,"fell":false,"t":10,"err":0.0088812826495408,"cause":"","hit":true}}
+{"who":"able","i":11,"side":"trip sound","at":0.78663095287513,"base":{"ok":true,"fell":false,"t":10,"err":0.001012840588598296,"cause":"","hit":true}}
+{"who":"able","i":12,"side":"trip prosthetic","at":0.6500356970913709,"base":{"ok":true,"fell":false,"t":10,"err":0.006603065605708336,"cause":"","hit":true}}
+{"who":"able","i":13,"side":"trip sound","at":0.3689187533012591,"base":{"ok":true,"fell":false,"t":10,"err":0.016428516693128836,"cause":"","hit":true}}
+{"who":"able","i":14,"side":"trip prosthetic","at":0.17039453200995924,"base":{"ok":true,"fell":false,"t":10,"err":0.0024048239697217477,"cause":"","hit":true}}
+{"who":"able","i":15,"side":"trip sound","at":0.19032630459871144,"base":{"ok":true,"fell":false,"t":10,"err":0.0061803578597944275,"cause":"","hit":true}}
+{"who":"able","i":16,"side":"trip prosthetic","at":0.7149173922021873,"base":{"ok":true,"fell":false,"t":10,"err":0.007529409085080596,"cause":"","hit":true}}
+{"who":"able","i":17,"side":"trip sound","at":0.7049439772195183,"base":{"ok":true,"fell":false,"t":10,"err":0.006053694310677371,"cause":"","hit":true}}
+{"who":"able","i":18,"side":"trip prosthetic","at":0.6994736253656447,"base":{"ok":true,"fell":false,"t":10,"err":0.0100582998298554,"cause":"","hit":true}}
+{"who":"able","i":19,"side":"trip sound","at":0.5312778967758641,"base":{"ok":false,"fell":true,"t":0.9704999999997961,"cause":"foot landed too short"}}
+{"who":"able","i":20,"side":"trip prosthetic","at":0.5685883786552586,"base":{"ok":true,"fell":false,"t":10,"err":0.0011583984564961236,"cause":"","hit":true}}
+{"who":"able","i":21,"side":"trip sound","at":0.6552900792285801,"base":{"ok":true,"fell":false,"t":10,"err":0.004963757605041419,"cause":"","hit":true}}
+{"who":"able","i":22,"side":"trip prosthetic","at":0.45650886399438606,"base":{"ok":true,"fell":false,"t":10,"err":0.0017030569462178624,"cause":"","hit":true}}
+{"who":"able","i":23,"side":"trip sound","at":0.366049783427734,"base":{"ok":true,"fell":false,"t":10,"err":0.004574652470890506,"cause":"","hit":true}}
+{"who":"able","i":24,"side":"trip prosthetic","at":0.5843451704317705,"base":{"ok":true,"fell":false,"t":10,"err":0.003039222344407122,"cause":"","hit":true}}
+{"who":"able","i":25,"side":"trip sound","at":0.21474800981348383,"base":{"ok":true,"fell":false,"t":10,"err":0.0014709976196495278,"cause":"","hit":true}}
+{"who":"able","i":26,"side":"trip prosthetic","at":0.7890018912544474,"base":{"ok":true,"fell":false,"t":10,"err":0.010637022804728113,"cause":"","hit":true}}
+{"who":"able","i":27,"side":"trip sound","at":0.4296277908049524,"base":{"ok":false,"fell":true,"t":1.6704999999994694,"cause":"the foot slipped"}}
+{"who":"able","i":28,"side":"trip prosthetic","at":0.15112496686168014,"base":{"ok":true,"fell":false,"t":10,"err":0.005023910071577653,"cause":"","hit":true}}
+{"who":"able","i":29,"side":"trip sound","at":0.5289418601314537,"base":{"ok":false,"fell":true,"t":1.0099999999994402,"cause":"foot landed too short"}}
+{"who":"able","i":30,"side":"trip prosthetic","at":0.23413382630795243,"base":{"ok":true,"fell":false,"t":10,"err":0.0003092673582237859,"cause":"","hit":true}}
+{"who":"able","i":31,"side":"trip sound","at":0.641467353864573,"base":{"ok":true,"fell":false,"t":10,"err":0.014712773591426531,"cause":"","hit":true}}
+{"who":"able","i":32,"side":"trip prosthetic","at":0.7371825424651616,"base":{"ok":true,"fell":false,"t":10,"err":0.00025169323800589005,"cause":"","hit":true}}
+{"who":"able","i":33,"side":"trip sound","at":0.5887204847508111,"base":{"ok":true,"fell":false,"t":10,"err":0.0041926735090225264,"cause":"","hit":true}}
+{"who":"able","i":34,"side":"trip prosthetic","at":0.2192208719183691,"base":{"ok":true,"fell":false,"t":10,"err":0.002344579282394732,"cause":"","hit":true}}
+{"who":"able","i":35,"side":"trip sound","at":0.5374959400901571,"base":{"ok":false,"fell":true,"t":1.0704999999994067,"cause":"foot landed too short"}}
+{"who":"able","i":36,"side":"trip prosthetic","at":0.4756434572068975,"base":{"ok":true,"fell":false,"t":10,"err":0.019422016795212604,"cause":"","hit":true}}
+{"who":"able","i":37,"side":"trip sound","at":0.6746748190256767,"base":{"ok":true,"fell":false,"t":10,"err":0.0024695009149362512,"cause":"","hit":true}}
+{"who":"able","i":38,"side":"trip prosthetic","at":0.3279808567697182,"base":{"ok":true,"fell":false,"t":10,"err":0.006700608416678633,"cause":"","hit":true}}
+{"who":"able","i":39,"side":"trip sound","at":0.6080799645720981,"base":{"ok":true,"fell":false,"t":10,"err":0.0061387070217790995,"cause":"","hit":true}}

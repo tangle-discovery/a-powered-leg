@@ -1,0 +1,4 @@
+{"cell":"Molicel INR-18650-P26A","source":"published: maker's data sheet version 1.4, https://www.molicel.com/wp-content/uploads/INR18650P26A_1.4_Product-Data-Sheet-of-INR-18650-P26A-80087.pdf ; curves read from the drawing's own lines, 23 C, new cell",
+"capacity_mAh":2600,"cut_off_V":2.5,"max_discharge_A":35,"AC_resistance_max_mOhm":20,"weight_max_g":50,
+"charge_left_pct":[90,80,50,30,20,10],
+"V_at_0.52A":[4.019,3.901,3.622,3.512,3.420,3.276],"V_at_2.6A":[3.962,3.838,3.568,3.445,3.348,3.071],"V_at_10A":[3.801,3.697,3.442,3.313,3.228,3.058],"V_at_20A":[3.602,3.522,3.279,3.146,3.057,2.894]}

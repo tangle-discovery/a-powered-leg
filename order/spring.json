@@ -1,0 +1,1491 @@
+{
+ "kinds": {
+  "push_tube": {
+   "does": "Carries push-off from the ball nut to the load cell.",
+   "without": "The motor turns and nothing reaches the foot.",
+   "made": [
+    "42CrMo4 steel tube d 28",
+    "bored in steps",
+    "threads and seat for the key cut",
+    "hardened and tempered",
+    "ground",
+    "straightness checked"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Ground outside, bright with fine lines round it; bore and threads darker from hardening.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "nut_ring": {
+   "does": "Holds the ball nut in the tube when the heel lands.",
+   "without": "At heel strike the tube slides back over the nut and the toes go down, 1.25 degrees for each millimetre.",
+   "made": [
+    "steel bar d 24",
+    "turned, fine thread cut, four slots",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine even turning rings, broken edges, light catches in a fan on flat faces.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "tube_set": {
+   "does": "Keep nut and tube from creeping apart.",
+   "without": "Nothing in this walk: friction holds.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Deep black with a touch of brown, slightly oily; rolled thread smooth and shining on its crests, socket with a punched floor.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "cell_body": {
+   "does": "Stretches a few thousandths of a millimetre under load: that is how the leg feels force.",
+   "without": "The leg does not know how hard it pushes; the drive must stay weak.",
+   "made": [
+    "17-4PH stainless bar d 30",
+    "turned",
+    "four posts milled",
+    "threads cut",
+    "hardened by ageing",
+    "posts polished",
+    "loaded on a test stand"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Pale bronze tint from ageing, posts polished, threads bright.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "gauge_film": {
+   "does": "Carries the strain gauge.",
+   "without": "No force signal.",
+   "made": [
+    "polyimide film",
+    "cut",
+    "glued under pressure and heat",
+    "insulation measured"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Clear amber film.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "gauge_grid": {
+   "does": "Its resistance changes when the post stretches.",
+   "without": "One gauge gone: the force reads wrong.",
+   "made": [
+    "constantan foil",
+    "rolled",
+    "etched",
+    "annealed",
+    "trimmed",
+    "resistance measured"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dull silver grid with fine copper toned edges under clear film.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "gauge_tab": {
+   "does": "Place to solder.",
+   "without": "No signal.",
+   "made": [
+    "copper foil",
+    "etched with the grid",
+    "tinned",
+    "looked at"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dull tin on copper.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "gauge_solder": {
+   "does": "Joins gauge and wire.",
+   "without": "An open joint: force jumps.",
+   "made": [
+    "tin silver solder",
+    "melted by iron",
+    "flux washed off",
+    "looked at"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Bright silver bead.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "gauge_wire_red": {
+   "does": "Joins gauge and board.",
+   "without": "No force signal.",
+   "made": [
+    "bought",
+    "tinned copper strands, very fine",
+    "bunched",
+    "silicone pressed round them",
+    "cured in hot air",
+    "cut to length, ends stripped",
+    "pulled and rung through"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt silicone with a dusty touch, soft bends, print none; strands bright tin where bare.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "gauge_wire_black": {
+   "does": "Joins gauge and board.",
+   "without": "No force signal.",
+   "made": [
+    "bought",
+    "tinned copper strands, very fine",
+    "bunched",
+    "silicone pressed round them",
+    "cured in hot air",
+    "cut to length, ends stripped",
+    "pulled and rung through"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt silicone with a dusty touch, soft bends, print none; strands bright tin where bare.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "cell_board": {
+   "does": "Amplifies the gauges' microvolts, close to them.",
+   "without": "The motor's noise covers the signal.",
+   "made": [
+    "glass cloth and epoxy with copper foil",
+    "drilled",
+    "plated",
+    "etched",
+    "solder mask",
+    "tested by needles",
+    "sawn in two halves"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Green lacquer over faint copper tracks, sawn edge pale with glass fibres.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "cell_pad": {
+   "does": "Place to solder on the board.",
+   "without": "No signal.",
+   "made": [
+    "copper",
+    "etched with the board",
+    "nickel and gold plated",
+    "looked at"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Pale gold, sheared edges showing copper colour.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "cell_amp": {
+   "does": "Amplifier.",
+   "without": "No force signal.",
+   "made": [
+    "bought",
+    "silicon wafer",
+    "etched and doped",
+    "sawn",
+    "bonded and moulded in",
+    "tested by its maker"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt black, a dimple for the first leg, letters by laser.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "cell_amp_leg": {
+   "does": "Joins chip and board.",
+   "without": "Force jumps.",
+   "made": [
+    "tin, silver, copper paste",
+    "printed",
+    "melted in the oven",
+    "looked at by camera"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Bright silver, hollow curve up the leg, smooth.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "cell_res": {
+   "does": "Sets the amplifier.",
+   "without": "Wrong scale of force.",
+   "made": [
+    "ceramic plate",
+    "resistive film printed",
+    "fired",
+    "trimmed by laser",
+    "ends plated",
+    "measured"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dull ceramic with silver ends.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "cell_sleeve": {
+   "does": "Guards gauges and board.",
+   "without": "A thumb tears a gauge wire.",
+   "made": [
+    "7075-T6 aluminium bar",
+    "turned, window milled",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer",
+    "anodised black"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Satin black, turning rings or cutter arcs just visible.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "sleeve_screw": {
+   "does": "Three hold the sleeve.",
+   "without": "The sleeve slides and shorts the board.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Deep black with a touch of brown, slightly oily; rolled thread smooth and shining on its crests, socket with a punched floor.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "cell_plug": {
+   "does": "Connects the load cell. It has no latch yet: open.",
+   "without": "No force signal.",
+   "made": [
+    "bought",
+    "polyamide",
+    "injection moulded",
+    "sprue cut off",
+    "looked at"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Even satin from the mould, a hair of a parting line, one small cut mark where the sprue was.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "cell_plug_pin": {
+   "does": "Carries the signal.",
+   "without": "No force signal.",
+   "made": [
+    "bought",
+    "copper alloy strip",
+    "punched and folded",
+    "nickel, then gold plated",
+    "crimped on the wire",
+    "pull test on a sample"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Pale gold, sheared edges showing copper colour.",
+   "supply": {
+    "as": "bought"
+   },
+   "contacts": {
+    "0": "empty",
+    "1": "supply of the two amplifiers",
+    "2": "signal up",
+    "3": "signal down",
+    "4": "ground",
+    "5": "empty"
+   }
+  },
+  "rod_end": {
+   "does": "Joins the drive to the ankle's crank.",
+   "without": "Nothing moves the foot.",
+   "made": [
+    "42CrMo4 bar",
+    "forged eye or milled",
+    "bored",
+    "thread rolled",
+    "hardened and tempered",
+    "crack test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dark grey, slightly rough from hardening; bored eye bright, rolled thread smooth.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "race": {
+   "does": "Outer shell of the ball joint.",
+   "without": "The joint has no seat.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "shell turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "flex": {
+    "how": "stays bent",
+    "mm": 0.8
+   },
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "race_liner": {
+   "does": "Lets the ball slide dry.",
+   "without": "Steel on steel: a squeak, then play.",
+   "made": [
+    "PTFE cloth",
+    "cut",
+    "glued in the shell",
+    "pressed with the ball",
+    "torque measured"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "flex": {
+    "how": "stays bent",
+    "mm": 0.7
+   },
+   "looks": "Off white or bronze brown, waxy, faint turning or cutting marks.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "ball": {
+   "does": "Lets the rod end tilt a little on its pin.",
+   "without": "The pin bends the screw.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "ball with a bore turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "eye_seal": {
+   "does": "Keeps dirt out of the ball joint.",
+   "without": "Play after a season.",
+   "made": [
+    "bought",
+    "nitrile rubber",
+    "injection moulded",
+    "sprue cut off",
+    "looked at"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "free: hollow of radius 7.05 on a ball of 7.20: lip bent out .15 all round (2 %). Who says so: own sum, analysis/leg2/seals.py; no maker's sheet for such a lip could be opened",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Even satin from the mould, a hair of a parting line, one small cut mark where the sprue was.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "eye_ring": {
+   "does": "Holds the joint in the eye.",
+   "without": "The joint walks out sideways.",
+   "made": [
+    "bought",
+    "spring steel strip",
+    "punched",
+    "hardened"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "flex": {
+    "how": "springs",
+    "mm": 0.8
+   },
+   "looks": "Rolled faces with a faint grain one way, half bright, half torn edge; corners rounded by the drum.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "jam_nut": {
+   "does": "Locks the rod end's length.",
+   "without": "The length creeps: the foot points up or down a little more each day.",
+   "made": [
+    "steel bar, six flats",
+    "turned, thread cut, drilled for wire",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine even turning rings, broken edges, light catches in a fan on flat faces.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "tab_washer": {
+   "does": "Second lock of the same nut.",
+   "without": "Only the wire holds it.",
+   "made": [
+    "steel strip .4",
+    "punched",
+    "deburred in a drum",
+    "thickness and flatness checked"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Rolled faces with a faint grain one way, half bright, half torn edge; corners rounded by the drum.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "lock_wire": {
+   "does": "Third lock, seen from outside.",
+   "without": "Nothing at first; the washer still holds.",
+   "made": [
+    "stainless wire .3",
+    "twisted by pliers",
+    "pulled at"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "flex": {
+    "how": "stays bent",
+    "mm": 0.5
+   },
+   "looks": "Two bright strands twisted, plier marks at the end.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "lock_wire_end": {
+   "does": "Closes the wire.",
+   "without": "The wire untwists.",
+   "made": [
+    "copper tube",
+    "cut",
+    "pressed on",
+    "pulled at"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Copper with jaw marks.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "nipple": {
+   "does": "Greases the joint.",
+   "without": "It squeaks.",
+   "made": [
+    "bought",
+    "brass bar",
+    "turned",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine even turning rings, broken edges, light catches in a fan on flat faces.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "witness": {
+   "does": "A painted line shows whether the nut has moved.",
+   "without": "Nobody sees that it moved.",
+   "made": [
+    "paint",
+    "brushed",
+    "dried",
+    "looked at"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Thick orange stroke with brush lines.",
+   "supply": {
+    "as": "made"
+   }
+  }
+ },
+ "steps": [
+  {
+   "id": "spring.010",
+   "bench": "ankle tube",
+   "add": [
+    "spring/push_tube"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "in a V block",
+   "torque_Nm": null,
+   "why": "holds the nut",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.011",
+   "bench": "ankle tube",
+   "add": [
+    "bench:ankle nut"
+   ],
+   "along": [
+    0.238222,
+    0.0,
+    0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 20.8,
+    "l": 120,
+    "at": "part",
+    "bore": 13
+   },
+   "hand": "its sleeve comes along inside",
+   "torque_Nm": null,
+   "why": "down to the rear shoulder",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.012",
+   "bench": "ankle tube",
+   "add": [
+    "spring/nut_ring"
+   ],
+   "along": [
+    0.238222,
+    0.0,
+    0.971211
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "four tooth socket, long",
+    "d": 22.8,
+    "l": 120,
+    "at": "head",
+    "bore": 13
+   },
+   "hand": "socket on a straight handle",
+   "torque_Nm": 20,
+   "why": "holds the nut against the push of the heel",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.014",
+   "bench": "ankle tube",
+   "add": [
+    "spring/tube_set"
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "hex driver 1.3",
+    "d": 2.4,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "driver, a drop of thread glue",
+   "torque_Nm": 0.4,
+   "why": "stops creep",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "spring.016",
+   "bench": "ankle tube",
+   "add": [
+    "adrive/grease_set_nut"
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "hex driver 1.3",
+    "d": 2.4,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "driver; no glue, it comes out every year. The first grease goes in here before the bench leaves the table: blunt needle 1.5 into the nut's hole, a third of the free room",
+   "torque_Nm": 0.3,
+   "why": "closes the way of the grease",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "spring.020",
+   "bench": "ankle spring",
+   "add": [
+    "spring/cell_body"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "held by its stub",
+   "torque_Nm": null,
+   "why": "everything sits on it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.021",
+   "bench": "ankle spring",
+   "add": [
+    "spring/gauge_film"
+   ],
+   "way": "laid",
+   "because": "glued on the posts under a clamp",
+   "hand": "tweezers under a lens",
+   "torque_Nm": null,
+   "why": "the gauge must be one with the post",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.022",
+   "bench": "ankle spring",
+   "add": [
+    "spring/gauge_grid",
+    "spring/gauge_tab"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "by its maker, etched on the film",
+   "torque_Nm": null,
+   "why": "measures the stretch",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "tool": {
+    "name": "tweezers' pad",
+    "d": 1,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "spring.023",
+   "bench": "ankle spring",
+   "add": [
+    "spring/gauge_solder",
+    "spring/gauge_wire_red",
+    "spring/gauge_wire_black"
+   ],
+   "way": "soldered",
+   "because": "fine wires soldered on",
+   "hand": "iron under a lens",
+   "torque_Nm": null,
+   "why": "leads the signal out",
+   "source": "a workshop could",
+   "tool": {
+    "name": "iron",
+    "d": 12,
+    "l": 100,
+    "tip": {
+     "d": 1,
+     "l": 15
+    },
+    "at": "part"
+   }
+  },
+  {
+   "id": "spring.0241",
+   "bench": "cell board a",
+   "add": [
+    "spring/cell_board[0]"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "by its maker, on the whole panel",
+   "torque_Nm": null,
+   "why": "carries the amplifier",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.0242",
+   "bench": "cell board a",
+   "add": [
+    "spring/cell_pad[2]",
+    "spring/cell_pad[3]",
+    "spring/cell_pad[4]",
+    "spring/cell_pad[5]",
+    "spring/cell_amp[0]",
+    "spring/cell_amp[1]",
+    "spring/cell_amp_leg[0]",
+    "spring/cell_amp_leg[1]",
+    "spring/cell_amp_leg[2]",
+    "spring/cell_amp_leg[3]",
+    "spring/cell_amp_leg[4]",
+    "spring/cell_amp_leg[5]",
+    "spring/cell_amp_leg[6]",
+    "spring/cell_amp_leg[7]",
+    "spring/cell_amp_leg[8]",
+    "spring/cell_amp_leg[9]",
+    "spring/cell_amp_leg[10]",
+    "spring/cell_amp_leg[11]",
+    "spring/cell_amp_leg[12]",
+    "spring/cell_amp_leg[13]",
+    "spring/cell_amp_leg[14]",
+    "spring/cell_amp_leg[15]",
+    "spring/cell_amp_leg[16]",
+    "spring/cell_amp_leg[17]",
+    "spring/cell_amp_leg[18]",
+    "spring/cell_amp_leg[19]",
+    "spring/cell_res[2]",
+    "spring/cell_res[3]",
+    "spring/cell_res[4]",
+    "spring/cell_res[5]",
+    "spring/cell_res[6]",
+    "spring/cell_res[7]",
+    "spring/cell_res[8]"
+   ],
+   "way": "soldered",
+   "because": "by its maker: printed, placed and melted in the oven before the ring is sawn in two",
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "close to the gauges, away from the motor",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.0244",
+   "bench": "cell board b",
+   "add": [
+    "spring/cell_board[1]"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "by its maker, on the whole panel",
+   "torque_Nm": null,
+   "why": "carries the amplifier",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.0245",
+   "bench": "cell board b",
+   "add": [
+    "spring/cell_pad[0]",
+    "spring/cell_pad[1]",
+    "spring/cell_pad[6]",
+    "spring/cell_pad[7]",
+    "spring/cell_res[0]",
+    "spring/cell_res[1]",
+    "spring/cell_res[9]",
+    "spring/cell_res[10]",
+    "spring/cell_res[11]",
+    "spring/cell_res[12]"
+   ],
+   "way": "soldered",
+   "because": "by its maker: printed, placed and melted in the oven before the ring is sawn in two",
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "close to the gauges, away from the motor",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.0251",
+   "bench": "ankle spring",
+   "add": [
+    "bench:cell board a"
+   ],
+   "along": [
+    -0.135166,
+    -0.990268,
+    0.033154
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "one half from each side, glued; the gauges' wires are joined last",
+   "torque_Nm": null,
+   "why": "whole it would not pass the collars",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.0252",
+   "bench": "ankle spring",
+   "add": [
+    "bench:cell board b"
+   ],
+   "along": [
+    0.135166,
+    0.990268,
+    -0.033154
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "one half from each side, glued; the gauges' wires are joined last",
+   "torque_Nm": null,
+   "why": "whole it would not pass the collars",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.026",
+   "bench": "ankle spring",
+   "add": [
+    "spring/cell_sleeve"
+   ],
+   "along": [
+    0.238222,
+    0.0,
+    0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "slid over, window to the back",
+   "torque_Nm": null,
+   "why": "guards the gauges",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.027",
+   "bench": "ankle spring",
+   "add": [
+    "spring/sleeve_screw"
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "hex driver .9",
+    "d": 3,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "driver",
+   "torque_Nm": 0.1,
+   "why": "holds the sleeve",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "spring.028",
+   "bench": "ankle cell plug",
+   "add": [
+    "spring/cell_plug"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "the cable's place",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.029",
+   "bench": "ankle cell plug",
+   "add": [
+    "spring/cell_plug_pin"
+   ],
+   "way": "soldered",
+   "because": "moulded in and soldered to its wires",
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "carry the signal",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.030",
+   "bench": "ankle spring",
+   "add": [
+    "bench:ankle cell plug"
+   ],
+   "along": [
+    -0.485605,
+    0.866025,
+    0.119111
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "glued into its window",
+   "torque_Nm": null,
+   "why": "after the sleeve",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.040",
+   "bench": "ankle rod end",
+   "add": [
+    "spring/rod_end"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "in a vice with soft jaws",
+   "torque_Nm": null,
+   "why": "takes the crank's pin",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.041",
+   "bench": "ankle ball joint",
+   "add": [
+    "spring/ball"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "the shell is closed round it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.042",
+   "bench": "ankle ball joint",
+   "add": [
+    "spring/race_liner"
+   ],
+   "along": [
+    0,
+    1,
+    0
+   ],
+   "way": "bent",
+   "because": "cloth .3 thick, glued into the shell and closed with it",
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "between ball and shell",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.043",
+   "bench": "ankle ball joint",
+   "add": [
+    "spring/race"
+   ],
+   "along": [
+    0,
+    1,
+    0
+   ],
+   "way": "bent",
+   "because": "a straight sleeve of soft steel, pressed round the ball in a die: its two rims move in by about .6 mm and stay there; then ground outside",
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "the ball is wider than the shell's mouth, so the shell must close after it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.435",
+   "bench": "ankle rod end",
+   "add": [
+    "bench:ankle ball joint"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 17.5,
+    "l": 60,
+    "at": "part",
+    "bore": 14.8
+   },
+   "hand": "pressed in, on the outer ring",
+   "torque_Nm": null,
+   "why": "the pin turns in it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.044",
+   "bench": "ankle rod end",
+   "add": [
+    "spring/eye_ring"
+   ],
+   "along": [
+    [
+     0,
+     -1,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   "way": "bent",
+   "because": "spring rings squeezed into their grooves; what gives: closes by about .5 in radius",
+   "tool": {
+    "name": "ring pliers",
+    "d": 17.6,
+    "l": 60,
+    "at": "part",
+    "bore": 14.8
+   },
+   "hand": "ring pliers",
+   "torque_Nm": null,
+   "why": "hold the joint",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.045",
+   "bench": "ankle rod end",
+   "add": [
+    "spring/eye_seal"
+   ],
+   "way": "bent",
+   "because": "rubber, snapped in; what gives: its edge folds by .5",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "keeps dirt out",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.046",
+   "bench": "ankle rod end",
+   "add": [
+    "spring/nipple"
+   ],
+   "along": [
+    0.518302,
+    0.0,
+    -0.855199
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "socket 4",
+    "d": 5,
+    "l": 50,
+    "at": "head"
+   },
+   "hand": "socket",
+   "torque_Nm": 0.5,
+   "why": "grease",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.050",
+   "bench": "ankle rod end",
+   "add": [
+    "spring/jam_nut"
+   ],
+   "along": [
+    -0.238222,
+    0.0,
+    -0.971211
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "spun up the thread",
+   "torque_Nm": null,
+   "why": "locks the length later",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.051",
+   "bench": "ankle rod end",
+   "add": [
+    "spring/tab_washer"
+   ],
+   "along": [
+    -0.238222,
+    0.0,
+    -0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "behind the nut",
+   "torque_Nm": null,
+   "why": "second lock",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.052",
+   "bench": "ankle spring",
+   "add": [
+    "bench:ankle rod end"
+   ],
+   "along": [
+    0.238222,
+    0.0,
+    0.971211
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "screwed in until the ankle's length is right",
+   "torque_Nm": null,
+   "why": "length between pins 109.1",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.053",
+   "bench": "ankle spring",
+   "add": [
+    "spring/lock_wire"
+   ],
+   "along": [
+    0.68675,
+    -0.707107,
+    -0.168448
+   ],
+   "way": "bent",
+   "because": "wire .3, threaded, twisted and bent by hand; what gives: wire d .3 bends",
+   "tool": {
+    "name": "hooked wire twister",
+    "d": 1.2,
+    "l": 90,
+    "at": "part"
+   },
+   "hand": "pliers",
+   "torque_Nm": null,
+   "why": "after the nut is tight",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.054",
+   "bench": "ankle spring",
+   "add": [
+    "spring/lock_wire_end"
+   ],
+   "along": [
+    0.68675,
+    -0.707107,
+    -0.168448
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "crimping pliers' jaw",
+    "d": 1.4,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "pliers",
+   "torque_Nm": null,
+   "why": "closes the wire",
+   "source": "a workshop could"
+  },
+  {
+   "id": "spring.055",
+   "bench": "ankle spring",
+   "add": [
+    "spring/witness"
+   ],
+   "way": "laid",
+   "because": "paint, brushed on",
+   "hand": "brush",
+   "torque_Nm": null,
+   "why": "last: shows whether the nut has moved",
+   "source": "a workshop could"
+  }
+ ],
+ "fits": [
+  {
+   "a": "spring/push_tube",
+   "b": "spring/cell_body",
+   "kind": "thread",
+   "max_mm3": 90,
+   "why": "M23.5 x .75, 10 long"
+  },
+  {
+   "a": "spring/push_tube",
+   "b": "spring/nut_ring",
+   "kind": "thread",
+   "max_mm3": 35,
+   "why": "M23.5 x .75, 4 long"
+  },
+  {
+   "a": "spring/cell_body",
+   "b": "spring/sleeve_screw",
+   "kind": "thread",
+   "max_mm3": 3.5,
+   "why": "M2"
+  },
+  {
+   "a": "spring/push_tube",
+   "b": "spring/tube_set",
+   "kind": "thread",
+   "max_mm3": 3.5,
+   "why": "M2.5"
+  },
+  {
+   "a": "spring/push_tube",
+   "b": "adrive/key_screw",
+   "kind": "thread",
+   "max_mm3": 0.6,
+   "why": "M1.6 cut into the tube"
+  },
+  {
+   "a": "spring/lock_wire",
+   "b": "spring/lock_wire_end",
+   "kind": "press",
+   "max_mm3": 0.3,
+   "why": "pressed on the wire"
+  },
+  {
+   "a": "spring/ball",
+   "b": "spring/eye_seal",
+   "kind": "soft",
+   "max_mm3": 14,
+   "why": "rubber drawn free, pressed into its gap",
+   "squeeze": {
+    "mm": 0.15,
+    "by": "own sum, analysis/leg2/seals.py; no maker's sheet for such a lip could be opened"
+   }
+  },
+  {
+   "a": "spring/cell_body",
+   "b": "spring/gauge_grid",
+   "kind": "glue",
+   "max_mm3": 0.5,
+   "why": "the strain gauge's film, bonded with epoxy"
+  },
+  {
+   "a": "spring/cell_body",
+   "b": "spring/cell_board",
+   "kind": "glue",
+   "max_mm3": 0.5,
+   "why": "both halves glued on the cell with epoxy"
+  },
+  {
+   "a": "spring/cell_board",
+   "b": "spring/cell_pad",
+   "kind": "solder",
+   "max_mm3": 0.5,
+   "why": "copper of the board itself"
+  },
+  {
+   "a": "spring/cell_board",
+   "b": "spring/cell_amp_leg",
+   "kind": "solder",
+   "max_mm3": 0.5,
+   "why": "melted in the oven"
+  },
+  {
+   "a": "spring/cell_amp",
+   "b": "spring/cell_amp_leg",
+   "kind": "moulded",
+   "max_mm3": 0.5,
+   "why": "the chip is moulded round its legs"
+  },
+  {
+   "a": "spring/cell_board",
+   "b": "spring/cell_res",
+   "kind": "solder",
+   "max_mm3": 0.5,
+   "why": "melted in the oven"
+  },
+  {
+   "a": "spring/cell_plug",
+   "b": "spring/cell_plug_pin",
+   "kind": "moulded",
+   "max_mm3": 0.5,
+   "why": "the housing is moulded round its pins"
+  },
+  {
+   "a": "spring/cell_board",
+   "b": "spring/cell_plug_pin",
+   "kind": "solder",
+   "max_mm3": 0.5,
+   "why": "soldered on the board"
+  },
+  {
+   "a": "spring/gauge_film",
+   "b": "spring/gauge_tab",
+   "kind": "glue",
+   "max_mm3": 0.5,
+   "why": "etched on the film with the grid"
+  },
+  {
+   "a": "spring/gauge_tab",
+   "b": "spring/gauge_solder",
+   "kind": "solder",
+   "max_mm3": 0.5,
+   "why": "a drop of solder on its tab"
+  },
+  {
+   "a": "spring/jam_nut",
+   "b": "spring/witness",
+   "kind": "glue",
+   "max_mm3": 0.5,
+   "why": "paint, brushed over nut and rod end"
+  }
+ ]
+}

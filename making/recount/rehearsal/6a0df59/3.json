@@ -1,0 +1,39 @@
+{
+ "solids_of": "6a0df59",
+ "name": "The most the ankle's motor can give and hold",
+ "unit": "Nm",
+ "give": {
+  "theirs": 114,
+  "low": 102,
+  "high": 121
+ },
+ "hold": {
+  "theirs": 140,
+  "low": 128,
+  "high": 152
+ },
+ "at": {
+  "theirs": 15.0,
+  "unit": "degrees, toes down positive",
+  "within_1_percent": [
+   7.0,
+   20.0
+  ]
+ },
+ "lever_mm": 46.0,
+ "lever_at": {
+  "-20": 39.5,
+  "-10": 42.5,
+  "0": 44.7,
+  "10": 45.9,
+  "20": 45.8
+ },
+ "lead_mm": 4.0,
+ "push_give_N": 2474,
+ "push_hold_N": 3054,
+ "frictionless": 126.4,
+ "travel_mm": 30.7,
+ "copper_heat_at_peak_W": 260,
+ "would_worry_me_percent": 8,
+ "source": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+}

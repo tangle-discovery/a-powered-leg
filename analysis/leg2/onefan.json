@@ -1,0 +1,78 @@
+{
+ "solids_of_commit": "6a0df59",
+ "condition": "with the space behind the knee closed; that part is drawn, its leak not yet measured; limits count the air behind the guards as in the leg with its knee top shut, which is decided but not drawn; the leg as drawn today (open there) carries less, 4 to 13 kg by a quick sum",
+ "made_from": "f74634b0b088",
+ "kind": "computed",
+ "ways": {
+  "quoted fan, both run": {
+   "net_l_s": 1.55
+  },
+  "quoted fan, dead fan an open hole": {
+   "live_fan_l_s": 1.098,
+   "back_l_s": 0.384,
+   "net_l_s": 0.715,
+   "left_over_Pa": 0.0,
+   "heaviest_kg": {
+    "middle": [
+     60,
+     71
+    ],
+    "unlucky films": [
+     50,
+     59
+    ]
+   }
+  },
+  "quoted fan, light flap": {
+   "live_fan_l_s": 1.033,
+   "back_l_s": 0.103,
+   "net_l_s": 0.931,
+   "left_over_Pa": -0.0,
+   "heaviest_kg": {
+    "middle": [
+     62,
+     73
+    ],
+    "unlucky films": [
+     52,
+     61
+    ]
+   }
+  },
+  "fan x 0.7, both run": {
+   "net_l_s": 1.26
+  },
+  "fan x 0.7, dead fan an open hole": {
+   "live_fan_l_s": 0.902,
+   "back_l_s": 0.315,
+   "net_l_s": 0.587,
+   "left_over_Pa": -0.0,
+   "heaviest_kg": {
+    "middle": [
+     58,
+     68
+    ],
+    "unlucky films": [
+     0,
+     57
+    ]
+   }
+  },
+  "fan x 0.7, light flap": {
+   "live_fan_l_s": 0.848,
+   "back_l_s": 0.087,
+   "net_l_s": 0.76,
+   "left_over_Pa": 0.0,
+   "heaviest_kg": {
+    "middle": [
+     60,
+     71
+    ],
+    "unlucky films": [
+     51,
+     60
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,7229 @@
+{
+ "solids_of_commit": "6a0df59",
+ "made_from": "f74634b0b088",
+ "kind": "computed",
+ "rows": {
+  "knee can as today, 1.2 Nm/kg, right side": {
+   "as drawn": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 51.1,
+      "knee": {
+       "face_in_air": 51.2,
+       "guard_beneath": 51.2,
+       "frame": 67.1,
+       "air": 53.4,
+       "face_under_a_hand_settled": 46.1,
+       "skin_1_s": 40.3,
+       "skin_60_s": 39.1,
+       "skin_10_min": 43.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 50.4,
+       "guard_beneath": 50.4,
+       "frame": 62.6,
+       "air": 54.7,
+       "face_under_a_hand_settled": 45.9,
+       "skin_1_s": 40.0,
+       "skin_60_s": 39.0,
+       "skin_10_min": 43.7,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 55.2,
+      "knee": {
+       "face_in_air": 55.1,
+       "guard_beneath": 55.1,
+       "frame": 73.4,
+       "air": 57.4,
+       "face_under_a_hand_settled": 48.5,
+       "skin_1_s": 41.9,
+       "skin_60_s": 40.3,
+       "skin_10_min": 45.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 55.1,
+       "guard_beneath": 55.1,
+       "frame": 71.0,
+       "air": 57.1,
+       "face_under_a_hand_settled": 48.8,
+       "skin_1_s": 41.9,
+       "skin_60_s": 40.2,
+       "skin_10_min": 45.2,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "gap 6 mm there": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 50.9,
+      "knee": {
+       "face_in_air": 50.8,
+       "guard_beneath": 50.8,
+       "frame": 67.3,
+       "air": 53.0,
+       "face_under_a_hand_settled": 45.6,
+       "skin_1_s": 40.1,
+       "skin_60_s": 38.7,
+       "skin_10_min": 42.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 50.0,
+       "guard_beneath": 50.0,
+       "frame": 62.7,
+       "air": 52.3,
+       "face_under_a_hand_settled": 45.5,
+       "skin_1_s": 39.8,
+       "skin_60_s": 38.4,
+       "skin_10_min": 42.2,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 54.9,
+      "knee": {
+       "face_in_air": 54.7,
+       "guard_beneath": 54.7,
+       "frame": 73.6,
+       "air": 56.9,
+       "face_under_a_hand_settled": 47.8,
+       "skin_1_s": 41.7,
+       "skin_60_s": 39.8,
+       "skin_10_min": 44.4,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 54.7,
+       "guard_beneath": 54.7,
+       "frame": 71.1,
+       "air": 56.7,
+       "face_under_a_hand_settled": 48.4,
+       "skin_1_s": 41.7,
+       "skin_60_s": 39.7,
+       "skin_10_min": 44.1,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "gap 8 mm there": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 50.8,
+      "knee": {
+       "face_in_air": 50.6,
+       "guard_beneath": 50.6,
+       "frame": 67.3,
+       "air": 52.7,
+       "face_under_a_hand_settled": 45.4,
+       "skin_1_s": 40.1,
+       "skin_60_s": 38.5,
+       "skin_10_min": 42.3,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 49.9,
+       "guard_beneath": 49.9,
+       "frame": 62.8,
+       "air": 52.1,
+       "face_under_a_hand_settled": 45.3,
+       "skin_1_s": 39.8,
+       "skin_60_s": 38.2,
+       "skin_10_min": 41.6,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 54.8,
+      "knee": {
+       "face_in_air": 54.4,
+       "guard_beneath": 54.4,
+       "frame": 73.6,
+       "air": 56.7,
+       "face_under_a_hand_settled": 47.5,
+       "skin_1_s": 41.6,
+       "skin_60_s": 39.6,
+       "skin_10_min": 43.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 54.6,
+       "guard_beneath": 54.6,
+       "frame": 71.2,
+       "air": 56.5,
+       "face_under_a_hand_settled": 48.1,
+       "skin_1_s": 41.7,
+       "skin_60_s": 39.5,
+       "skin_10_min": 43.5,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "bright face behind, aged 0.2": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 50.7,
+      "knee": {
+       "face_in_air": 49.4,
+       "guard_beneath": 49.4,
+       "frame": 67.3,
+       "air": 53.1,
+       "face_under_a_hand_settled": 45.0,
+       "skin_1_s": 39.6,
+       "skin_60_s": 38.3,
+       "skin_10_min": 42.0,
+       "within_2_K_cm2": 11.9
+      },
+      "ankle": {
+       "face_in_air": 49.3,
+       "guard_beneath": 49.3,
+       "frame": 62.7,
+       "air": 52.4,
+       "face_under_a_hand_settled": 45.2,
+       "skin_1_s": 39.5,
+       "skin_60_s": 38.2,
+       "skin_10_min": 41.6,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 54.7,
+      "knee": {
+       "face_in_air": 53.0,
+       "guard_beneath": 53.0,
+       "frame": 73.5,
+       "air": 57.1,
+       "face_under_a_hand_settled": 47.0,
+       "skin_1_s": 41.0,
+       "skin_60_s": 39.3,
+       "skin_10_min": 43.4,
+       "within_2_K_cm2": 9.4
+      },
+      "ankle": {
+       "face_in_air": 53.6,
+       "guard_beneath": 53.6,
+       "frame": 71.1,
+       "air": 56.9,
+       "face_under_a_hand_settled": 47.8,
+       "skin_1_s": 41.3,
+       "skin_60_s": 39.3,
+       "skin_10_min": 43.3,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "foam pad 4 mm in the gap": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 50.6,
+      "knee": {
+       "face_in_air": 52.1,
+       "guard_beneath": 52.1,
+       "frame": 67.6,
+       "air": 50.8,
+       "face_under_a_hand_settled": 45.0,
+       "skin_1_s": 40.7,
+       "skin_60_s": 38.5,
+       "skin_10_min": 41.4,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 50.0,
+       "guard_beneath": 50.0,
+       "frame": 62.9,
+       "air": 51.6,
+       "face_under_a_hand_settled": 44.9,
+       "skin_1_s": 39.8,
+       "skin_60_s": 37.9,
+       "skin_10_min": 40.5,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 54.5,
+      "knee": {
+       "face_in_air": 55.8,
+       "guard_beneath": 55.8,
+       "frame": 73.9,
+       "air": 54.6,
+       "face_under_a_hand_settled": 46.9,
+       "skin_1_s": 42.1,
+       "skin_60_s": 39.4,
+       "skin_10_min": 42.6,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 54.9,
+       "guard_beneath": 54.9,
+       "frame": 71.5,
+       "air": 55.7,
+       "face_under_a_hand_settled": 47.5,
+       "skin_1_s": 41.8,
+       "skin_60_s": 39.1,
+       "skin_10_min": 41.9,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "aluminium 0.3 mm inside the guard": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 50.8,
+      "knee": {
+       "face_in_air": 50.6,
+       "guard_beneath": 50.6,
+       "frame": 67.1,
+       "air": 53.3,
+       "face_under_a_hand_settled": 46.3,
+       "skin_1_s": 40.1,
+       "skin_60_s": 39.0,
+       "skin_10_min": 43.6,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 50.3,
+       "guard_beneath": 50.3,
+       "frame": 62.6,
+       "air": 52.5,
+       "face_under_a_hand_settled": 46.4,
+       "skin_1_s": 39.9,
+       "skin_60_s": 38.8,
+       "skin_10_min": 43.0,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 54.9,
+      "knee": {
+       "face_in_air": 54.4,
+       "guard_beneath": 54.4,
+       "frame": 73.4,
+       "air": 57.4,
+       "face_under_a_hand_settled": 48.8,
+       "skin_1_s": 41.6,
+       "skin_60_s": 40.2,
+       "skin_10_min": 45.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 54.9,
+       "guard_beneath": 54.9,
+       "frame": 71.0,
+       "air": 57.1,
+       "face_under_a_hand_settled": 49.6,
+       "skin_1_s": 41.8,
+       "skin_60_s": 40.2,
+       "skin_10_min": 45.2,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "aluminium 0.8 mm inside the guard": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 50.7,
+      "knee": {
+       "face_in_air": 50.5,
+       "guard_beneath": 50.5,
+       "frame": 67.1,
+       "air": 53.3,
+       "face_under_a_hand_settled": 46.4,
+       "skin_1_s": 40.0,
+       "skin_60_s": 39.0,
+       "skin_10_min": 43.6,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 50.2,
+       "guard_beneath": 50.2,
+       "frame": 62.6,
+       "air": 52.5,
+       "face_under_a_hand_settled": 46.5,
+       "skin_1_s": 39.9,
+       "skin_60_s": 38.8,
+       "skin_10_min": 43.0,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 54.8,
+      "knee": {
+       "face_in_air": 54.3,
+       "guard_beneath": 54.3,
+       "frame": 73.4,
+       "air": 57.4,
+       "face_under_a_hand_settled": 48.9,
+       "skin_1_s": 41.5,
+       "skin_60_s": 40.2,
+       "skin_10_min": 45.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 54.8,
+       "guard_beneath": 54.8,
+       "frame": 71.0,
+       "air": 57.1,
+       "face_under_a_hand_settled": 49.7,
+       "skin_1_s": 41.8,
+       "skin_60_s": 40.2,
+       "skin_10_min": 45.2,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "graphite 0.1 mm inside the guard": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 50.8,
+      "knee": {
+       "face_in_air": 50.5,
+       "guard_beneath": 50.5,
+       "frame": 67.1,
+       "air": 53.3,
+       "face_under_a_hand_settled": 46.4,
+       "skin_1_s": 40.0,
+       "skin_60_s": 39.0,
+       "skin_10_min": 43.6,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 50.2,
+       "guard_beneath": 50.2,
+       "frame": 62.6,
+       "air": 52.5,
+       "face_under_a_hand_settled": 46.5,
+       "skin_1_s": 39.9,
+       "skin_60_s": 38.8,
+       "skin_10_min": 43.0,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 54.8,
+      "knee": {
+       "face_in_air": 54.3,
+       "guard_beneath": 54.3,
+       "frame": 73.4,
+       "air": 57.4,
+       "face_under_a_hand_settled": 48.9,
+       "skin_1_s": 41.5,
+       "skin_60_s": 40.2,
+       "skin_10_min": 45.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 54.8,
+       "guard_beneath": 54.8,
+       "frame": 71.0,
+       "air": 57.1,
+       "face_under_a_hand_settled": 49.7,
+       "skin_1_s": 41.8,
+       "skin_60_s": 40.2,
+       "skin_10_min": 45.2,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "own cap outside, 1 mm on 2 mm of air": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 51.2,
+      "knee": {
+       "face_in_air": 46.8,
+       "guard_beneath": 51.9,
+       "frame": 67.1,
+       "air": 52.5,
+       "face_under_a_hand_settled": 41.9,
+       "skin_1_s": 38.6,
+       "skin_60_s": 37.3,
+       "skin_10_min": 40.1,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 46.2,
+       "guard_beneath": 51.1,
+       "frame": 62.7,
+       "air": 54.8,
+       "face_under_a_hand_settled": 41.6,
+       "skin_1_s": 38.3,
+       "skin_60_s": 37.2,
+       "skin_10_min": 40.2,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 55.3,
+      "knee": {
+       "face_in_air": 50.0,
+       "guard_beneath": 56.0,
+       "frame": 73.4,
+       "air": 56.6,
+       "face_under_a_hand_settled": 43.1,
+       "skin_1_s": 39.8,
+       "skin_60_s": 38.1,
+       "skin_10_min": 41.1,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 49.8,
+       "guard_beneath": 55.8,
+       "frame": 71.0,
+       "air": 59.6,
+       "face_under_a_hand_settled": 43.0,
+       "skin_1_s": 39.8,
+       "skin_60_s": 38.1,
+       "skin_10_min": 41.5,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "4 mm soft foam outside": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 51.3,
+      "knee": {
+       "face_in_air": 45.1,
+       "guard_beneath": 52.3,
+       "frame": 67.1,
+       "air": 52.4,
+       "face_under_a_hand_settled": 41.0,
+       "skin_1_s": 37.9,
+       "skin_60_s": 36.7,
+       "skin_10_min": 39.2,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 44.5,
+       "guard_beneath": 51.4,
+       "frame": 62.7,
+       "air": 54.9,
+       "face_under_a_hand_settled": 40.6,
+       "skin_1_s": 37.6,
+       "skin_60_s": 36.7,
+       "skin_10_min": 39.3,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 55.4,
+      "knee": {
+       "face_in_air": 47.9,
+       "guard_beneath": 56.4,
+       "frame": 73.4,
+       "air": 56.4,
+       "face_under_a_hand_settled": 42.0,
+       "skin_1_s": 39.0,
+       "skin_60_s": 37.4,
+       "skin_10_min": 40.1,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 47.8,
+       "guard_beneath": 56.2,
+       "frame": 71.0,
+       "air": 59.6,
+       "face_under_a_hand_settled": 41.7,
+       "skin_1_s": 38.9,
+       "skin_60_s": 37.5,
+       "skin_10_min": 40.3,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "bright face + aluminium 0.3 mm": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 50.3,
+      "knee": {
+       "face_in_air": 49.2,
+       "guard_beneath": 49.2,
+       "frame": 67.3,
+       "air": 53.2,
+       "face_under_a_hand_settled": 45.4,
+       "skin_1_s": 39.5,
+       "skin_60_s": 38.3,
+       "skin_10_min": 42.0,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 49.5,
+       "guard_beneath": 49.5,
+       "frame": 62.7,
+       "air": 52.4,
+       "face_under_a_hand_settled": 45.9,
+       "skin_1_s": 39.6,
+       "skin_60_s": 38.2,
+       "skin_10_min": 41.7,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 54.3,
+      "knee": {
+       "face_in_air": 52.8,
+       "guard_beneath": 52.8,
+       "frame": 73.5,
+       "air": 57.2,
+       "face_under_a_hand_settled": 47.6,
+       "skin_1_s": 40.9,
+       "skin_60_s": 39.2,
+       "skin_10_min": 43.4,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 53.9,
+       "guard_beneath": 53.9,
+       "frame": 71.1,
+       "air": 57.0,
+       "face_under_a_hand_settled": 48.8,
+       "skin_1_s": 41.4,
+       "skin_60_s": 39.4,
+       "skin_10_min": 43.3,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "bright face + own cap outside": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 50.9,
+      "knee": {
+       "face_in_air": 45.4,
+       "guard_beneath": 50.1,
+       "frame": 67.3,
+       "air": 53.2,
+       "face_under_a_hand_settled": 41.1,
+       "skin_1_s": 38.0,
+       "skin_60_s": 36.9,
+       "skin_10_min": 39.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 45.2,
+       "guard_beneath": 49.8,
+       "frame": 62.8,
+       "air": 52.5,
+       "face_under_a_hand_settled": 41.1,
+       "skin_1_s": 37.9,
+       "skin_60_s": 36.8,
+       "skin_10_min": 39.3,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 54.9,
+      "knee": {
+       "face_in_air": 48.2,
+       "guard_beneath": 53.7,
+       "frame": 73.5,
+       "air": 57.2,
+       "face_under_a_hand_settled": 42.2,
+       "skin_1_s": 39.1,
+       "skin_60_s": 37.5,
+       "skin_10_min": 40.3,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 48.6,
+       "guard_beneath": 54.3,
+       "frame": 71.1,
+       "air": 57.0,
+       "face_under_a_hand_settled": 42.4,
+       "skin_1_s": 39.3,
+       "skin_60_s": 37.6,
+       "skin_10_min": 40.3,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "carbon spreads 2 W/mK": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 51.2,
+      "knee": {
+       "face_in_air": 51.2,
+       "guard_beneath": 51.2,
+       "frame": 67.1,
+       "air": 53.4,
+       "face_under_a_hand_settled": 45.9,
+       "skin_1_s": 40.3,
+       "skin_60_s": 39.1,
+       "skin_10_min": 43.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 50.6,
+       "guard_beneath": 50.6,
+       "frame": 62.7,
+       "air": 54.7,
+       "face_under_a_hand_settled": 45.6,
+       "skin_1_s": 40.1,
+       "skin_60_s": 39.0,
+       "skin_10_min": 43.7,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 55.2,
+      "knee": {
+       "face_in_air": 55.2,
+       "guard_beneath": 55.2,
+       "frame": 73.4,
+       "air": 57.4,
+       "face_under_a_hand_settled": 48.2,
+       "skin_1_s": 41.9,
+       "skin_60_s": 40.3,
+       "skin_10_min": 45.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 55.1,
+       "guard_beneath": 55.1,
+       "frame": 71.0,
+       "air": 59.5,
+       "face_under_a_hand_settled": 48.3,
+       "skin_1_s": 41.9,
+       "skin_60_s": 40.4,
+       "skin_10_min": 45.9,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "carbon spreads 8 W/mK": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 51.0,
+      "knee": {
+       "face_in_air": 51.1,
+       "guard_beneath": 51.1,
+       "frame": 67.1,
+       "air": 53.4,
+       "face_under_a_hand_settled": 46.3,
+       "skin_1_s": 40.3,
+       "skin_60_s": 39.1,
+       "skin_10_min": 43.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 50.4,
+       "guard_beneath": 50.4,
+       "frame": 62.6,
+       "air": 54.8,
+       "face_under_a_hand_settled": 46.3,
+       "skin_1_s": 40.0,
+       "skin_60_s": 39.0,
+       "skin_10_min": 43.6,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 55.0,
+      "knee": {
+       "face_in_air": 55.0,
+       "guard_beneath": 55.0,
+       "frame": 73.4,
+       "air": 57.4,
+       "face_under_a_hand_settled": 48.7,
+       "skin_1_s": 41.8,
+       "skin_60_s": 40.3,
+       "skin_10_min": 45.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 55.0,
+       "guard_beneath": 55.0,
+       "frame": 71.0,
+       "air": 57.1,
+       "face_under_a_hand_settled": 49.4,
+       "skin_1_s": 41.8,
+       "skin_60_s": 40.2,
+       "skin_10_min": 45.2,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   }
+  },
+  "knee can as today, 1.2 Nm/kg, left side": {
+   "as drawn": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 50.8,
+      "knee": {
+       "face_in_air": 50.9,
+       "guard_beneath": 50.9,
+       "frame": 67.0,
+       "air": 52.8,
+       "face_under_a_hand_settled": 46.1,
+       "skin_1_s": 40.2,
+       "skin_60_s": 39.1,
+       "skin_10_min": 43.6,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 50.3,
+       "guard_beneath": 50.3,
+       "frame": 62.6,
+       "air": 54.1,
+       "face_under_a_hand_settled": 45.9,
+       "skin_1_s": 39.9,
+       "skin_60_s": 39.0,
+       "skin_10_min": 43.6,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 54.9,
+      "knee": {
+       "face_in_air": 54.8,
+       "guard_beneath": 54.8,
+       "frame": 73.3,
+       "air": 56.8,
+       "face_under_a_hand_settled": 48.5,
+       "skin_1_s": 41.8,
+       "skin_60_s": 40.3,
+       "skin_10_min": 45.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 54.8,
+       "guard_beneath": 54.8,
+       "frame": 70.9,
+       "air": 56.5,
+       "face_under_a_hand_settled": 48.9,
+       "skin_1_s": 41.8,
+       "skin_60_s": 40.2,
+       "skin_10_min": 45.2,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "gap 6 mm there": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 50.7,
+      "knee": {
+       "face_in_air": 50.6,
+       "guard_beneath": 50.6,
+       "frame": 67.2,
+       "air": 52.5,
+       "face_under_a_hand_settled": 45.7,
+       "skin_1_s": 40.1,
+       "skin_60_s": 38.7,
+       "skin_10_min": 42.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 49.9,
+       "guard_beneath": 49.9,
+       "frame": 62.7,
+       "air": 52.0,
+       "face_under_a_hand_settled": 45.6,
+       "skin_1_s": 39.8,
+       "skin_60_s": 38.4,
+       "skin_10_min": 42.2,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 54.7,
+      "knee": {
+       "face_in_air": 54.5,
+       "guard_beneath": 54.5,
+       "frame": 73.5,
+       "air": 56.5,
+       "face_under_a_hand_settled": 47.9,
+       "skin_1_s": 41.6,
+       "skin_60_s": 39.8,
+       "skin_10_min": 44.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 54.6,
+       "guard_beneath": 54.6,
+       "frame": 71.0,
+       "air": 56.3,
+       "face_under_a_hand_settled": 48.4,
+       "skin_1_s": 41.7,
+       "skin_60_s": 39.7,
+       "skin_10_min": 44.1,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "gap 8 mm there": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 50.6,
+      "knee": {
+       "face_in_air": 50.4,
+       "guard_beneath": 50.4,
+       "frame": 67.3,
+       "air": 52.4,
+       "face_under_a_hand_settled": 45.4,
+       "skin_1_s": 40.0,
+       "skin_60_s": 38.5,
+       "skin_10_min": 42.3,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 49.8,
+       "guard_beneath": 49.8,
+       "frame": 62.7,
+       "air": 51.8,
+       "face_under_a_hand_settled": 45.4,
+       "skin_1_s": 39.7,
+       "skin_60_s": 38.2,
+       "skin_10_min": 41.7,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 54.6,
+      "knee": {
+       "face_in_air": 54.3,
+       "guard_beneath": 54.3,
+       "frame": 73.6,
+       "air": 56.3,
+       "face_under_a_hand_settled": 47.6,
+       "skin_1_s": 41.5,
+       "skin_60_s": 39.6,
+       "skin_10_min": 43.9,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 54.5,
+       "guard_beneath": 54.5,
+       "frame": 71.1,
+       "air": 56.1,
+       "face_under_a_hand_settled": 48.2,
+       "skin_1_s": 41.6,
+       "skin_60_s": 39.5,
+       "skin_10_min": 43.5,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "bright face behind, aged 0.2": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 50.5,
+      "knee": {
+       "face_in_air": 49.2,
+       "guard_beneath": 49.2,
+       "frame": 67.2,
+       "air": 52.6,
+       "face_under_a_hand_settled": 45.0,
+       "skin_1_s": 39.5,
+       "skin_60_s": 38.3,
+       "skin_10_min": 42.0,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 49.2,
+       "guard_beneath": 49.2,
+       "frame": 62.7,
+       "air": 52.0,
+       "face_under_a_hand_settled": 45.2,
+       "skin_1_s": 39.5,
+       "skin_60_s": 38.2,
+       "skin_10_min": 41.7,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 54.5,
+      "knee": {
+       "face_in_air": 52.8,
+       "guard_beneath": 52.8,
+       "frame": 73.5,
+       "air": 56.6,
+       "face_under_a_hand_settled": 47.1,
+       "skin_1_s": 40.9,
+       "skin_60_s": 39.3,
+       "skin_10_min": 43.4,
+       "within_2_K_cm2": 11.5
+      },
+      "ankle": {
+       "face_in_air": 53.5,
+       "guard_beneath": 53.5,
+       "frame": 71.0,
+       "air": 56.4,
+       "face_under_a_hand_settled": 47.9,
+       "skin_1_s": 41.2,
+       "skin_60_s": 39.3,
+       "skin_10_min": 43.3,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "foam pad 4 mm in the gap": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 50.4,
+      "knee": {
+       "face_in_air": 52.0,
+       "guard_beneath": 52.0,
+       "frame": 67.6,
+       "air": 50.8,
+       "face_under_a_hand_settled": 45.1,
+       "skin_1_s": 40.6,
+       "skin_60_s": 38.5,
+       "skin_10_min": 41.4,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 49.9,
+       "guard_beneath": 49.9,
+       "frame": 62.9,
+       "air": 51.4,
+       "face_under_a_hand_settled": 44.9,
+       "skin_1_s": 39.8,
+       "skin_60_s": 37.9,
+       "skin_10_min": 40.5,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 54.4,
+      "knee": {
+       "face_in_air": 55.8,
+       "guard_beneath": 55.8,
+       "frame": 73.9,
+       "air": 54.6,
+       "face_under_a_hand_settled": 47.0,
+       "skin_1_s": 42.1,
+       "skin_60_s": 39.4,
+       "skin_10_min": 42.6,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 54.8,
+       "guard_beneath": 54.8,
+       "frame": 71.4,
+       "air": 55.4,
+       "face_under_a_hand_settled": 47.5,
+       "skin_1_s": 41.7,
+       "skin_60_s": 39.1,
+       "skin_10_min": 41.9,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "aluminium 0.3 mm inside the guard": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 50.6,
+      "knee": {
+       "face_in_air": 50.4,
+       "guard_beneath": 50.4,
+       "frame": 67.1,
+       "air": 52.8,
+       "face_under_a_hand_settled": 46.4,
+       "skin_1_s": 40.0,
+       "skin_60_s": 39.0,
+       "skin_10_min": 43.6,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 50.1,
+       "guard_beneath": 50.1,
+       "frame": 62.6,
+       "air": 52.2,
+       "face_under_a_hand_settled": 46.5,
+       "skin_1_s": 39.9,
+       "skin_60_s": 38.8,
+       "skin_10_min": 43.0,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 54.6,
+      "knee": {
+       "face_in_air": 54.2,
+       "guard_beneath": 54.2,
+       "frame": 73.3,
+       "air": 56.8,
+       "face_under_a_hand_settled": 48.9,
+       "skin_1_s": 41.5,
+       "skin_60_s": 40.2,
+       "skin_10_min": 45.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 54.7,
+       "guard_beneath": 54.7,
+       "frame": 70.9,
+       "air": 56.6,
+       "face_under_a_hand_settled": 49.6,
+       "skin_1_s": 41.7,
+       "skin_60_s": 40.1,
+       "skin_10_min": 45.2,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "aluminium 0.8 mm inside the guard": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 50.5,
+      "knee": {
+       "face_in_air": 50.3,
+       "guard_beneath": 50.3,
+       "frame": 67.1,
+       "air": 52.8,
+       "face_under_a_hand_settled": 46.4,
+       "skin_1_s": 40.0,
+       "skin_60_s": 39.0,
+       "skin_10_min": 43.6,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 50.1,
+       "guard_beneath": 50.1,
+       "frame": 62.6,
+       "air": 52.2,
+       "face_under_a_hand_settled": 46.6,
+       "skin_1_s": 39.9,
+       "skin_60_s": 38.8,
+       "skin_10_min": 43.0,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 54.6,
+      "knee": {
+       "face_in_air": 54.1,
+       "guard_beneath": 54.1,
+       "frame": 73.3,
+       "air": 56.8,
+       "face_under_a_hand_settled": 49.0,
+       "skin_1_s": 41.5,
+       "skin_60_s": 40.2,
+       "skin_10_min": 45.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 54.6,
+       "guard_beneath": 54.6,
+       "frame": 70.9,
+       "air": 56.6,
+       "face_under_a_hand_settled": 49.7,
+       "skin_1_s": 41.7,
+       "skin_60_s": 40.1,
+       "skin_10_min": 45.2,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "graphite 0.1 mm inside the guard": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 50.6,
+      "knee": {
+       "face_in_air": 50.3,
+       "guard_beneath": 50.3,
+       "frame": 67.1,
+       "air": 52.8,
+       "face_under_a_hand_settled": 46.4,
+       "skin_1_s": 40.0,
+       "skin_60_s": 39.0,
+       "skin_10_min": 43.6,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 50.1,
+       "guard_beneath": 50.1,
+       "frame": 62.6,
+       "air": 52.2,
+       "face_under_a_hand_settled": 46.6,
+       "skin_1_s": 39.9,
+       "skin_60_s": 38.8,
+       "skin_10_min": 43.0,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 54.6,
+      "knee": {
+       "face_in_air": 54.1,
+       "guard_beneath": 54.1,
+       "frame": 73.3,
+       "air": 56.8,
+       "face_under_a_hand_settled": 49.0,
+       "skin_1_s": 41.5,
+       "skin_60_s": 40.2,
+       "skin_10_min": 45.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 54.6,
+       "guard_beneath": 54.6,
+       "frame": 70.9,
+       "air": 56.6,
+       "face_under_a_hand_settled": 49.7,
+       "skin_1_s": 41.7,
+       "skin_60_s": 40.1,
+       "skin_10_min": 45.2,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "own cap outside, 1 mm on 2 mm of air": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 51.0,
+      "knee": {
+       "face_in_air": 46.6,
+       "guard_beneath": 51.7,
+       "frame": 67.1,
+       "air": 52.1,
+       "face_under_a_hand_settled": 41.8,
+       "skin_1_s": 38.5,
+       "skin_60_s": 37.2,
+       "skin_10_min": 40.1,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 46.1,
+       "guard_beneath": 50.9,
+       "frame": 62.6,
+       "air": 54.2,
+       "face_under_a_hand_settled": 41.5,
+       "skin_1_s": 38.3,
+       "skin_60_s": 37.2,
+       "skin_10_min": 40.1,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 55.0,
+      "knee": {
+       "face_in_air": 49.7,
+       "guard_beneath": 55.7,
+       "frame": 73.3,
+       "air": 56.1,
+       "face_under_a_hand_settled": 43.1,
+       "skin_1_s": 39.7,
+       "skin_60_s": 38.0,
+       "skin_10_min": 41.1,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 49.6,
+       "guard_beneath": 55.5,
+       "frame": 70.9,
+       "air": 58.7,
+       "face_under_a_hand_settled": 42.9,
+       "skin_1_s": 39.7,
+       "skin_60_s": 38.1,
+       "skin_10_min": 41.4,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "4 mm soft foam outside": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 51.0,
+      "knee": {
+       "face_in_air": 45.0,
+       "guard_beneath": 52.0,
+       "frame": 67.1,
+       "air": 52.1,
+       "face_under_a_hand_settled": 40.9,
+       "skin_1_s": 37.8,
+       "skin_60_s": 36.7,
+       "skin_10_min": 39.2,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 44.4,
+       "guard_beneath": 51.2,
+       "frame": 62.6,
+       "air": 54.2,
+       "face_under_a_hand_settled": 40.6,
+       "skin_1_s": 37.6,
+       "skin_60_s": 36.6,
+       "skin_10_min": 39.3,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 55.1,
+      "knee": {
+       "face_in_air": 47.7,
+       "guard_beneath": 56.1,
+       "frame": 73.3,
+       "air": 56.1,
+       "face_under_a_hand_settled": 41.9,
+       "skin_1_s": 38.9,
+       "skin_60_s": 37.4,
+       "skin_10_min": 40.0,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 47.6,
+       "guard_beneath": 55.9,
+       "frame": 70.9,
+       "air": 58.8,
+       "face_under_a_hand_settled": 41.7,
+       "skin_1_s": 38.9,
+       "skin_60_s": 37.4,
+       "skin_10_min": 40.3,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "bright face + aluminium 0.3 mm": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 50.1,
+      "knee": {
+       "face_in_air": 49.1,
+       "guard_beneath": 49.1,
+       "frame": 67.2,
+       "air": 52.7,
+       "face_under_a_hand_settled": 45.4,
+       "skin_1_s": 39.5,
+       "skin_60_s": 38.3,
+       "skin_10_min": 42.0,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 49.4,
+       "guard_beneath": 49.4,
+       "frame": 62.7,
+       "air": 51.9,
+       "face_under_a_hand_settled": 45.9,
+       "skin_1_s": 39.6,
+       "skin_60_s": 38.2,
+       "skin_10_min": 41.7,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 54.1,
+      "knee": {
+       "face_in_air": 52.7,
+       "guard_beneath": 52.7,
+       "frame": 73.5,
+       "air": 56.6,
+       "face_under_a_hand_settled": 47.7,
+       "skin_1_s": 40.9,
+       "skin_60_s": 39.3,
+       "skin_10_min": 43.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 53.7,
+       "guard_beneath": 53.7,
+       "frame": 71.0,
+       "air": 56.5,
+       "face_under_a_hand_settled": 48.8,
+       "skin_1_s": 41.3,
+       "skin_60_s": 39.4,
+       "skin_10_min": 43.4,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "bright face + own cap outside": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 50.6,
+      "knee": {
+       "face_in_air": 45.2,
+       "guard_beneath": 49.9,
+       "frame": 67.2,
+       "air": 52.7,
+       "face_under_a_hand_settled": 41.1,
+       "skin_1_s": 37.9,
+       "skin_60_s": 36.8,
+       "skin_10_min": 39.4,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 45.1,
+       "guard_beneath": 49.7,
+       "frame": 62.7,
+       "air": 52.1,
+       "face_under_a_hand_settled": 41.1,
+       "skin_1_s": 37.9,
+       "skin_60_s": 36.7,
+       "skin_10_min": 39.3,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 54.6,
+      "knee": {
+       "face_in_air": 48.0,
+       "guard_beneath": 53.5,
+       "frame": 73.5,
+       "air": 56.6,
+       "face_under_a_hand_settled": 42.2,
+       "skin_1_s": 39.0,
+       "skin_60_s": 37.5,
+       "skin_10_min": 40.3,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 48.5,
+       "guard_beneath": 54.1,
+       "frame": 71.0,
+       "air": 56.5,
+       "face_under_a_hand_settled": 42.4,
+       "skin_1_s": 39.2,
+       "skin_60_s": 37.6,
+       "skin_10_min": 40.2,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "carbon spreads 2 W/mK": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 50.9,
+      "knee": {
+       "face_in_air": 51.0,
+       "guard_beneath": 51.0,
+       "frame": 67.1,
+       "air": 52.8,
+       "face_under_a_hand_settled": 45.9,
+       "skin_1_s": 40.2,
+       "skin_60_s": 39.1,
+       "skin_10_min": 43.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 50.4,
+       "guard_beneath": 50.4,
+       "frame": 62.6,
+       "air": 54.1,
+       "face_under_a_hand_settled": 45.6,
+       "skin_1_s": 40.0,
+       "skin_60_s": 39.0,
+       "skin_10_min": 43.6,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 54.9,
+      "knee": {
+       "face_in_air": 54.9,
+       "guard_beneath": 54.9,
+       "frame": 73.3,
+       "air": 56.8,
+       "face_under_a_hand_settled": 48.2,
+       "skin_1_s": 41.8,
+       "skin_60_s": 40.3,
+       "skin_10_min": 45.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 54.9,
+       "guard_beneath": 54.9,
+       "frame": 70.9,
+       "air": 58.8,
+       "face_under_a_hand_settled": 48.3,
+       "skin_1_s": 41.8,
+       "skin_60_s": 40.4,
+       "skin_10_min": 45.8,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "carbon spreads 8 W/mK": {
+    "kg": 87.1,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 55.5,
+      "frame mean": 59.6,
+      "elsewhere on the guard": 50.7,
+      "knee": {
+       "face_in_air": 50.8,
+       "guard_beneath": 50.8,
+       "frame": 67.0,
+       "air": 52.8,
+       "face_under_a_hand_settled": 46.3,
+       "skin_1_s": 40.2,
+       "skin_60_s": 39.1,
+       "skin_10_min": 43.6,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 50.2,
+       "guard_beneath": 50.2,
+       "frame": 62.6,
+       "air": 54.1,
+       "face_under_a_hand_settled": 46.3,
+       "skin_1_s": 39.9,
+       "skin_60_s": 39.0,
+       "skin_10_min": 43.6,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 59.8,
+      "frame mean": 65.4,
+      "elsewhere on the guard": 54.8,
+      "knee": {
+       "face_in_air": 54.7,
+       "guard_beneath": 54.7,
+       "frame": 73.3,
+       "air": 56.8,
+       "face_under_a_hand_settled": 48.8,
+       "skin_1_s": 41.7,
+       "skin_60_s": 40.3,
+       "skin_10_min": 45.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 54.8,
+       "guard_beneath": 54.8,
+       "frame": 70.9,
+       "air": 56.6,
+       "face_under_a_hand_settled": 49.4,
+       "skin_1_s": 41.8,
+       "skin_60_s": 40.2,
+       "skin_10_min": 45.2,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   }
+  },
+  "knee can as today, 1.51 Nm/kg, right side": {
+   "as drawn": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 56.3,
+      "knee": {
+       "face_in_air": 55.9,
+       "guard_beneath": 55.9,
+       "frame": 73.1,
+       "air": 58.2,
+       "face_under_a_hand_settled": 48.9,
+       "skin_1_s": 42.2,
+       "skin_60_s": 40.5,
+       "skin_10_min": 45.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 57.4,
+       "guard_beneath": 57.4,
+       "frame": 75.7,
+       "air": 59.2,
+       "face_under_a_hand_settled": 50.4,
+       "skin_1_s": 42.8,
+       "skin_60_s": 40.9,
+       "skin_10_min": 46.2,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 70.9,
+      "knee": {
+       "face_in_air": 67.6,
+       "guard_beneath": 67.6,
+       "frame": 89.4,
+       "air": 70.6,
+       "face_under_a_hand_settled": 56.0,
+       "skin_1_s": 46.8,
+       "skin_60_s": 44.1,
+       "skin_10_min": 51.5,
+       "within_2_K_cm2": 12.0
+      },
+      "ankle": {
+       "face_in_air": 74.6,
+       "guard_beneath": 74.6,
+       "frame": 106.2,
+       "air": 74.8,
+       "face_under_a_hand_settled": 61.4,
+       "skin_1_s": 49.6,
+       "skin_60_s": 46.0,
+       "skin_10_min": 54.3,
+       "within_2_K_cm2": 7.6
+      }
+     }
+    }
+   },
+   "gap 6 mm there": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 56.1,
+      "knee": {
+       "face_in_air": 55.4,
+       "guard_beneath": 55.4,
+       "frame": 73.2,
+       "air": 57.8,
+       "face_under_a_hand_settled": 48.2,
+       "skin_1_s": 42.0,
+       "skin_60_s": 40.0,
+       "skin_10_min": 44.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 57.2,
+       "guard_beneath": 57.2,
+       "frame": 75.9,
+       "air": 58.8,
+       "face_under_a_hand_settled": 49.8,
+       "skin_1_s": 42.7,
+       "skin_60_s": 40.4,
+       "skin_10_min": 45.1,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 70.9,
+      "knee": {
+       "face_in_air": 67.0,
+       "guard_beneath": 67.0,
+       "frame": 89.6,
+       "air": 69.4,
+       "face_under_a_hand_settled": 55.0,
+       "skin_1_s": 46.6,
+       "skin_60_s": 43.3,
+       "skin_10_min": 49.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 74.5,
+       "guard_beneath": 74.5,
+       "frame": 106.6,
+       "air": 73.9,
+       "face_under_a_hand_settled": 60.6,
+       "skin_1_s": 49.6,
+       "skin_60_s": 45.3,
+       "skin_10_min": 52.4,
+       "within_2_K_cm2": 7.9
+      }
+     }
+    }
+   },
+   "gap 8 mm there": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 56.1,
+      "knee": {
+       "face_in_air": 55.1,
+       "guard_beneath": 55.1,
+       "frame": 73.3,
+       "air": 57.6,
+       "face_under_a_hand_settled": 47.9,
+       "skin_1_s": 41.9,
+       "skin_60_s": 39.8,
+       "skin_10_min": 44.0,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 57.0,
+       "guard_beneath": 57.0,
+       "frame": 76.0,
+       "air": 58.5,
+       "face_under_a_hand_settled": 49.6,
+       "skin_1_s": 42.6,
+       "skin_60_s": 40.2,
+       "skin_10_min": 44.4,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 70.9,
+      "knee": {
+       "face_in_air": 66.7,
+       "guard_beneath": 66.7,
+       "frame": 89.7,
+       "air": 69.1,
+       "face_under_a_hand_settled": 54.4,
+       "skin_1_s": 46.5,
+       "skin_60_s": 43.0,
+       "skin_10_min": 48.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 74.4,
+       "guard_beneath": 74.4,
+       "frame": 106.8,
+       "air": 73.4,
+       "face_under_a_hand_settled": 60.2,
+       "skin_1_s": 49.6,
+       "skin_60_s": 45.0,
+       "skin_10_min": 51.4,
+       "within_2_K_cm2": 8.0
+      }
+     }
+    }
+   },
+   "bright face behind, aged 0.2": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 55.9,
+      "knee": {
+       "face_in_air": 53.8,
+       "guard_beneath": 53.8,
+       "frame": 73.2,
+       "air": 57.9,
+       "face_under_a_hand_settled": 47.5,
+       "skin_1_s": 41.3,
+       "skin_60_s": 39.5,
+       "skin_10_min": 43.7,
+       "within_2_K_cm2": 11.9
+      },
+      "ankle": {
+       "face_in_air": 55.8,
+       "guard_beneath": 55.8,
+       "frame": 75.9,
+       "air": 59.0,
+       "face_under_a_hand_settled": 49.2,
+       "skin_1_s": 42.1,
+       "skin_60_s": 39.9,
+       "skin_10_min": 44.1,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 70.1,
+      "knee": {
+       "face_in_air": 64.5,
+       "guard_beneath": 64.5,
+       "frame": 89.6,
+       "air": 69.6,
+       "face_under_a_hand_settled": 53.8,
+       "skin_1_s": 45.6,
+       "skin_60_s": 42.4,
+       "skin_10_min": 47.9,
+       "within_2_K_cm2": 7.8
+      },
+      "ankle": {
+       "face_in_air": 71.3,
+       "guard_beneath": 71.3,
+       "frame": 106.5,
+       "air": 73.8,
+       "face_under_a_hand_settled": 58.9,
+       "skin_1_s": 48.3,
+       "skin_60_s": 44.0,
+       "skin_10_min": 49.7,
+       "within_2_K_cm2": 3.5
+      }
+     }
+    }
+   },
+   "foam pad 4 mm in the gap": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 56.3,
+      "knee": {
+       "face_in_air": 55.7,
+       "guard_beneath": 55.7,
+       "frame": 73.5,
+       "air": 56.3,
+       "face_under_a_hand_settled": 47.1,
+       "skin_1_s": 42.1,
+       "skin_60_s": 39.4,
+       "skin_10_min": 42.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 57.6,
+       "guard_beneath": 57.6,
+       "frame": 76.4,
+       "air": 57.5,
+       "face_under_a_hand_settled": 48.9,
+       "skin_1_s": 42.8,
+       "skin_60_s": 39.8,
+       "skin_10_min": 42.8,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 71.3,
+      "knee": {
+       "face_in_air": 66.2,
+       "guard_beneath": 66.2,
+       "frame": 89.9,
+       "air": 67.9,
+       "face_under_a_hand_settled": 52.3,
+       "skin_1_s": 46.3,
+       "skin_60_s": 41.9,
+       "skin_10_min": 45.5,
+       "within_2_K_cm2": 11.8
+      },
+      "ankle": {
+       "face_in_air": 75.5,
+       "guard_beneath": 75.5,
+       "frame": 107.7,
+       "air": 71.2,
+       "face_under_a_hand_settled": 58.8,
+       "skin_1_s": 50.0,
+       "skin_60_s": 44.2,
+       "skin_10_min": 48.2,
+       "within_2_K_cm2": 9.0
+      }
+     }
+    }
+   },
+   "aluminium 0.3 mm inside the guard": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 56.4,
+      "knee": {
+       "face_in_air": 55.3,
+       "guard_beneath": 55.3,
+       "frame": 73.1,
+       "air": 58.2,
+       "face_under_a_hand_settled": 49.4,
+       "skin_1_s": 41.9,
+       "skin_60_s": 40.4,
+       "skin_10_min": 45.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 57.2,
+       "guard_beneath": 57.2,
+       "frame": 75.7,
+       "air": 59.3,
+       "face_under_a_hand_settled": 51.2,
+       "skin_1_s": 42.7,
+       "skin_60_s": 40.8,
+       "skin_10_min": 46.2,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 71.8,
+      "knee": {
+       "face_in_air": 66.9,
+       "guard_beneath": 66.9,
+       "frame": 89.5,
+       "air": 70.1,
+       "face_under_a_hand_settled": 57.1,
+       "skin_1_s": 46.6,
+       "skin_60_s": 43.9,
+       "skin_10_min": 51.4,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 73.9,
+       "guard_beneath": 73.9,
+       "frame": 106.2,
+       "air": 74.9,
+       "face_under_a_hand_settled": 62.7,
+       "skin_1_s": 49.4,
+       "skin_60_s": 45.9,
+       "skin_10_min": 54.3,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "aluminium 0.8 mm inside the guard": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 56.6,
+      "knee": {
+       "face_in_air": 55.1,
+       "guard_beneath": 55.1,
+       "frame": 73.1,
+       "air": 58.3,
+       "face_under_a_hand_settled": 49.5,
+       "skin_1_s": 41.9,
+       "skin_60_s": 40.4,
+       "skin_10_min": 45.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 57.0,
+       "guard_beneath": 57.0,
+       "frame": 75.7,
+       "air": 59.3,
+       "face_under_a_hand_settled": 51.2,
+       "skin_1_s": 42.6,
+       "skin_60_s": 40.8,
+       "skin_10_min": 46.2,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 72.2,
+      "knee": {
+       "face_in_air": 66.6,
+       "guard_beneath": 66.6,
+       "frame": 89.5,
+       "air": 70.1,
+       "face_under_a_hand_settled": 57.2,
+       "skin_1_s": 46.5,
+       "skin_60_s": 43.9,
+       "skin_10_min": 51.4,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 73.6,
+       "guard_beneath": 73.6,
+       "frame": 106.1,
+       "air": 74.9,
+       "face_under_a_hand_settled": 62.7,
+       "skin_1_s": 49.2,
+       "skin_60_s": 45.8,
+       "skin_10_min": 54.3,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "graphite 0.1 mm inside the guard": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 56.5,
+      "knee": {
+       "face_in_air": 55.2,
+       "guard_beneath": 55.2,
+       "frame": 73.1,
+       "air": 58.3,
+       "face_under_a_hand_settled": 49.5,
+       "skin_1_s": 41.9,
+       "skin_60_s": 40.4,
+       "skin_10_min": 45.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 57.1,
+       "guard_beneath": 57.1,
+       "frame": 75.7,
+       "air": 59.3,
+       "face_under_a_hand_settled": 51.2,
+       "skin_1_s": 42.7,
+       "skin_60_s": 40.8,
+       "skin_10_min": 46.2,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 72.1,
+      "knee": {
+       "face_in_air": 66.7,
+       "guard_beneath": 66.7,
+       "frame": 89.5,
+       "air": 70.1,
+       "face_under_a_hand_settled": 57.2,
+       "skin_1_s": 46.5,
+       "skin_60_s": 43.9,
+       "skin_10_min": 51.4,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 73.6,
+       "guard_beneath": 73.6,
+       "frame": 106.1,
+       "air": 74.9,
+       "face_under_a_hand_settled": 62.7,
+       "skin_1_s": 49.3,
+       "skin_60_s": 45.9,
+       "skin_10_min": 54.3,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "own cap outside, 1 mm on 2 mm of air": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 56.5,
+      "knee": {
+       "face_in_air": 50.6,
+       "guard_beneath": 56.9,
+       "frame": 73.1,
+       "air": 57.9,
+       "face_under_a_hand_settled": 43.4,
+       "skin_1_s": 40.1,
+       "skin_60_s": 38.2,
+       "skin_10_min": 41.4,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 51.6,
+       "guard_beneath": 58.1,
+       "frame": 75.8,
+       "air": 59.3,
+       "face_under_a_hand_settled": 43.6,
+       "skin_1_s": 40.5,
+       "skin_60_s": 38.5,
+       "skin_10_min": 41.7,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 71.1,
+      "knee": {
+       "face_in_air": 60.0,
+       "guard_beneath": 69.1,
+       "frame": 89.5,
+       "air": 70.7,
+       "face_under_a_hand_settled": 47.2,
+       "skin_1_s": 43.8,
+       "skin_60_s": 40.6,
+       "skin_10_min": 44.5,
+       "within_2_K_cm2": 12.0
+      },
+      "ankle": {
+       "face_in_air": 65.1,
+       "guard_beneath": 75.7,
+       "frame": 106.2,
+       "air": 75.0,
+       "face_under_a_hand_settled": 49.0,
+       "skin_1_s": 45.8,
+       "skin_60_s": 41.9,
+       "skin_10_min": 46.1,
+       "within_2_K_cm2": 10.6
+      }
+     }
+    }
+   },
+   "4 mm soft foam outside": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 56.5,
+      "knee": {
+       "face_in_air": 48.6,
+       "guard_beneath": 57.3,
+       "frame": 73.1,
+       "air": 57.9,
+       "face_under_a_hand_settled": 42.2,
+       "skin_1_s": 39.3,
+       "skin_60_s": 37.6,
+       "skin_10_min": 40.3,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 49.3,
+       "guard_beneath": 58.5,
+       "frame": 75.8,
+       "air": 59.3,
+       "face_under_a_hand_settled": 42.3,
+       "skin_1_s": 39.6,
+       "skin_60_s": 37.8,
+       "skin_10_min": 40.5,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 71.2,
+      "knee": {
+       "face_in_air": 57.0,
+       "guard_beneath": 69.8,
+       "frame": 89.5,
+       "air": 70.7,
+       "face_under_a_hand_settled": 45.2,
+       "skin_1_s": 42.6,
+       "skin_60_s": 39.7,
+       "skin_10_min": 42.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 61.3,
+       "guard_beneath": 76.1,
+       "frame": 106.3,
+       "air": 75.0,
+       "face_under_a_hand_settled": 46.3,
+       "skin_1_s": 44.3,
+       "skin_60_s": 40.7,
+       "skin_10_min": 44.1,
+       "within_2_K_cm2": 11.6
+      }
+     }
+    }
+   },
+   "bright face + aluminium 0.3 mm": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 55.7,
+      "knee": {
+       "face_in_air": 53.7,
+       "guard_beneath": 53.7,
+       "frame": 73.2,
+       "air": 58.0,
+       "face_under_a_hand_settled": 48.3,
+       "skin_1_s": 41.3,
+       "skin_60_s": 39.5,
+       "skin_10_min": 43.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 56.0,
+       "guard_beneath": 56.0,
+       "frame": 75.9,
+       "air": 58.8,
+       "face_under_a_hand_settled": 50.2,
+       "skin_1_s": 42.2,
+       "skin_60_s": 39.9,
+       "skin_10_min": 44.0,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 70.4,
+      "knee": {
+       "face_in_air": 64.6,
+       "guard_beneath": 64.6,
+       "frame": 89.6,
+       "air": 69.8,
+       "face_under_a_hand_settled": 55.4,
+       "skin_1_s": 45.7,
+       "skin_60_s": 42.4,
+       "skin_10_min": 47.9,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 71.6,
+       "guard_beneath": 71.6,
+       "frame": 106.5,
+       "air": 74.0,
+       "face_under_a_hand_settled": 60.8,
+       "skin_1_s": 48.4,
+       "skin_60_s": 44.0,
+       "skin_10_min": 49.7,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "bright face + own cap outside": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 56.0,
+      "knee": {
+       "face_in_air": 48.9,
+       "guard_beneath": 54.6,
+       "frame": 73.2,
+       "air": 58.0,
+       "face_under_a_hand_settled": 42.4,
+       "skin_1_s": 39.4,
+       "skin_60_s": 37.7,
+       "skin_10_min": 40.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 50.3,
+       "guard_beneath": 56.5,
+       "frame": 75.9,
+       "air": 59.1,
+       "face_under_a_hand_settled": 43.1,
+       "skin_1_s": 40.0,
+       "skin_60_s": 38.0,
+       "skin_10_min": 40.7,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 70.4,
+      "knee": {
+       "face_in_air": 57.4,
+       "guard_beneath": 65.7,
+       "frame": 89.6,
+       "air": 69.7,
+       "face_under_a_hand_settled": 45.7,
+       "skin_1_s": 42.8,
+       "skin_60_s": 39.8,
+       "skin_10_min": 43.0,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 62.5,
+       "guard_beneath": 72.4,
+       "frame": 106.6,
+       "air": 74.5,
+       "face_under_a_hand_settled": 47.9,
+       "skin_1_s": 44.8,
+       "skin_60_s": 41.0,
+       "skin_10_min": 44.2,
+       "within_2_K_cm2": 7.0
+      }
+     }
+    }
+   },
+   "carbon spreads 2 W/mK": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 56.3,
+      "knee": {
+       "face_in_air": 55.9,
+       "guard_beneath": 55.9,
+       "frame": 73.1,
+       "air": 58.3,
+       "face_under_a_hand_settled": 48.6,
+       "skin_1_s": 42.2,
+       "skin_60_s": 40.5,
+       "skin_10_min": 45.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 57.4,
+       "guard_beneath": 57.4,
+       "frame": 75.8,
+       "air": 59.2,
+       "face_under_a_hand_settled": 49.8,
+       "skin_1_s": 42.8,
+       "skin_60_s": 40.9,
+       "skin_10_min": 46.2,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 70.8,
+      "knee": {
+       "face_in_air": 67.6,
+       "guard_beneath": 67.6,
+       "frame": 89.4,
+       "air": 70.6,
+       "face_under_a_hand_settled": 55.4,
+       "skin_1_s": 46.9,
+       "skin_60_s": 44.1,
+       "skin_10_min": 51.5,
+       "within_2_K_cm2": 12.0
+      },
+      "ankle": {
+       "face_in_air": 74.5,
+       "guard_beneath": 74.5,
+       "frame": 106.2,
+       "air": 74.8,
+       "face_under_a_hand_settled": 60.2,
+       "skin_1_s": 49.6,
+       "skin_60_s": 46.0,
+       "skin_10_min": 54.3,
+       "within_2_K_cm2": 7.8
+      }
+     }
+    }
+   },
+   "carbon spreads 8 W/mK": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 56.2,
+      "knee": {
+       "face_in_air": 55.8,
+       "guard_beneath": 55.8,
+       "frame": 73.1,
+       "air": 57.9,
+       "face_under_a_hand_settled": 49.2,
+       "skin_1_s": 42.1,
+       "skin_60_s": 40.5,
+       "skin_10_min": 45.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 57.4,
+       "guard_beneath": 57.4,
+       "frame": 75.7,
+       "air": 59.3,
+       "face_under_a_hand_settled": 51.0,
+       "skin_1_s": 42.8,
+       "skin_60_s": 40.9,
+       "skin_10_min": 46.2,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 71.1,
+      "knee": {
+       "face_in_air": 67.6,
+       "guard_beneath": 67.6,
+       "frame": 89.4,
+       "air": 70.6,
+       "face_under_a_hand_settled": 56.6,
+       "skin_1_s": 46.8,
+       "skin_60_s": 44.1,
+       "skin_10_min": 51.5,
+       "within_2_K_cm2": 12.0
+      },
+      "ankle": {
+       "face_in_air": 74.6,
+       "guard_beneath": 74.6,
+       "frame": 106.2,
+       "air": 74.8,
+       "face_under_a_hand_settled": 62.5,
+       "skin_1_s": 49.6,
+       "skin_60_s": 46.0,
+       "skin_10_min": 54.3,
+       "within_2_K_cm2": 8.2
+      }
+     }
+    }
+   }
+  },
+  "knee can as today, 1.51 Nm/kg, left side": {
+   "as drawn": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 56.0,
+      "knee": {
+       "face_in_air": 55.7,
+       "guard_beneath": 55.7,
+       "frame": 73.0,
+       "air": 57.8,
+       "face_under_a_hand_settled": 49.0,
+       "skin_1_s": 42.1,
+       "skin_60_s": 40.5,
+       "skin_10_min": 45.9,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 57.2,
+       "guard_beneath": 57.2,
+       "frame": 75.6,
+       "air": 58.6,
+       "face_under_a_hand_settled": 50.4,
+       "skin_1_s": 42.7,
+       "skin_60_s": 40.9,
+       "skin_10_min": 46.2,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 70.4,
+      "knee": {
+       "face_in_air": 67.5,
+       "guard_beneath": 67.5,
+       "frame": 89.4,
+       "air": 70.2,
+       "face_under_a_hand_settled": 56.3,
+       "skin_1_s": 46.8,
+       "skin_60_s": 44.1,
+       "skin_10_min": 51.6,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 74.0,
+       "guard_beneath": 74.0,
+       "frame": 105.9,
+       "air": 73.5,
+       "face_under_a_hand_settled": 61.3,
+       "skin_1_s": 49.4,
+       "skin_60_s": 45.9,
+       "skin_10_min": 54.1,
+       "within_2_K_cm2": 7.9
+      }
+     }
+    }
+   },
+   "gap 6 mm there": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 55.9,
+      "knee": {
+       "face_in_air": 55.3,
+       "guard_beneath": 55.3,
+       "frame": 73.2,
+       "air": 57.5,
+       "face_under_a_hand_settled": 48.4,
+       "skin_1_s": 41.9,
+       "skin_60_s": 40.0,
+       "skin_10_min": 44.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 57.0,
+       "guard_beneath": 57.0,
+       "frame": 75.8,
+       "air": 58.2,
+       "face_under_a_hand_settled": 49.9,
+       "skin_1_s": 42.6,
+       "skin_60_s": 40.4,
+       "skin_10_min": 45.1,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 70.5,
+      "knee": {
+       "face_in_air": 67.0,
+       "guard_beneath": 67.0,
+       "frame": 89.5,
+       "air": 69.3,
+       "face_under_a_hand_settled": 55.3,
+       "skin_1_s": 46.6,
+       "skin_60_s": 43.4,
+       "skin_10_min": 49.9,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 74.0,
+       "guard_beneath": 74.0,
+       "frame": 106.3,
+       "air": 72.8,
+       "face_under_a_hand_settled": 60.6,
+       "skin_1_s": 49.4,
+       "skin_60_s": 45.2,
+       "skin_10_min": 52.4,
+       "within_2_K_cm2": 8.0
+      }
+     }
+    }
+   },
+   "gap 8 mm there": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 55.9,
+      "knee": {
+       "face_in_air": 55.1,
+       "guard_beneath": 55.1,
+       "frame": 73.2,
+       "air": 57.3,
+       "face_under_a_hand_settled": 48.1,
+       "skin_1_s": 41.9,
+       "skin_60_s": 39.8,
+       "skin_10_min": 44.2,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 56.8,
+       "guard_beneath": 56.8,
+       "frame": 75.9,
+       "air": 58.0,
+       "face_under_a_hand_settled": 49.6,
+       "skin_1_s": 42.6,
+       "skin_60_s": 40.2,
+       "skin_10_min": 44.5,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 70.5,
+      "knee": {
+       "face_in_air": 66.7,
+       "guard_beneath": 66.7,
+       "frame": 89.6,
+       "air": 69.1,
+       "face_under_a_hand_settled": 54.8,
+       "skin_1_s": 46.5,
+       "skin_60_s": 43.1,
+       "skin_10_min": 49.0,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 74.0,
+       "guard_beneath": 74.0,
+       "frame": 106.5,
+       "air": 72.4,
+       "face_under_a_hand_settled": 60.2,
+       "skin_1_s": 49.4,
+       "skin_60_s": 44.9,
+       "skin_10_min": 51.5,
+       "within_2_K_cm2": 8.0
+      }
+     }
+    }
+   },
+   "bright face behind, aged 0.2": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 55.7,
+      "knee": {
+       "face_in_air": 53.7,
+       "guard_beneath": 53.7,
+       "frame": 73.2,
+       "air": 57.6,
+       "face_under_a_hand_settled": 47.7,
+       "skin_1_s": 41.3,
+       "skin_60_s": 39.5,
+       "skin_10_min": 43.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 55.6,
+       "guard_beneath": 55.6,
+       "frame": 75.8,
+       "air": 58.4,
+       "face_under_a_hand_settled": 49.2,
+       "skin_1_s": 42.0,
+       "skin_60_s": 39.9,
+       "skin_10_min": 44.1,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 69.7,
+      "knee": {
+       "face_in_air": 64.6,
+       "guard_beneath": 64.6,
+       "frame": 89.6,
+       "air": 69.4,
+       "face_under_a_hand_settled": 54.2,
+       "skin_1_s": 45.6,
+       "skin_60_s": 42.5,
+       "skin_10_min": 48.2,
+       "within_2_K_cm2": 9.0
+      },
+      "ankle": {
+       "face_in_air": 70.8,
+       "guard_beneath": 70.8,
+       "frame": 106.2,
+       "air": 72.7,
+       "face_under_a_hand_settled": 58.9,
+       "skin_1_s": 48.1,
+       "skin_60_s": 43.9,
+       "skin_10_min": 49.7,
+       "within_2_K_cm2": 3.5
+      }
+     }
+    }
+   },
+   "foam pad 4 mm in the gap": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 56.1,
+      "knee": {
+       "face_in_air": 55.7,
+       "guard_beneath": 55.7,
+       "frame": 73.5,
+       "air": 56.3,
+       "face_under_a_hand_settled": 47.2,
+       "skin_1_s": 42.1,
+       "skin_60_s": 39.4,
+       "skin_10_min": 42.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 57.4,
+       "guard_beneath": 57.4,
+       "frame": 76.3,
+       "air": 57.2,
+       "face_under_a_hand_settled": 48.9,
+       "skin_1_s": 42.8,
+       "skin_60_s": 39.7,
+       "skin_10_min": 42.8,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 70.9,
+      "knee": {
+       "face_in_air": 66.2,
+       "guard_beneath": 66.2,
+       "frame": 89.9,
+       "air": 68.1,
+       "face_under_a_hand_settled": 52.5,
+       "skin_1_s": 46.3,
+       "skin_60_s": 41.9,
+       "skin_10_min": 45.5,
+       "within_2_K_cm2": 11.8
+      },
+      "ankle": {
+       "face_in_air": 75.3,
+       "guard_beneath": 75.3,
+       "frame": 107.5,
+       "air": 70.7,
+       "face_under_a_hand_settled": 58.8,
+       "skin_1_s": 49.9,
+       "skin_60_s": 44.1,
+       "skin_10_min": 48.2,
+       "within_2_K_cm2": 9.0
+      }
+     }
+    }
+   },
+   "aluminium 0.3 mm inside the guard": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 56.2,
+      "knee": {
+       "face_in_air": 55.2,
+       "guard_beneath": 55.2,
+       "frame": 73.0,
+       "air": 57.8,
+       "face_under_a_hand_settled": 49.6,
+       "skin_1_s": 41.9,
+       "skin_60_s": 40.4,
+       "skin_10_min": 45.9,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 56.9,
+       "guard_beneath": 56.9,
+       "frame": 75.6,
+       "air": 58.6,
+       "face_under_a_hand_settled": 51.2,
+       "skin_1_s": 42.6,
+       "skin_60_s": 40.8,
+       "skin_10_min": 46.2,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 71.3,
+      "knee": {
+       "face_in_air": 66.8,
+       "guard_beneath": 66.8,
+       "frame": 89.4,
+       "air": 69.8,
+       "face_under_a_hand_settled": 57.4,
+       "skin_1_s": 46.5,
+       "skin_60_s": 44.0,
+       "skin_10_min": 51.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 73.4,
+       "guard_beneath": 73.4,
+       "frame": 105.8,
+       "air": 73.5,
+       "face_under_a_hand_settled": 62.7,
+       "skin_1_s": 49.2,
+       "skin_60_s": 45.8,
+       "skin_10_min": 54.1,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "aluminium 0.8 mm inside the guard": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 56.3,
+      "knee": {
+       "face_in_air": 55.1,
+       "guard_beneath": 55.1,
+       "frame": 73.0,
+       "air": 57.8,
+       "face_under_a_hand_settled": 49.6,
+       "skin_1_s": 41.8,
+       "skin_60_s": 40.4,
+       "skin_10_min": 45.9,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 56.8,
+       "guard_beneath": 56.8,
+       "frame": 75.6,
+       "air": 58.6,
+       "face_under_a_hand_settled": 51.3,
+       "skin_1_s": 42.5,
+       "skin_60_s": 40.8,
+       "skin_10_min": 46.2,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 71.7,
+      "knee": {
+       "face_in_air": 66.6,
+       "guard_beneath": 66.6,
+       "frame": 89.4,
+       "air": 69.8,
+       "face_under_a_hand_settled": 57.5,
+       "skin_1_s": 46.5,
+       "skin_60_s": 44.0,
+       "skin_10_min": 51.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 73.0,
+       "guard_beneath": 73.0,
+       "frame": 105.8,
+       "air": 73.6,
+       "face_under_a_hand_settled": 62.7,
+       "skin_1_s": 49.0,
+       "skin_60_s": 45.7,
+       "skin_10_min": 54.1,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "graphite 0.1 mm inside the guard": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 56.3,
+      "knee": {
+       "face_in_air": 55.1,
+       "guard_beneath": 55.1,
+       "frame": 73.0,
+       "air": 57.8,
+       "face_under_a_hand_settled": 49.6,
+       "skin_1_s": 41.9,
+       "skin_60_s": 40.4,
+       "skin_10_min": 45.9,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 56.8,
+       "guard_beneath": 56.8,
+       "frame": 75.6,
+       "air": 58.6,
+       "face_under_a_hand_settled": 51.2,
+       "skin_1_s": 42.6,
+       "skin_60_s": 40.8,
+       "skin_10_min": 46.2,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 71.6,
+      "knee": {
+       "face_in_air": 66.7,
+       "guard_beneath": 66.7,
+       "frame": 89.4,
+       "air": 69.8,
+       "face_under_a_hand_settled": 57.5,
+       "skin_1_s": 46.5,
+       "skin_60_s": 44.0,
+       "skin_10_min": 51.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 73.1,
+       "guard_beneath": 73.1,
+       "frame": 105.8,
+       "air": 73.6,
+       "face_under_a_hand_settled": 62.7,
+       "skin_1_s": 49.0,
+       "skin_60_s": 45.8,
+       "skin_10_min": 54.1,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "own cap outside, 1 mm on 2 mm of air": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 56.2,
+      "knee": {
+       "face_in_air": 50.5,
+       "guard_beneath": 56.7,
+       "frame": 73.0,
+       "air": 57.5,
+       "face_under_a_hand_settled": 43.4,
+       "skin_1_s": 40.0,
+       "skin_60_s": 38.2,
+       "skin_10_min": 41.3,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 51.4,
+       "guard_beneath": 57.8,
+       "frame": 75.6,
+       "air": 58.6,
+       "face_under_a_hand_settled": 43.6,
+       "skin_1_s": 40.4,
+       "skin_60_s": 38.4,
+       "skin_10_min": 41.6,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 70.7,
+      "knee": {
+       "face_in_air": 59.9,
+       "guard_beneath": 68.9,
+       "frame": 89.4,
+       "air": 70.3,
+       "face_under_a_hand_settled": 47.2,
+       "skin_1_s": 43.8,
+       "skin_60_s": 40.6,
+       "skin_10_min": 44.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 64.6,
+       "guard_beneath": 75.0,
+       "frame": 105.9,
+       "air": 73.6,
+       "face_under_a_hand_settled": 48.9,
+       "skin_1_s": 45.6,
+       "skin_60_s": 41.8,
+       "skin_10_min": 46.0,
+       "within_2_K_cm2": 11.0
+      }
+     }
+    }
+   },
+   "4 mm soft foam outside": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 56.3,
+      "knee": {
+       "face_in_air": 48.4,
+       "guard_beneath": 57.1,
+       "frame": 73.0,
+       "air": 57.5,
+       "face_under_a_hand_settled": 42.2,
+       "skin_1_s": 39.2,
+       "skin_60_s": 37.6,
+       "skin_10_min": 40.2,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 49.1,
+       "guard_beneath": 58.1,
+       "frame": 75.6,
+       "air": 58.6,
+       "face_under_a_hand_settled": 42.2,
+       "skin_1_s": 39.5,
+       "skin_60_s": 37.7,
+       "skin_10_min": 40.5,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 70.8,
+      "knee": {
+       "face_in_air": 56.8,
+       "guard_beneath": 69.5,
+       "frame": 89.4,
+       "air": 70.3,
+       "face_under_a_hand_settled": 45.2,
+       "skin_1_s": 42.6,
+       "skin_60_s": 39.6,
+       "skin_10_min": 42.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 60.8,
+       "guard_beneath": 75.4,
+       "frame": 105.9,
+       "air": 73.7,
+       "face_under_a_hand_settled": 46.3,
+       "skin_1_s": 44.2,
+       "skin_60_s": 40.6,
+       "skin_10_min": 44.0,
+       "within_2_K_cm2": 12.0
+      }
+     }
+    }
+   },
+   "bright face + aluminium 0.3 mm": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 55.6,
+      "knee": {
+       "face_in_air": 53.7,
+       "guard_beneath": 53.7,
+       "frame": 73.2,
+       "air": 57.7,
+       "face_under_a_hand_settled": 48.4,
+       "skin_1_s": 41.3,
+       "skin_60_s": 39.5,
+       "skin_10_min": 43.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 55.8,
+       "guard_beneath": 55.8,
+       "frame": 75.7,
+       "air": 58.2,
+       "face_under_a_hand_settled": 50.3,
+       "skin_1_s": 42.1,
+       "skin_60_s": 39.9,
+       "skin_10_min": 44.0,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 70.0,
+      "knee": {
+       "face_in_air": 64.7,
+       "guard_beneath": 64.7,
+       "frame": 89.6,
+       "air": 69.6,
+       "face_under_a_hand_settled": 55.7,
+       "skin_1_s": 45.7,
+       "skin_60_s": 42.5,
+       "skin_10_min": 48.2,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 71.1,
+       "guard_beneath": 71.1,
+       "frame": 106.2,
+       "air": 72.8,
+       "face_under_a_hand_settled": 60.8,
+       "skin_1_s": 48.2,
+       "skin_60_s": 44.0,
+       "skin_10_min": 49.7,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "bright face + own cap outside": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 55.8,
+      "knee": {
+       "face_in_air": 48.8,
+       "guard_beneath": 54.5,
+       "frame": 73.2,
+       "air": 57.7,
+       "face_under_a_hand_settled": 42.5,
+       "skin_1_s": 39.3,
+       "skin_60_s": 37.7,
+       "skin_10_min": 40.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 50.1,
+       "guard_beneath": 56.2,
+       "frame": 75.8,
+       "air": 58.5,
+       "face_under_a_hand_settled": 43.0,
+       "skin_1_s": 39.9,
+       "skin_60_s": 38.0,
+       "skin_10_min": 40.7,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 70.0,
+      "knee": {
+       "face_in_air": 57.4,
+       "guard_beneath": 65.7,
+       "frame": 89.6,
+       "air": 69.5,
+       "face_under_a_hand_settled": 45.8,
+       "skin_1_s": 42.8,
+       "skin_60_s": 39.8,
+       "skin_10_min": 43.1,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 62.1,
+       "guard_beneath": 71.8,
+       "frame": 106.3,
+       "air": 73.3,
+       "face_under_a_hand_settled": 47.8,
+       "skin_1_s": 44.7,
+       "skin_60_s": 40.9,
+       "skin_10_min": 44.1,
+       "within_2_K_cm2": 7.4
+      }
+     }
+    }
+   },
+   "carbon spreads 2 W/mK": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 56.1,
+      "knee": {
+       "face_in_air": 55.7,
+       "guard_beneath": 55.7,
+       "frame": 73.0,
+       "air": 57.8,
+       "face_under_a_hand_settled": 48.7,
+       "skin_1_s": 42.1,
+       "skin_60_s": 40.5,
+       "skin_10_min": 45.9,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 57.1,
+       "guard_beneath": 57.1,
+       "frame": 75.6,
+       "air": 58.6,
+       "face_under_a_hand_settled": 49.8,
+       "skin_1_s": 42.7,
+       "skin_60_s": 40.8,
+       "skin_10_min": 46.2,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 70.3,
+      "knee": {
+       "face_in_air": 67.5,
+       "guard_beneath": 67.5,
+       "frame": 89.4,
+       "air": 70.2,
+       "face_under_a_hand_settled": 55.7,
+       "skin_1_s": 46.8,
+       "skin_60_s": 44.1,
+       "skin_10_min": 51.6,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 73.8,
+       "guard_beneath": 73.8,
+       "frame": 105.9,
+       "air": 73.5,
+       "face_under_a_hand_settled": 60.1,
+       "skin_1_s": 49.3,
+       "skin_60_s": 45.9,
+       "skin_10_min": 54.1,
+       "within_2_K_cm2": 8.4
+      }
+     }
+    }
+   },
+   "carbon spreads 8 W/mK": {
+    "kg": 70.3,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 60.9,
+      "frame mean": 67.1,
+      "elsewhere on the guard": 56.0,
+      "knee": {
+       "face_in_air": 55.6,
+       "guard_beneath": 55.6,
+       "frame": 73.0,
+       "air": 57.5,
+       "face_under_a_hand_settled": 49.3,
+       "skin_1_s": 42.1,
+       "skin_60_s": 40.5,
+       "skin_10_min": 45.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 57.2,
+       "guard_beneath": 57.2,
+       "frame": 75.6,
+       "air": 58.6,
+       "face_under_a_hand_settled": 51.0,
+       "skin_1_s": 42.7,
+       "skin_60_s": 40.9,
+       "skin_10_min": 46.2,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 82.1,
+      "frame mean": 85.0,
+      "elsewhere on the guard": 70.6,
+      "knee": {
+       "face_in_air": 67.4,
+       "guard_beneath": 67.4,
+       "frame": 89.4,
+       "air": 70.2,
+       "face_under_a_hand_settled": 56.9,
+       "skin_1_s": 46.8,
+       "skin_60_s": 44.1,
+       "skin_10_min": 51.6,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 74.0,
+       "guard_beneath": 74.0,
+       "frame": 105.8,
+       "air": 73.5,
+       "face_under_a_hand_settled": 62.5,
+       "skin_1_s": 49.4,
+       "skin_60_s": 45.9,
+       "skin_10_min": 54.1,
+       "within_2_K_cm2": 8.4
+      }
+     }
+    }
+   }
+  },
+  "knee can without air, 1.2 Nm/kg, right side": {
+   "as drawn": {
+    "kg": 84.1,
+    "bites": "knee spot",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 53.1,
+      "knee": {
+       "face_in_air": 53.3,
+       "guard_beneath": 53.3,
+       "frame": 72.6,
+       "air": 55.4,
+       "face_under_a_hand_settled": 47.4,
+       "skin_1_s": 41.2,
+       "skin_60_s": 39.8,
+       "skin_10_min": 44.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 51.7,
+       "guard_beneath": 51.7,
+       "frame": 64.5,
+       "air": 56.8,
+       "face_under_a_hand_settled": 46.7,
+       "skin_1_s": 40.5,
+       "skin_60_s": 39.5,
+       "skin_10_min": 44.5,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 57.6,
+      "knee": {
+       "face_in_air": 57.8,
+       "guard_beneath": 57.8,
+       "frame": 80.0,
+       "air": 59.9,
+       "face_under_a_hand_settled": 50.1,
+       "skin_1_s": 42.9,
+       "skin_60_s": 41.2,
+       "skin_10_min": 46.9,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 56.6,
+       "guard_beneath": 56.6,
+       "frame": 73.3,
+       "air": 62.2,
+       "face_under_a_hand_settled": 49.8,
+       "skin_1_s": 42.5,
+       "skin_60_s": 41.0,
+       "skin_10_min": 46.8,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "gap 6 mm there": {
+    "kg": 84.8,
+    "bites": "rest of the guard",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.8,
+      "knee": {
+       "face_in_air": 53.0,
+       "guard_beneath": 53.0,
+       "frame": 72.8,
+       "air": 54.9,
+       "face_under_a_hand_settled": 46.8,
+       "skin_1_s": 41.0,
+       "skin_60_s": 39.4,
+       "skin_10_min": 43.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 51.3,
+       "guard_beneath": 51.3,
+       "frame": 64.6,
+       "air": 56.4,
+       "face_under_a_hand_settled": 46.3,
+       "skin_1_s": 40.3,
+       "skin_60_s": 39.0,
+       "skin_10_min": 43.3,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 57.3,
+      "knee": {
+       "face_in_air": 57.4,
+       "guard_beneath": 57.4,
+       "frame": 80.2,
+       "air": 59.3,
+       "face_under_a_hand_settled": 49.4,
+       "skin_1_s": 42.8,
+       "skin_60_s": 40.6,
+       "skin_10_min": 45.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 56.2,
+       "guard_beneath": 56.2,
+       "frame": 73.4,
+       "air": 58.3,
+       "face_under_a_hand_settled": 49.2,
+       "skin_1_s": 42.3,
+       "skin_60_s": 40.2,
+       "skin_10_min": 44.7,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "gap 8 mm there": {
+    "kg": 84.8,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.7,
+      "knee": {
+       "face_in_air": 52.8,
+       "guard_beneath": 52.8,
+       "frame": 72.9,
+       "air": 54.6,
+       "face_under_a_hand_settled": 46.6,
+       "skin_1_s": 40.9,
+       "skin_60_s": 39.2,
+       "skin_10_min": 43.2,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 51.0,
+       "guard_beneath": 51.0,
+       "frame": 64.7,
+       "air": 56.1,
+       "face_under_a_hand_settled": 46.1,
+       "skin_1_s": 40.2,
+       "skin_60_s": 38.7,
+       "skin_10_min": 42.7,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 57.2,
+      "knee": {
+       "face_in_air": 57.2,
+       "guard_beneath": 57.2,
+       "frame": 80.3,
+       "air": 59.0,
+       "face_under_a_hand_settled": 49.1,
+       "skin_1_s": 42.7,
+       "skin_60_s": 40.4,
+       "skin_10_min": 45.0,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 56.0,
+       "guard_beneath": 56.0,
+       "frame": 73.5,
+       "air": 58.0,
+       "face_under_a_hand_settled": 49.0,
+       "skin_1_s": 42.2,
+       "skin_60_s": 39.9,
+       "skin_10_min": 44.0,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "bright face behind, aged 0.2": {
+    "kg": 84.8,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.6,
+      "knee": {
+       "face_in_air": 51.2,
+       "guard_beneath": 51.2,
+       "frame": 72.8,
+       "air": 55.1,
+       "face_under_a_hand_settled": 46.0,
+       "skin_1_s": 40.3,
+       "skin_60_s": 38.8,
+       "skin_10_min": 42.7,
+       "within_2_K_cm2": 7.9
+      },
+      "ankle": {
+       "face_in_air": 50.4,
+       "guard_beneath": 50.4,
+       "frame": 64.6,
+       "air": 53.6,
+       "face_under_a_hand_settled": 45.8,
+       "skin_1_s": 40.0,
+       "skin_60_s": 38.5,
+       "skin_10_min": 42.1,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 57.1,
+      "knee": {
+       "face_in_air": 55.1,
+       "guard_beneath": 55.1,
+       "frame": 80.2,
+       "air": 59.5,
+       "face_under_a_hand_settled": 48.3,
+       "skin_1_s": 41.9,
+       "skin_60_s": 39.9,
+       "skin_10_min": 44.3,
+       "within_2_K_cm2": 6.4
+      },
+      "ankle": {
+       "face_in_air": 55.0,
+       "guard_beneath": 55.0,
+       "frame": 73.4,
+       "air": 58.4,
+       "face_under_a_hand_settled": 48.7,
+       "skin_1_s": 41.8,
+       "skin_60_s": 39.7,
+       "skin_10_min": 43.8,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "foam pad 4 mm in the gap": {
+    "kg": 80.7,
+    "bites": "knee spot",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.5,
+      "knee": {
+       "face_in_air": 55.2,
+       "guard_beneath": 55.2,
+       "frame": 73.3,
+       "air": 51.8,
+       "face_under_a_hand_settled": 46.3,
+       "skin_1_s": 41.9,
+       "skin_60_s": 39.3,
+       "skin_10_min": 42.4,
+       "within_2_K_cm2": 12.0
+      },
+      "ankle": {
+       "face_in_air": 51.1,
+       "guard_beneath": 51.1,
+       "frame": 64.8,
+       "air": 52.5,
+       "face_under_a_hand_settled": 45.6,
+       "skin_1_s": 40.3,
+       "skin_60_s": 38.1,
+       "skin_10_min": 40.8,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 56.9,
+      "knee": {
+       "face_in_air": 59.6,
+       "guard_beneath": 59.6,
+       "frame": 80.8,
+       "air": 55.9,
+       "face_under_a_hand_settled": 48.5,
+       "skin_1_s": 43.7,
+       "skin_60_s": 40.4,
+       "skin_10_min": 43.8,
+       "within_2_K_cm2": 11.7
+      },
+      "ankle": {
+       "face_in_air": 56.3,
+       "guard_beneath": 56.3,
+       "frame": 73.7,
+       "air": 57.1,
+       "face_under_a_hand_settled": 48.3,
+       "skin_1_s": 42.3,
+       "skin_60_s": 39.4,
+       "skin_10_min": 42.3,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "aluminium 0.3 mm inside the guard": {
+    "kg": 84.8,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.8,
+      "knee": {
+       "face_in_air": 52.5,
+       "guard_beneath": 52.5,
+       "frame": 72.6,
+       "air": 55.3,
+       "face_under_a_hand_settled": 47.6,
+       "skin_1_s": 40.8,
+       "skin_60_s": 39.7,
+       "skin_10_min": 44.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 51.5,
+       "guard_beneath": 51.5,
+       "frame": 64.5,
+       "air": 56.8,
+       "face_under_a_hand_settled": 47.3,
+       "skin_1_s": 40.4,
+       "skin_60_s": 39.4,
+       "skin_10_min": 44.4,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 57.2,
+      "knee": {
+       "face_in_air": 56.9,
+       "guard_beneath": 56.9,
+       "frame": 80.0,
+       "air": 59.9,
+       "face_under_a_hand_settled": 50.4,
+       "skin_1_s": 42.6,
+       "skin_60_s": 41.0,
+       "skin_10_min": 46.9,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 56.4,
+       "guard_beneath": 56.4,
+       "frame": 73.3,
+       "air": 58.6,
+       "face_under_a_hand_settled": 50.6,
+       "skin_1_s": 42.4,
+       "skin_60_s": 40.6,
+       "skin_10_min": 45.8,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "aluminium 0.8 mm inside the guard": {
+    "kg": 84.8,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.7,
+      "knee": {
+       "face_in_air": 52.4,
+       "guard_beneath": 52.4,
+       "frame": 72.6,
+       "air": 55.3,
+       "face_under_a_hand_settled": 47.7,
+       "skin_1_s": 40.8,
+       "skin_60_s": 39.7,
+       "skin_10_min": 44.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 51.5,
+       "guard_beneath": 51.5,
+       "frame": 64.5,
+       "air": 56.8,
+       "face_under_a_hand_settled": 47.4,
+       "skin_1_s": 40.4,
+       "skin_60_s": 39.4,
+       "skin_10_min": 44.4,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 57.1,
+      "knee": {
+       "face_in_air": 56.7,
+       "guard_beneath": 56.7,
+       "frame": 80.0,
+       "air": 59.9,
+       "face_under_a_hand_settled": 50.5,
+       "skin_1_s": 42.5,
+       "skin_60_s": 41.0,
+       "skin_10_min": 46.9,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 56.4,
+       "guard_beneath": 56.4,
+       "frame": 73.3,
+       "air": 58.6,
+       "face_under_a_hand_settled": 50.7,
+       "skin_1_s": 42.4,
+       "skin_60_s": 40.6,
+       "skin_10_min": 45.8,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "graphite 0.1 mm inside the guard": {
+    "kg": 84.8,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.7,
+      "knee": {
+       "face_in_air": 52.4,
+       "guard_beneath": 52.4,
+       "frame": 72.6,
+       "air": 55.3,
+       "face_under_a_hand_settled": 47.7,
+       "skin_1_s": 40.8,
+       "skin_60_s": 39.7,
+       "skin_10_min": 44.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 51.5,
+       "guard_beneath": 51.5,
+       "frame": 64.5,
+       "air": 56.8,
+       "face_under_a_hand_settled": 47.4,
+       "skin_1_s": 40.4,
+       "skin_60_s": 39.4,
+       "skin_10_min": 44.4,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 57.1,
+      "knee": {
+       "face_in_air": 56.7,
+       "guard_beneath": 56.7,
+       "frame": 80.0,
+       "air": 59.9,
+       "face_under_a_hand_settled": 50.5,
+       "skin_1_s": 42.5,
+       "skin_60_s": 41.0,
+       "skin_10_min": 46.9,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 56.4,
+       "guard_beneath": 56.4,
+       "frame": 73.3,
+       "air": 58.6,
+       "face_under_a_hand_settled": 50.7,
+       "skin_1_s": 42.4,
+       "skin_60_s": 40.6,
+       "skin_10_min": 45.8,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "own cap outside, 1 mm on 2 mm of air": {
+    "kg": 83.9,
+    "bites": "rest of the guard",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 53.3,
+      "knee": {
+       "face_in_air": 48.5,
+       "guard_beneath": 54.1,
+       "frame": 72.6,
+       "air": 55.4,
+       "face_under_a_hand_settled": 42.5,
+       "skin_1_s": 39.2,
+       "skin_60_s": 37.8,
+       "skin_10_min": 40.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 47.2,
+       "guard_beneath": 52.5,
+       "frame": 64.6,
+       "air": 57.0,
+       "face_under_a_hand_settled": 42.0,
+       "skin_1_s": 38.7,
+       "skin_60_s": 37.5,
+       "skin_10_min": 40.7,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 57.8,
+      "knee": {
+       "face_in_air": 52.0,
+       "guard_beneath": 58.7,
+       "frame": 80.0,
+       "air": 58.5,
+       "face_under_a_hand_settled": 43.9,
+       "skin_1_s": 40.6,
+       "skin_60_s": 38.6,
+       "skin_10_min": 41.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 51.1,
+       "guard_beneath": 57.5,
+       "frame": 73.3,
+       "air": 62.2,
+       "face_under_a_hand_settled": 43.5,
+       "skin_1_s": 40.3,
+       "skin_60_s": 38.5,
+       "skin_10_min": 42.0,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "4 mm soft foam outside": {
+    "kg": 83.7,
+    "bites": "rest of the guard",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 53.3,
+      "knee": {
+       "face_in_air": 46.6,
+       "guard_beneath": 54.5,
+       "frame": 72.6,
+       "air": 54.1,
+       "face_under_a_hand_settled": 41.5,
+       "skin_1_s": 38.5,
+       "skin_60_s": 37.1,
+       "skin_10_min": 39.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 45.5,
+       "guard_beneath": 52.8,
+       "frame": 64.6,
+       "air": 57.0,
+       "face_under_a_hand_settled": 41.0,
+       "skin_1_s": 38.0,
+       "skin_60_s": 36.9,
+       "skin_10_min": 39.7,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 57.9,
+      "knee": {
+       "face_in_air": 49.8,
+       "guard_beneath": 59.2,
+       "frame": 80.0,
+       "air": 58.5,
+       "face_under_a_hand_settled": 42.6,
+       "skin_1_s": 39.8,
+       "skin_60_s": 37.9,
+       "skin_10_min": 40.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 48.9,
+       "guard_beneath": 57.9,
+       "frame": 73.3,
+       "air": 62.3,
+       "face_under_a_hand_settled": 42.2,
+       "skin_1_s": 39.4,
+       "skin_60_s": 37.8,
+       "skin_10_min": 40.8,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "bright face + aluminium 0.3 mm": {
+    "kg": 84.8,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.0,
+      "knee": {
+       "face_in_air": 50.9,
+       "guard_beneath": 50.9,
+       "frame": 72.8,
+       "air": 55.1,
+       "face_under_a_hand_settled": 46.4,
+       "skin_1_s": 40.2,
+       "skin_60_s": 38.7,
+       "skin_10_min": 42.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 50.6,
+       "guard_beneath": 50.6,
+       "frame": 64.6,
+       "air": 53.6,
+       "face_under_a_hand_settled": 46.7,
+       "skin_1_s": 40.1,
+       "skin_60_s": 38.5,
+       "skin_10_min": 42.1,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 56.4,
+      "knee": {
+       "face_in_air": 54.8,
+       "guard_beneath": 54.8,
+       "frame": 80.2,
+       "air": 59.6,
+       "face_under_a_hand_settled": 48.9,
+       "skin_1_s": 41.7,
+       "skin_60_s": 39.8,
+       "skin_10_min": 44.3,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 55.3,
+       "guard_beneath": 55.3,
+       "frame": 73.4,
+       "air": 58.5,
+       "face_under_a_hand_settled": 49.8,
+       "skin_1_s": 41.9,
+       "skin_60_s": 39.8,
+       "skin_10_min": 43.8,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "bright face + own cap outside": {
+    "kg": 84.8,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.8,
+      "knee": {
+       "face_in_air": 46.8,
+       "guard_beneath": 51.9,
+       "frame": 72.8,
+       "air": 55.2,
+       "face_under_a_hand_settled": 41.7,
+       "skin_1_s": 38.5,
+       "skin_60_s": 37.2,
+       "skin_10_min": 39.9,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 46.1,
+       "guard_beneath": 51.0,
+       "frame": 64.6,
+       "air": 56.7,
+       "face_under_a_hand_settled": 41.5,
+       "skin_1_s": 38.3,
+       "skin_60_s": 37.1,
+       "skin_10_min": 40.0,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 57.3,
+      "knee": {
+       "face_in_air": 49.9,
+       "guard_beneath": 56.0,
+       "frame": 80.2,
+       "air": 59.6,
+       "face_under_a_hand_settled": 42.8,
+       "skin_1_s": 39.8,
+       "skin_60_s": 38.0,
+       "skin_10_min": 40.9,
+       "within_2_K_cm2": 11.3
+      },
+      "ankle": {
+       "face_in_air": 49.7,
+       "guard_beneath": 55.7,
+       "frame": 73.4,
+       "air": 58.5,
+       "face_under_a_hand_settled": 42.8,
+       "skin_1_s": 39.7,
+       "skin_60_s": 37.9,
+       "skin_10_min": 40.6,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "carbon spreads 2 W/mK": {
+    "kg": 83.9,
+    "bites": "knee spot",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 53.2,
+      "knee": {
+       "face_in_air": 53.4,
+       "guard_beneath": 53.4,
+       "frame": 72.6,
+       "air": 55.4,
+       "face_under_a_hand_settled": 47.2,
+       "skin_1_s": 41.2,
+       "skin_60_s": 39.8,
+       "skin_10_min": 44.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 51.9,
+       "guard_beneath": 51.9,
+       "frame": 64.5,
+       "air": 56.9,
+       "face_under_a_hand_settled": 46.4,
+       "skin_1_s": 40.6,
+       "skin_60_s": 39.5,
+       "skin_10_min": 44.5,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 57.8,
+      "knee": {
+       "face_in_air": 57.9,
+       "guard_beneath": 57.9,
+       "frame": 80.0,
+       "air": 59.9,
+       "face_under_a_hand_settled": 49.8,
+       "skin_1_s": 43.0,
+       "skin_60_s": 41.2,
+       "skin_10_min": 46.9,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 56.8,
+       "guard_beneath": 56.8,
+       "frame": 73.3,
+       "air": 62.1,
+       "face_under_a_hand_settled": 49.2,
+       "skin_1_s": 42.6,
+       "skin_60_s": 41.0,
+       "skin_10_min": 46.9,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "carbon spreads 8 W/mK": {
+    "kg": 84.4,
+    "bites": "knee spot",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.9,
+      "knee": {
+       "face_in_air": 53.2,
+       "guard_beneath": 53.2,
+       "frame": 72.6,
+       "air": 55.4,
+       "face_under_a_hand_settled": 47.6,
+       "skin_1_s": 41.1,
+       "skin_60_s": 39.8,
+       "skin_10_min": 44.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 51.6,
+       "guard_beneath": 51.6,
+       "frame": 64.5,
+       "air": 56.8,
+       "face_under_a_hand_settled": 47.1,
+       "skin_1_s": 40.5,
+       "skin_60_s": 39.5,
+       "skin_10_min": 44.4,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 57.5,
+      "knee": {
+       "face_in_air": 57.6,
+       "guard_beneath": 57.6,
+       "frame": 80.0,
+       "air": 59.9,
+       "face_under_a_hand_settled": 50.4,
+       "skin_1_s": 42.9,
+       "skin_60_s": 41.1,
+       "skin_10_min": 46.9,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 56.6,
+       "guard_beneath": 56.6,
+       "frame": 73.3,
+       "air": 58.6,
+       "face_under_a_hand_settled": 50.3,
+       "skin_1_s": 42.4,
+       "skin_60_s": 40.6,
+       "skin_10_min": 45.9,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   }
+  },
+  "knee can without air, 1.2 Nm/kg, left side": {
+   "as drawn": {
+    "kg": 84.8,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.7,
+      "knee": {
+       "face_in_air": 53.0,
+       "guard_beneath": 53.0,
+       "frame": 72.5,
+       "air": 54.7,
+       "face_under_a_hand_settled": 47.4,
+       "skin_1_s": 41.0,
+       "skin_60_s": 39.7,
+       "skin_10_min": 44.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 51.5,
+       "guard_beneath": 51.5,
+       "frame": 64.5,
+       "air": 56.0,
+       "face_under_a_hand_settled": 46.7,
+       "skin_1_s": 40.4,
+       "skin_60_s": 39.4,
+       "skin_10_min": 44.4,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 57.2,
+      "knee": {
+       "face_in_air": 57.4,
+       "guard_beneath": 57.4,
+       "frame": 79.9,
+       "air": 59.1,
+       "face_under_a_hand_settled": 50.1,
+       "skin_1_s": 42.8,
+       "skin_60_s": 41.1,
+       "skin_10_min": 46.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 56.4,
+       "guard_beneath": 56.4,
+       "frame": 73.2,
+       "air": 61.1,
+       "face_under_a_hand_settled": 49.8,
+       "skin_1_s": 42.4,
+       "skin_60_s": 40.9,
+       "skin_10_min": 46.7,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "gap 6 mm there": {
+    "kg": 84.8,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.5,
+      "knee": {
+       "face_in_air": 52.7,
+       "guard_beneath": 52.7,
+       "frame": 72.7,
+       "air": 54.3,
+       "face_under_a_hand_settled": 46.9,
+       "skin_1_s": 40.9,
+       "skin_60_s": 39.3,
+       "skin_10_min": 43.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 51.1,
+       "guard_beneath": 51.1,
+       "frame": 64.6,
+       "air": 55.6,
+       "face_under_a_hand_settled": 46.3,
+       "skin_1_s": 40.3,
+       "skin_60_s": 39.0,
+       "skin_10_min": 43.3,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 57.0,
+      "knee": {
+       "face_in_air": 57.1,
+       "guard_beneath": 57.1,
+       "frame": 80.1,
+       "air": 58.6,
+       "face_under_a_hand_settled": 49.4,
+       "skin_1_s": 42.6,
+       "skin_60_s": 40.6,
+       "skin_10_min": 45.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 56.0,
+       "guard_beneath": 56.0,
+       "frame": 73.3,
+       "air": 57.7,
+       "face_under_a_hand_settled": 49.3,
+       "skin_1_s": 42.2,
+       "skin_60_s": 40.1,
+       "skin_10_min": 44.7,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "gap 8 mm there": {
+    "kg": 84.8,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.4,
+      "knee": {
+       "face_in_air": 52.5,
+       "guard_beneath": 52.5,
+       "frame": 72.8,
+       "air": 54.1,
+       "face_under_a_hand_settled": 46.6,
+       "skin_1_s": 40.8,
+       "skin_60_s": 39.1,
+       "skin_10_min": 43.2,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 50.9,
+       "guard_beneath": 50.9,
+       "frame": 64.6,
+       "air": 53.0,
+       "face_under_a_hand_settled": 46.1,
+       "skin_1_s": 40.2,
+       "skin_60_s": 38.6,
+       "skin_10_min": 42.2,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 56.8,
+      "knee": {
+       "face_in_air": 56.9,
+       "guard_beneath": 56.9,
+       "frame": 80.2,
+       "air": 58.3,
+       "face_under_a_hand_settled": 49.1,
+       "skin_1_s": 42.6,
+       "skin_60_s": 40.4,
+       "skin_10_min": 45.1,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 55.9,
+       "guard_beneath": 55.9,
+       "frame": 73.4,
+       "air": 57.5,
+       "face_under_a_hand_settled": 49.0,
+       "skin_1_s": 42.2,
+       "skin_60_s": 39.9,
+       "skin_10_min": 44.1,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "bright face behind, aged 0.2": {
+    "kg": 84.8,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.3,
+      "knee": {
+       "face_in_air": 50.9,
+       "guard_beneath": 50.9,
+       "frame": 72.7,
+       "air": 54.4,
+       "face_under_a_hand_settled": 46.0,
+       "skin_1_s": 40.2,
+       "skin_60_s": 38.8,
+       "skin_10_min": 42.7,
+       "within_2_K_cm2": 9.6
+      },
+      "ankle": {
+       "face_in_air": 50.3,
+       "guard_beneath": 50.3,
+       "frame": 64.6,
+       "air": 53.2,
+       "face_under_a_hand_settled": 45.9,
+       "skin_1_s": 39.9,
+       "skin_60_s": 38.5,
+       "skin_10_min": 42.1,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 56.7,
+      "knee": {
+       "face_in_air": 54.8,
+       "guard_beneath": 54.8,
+       "frame": 80.1,
+       "air": 58.8,
+       "face_under_a_hand_settled": 48.4,
+       "skin_1_s": 41.8,
+       "skin_60_s": 39.8,
+       "skin_10_min": 44.3,
+       "within_2_K_cm2": 7.0
+      },
+      "ankle": {
+       "face_in_air": 54.8,
+       "guard_beneath": 54.8,
+       "frame": 73.3,
+       "air": 57.8,
+       "face_under_a_hand_settled": 48.7,
+       "skin_1_s": 41.7,
+       "skin_60_s": 39.7,
+       "skin_10_min": 43.9,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "foam pad 4 mm in the gap": {
+    "kg": 80.8,
+    "bites": "knee spot",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.3,
+      "knee": {
+       "face_in_air": 55.2,
+       "guard_beneath": 55.2,
+       "frame": 73.2,
+       "air": 51.8,
+       "face_under_a_hand_settled": 46.3,
+       "skin_1_s": 41.9,
+       "skin_60_s": 39.3,
+       "skin_10_min": 42.4,
+       "within_2_K_cm2": 12.0
+      },
+      "ankle": {
+       "face_in_air": 51.0,
+       "guard_beneath": 51.0,
+       "frame": 64.8,
+       "air": 52.3,
+       "face_under_a_hand_settled": 45.6,
+       "skin_1_s": 40.2,
+       "skin_60_s": 38.1,
+       "skin_10_min": 40.8,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 56.7,
+      "knee": {
+       "face_in_air": 59.6,
+       "guard_beneath": 59.6,
+       "frame": 80.7,
+       "air": 55.9,
+       "face_under_a_hand_settled": 48.5,
+       "skin_1_s": 43.7,
+       "skin_60_s": 40.3,
+       "skin_10_min": 43.8,
+       "within_2_K_cm2": 11.6
+      },
+      "ankle": {
+       "face_in_air": 56.2,
+       "guard_beneath": 56.2,
+       "frame": 73.7,
+       "air": 56.8,
+       "face_under_a_hand_settled": 48.3,
+       "skin_1_s": 42.3,
+       "skin_60_s": 39.4,
+       "skin_10_min": 42.3,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "aluminium 0.3 mm inside the guard": {
+    "kg": 84.8,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.5,
+      "knee": {
+       "face_in_air": 52.3,
+       "guard_beneath": 52.3,
+       "frame": 72.5,
+       "air": 54.6,
+       "face_under_a_hand_settled": 47.6,
+       "skin_1_s": 40.8,
+       "skin_60_s": 39.6,
+       "skin_10_min": 44.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 51.3,
+       "guard_beneath": 51.3,
+       "frame": 64.5,
+       "air": 56.0,
+       "face_under_a_hand_settled": 47.3,
+       "skin_1_s": 40.4,
+       "skin_60_s": 39.4,
+       "skin_10_min": 44.3,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 56.9,
+      "knee": {
+       "face_in_air": 56.6,
+       "guard_beneath": 56.6,
+       "frame": 79.9,
+       "air": 59.0,
+       "face_under_a_hand_settled": 50.4,
+       "skin_1_s": 42.5,
+       "skin_60_s": 41.0,
+       "skin_10_min": 46.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 56.2,
+       "guard_beneath": 56.2,
+       "frame": 73.2,
+       "air": 58.0,
+       "face_under_a_hand_settled": 50.6,
+       "skin_1_s": 42.3,
+       "skin_60_s": 40.6,
+       "skin_10_min": 45.8,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "aluminium 0.8 mm inside the guard": {
+    "kg": 84.8,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.4,
+      "knee": {
+       "face_in_air": 52.2,
+       "guard_beneath": 52.2,
+       "frame": 72.5,
+       "air": 54.6,
+       "face_under_a_hand_settled": 47.7,
+       "skin_1_s": 40.7,
+       "skin_60_s": 39.6,
+       "skin_10_min": 44.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 51.3,
+       "guard_beneath": 51.3,
+       "frame": 64.5,
+       "air": 53.3,
+       "face_under_a_hand_settled": 47.4,
+       "skin_1_s": 40.4,
+       "skin_60_s": 39.1,
+       "skin_10_min": 43.6,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 56.8,
+      "knee": {
+       "face_in_air": 56.4,
+       "guard_beneath": 56.4,
+       "frame": 79.9,
+       "air": 59.0,
+       "face_under_a_hand_settled": 50.5,
+       "skin_1_s": 42.4,
+       "skin_60_s": 40.9,
+       "skin_10_min": 46.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 56.1,
+       "guard_beneath": 56.1,
+       "frame": 73.2,
+       "air": 58.0,
+       "face_under_a_hand_settled": 50.8,
+       "skin_1_s": 42.3,
+       "skin_60_s": 40.6,
+       "skin_10_min": 45.8,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "graphite 0.1 mm inside the guard": {
+    "kg": 84.8,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.4,
+      "knee": {
+       "face_in_air": 52.2,
+       "guard_beneath": 52.2,
+       "frame": 72.5,
+       "air": 54.6,
+       "face_under_a_hand_settled": 47.7,
+       "skin_1_s": 40.7,
+       "skin_60_s": 39.6,
+       "skin_10_min": 44.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 51.3,
+       "guard_beneath": 51.3,
+       "frame": 64.5,
+       "air": 56.0,
+       "face_under_a_hand_settled": 47.4,
+       "skin_1_s": 40.4,
+       "skin_60_s": 39.4,
+       "skin_10_min": 44.3,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 56.8,
+      "knee": {
+       "face_in_air": 56.5,
+       "guard_beneath": 56.5,
+       "frame": 79.9,
+       "air": 59.0,
+       "face_under_a_hand_settled": 50.5,
+       "skin_1_s": 42.4,
+       "skin_60_s": 40.9,
+       "skin_10_min": 46.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 56.1,
+       "guard_beneath": 56.1,
+       "frame": 73.2,
+       "air": 58.0,
+       "face_under_a_hand_settled": 50.7,
+       "skin_1_s": 42.3,
+       "skin_60_s": 40.6,
+       "skin_10_min": 45.8,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "own cap outside, 1 mm on 2 mm of air": {
+    "kg": 84.8,
+    "bites": "rest of the guard",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.8,
+      "knee": {
+       "face_in_air": 48.2,
+       "guard_beneath": 53.8,
+       "frame": 72.5,
+       "air": 54.5,
+       "face_under_a_hand_settled": 42.5,
+       "skin_1_s": 39.1,
+       "skin_60_s": 37.7,
+       "skin_10_min": 40.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 47.1,
+       "guard_beneath": 52.2,
+       "frame": 64.5,
+       "air": 56.1,
+       "face_under_a_hand_settled": 41.9,
+       "skin_1_s": 38.7,
+       "skin_60_s": 37.4,
+       "skin_10_min": 40.6,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 57.4,
+      "knee": {
+       "face_in_air": 51.7,
+       "guard_beneath": 58.3,
+       "frame": 79.9,
+       "air": 57.8,
+       "face_under_a_hand_settled": 43.9,
+       "skin_1_s": 40.5,
+       "skin_60_s": 38.5,
+       "skin_10_min": 41.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 50.8,
+       "guard_beneath": 57.2,
+       "frame": 73.2,
+       "air": 61.1,
+       "face_under_a_hand_settled": 43.4,
+       "skin_1_s": 40.2,
+       "skin_60_s": 38.4,
+       "skin_10_min": 41.9,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "4 mm soft foam outside": {
+    "kg": 84.6,
+    "bites": "rest of the guard",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.9,
+      "knee": {
+       "face_in_air": 46.4,
+       "guard_beneath": 54.1,
+       "frame": 72.5,
+       "air": 53.4,
+       "face_under_a_hand_settled": 41.4,
+       "skin_1_s": 38.4,
+       "skin_60_s": 37.1,
+       "skin_10_min": 39.6,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 45.3,
+       "guard_beneath": 52.5,
+       "frame": 64.5,
+       "air": 56.1,
+       "face_under_a_hand_settled": 40.9,
+       "skin_1_s": 38.0,
+       "skin_60_s": 36.9,
+       "skin_10_min": 39.6,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 57.4,
+      "knee": {
+       "face_in_air": 49.5,
+       "guard_beneath": 58.7,
+       "frame": 79.9,
+       "air": 57.7,
+       "face_under_a_hand_settled": 42.6,
+       "skin_1_s": 39.6,
+       "skin_60_s": 37.8,
+       "skin_10_min": 40.6,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 48.7,
+       "guard_beneath": 57.5,
+       "frame": 73.2,
+       "air": 61.2,
+       "face_under_a_hand_settled": 42.1,
+       "skin_1_s": 39.3,
+       "skin_60_s": 37.7,
+       "skin_10_min": 40.7,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "bright face + aluminium 0.3 mm": {
+    "kg": 84.8,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 51.7,
+      "knee": {
+       "face_in_air": 50.7,
+       "guard_beneath": 50.7,
+       "frame": 72.7,
+       "air": 54.5,
+       "face_under_a_hand_settled": 46.4,
+       "skin_1_s": 40.1,
+       "skin_60_s": 38.7,
+       "skin_10_min": 42.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 50.5,
+       "guard_beneath": 50.5,
+       "frame": 64.6,
+       "air": 53.2,
+       "face_under_a_hand_settled": 46.7,
+       "skin_1_s": 40.0,
+       "skin_60_s": 38.5,
+       "skin_10_min": 42.1,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 56.1,
+      "knee": {
+       "face_in_air": 54.6,
+       "guard_beneath": 54.6,
+       "frame": 80.1,
+       "air": 58.8,
+       "face_under_a_hand_settled": 49.0,
+       "skin_1_s": 41.7,
+       "skin_60_s": 39.8,
+       "skin_10_min": 44.3,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 55.1,
+       "guard_beneath": 55.1,
+       "frame": 73.3,
+       "air": 57.9,
+       "face_under_a_hand_settled": 49.8,
+       "skin_1_s": 41.9,
+       "skin_60_s": 39.7,
+       "skin_10_min": 43.9,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "bright face + own cap outside": {
+    "kg": 84.8,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.4,
+      "knee": {
+       "face_in_air": 46.5,
+       "guard_beneath": 51.6,
+       "frame": 72.7,
+       "air": 54.5,
+       "face_under_a_hand_settled": 41.6,
+       "skin_1_s": 38.5,
+       "skin_60_s": 37.1,
+       "skin_10_min": 39.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 46.0,
+       "guard_beneath": 50.8,
+       "frame": 64.6,
+       "air": 53.3,
+       "face_under_a_hand_settled": 41.4,
+       "skin_1_s": 38.2,
+       "skin_60_s": 37.0,
+       "skin_10_min": 39.5,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 56.9,
+      "knee": {
+       "face_in_air": 49.7,
+       "guard_beneath": 55.6,
+       "frame": 80.1,
+       "air": 58.8,
+       "face_under_a_hand_settled": 42.8,
+       "skin_1_s": 39.7,
+       "skin_60_s": 37.9,
+       "skin_10_min": 40.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 49.5,
+       "guard_beneath": 55.5,
+       "frame": 73.3,
+       "air": 57.9,
+       "face_under_a_hand_settled": 42.8,
+       "skin_1_s": 39.6,
+       "skin_60_s": 37.8,
+       "skin_10_min": 40.5,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "carbon spreads 2 W/mK": {
+    "kg": 84.7,
+    "bites": "knee spot",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.8,
+      "knee": {
+       "face_in_air": 53.1,
+       "guard_beneath": 53.1,
+       "frame": 72.5,
+       "air": 54.7,
+       "face_under_a_hand_settled": 47.1,
+       "skin_1_s": 41.1,
+       "skin_60_s": 39.8,
+       "skin_10_min": 44.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 51.7,
+       "guard_beneath": 51.7,
+       "frame": 64.5,
+       "air": 56.0,
+       "face_under_a_hand_settled": 46.4,
+       "skin_1_s": 40.5,
+       "skin_60_s": 39.5,
+       "skin_10_min": 44.4,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 57.3,
+      "knee": {
+       "face_in_air": 57.5,
+       "guard_beneath": 57.5,
+       "frame": 79.9,
+       "air": 59.1,
+       "face_under_a_hand_settled": 49.8,
+       "skin_1_s": 42.8,
+       "skin_60_s": 41.1,
+       "skin_10_min": 46.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 56.5,
+       "guard_beneath": 56.5,
+       "frame": 73.2,
+       "air": 61.0,
+       "face_under_a_hand_settled": 49.2,
+       "skin_1_s": 42.4,
+       "skin_60_s": 40.9,
+       "skin_10_min": 46.8,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "carbon spreads 8 W/mK": {
+    "kg": 84.8,
+    "bites": "board",
+    "at": {
+     "69": {
+      "scaled as before": 58.9,
+      "frame mean": 62.2,
+      "elsewhere on the guard": 52.6,
+      "knee": {
+       "face_in_air": 52.9,
+       "guard_beneath": 52.9,
+       "frame": 72.5,
+       "air": 54.7,
+       "face_under_a_hand_settled": 47.6,
+       "skin_1_s": 41.0,
+       "skin_60_s": 39.7,
+       "skin_10_min": 44.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 51.4,
+       "guard_beneath": 51.4,
+       "frame": 64.5,
+       "air": 56.0,
+       "face_under_a_hand_settled": 47.1,
+       "skin_1_s": 40.4,
+       "skin_60_s": 39.4,
+       "skin_10_min": 44.4,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 64.1,
+      "frame mean": 68.6,
+      "elsewhere on the guard": 57.0,
+      "knee": {
+       "face_in_air": 57.2,
+       "guard_beneath": 57.2,
+       "frame": 79.9,
+       "air": 59.1,
+       "face_under_a_hand_settled": 50.4,
+       "skin_1_s": 42.7,
+       "skin_60_s": 41.1,
+       "skin_10_min": 46.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 56.3,
+       "guard_beneath": 56.3,
+       "frame": 73.2,
+       "air": 58.0,
+       "face_under_a_hand_settled": 50.4,
+       "skin_1_s": 42.4,
+       "skin_60_s": 40.6,
+       "skin_10_min": 45.9,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   }
+  },
+  "knee can without air, 1.51 Nm/kg, right side": {
+   "as drawn": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 58.5,
+      "knee": {
+       "face_in_air": 58.3,
+       "guard_beneath": 58.3,
+       "frame": 79.1,
+       "air": 60.5,
+       "face_under_a_hand_settled": 50.4,
+       "skin_1_s": 43.1,
+       "skin_60_s": 41.3,
+       "skin_10_min": 47.1,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 58.8,
+       "guard_beneath": 58.8,
+       "frame": 77.8,
+       "air": 60.6,
+       "face_under_a_hand_settled": 51.2,
+       "skin_1_s": 43.3,
+       "skin_60_s": 41.3,
+       "skin_10_min": 46.9,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 73.2,
+      "knee": {
+       "face_in_air": 71.1,
+       "guard_beneath": 71.1,
+       "frame": 97.0,
+       "air": 73.1,
+       "face_under_a_hand_settled": 58.2,
+       "skin_1_s": 48.2,
+       "skin_60_s": 45.1,
+       "skin_10_min": 53.2,
+       "within_2_K_cm2": 11.5
+      },
+      "ankle": {
+       "face_in_air": 76.7,
+       "guard_beneath": 76.7,
+       "frame": 109.1,
+       "air": 76.8,
+       "face_under_a_hand_settled": 62.6,
+       "skin_1_s": 50.5,
+       "skin_60_s": 46.6,
+       "skin_10_min": 55.3,
+       "within_2_K_cm2": 8.1
+      }
+     }
+    }
+   },
+   "gap 6 mm there": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 58.2,
+      "knee": {
+       "face_in_air": 57.8,
+       "guard_beneath": 57.8,
+       "frame": 79.2,
+       "air": 59.9,
+       "face_under_a_hand_settled": 49.7,
+       "skin_1_s": 43.0,
+       "skin_60_s": 40.8,
+       "skin_10_min": 45.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 58.5,
+       "guard_beneath": 58.5,
+       "frame": 78.0,
+       "air": 60.1,
+       "face_under_a_hand_settled": 50.6,
+       "skin_1_s": 43.2,
+       "skin_60_s": 40.8,
+       "skin_10_min": 45.6,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 73.2,
+      "knee": {
+       "face_in_air": 70.6,
+       "guard_beneath": 70.6,
+       "frame": 97.2,
+       "air": 72.4,
+       "face_under_a_hand_settled": 57.1,
+       "skin_1_s": 48.0,
+       "skin_60_s": 44.4,
+       "skin_10_min": 51.4,
+       "within_2_K_cm2": 12.0
+      },
+      "ankle": {
+       "face_in_air": 76.5,
+       "guard_beneath": 76.5,
+       "frame": 109.4,
+       "air": 75.8,
+       "face_under_a_hand_settled": 61.8,
+       "skin_1_s": 50.4,
+       "skin_60_s": 45.9,
+       "skin_10_min": 53.4,
+       "within_2_K_cm2": 8.5
+      }
+     }
+    }
+   },
+   "gap 8 mm there": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 58.1,
+      "knee": {
+       "face_in_air": 57.6,
+       "guard_beneath": 57.6,
+       "frame": 79.3,
+       "air": 59.6,
+       "face_under_a_hand_settled": 49.3,
+       "skin_1_s": 42.9,
+       "skin_60_s": 40.5,
+       "skin_10_min": 45.1,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 58.4,
+       "guard_beneath": 58.4,
+       "frame": 78.1,
+       "air": 59.8,
+       "face_under_a_hand_settled": 50.3,
+       "skin_1_s": 43.2,
+       "skin_60_s": 40.5,
+       "skin_10_min": 44.9,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 73.3,
+      "knee": {
+       "face_in_air": 70.3,
+       "guard_beneath": 70.3,
+       "frame": 97.3,
+       "air": 72.0,
+       "face_under_a_hand_settled": 56.5,
+       "skin_1_s": 47.9,
+       "skin_60_s": 44.0,
+       "skin_10_min": 50.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 76.5,
+       "guard_beneath": 76.5,
+       "frame": 109.6,
+       "air": 75.3,
+       "face_under_a_hand_settled": 61.4,
+       "skin_1_s": 50.4,
+       "skin_60_s": 45.6,
+       "skin_10_min": 52.3,
+       "within_2_K_cm2": 8.7
+      }
+     }
+    }
+   },
+   "bright face behind, aged 0.2": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 57.9,
+      "knee": {
+       "face_in_air": 55.8,
+       "guard_beneath": 55.8,
+       "frame": 79.2,
+       "air": 60.1,
+       "face_under_a_hand_settled": 48.7,
+       "skin_1_s": 42.1,
+       "skin_60_s": 40.0,
+       "skin_10_min": 44.5,
+       "within_2_K_cm2": 7.3
+      },
+      "ankle": {
+       "face_in_air": 57.0,
+       "guard_beneath": 57.0,
+       "frame": 77.9,
+       "air": 60.4,
+       "face_under_a_hand_settled": 49.9,
+       "skin_1_s": 42.6,
+       "skin_60_s": 40.2,
+       "skin_10_min": 44.6,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 72.4,
+      "knee": {
+       "face_in_air": 67.4,
+       "guard_beneath": 67.4,
+       "frame": 97.2,
+       "air": 72.6,
+       "face_under_a_hand_settled": 55.4,
+       "skin_1_s": 46.8,
+       "skin_60_s": 43.2,
+       "skin_10_min": 49.1,
+       "within_2_K_cm2": 5.2
+      },
+      "ankle": {
+       "face_in_air": 73.2,
+       "guard_beneath": 73.2,
+       "frame": 109.4,
+       "air": 76.3,
+       "face_under_a_hand_settled": 60.0,
+       "skin_1_s": 49.1,
+       "skin_60_s": 44.5,
+       "skin_10_min": 50.6,
+       "within_2_K_cm2": 3.6
+      }
+     }
+    }
+   },
+   "foam pad 4 mm in the gap": {
+    "kg": 69.4,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 57.8,
+      "knee": {
+       "face_in_air": 59.1,
+       "guard_beneath": 59.1,
+       "frame": 79.7,
+       "air": 57.3,
+       "face_under_a_hand_settled": 48.5,
+       "skin_1_s": 43.5,
+       "skin_60_s": 40.2,
+       "skin_10_min": 43.6,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 58.8,
+       "guard_beneath": 58.8,
+       "frame": 78.4,
+       "air": 58.8,
+       "face_under_a_hand_settled": 49.6,
+       "skin_1_s": 43.3,
+       "skin_60_s": 40.0,
+       "skin_10_min": 43.1,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 73.7,
+      "knee": {
+       "face_in_air": 70.2,
+       "guard_beneath": 70.2,
+       "frame": 97.7,
+       "air": 70.5,
+       "face_under_a_hand_settled": 54.2,
+       "skin_1_s": 47.9,
+       "skin_60_s": 42.9,
+       "skin_10_min": 46.9,
+       "within_2_K_cm2": 12.0
+      },
+      "ankle": {
+       "face_in_air": 77.4,
+       "guard_beneath": 77.4,
+       "frame": 110.5,
+       "air": 73.0,
+       "face_under_a_hand_settled": 59.8,
+       "skin_1_s": 50.8,
+       "skin_60_s": 44.6,
+       "skin_10_min": 48.7,
+       "within_2_K_cm2": 9.7
+      }
+     }
+    }
+   },
+   "aluminium 0.3 mm inside the guard": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 58.2,
+      "knee": {
+       "face_in_air": 57.5,
+       "guard_beneath": 57.5,
+       "frame": 79.1,
+       "air": 60.5,
+       "face_under_a_hand_settled": 50.8,
+       "skin_1_s": 42.8,
+       "skin_60_s": 41.2,
+       "skin_10_min": 47.0,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 58.6,
+       "guard_beneath": 58.6,
+       "frame": 77.8,
+       "air": 60.6,
+       "face_under_a_hand_settled": 52.1,
+       "skin_1_s": 43.3,
+       "skin_60_s": 41.3,
+       "skin_10_min": 46.9,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 74.1,
+      "knee": {
+       "face_in_air": 70.1,
+       "guard_beneath": 70.1,
+       "frame": 97.0,
+       "air": 73.2,
+       "face_under_a_hand_settled": 59.2,
+       "skin_1_s": 47.8,
+       "skin_60_s": 45.0,
+       "skin_10_min": 53.2,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 76.1,
+       "guard_beneath": 76.1,
+       "frame": 109.0,
+       "air": 76.8,
+       "face_under_a_hand_settled": 64.1,
+       "skin_1_s": 50.2,
+       "skin_60_s": 46.5,
+       "skin_10_min": 55.3,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "aluminium 0.8 mm inside the guard": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 58.2,
+      "knee": {
+       "face_in_air": 57.3,
+       "guard_beneath": 57.3,
+       "frame": 79.1,
+       "air": 60.5,
+       "face_under_a_hand_settled": 50.9,
+       "skin_1_s": 42.7,
+       "skin_60_s": 41.1,
+       "skin_10_min": 47.0,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 58.5,
+       "guard_beneath": 58.5,
+       "frame": 77.8,
+       "air": 60.6,
+       "face_under_a_hand_settled": 52.2,
+       "skin_1_s": 43.2,
+       "skin_60_s": 41.2,
+       "skin_10_min": 46.9,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 74.4,
+      "knee": {
+       "face_in_air": 69.8,
+       "guard_beneath": 69.8,
+       "frame": 97.0,
+       "air": 73.2,
+       "face_under_a_hand_settled": 59.3,
+       "skin_1_s": 47.7,
+       "skin_60_s": 45.0,
+       "skin_10_min": 53.2,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 75.7,
+       "guard_beneath": 75.7,
+       "frame": 109.0,
+       "air": 76.8,
+       "face_under_a_hand_settled": 64.2,
+       "skin_1_s": 50.1,
+       "skin_60_s": 46.5,
+       "skin_10_min": 55.3,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "graphite 0.1 mm inside the guard": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 58.2,
+      "knee": {
+       "face_in_air": 57.3,
+       "guard_beneath": 57.3,
+       "frame": 79.1,
+       "air": 60.5,
+       "face_under_a_hand_settled": 50.9,
+       "skin_1_s": 42.8,
+       "skin_60_s": 41.1,
+       "skin_10_min": 47.0,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 58.5,
+       "guard_beneath": 58.5,
+       "frame": 77.8,
+       "air": 60.6,
+       "face_under_a_hand_settled": 52.2,
+       "skin_1_s": 43.2,
+       "skin_60_s": 41.2,
+       "skin_10_min": 46.9,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 74.3,
+      "knee": {
+       "face_in_air": 69.9,
+       "guard_beneath": 69.9,
+       "frame": 97.0,
+       "air": 73.2,
+       "face_under_a_hand_settled": 59.3,
+       "skin_1_s": 47.8,
+       "skin_60_s": 45.0,
+       "skin_10_min": 53.2,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 75.8,
+       "guard_beneath": 75.8,
+       "frame": 109.0,
+       "air": 76.8,
+       "face_under_a_hand_settled": 64.2,
+       "skin_1_s": 50.1,
+       "skin_60_s": 46.5,
+       "skin_10_min": 55.3,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "own cap outside, 1 mm on 2 mm of air": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 58.7,
+      "knee": {
+       "face_in_air": 52.5,
+       "guard_beneath": 59.3,
+       "frame": 79.1,
+       "air": 59.7,
+       "face_under_a_hand_settled": 44.1,
+       "skin_1_s": 40.8,
+       "skin_60_s": 38.7,
+       "skin_10_min": 42.0,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 52.7,
+       "guard_beneath": 59.6,
+       "frame": 77.8,
+       "air": 63.6,
+       "face_under_a_hand_settled": 44.1,
+       "skin_1_s": 40.9,
+       "skin_60_s": 38.9,
+       "skin_10_min": 42.5,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 73.5,
+      "knee": {
+       "face_in_air": 62.7,
+       "guard_beneath": 72.6,
+       "frame": 97.0,
+       "air": 73.2,
+       "face_under_a_hand_settled": 48.3,
+       "skin_1_s": 44.9,
+       "skin_60_s": 41.3,
+       "skin_10_min": 45.5,
+       "within_2_K_cm2": 11.8
+      },
+      "ankle": {
+       "face_in_air": 66.7,
+       "guard_beneath": 77.8,
+       "frame": 109.1,
+       "air": 76.9,
+       "face_under_a_hand_settled": 49.6,
+       "skin_1_s": 46.5,
+       "skin_60_s": 42.3,
+       "skin_10_min": 46.7,
+       "within_2_K_cm2": 11.0
+      }
+     }
+    }
+   },
+   "4 mm soft foam outside": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 58.7,
+      "knee": {
+       "face_in_air": 50.2,
+       "guard_beneath": 59.8,
+       "frame": 79.1,
+       "air": 59.6,
+       "face_under_a_hand_settled": 42.8,
+       "skin_1_s": 39.9,
+       "skin_60_s": 38.0,
+       "skin_10_min": 40.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 50.3,
+       "guard_beneath": 60.0,
+       "frame": 77.8,
+       "air": 63.5,
+       "face_under_a_hand_settled": 42.6,
+       "skin_1_s": 40.0,
+       "skin_60_s": 38.1,
+       "skin_10_min": 41.2,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 73.6,
+      "knee": {
+       "face_in_air": 59.4,
+       "guard_beneath": 73.3,
+       "frame": 97.0,
+       "air": 73.1,
+       "face_under_a_hand_settled": 46.1,
+       "skin_1_s": 43.6,
+       "skin_60_s": 40.3,
+       "skin_10_min": 43.6,
+       "within_2_K_cm2": 12.0
+      },
+      "ankle": {
+       "face_in_air": 62.8,
+       "guard_beneath": 78.2,
+       "frame": 109.1,
+       "air": 77.0,
+       "face_under_a_hand_settled": 46.8,
+       "skin_1_s": 44.9,
+       "skin_60_s": 41.1,
+       "skin_10_min": 44.6,
+       "within_2_K_cm2": 11.9
+      }
+     }
+    }
+   },
+   "bright face + aluminium 0.3 mm": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 57.5,
+      "knee": {
+       "face_in_air": 55.6,
+       "guard_beneath": 55.6,
+       "frame": 79.2,
+       "air": 60.2,
+       "face_under_a_hand_settled": 49.4,
+       "skin_1_s": 42.0,
+       "skin_60_s": 40.0,
+       "skin_10_min": 44.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 57.3,
+       "guard_beneath": 57.3,
+       "frame": 77.9,
+       "air": 60.5,
+       "face_under_a_hand_settled": 51.1,
+       "skin_1_s": 42.7,
+       "skin_60_s": 40.3,
+       "skin_10_min": 44.6,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 72.6,
+      "knee": {
+       "face_in_air": 67.3,
+       "guard_beneath": 67.3,
+       "frame": 97.3,
+       "air": 72.8,
+       "face_under_a_hand_settled": 57.1,
+       "skin_1_s": 46.7,
+       "skin_60_s": 43.2,
+       "skin_10_min": 49.1,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 73.5,
+       "guard_beneath": 73.5,
+       "frame": 109.3,
+       "air": 75.8,
+       "face_under_a_hand_settled": 62.2,
+       "skin_1_s": 49.2,
+       "skin_60_s": 44.5,
+       "skin_10_min": 50.4,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "bright face + own cap outside": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 58.1,
+      "knee": {
+       "face_in_air": 50.4,
+       "guard_beneath": 56.6,
+       "frame": 79.2,
+       "air": 60.2,
+       "face_under_a_hand_settled": 43.0,
+       "skin_1_s": 40.0,
+       "skin_60_s": 38.1,
+       "skin_10_min": 41.0,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 51.3,
+       "guard_beneath": 57.8,
+       "frame": 78.0,
+       "air": 60.5,
+       "face_under_a_hand_settled": 43.4,
+       "skin_1_s": 40.4,
+       "skin_60_s": 38.2,
+       "skin_10_min": 41.0,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 72.7,
+      "knee": {
+       "face_in_air": 59.6,
+       "guard_beneath": 68.6,
+       "frame": 97.2,
+       "air": 72.7,
+       "face_under_a_hand_settled": 46.5,
+       "skin_1_s": 43.7,
+       "skin_60_s": 40.3,
+       "skin_10_min": 43.7,
+       "within_2_K_cm2": 10.4
+      },
+      "ankle": {
+       "face_in_air": 64.0,
+       "guard_beneath": 74.4,
+       "frame": 109.4,
+       "air": 76.5,
+       "face_under_a_hand_settled": 48.4,
+       "skin_1_s": 45.4,
+       "skin_60_s": 41.3,
+       "skin_10_min": 44.7,
+       "within_2_K_cm2": 7.4
+      }
+     }
+    }
+   },
+   "carbon spreads 2 W/mK": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 58.5,
+      "knee": {
+       "face_in_air": 58.4,
+       "guard_beneath": 58.4,
+       "frame": 79.1,
+       "air": 60.5,
+       "face_under_a_hand_settled": 50.1,
+       "skin_1_s": 43.2,
+       "skin_60_s": 41.3,
+       "skin_10_min": 47.1,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 58.8,
+       "guard_beneath": 58.8,
+       "frame": 77.8,
+       "air": 63.4,
+       "face_under_a_hand_settled": 50.5,
+       "skin_1_s": 43.4,
+       "skin_60_s": 41.6,
+       "skin_10_min": 47.7,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 73.1,
+      "knee": {
+       "face_in_air": 71.2,
+       "guard_beneath": 71.2,
+       "frame": 97.0,
+       "air": 73.1,
+       "face_under_a_hand_settled": 57.6,
+       "skin_1_s": 48.3,
+       "skin_60_s": 45.2,
+       "skin_10_min": 53.2,
+       "within_2_K_cm2": 11.6
+      },
+      "ankle": {
+       "face_in_air": 76.6,
+       "guard_beneath": 76.6,
+       "frame": 109.1,
+       "air": 76.7,
+       "face_under_a_hand_settled": 61.4,
+       "skin_1_s": 50.4,
+       "skin_60_s": 46.6,
+       "skin_10_min": 55.3,
+       "within_2_K_cm2": 8.3
+      }
+     }
+    }
+   },
+   "carbon spreads 8 W/mK": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 58.3,
+      "knee": {
+       "face_in_air": 58.2,
+       "guard_beneath": 58.2,
+       "frame": 79.0,
+       "air": 60.5,
+       "face_under_a_hand_settled": 50.7,
+       "skin_1_s": 43.1,
+       "skin_60_s": 41.3,
+       "skin_10_min": 47.1,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 58.8,
+       "guard_beneath": 58.8,
+       "frame": 77.8,
+       "air": 60.6,
+       "face_under_a_hand_settled": 51.8,
+       "skin_1_s": 43.3,
+       "skin_60_s": 41.3,
+       "skin_10_min": 46.9,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 73.4,
+      "knee": {
+       "face_in_air": 71.0,
+       "guard_beneath": 71.0,
+       "frame": 97.0,
+       "air": 73.0,
+       "face_under_a_hand_settled": 58.8,
+       "skin_1_s": 48.2,
+       "skin_60_s": 45.1,
+       "skin_10_min": 53.2,
+       "within_2_K_cm2": 11.4
+      },
+      "ankle": {
+       "face_in_air": 76.7,
+       "guard_beneath": 76.7,
+       "frame": 109.0,
+       "air": 76.8,
+       "face_under_a_hand_settled": 63.8,
+       "skin_1_s": 50.5,
+       "skin_60_s": 46.6,
+       "skin_10_min": 55.3,
+       "within_2_K_cm2": 8.9
+      }
+     }
+    }
+   }
+  },
+  "knee can without air, 1.51 Nm/kg, left side": {
+   "as drawn": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 58.1,
+      "knee": {
+       "face_in_air": 58.0,
+       "guard_beneath": 58.0,
+       "frame": 79.0,
+       "air": 59.9,
+       "face_under_a_hand_settled": 50.4,
+       "skin_1_s": 43.0,
+       "skin_60_s": 41.2,
+       "skin_10_min": 47.1,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 58.5,
+       "guard_beneath": 58.5,
+       "frame": 77.7,
+       "air": 59.9,
+       "face_under_a_hand_settled": 51.2,
+       "skin_1_s": 43.2,
+       "skin_60_s": 41.2,
+       "skin_10_min": 46.9,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 72.7,
+      "knee": {
+       "face_in_air": 70.8,
+       "guard_beneath": 70.8,
+       "frame": 96.9,
+       "air": 72.6,
+       "face_under_a_hand_settled": 58.4,
+       "skin_1_s": 48.1,
+       "skin_60_s": 45.2,
+       "skin_10_min": 53.3,
+       "within_2_K_cm2": 12.0
+      },
+      "ankle": {
+       "face_in_air": 76.0,
+       "guard_beneath": 76.0,
+       "frame": 108.7,
+       "air": 75.3,
+       "face_under_a_hand_settled": 62.6,
+       "skin_1_s": 50.2,
+       "skin_60_s": 46.5,
+       "skin_10_min": 55.1,
+       "within_2_K_cm2": 8.3
+      }
+     }
+    }
+   },
+   "gap 6 mm there": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 57.9,
+      "knee": {
+       "face_in_air": 57.6,
+       "guard_beneath": 57.6,
+       "frame": 79.1,
+       "air": 59.4,
+       "face_under_a_hand_settled": 49.8,
+       "skin_1_s": 42.9,
+       "skin_60_s": 40.7,
+       "skin_10_min": 45.9,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 58.3,
+       "guard_beneath": 58.3,
+       "frame": 77.8,
+       "air": 59.5,
+       "face_under_a_hand_settled": 50.7,
+       "skin_1_s": 43.1,
+       "skin_60_s": 40.8,
+       "skin_10_min": 45.7,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 72.8,
+      "knee": {
+       "face_in_air": 70.4,
+       "guard_beneath": 70.4,
+       "frame": 97.1,
+       "air": 72.0,
+       "face_under_a_hand_settled": 57.4,
+       "skin_1_s": 48.0,
+       "skin_60_s": 44.5,
+       "skin_10_min": 51.6,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 76.0,
+       "guard_beneath": 76.0,
+       "frame": 109.1,
+       "air": 74.6,
+       "face_under_a_hand_settled": 61.8,
+       "skin_1_s": 50.2,
+       "skin_60_s": 45.8,
+       "skin_10_min": 53.4,
+       "within_2_K_cm2": 8.6
+      }
+     }
+    }
+   },
+   "gap 8 mm there": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 57.8,
+      "knee": {
+       "face_in_air": 57.4,
+       "guard_beneath": 57.4,
+       "frame": 79.2,
+       "air": 59.2,
+       "face_under_a_hand_settled": 49.4,
+       "skin_1_s": 42.8,
+       "skin_60_s": 40.5,
+       "skin_10_min": 45.2,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 58.2,
+       "guard_beneath": 58.2,
+       "frame": 77.9,
+       "air": 59.3,
+       "face_under_a_hand_settled": 50.4,
+       "skin_1_s": 43.1,
+       "skin_60_s": 40.5,
+       "skin_10_min": 45.0,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 72.8,
+      "knee": {
+       "face_in_air": 70.2,
+       "guard_beneath": 70.2,
+       "frame": 97.2,
+       "air": 71.7,
+       "face_under_a_hand_settled": 56.8,
+       "skin_1_s": 47.9,
+       "skin_60_s": 44.1,
+       "skin_10_min": 50.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 76.0,
+       "guard_beneath": 76.0,
+       "frame": 109.4,
+       "air": 74.2,
+       "face_under_a_hand_settled": 61.4,
+       "skin_1_s": 50.2,
+       "skin_60_s": 45.5,
+       "skin_10_min": 52.4,
+       "within_2_K_cm2": 8.8
+      }
+     }
+    }
+   },
+   "bright face behind, aged 0.2": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 57.6,
+      "knee": {
+       "face_in_air": 55.6,
+       "guard_beneath": 55.6,
+       "frame": 79.1,
+       "air": 59.6,
+       "face_under_a_hand_settled": 48.8,
+       "skin_1_s": 42.0,
+       "skin_60_s": 40.0,
+       "skin_10_min": 44.6,
+       "within_2_K_cm2": 8.8
+      },
+      "ankle": {
+       "face_in_air": 56.8,
+       "guard_beneath": 56.8,
+       "frame": 77.8,
+       "air": 59.7,
+       "face_under_a_hand_settled": 50.0,
+       "skin_1_s": 42.5,
+       "skin_60_s": 40.2,
+       "skin_10_min": 44.6,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 71.9,
+      "knee": {
+       "face_in_air": 67.2,
+       "guard_beneath": 67.2,
+       "frame": 97.1,
+       "air": 72.1,
+       "face_under_a_hand_settled": 55.8,
+       "skin_1_s": 46.7,
+       "skin_60_s": 43.3,
+       "skin_10_min": 49.3,
+       "within_2_K_cm2": 5.6
+      },
+      "ankle": {
+       "face_in_air": 72.6,
+       "guard_beneath": 72.6,
+       "frame": 109.1,
+       "air": 75.0,
+       "face_under_a_hand_settled": 60.0,
+       "skin_1_s": 48.8,
+       "skin_60_s": 44.5,
+       "skin_10_min": 50.6,
+       "within_2_K_cm2": 3.6
+      }
+     }
+    }
+   },
+   "foam pad 4 mm in the gap": {
+    "kg": 69.4,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 57.6,
+      "knee": {
+       "face_in_air": 59.1,
+       "guard_beneath": 59.1,
+       "frame": 79.6,
+       "air": 57.4,
+       "face_under_a_hand_settled": 48.6,
+       "skin_1_s": 43.5,
+       "skin_60_s": 40.2,
+       "skin_10_min": 43.6,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 58.7,
+       "guard_beneath": 58.7,
+       "frame": 78.3,
+       "air": 58.4,
+       "face_under_a_hand_settled": 49.6,
+       "skin_1_s": 43.3,
+       "skin_60_s": 40.0,
+       "skin_10_min": 43.1,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 73.2,
+      "knee": {
+       "face_in_air": 70.1,
+       "guard_beneath": 70.1,
+       "frame": 97.6,
+       "air": 70.5,
+       "face_under_a_hand_settled": 54.4,
+       "skin_1_s": 47.9,
+       "skin_60_s": 42.9,
+       "skin_10_min": 46.9,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 77.1,
+       "guard_beneath": 77.1,
+       "frame": 110.3,
+       "air": 72.4,
+       "face_under_a_hand_settled": 59.8,
+       "skin_1_s": 50.6,
+       "skin_60_s": 44.6,
+       "skin_10_min": 48.7,
+       "within_2_K_cm2": 9.6
+      }
+     }
+    }
+   },
+   "aluminium 0.3 mm inside the guard": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 57.9,
+      "knee": {
+       "face_in_air": 57.3,
+       "guard_beneath": 57.3,
+       "frame": 79.0,
+       "air": 59.8,
+       "face_under_a_hand_settled": 50.9,
+       "skin_1_s": 42.7,
+       "skin_60_s": 41.1,
+       "skin_10_min": 47.0,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 58.3,
+       "guard_beneath": 58.3,
+       "frame": 77.6,
+       "air": 59.9,
+       "face_under_a_hand_settled": 52.1,
+       "skin_1_s": 43.1,
+       "skin_60_s": 41.2,
+       "skin_10_min": 46.9,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 73.5,
+      "knee": {
+       "face_in_air": 69.9,
+       "guard_beneath": 69.9,
+       "frame": 96.9,
+       "air": 72.6,
+       "face_under_a_hand_settled": 59.4,
+       "skin_1_s": 47.8,
+       "skin_60_s": 45.0,
+       "skin_10_min": 53.3,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 75.5,
+       "guard_beneath": 75.5,
+       "frame": 108.7,
+       "air": 75.4,
+       "face_under_a_hand_settled": 64.1,
+       "skin_1_s": 50.0,
+       "skin_60_s": 46.4,
+       "skin_10_min": 55.1,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "aluminium 0.8 mm inside the guard": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 57.9,
+      "knee": {
+       "face_in_air": 57.1,
+       "guard_beneath": 57.1,
+       "frame": 79.0,
+       "air": 59.9,
+       "face_under_a_hand_settled": 51.0,
+       "skin_1_s": 42.7,
+       "skin_60_s": 41.1,
+       "skin_10_min": 47.0,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 58.2,
+       "guard_beneath": 58.2,
+       "frame": 77.6,
+       "air": 59.9,
+       "face_under_a_hand_settled": 52.2,
+       "skin_1_s": 43.1,
+       "skin_60_s": 41.2,
+       "skin_10_min": 46.8,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 73.8,
+      "knee": {
+       "face_in_air": 69.7,
+       "guard_beneath": 69.7,
+       "frame": 96.9,
+       "air": 72.6,
+       "face_under_a_hand_settled": 59.6,
+       "skin_1_s": 47.7,
+       "skin_60_s": 45.0,
+       "skin_10_min": 53.3,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 75.1,
+       "guard_beneath": 75.1,
+       "frame": 108.7,
+       "air": 75.4,
+       "face_under_a_hand_settled": 64.2,
+       "skin_1_s": 49.8,
+       "skin_60_s": 46.4,
+       "skin_10_min": 55.1,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "graphite 0.1 mm inside the guard": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 57.9,
+      "knee": {
+       "face_in_air": 57.2,
+       "guard_beneath": 57.2,
+       "frame": 79.0,
+       "air": 59.9,
+       "face_under_a_hand_settled": 51.0,
+       "skin_1_s": 42.7,
+       "skin_60_s": 41.1,
+       "skin_10_min": 47.0,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 58.2,
+       "guard_beneath": 58.2,
+       "frame": 77.6,
+       "air": 59.9,
+       "face_under_a_hand_settled": 52.2,
+       "skin_1_s": 43.1,
+       "skin_60_s": 41.2,
+       "skin_10_min": 46.8,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 73.8,
+      "knee": {
+       "face_in_air": 69.7,
+       "guard_beneath": 69.7,
+       "frame": 96.9,
+       "air": 72.6,
+       "face_under_a_hand_settled": 59.6,
+       "skin_1_s": 47.7,
+       "skin_60_s": 45.0,
+       "skin_10_min": 53.3,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 75.2,
+       "guard_beneath": 75.2,
+       "frame": 108.7,
+       "air": 75.4,
+       "face_under_a_hand_settled": 64.2,
+       "skin_1_s": 49.9,
+       "skin_60_s": 46.4,
+       "skin_10_min": 55.1,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "own cap outside, 1 mm on 2 mm of air": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 58.3,
+      "knee": {
+       "face_in_air": 52.2,
+       "guard_beneath": 59.0,
+       "frame": 79.0,
+       "air": 59.1,
+       "face_under_a_hand_settled": 44.1,
+       "skin_1_s": 40.7,
+       "skin_60_s": 38.7,
+       "skin_10_min": 41.9,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 52.4,
+       "guard_beneath": 59.2,
+       "frame": 77.7,
+       "air": 62.5,
+       "face_under_a_hand_settled": 44.0,
+       "skin_1_s": 40.8,
+       "skin_60_s": 38.8,
+       "skin_10_min": 42.3,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 72.9,
+      "knee": {
+       "face_in_air": 62.4,
+       "guard_beneath": 72.3,
+       "frame": 96.9,
+       "air": 72.4,
+       "face_under_a_hand_settled": 48.3,
+       "skin_1_s": 44.8,
+       "skin_60_s": 41.3,
+       "skin_10_min": 45.4,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 66.1,
+       "guard_beneath": 77.1,
+       "frame": 108.8,
+       "air": 75.5,
+       "face_under_a_hand_settled": 49.5,
+       "skin_1_s": 46.3,
+       "skin_60_s": 42.2,
+       "skin_10_min": 46.5,
+       "within_2_K_cm2": 11.4
+      }
+     }
+    }
+   },
+   "4 mm soft foam outside": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 58.3,
+      "knee": {
+       "face_in_air": 50.0,
+       "guard_beneath": 59.5,
+       "frame": 79.0,
+       "air": 59.1,
+       "face_under_a_hand_settled": 42.7,
+       "skin_1_s": 39.8,
+       "skin_60_s": 37.9,
+       "skin_10_min": 40.7,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 50.1,
+       "guard_beneath": 59.6,
+       "frame": 77.7,
+       "air": 62.5,
+       "face_under_a_hand_settled": 42.6,
+       "skin_1_s": 39.9,
+       "skin_60_s": 38.0,
+       "skin_10_min": 41.0,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 73.0,
+      "knee": {
+       "face_in_air": 59.2,
+       "guard_beneath": 73.0,
+       "frame": 96.9,
+       "air": 72.5,
+       "face_under_a_hand_settled": 46.1,
+       "skin_1_s": 43.5,
+       "skin_60_s": 40.2,
+       "skin_10_min": 43.5,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 62.3,
+       "guard_beneath": 77.5,
+       "frame": 108.8,
+       "air": 75.5,
+       "face_under_a_hand_settled": 46.7,
+       "skin_1_s": 44.7,
+       "skin_60_s": 41.0,
+       "skin_10_min": 44.4,
+       "within_2_K_cm2": 12.2
+      }
+     }
+    }
+   },
+   "bright face + aluminium 0.3 mm": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 57.3,
+      "knee": {
+       "face_in_air": 55.4,
+       "guard_beneath": 55.4,
+       "frame": 79.1,
+       "air": 59.6,
+       "face_under_a_hand_settled": 49.6,
+       "skin_1_s": 42.0,
+       "skin_60_s": 40.0,
+       "skin_10_min": 44.6,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 57.1,
+       "guard_beneath": 57.1,
+       "frame": 77.8,
+       "air": 59.8,
+       "face_under_a_hand_settled": 51.1,
+       "skin_1_s": 42.6,
+       "skin_60_s": 40.3,
+       "skin_10_min": 44.6,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 72.1,
+      "knee": {
+       "face_in_air": 67.2,
+       "guard_beneath": 67.2,
+       "frame": 97.2,
+       "air": 72.3,
+       "face_under_a_hand_settled": 57.4,
+       "skin_1_s": 46.7,
+       "skin_60_s": 43.3,
+       "skin_10_min": 49.3,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 73.0,
+       "guard_beneath": 73.0,
+       "frame": 109.0,
+       "air": 74.6,
+       "face_under_a_hand_settled": 62.2,
+       "skin_1_s": 49.0,
+       "skin_60_s": 44.5,
+       "skin_10_min": 50.4,
+       "within_2_K_cm2": 12.4
+      }
+     }
+    }
+   },
+   "bright face + own cap outside": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 57.8,
+      "knee": {
+       "face_in_air": 50.2,
+       "guard_beneath": 56.4,
+       "frame": 79.1,
+       "air": 59.6,
+       "face_under_a_hand_settled": 43.0,
+       "skin_1_s": 39.9,
+       "skin_60_s": 38.1,
+       "skin_10_min": 41.0,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 51.1,
+       "guard_beneath": 57.5,
+       "frame": 77.8,
+       "air": 59.8,
+       "face_under_a_hand_settled": 43.4,
+       "skin_1_s": 40.3,
+       "skin_60_s": 38.2,
+       "skin_10_min": 41.0,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 72.2,
+      "knee": {
+       "face_in_air": 59.5,
+       "guard_beneath": 68.4,
+       "frame": 97.1,
+       "air": 72.2,
+       "face_under_a_hand_settled": 46.6,
+       "skin_1_s": 43.6,
+       "skin_60_s": 40.3,
+       "skin_10_min": 43.8,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 63.6,
+       "guard_beneath": 73.7,
+       "frame": 109.1,
+       "air": 75.1,
+       "face_under_a_hand_settled": 48.3,
+       "skin_1_s": 45.2,
+       "skin_60_s": 41.2,
+       "skin_10_min": 44.5,
+       "within_2_K_cm2": 7.6
+      }
+     }
+    }
+   },
+   "carbon spreads 2 W/mK": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 58.2,
+      "knee": {
+       "face_in_air": 58.1,
+       "guard_beneath": 58.1,
+       "frame": 79.0,
+       "air": 59.9,
+       "face_under_a_hand_settled": 50.1,
+       "skin_1_s": 43.0,
+       "skin_60_s": 41.3,
+       "skin_10_min": 47.1,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 58.5,
+       "guard_beneath": 58.5,
+       "frame": 77.7,
+       "air": 59.9,
+       "face_under_a_hand_settled": 50.6,
+       "skin_1_s": 43.2,
+       "skin_60_s": 41.3,
+       "skin_10_min": 46.9,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 72.6,
+      "knee": {
+       "face_in_air": 70.9,
+       "guard_beneath": 70.9,
+       "frame": 96.9,
+       "air": 72.6,
+       "face_under_a_hand_settled": 57.8,
+       "skin_1_s": 48.1,
+       "skin_60_s": 45.2,
+       "skin_10_min": 53.3,
+       "within_2_K_cm2": 12.0
+      },
+      "ankle": {
+       "face_in_air": 75.9,
+       "guard_beneath": 75.9,
+       "frame": 108.8,
+       "air": 75.3,
+       "face_under_a_hand_settled": 61.4,
+       "skin_1_s": 50.1,
+       "skin_60_s": 46.5,
+       "skin_10_min": 55.1,
+       "within_2_K_cm2": 8.7
+      }
+     }
+    }
+   },
+   "carbon spreads 8 W/mK": {
+    "kg": 69.5,
+    "bites": "winding",
+    "at": {
+     "69": {
+      "scaled as before": 63.7,
+      "frame mean": 69.9,
+      "elsewhere on the guard": 58.0,
+      "knee": {
+       "face_in_air": 57.9,
+       "guard_beneath": 57.9,
+       "frame": 79.0,
+       "air": 59.8,
+       "face_under_a_hand_settled": 50.8,
+       "skin_1_s": 43.0,
+       "skin_60_s": 41.2,
+       "skin_10_min": 47.0,
+       "within_2_K_cm2": 12.1
+      },
+      "ankle": {
+       "face_in_air": 58.5,
+       "guard_beneath": 58.5,
+       "frame": 77.6,
+       "air": 59.9,
+       "face_under_a_hand_settled": 51.9,
+       "skin_1_s": 43.2,
+       "skin_60_s": 41.3,
+       "skin_10_min": 46.9,
+       "within_2_K_cm2": 12.4
+      }
+     },
+     "80": {
+      "scaled as before": 83.8,
+      "frame mean": 88.8,
+      "elsewhere on the guard": 72.9,
+      "knee": {
+       "face_in_air": 70.7,
+       "guard_beneath": 70.7,
+       "frame": 96.9,
+       "air": 72.5,
+       "face_under_a_hand_settled": 59.0,
+       "skin_1_s": 48.1,
+       "skin_60_s": 45.1,
+       "skin_10_min": 53.3,
+       "within_2_K_cm2": 12.0
+      },
+      "ankle": {
+       "face_in_air": 76.1,
+       "guard_beneath": 76.1,
+       "frame": 108.7,
+       "air": 75.4,
+       "face_under_a_hand_settled": 63.8,
+       "skin_1_s": 50.2,
+       "skin_60_s": 46.5,
+       "skin_10_min": 55.1,
+       "within_2_K_cm2": 8.9
+      }
+     }
+    }
+   }
+  }
+ },
+ "metals": {
+  "7075 as now, 1.2 Nm/kg": {
+   "kg": 87.1,
+   "bites": "board",
+   "at": {
+    "69": {
+     "knee_copper": 83.4,
+     "ankle_copper": 74.3,
+     "knee_spot": 51.2,
+     "ankle_spot": 50.4,
+     "scaled": 55.5,
+     "frame_hottest": 67.1
+    },
+    "80": {
+     "knee_copper": 92.6,
+     "ankle_copper": 90.2,
+     "knee_spot": 55.1,
+     "ankle_spot": 55.1,
+     "scaled": 59.8,
+     "frame_hottest": 73.4
+    }
+   }
+  },
+  "7075 as now, 1.51 Nm/kg": {
+   "kg": 70.3,
+   "bites": "winding",
+   "at": {
+    "69": {
+     "knee_copper": 89.0,
+     "ankle_copper": 102.6,
+     "knee_spot": 55.9,
+     "ankle_spot": 57.4,
+     "scaled": 60.9,
+     "frame_hottest": 75.7
+    },
+    "80": {
+     "knee_copper": 107.2,
+     "ankle_copper": 169.4,
+     "knee_spot": 67.6,
+     "ankle_spot": 74.6,
+     "scaled": 82.1,
+     "frame_hottest": 106.2
+    }
+   }
+  },
+  "7075, 36 cm3 more a side, 1.2 Nm/kg": {
+   "kg": 87.6,
+   "bites": "board",
+   "at": {
+    "69": {
+     "knee_copper": 81.6,
+     "ankle_copper": 73.5,
+     "knee_spot": 51.0,
+     "ankle_spot": 50.2,
+     "scaled": 54.0,
+     "frame_hottest": 67.1
+    },
+    "80": {
+     "knee_copper": 90.5,
+     "ankle_copper": 89.0,
+     "knee_spot": 54.9,
+     "ankle_spot": 54.8,
+     "scaled": 58.2,
+     "frame_hottest": 73.3
+    }
+   }
+  },
+  "7075, 36 cm3 more a side, 1.51 Nm/kg": {
+   "kg": 71.0,
+   "bites": "winding",
+   "at": {
+    "69": {
+     "knee_copper": 87.2,
+     "ankle_copper": 100.7,
+     "knee_spot": 55.5,
+     "ankle_spot": 57.1,
+     "scaled": 59.5,
+     "frame_hottest": 75.4
+    },
+    "80": {
+     "knee_copper": 104.9,
+     "ankle_copper": 163.3,
+     "knee_spot": 66.6,
+     "ankle_spot": 73.6,
+     "scaled": 78.3,
+     "frame_hottest": 105.1
+    }
+   }
+  },
+  "titanium all, rear wall too, 1.2 Nm/kg": {
+   "kg": 81.1,
+   "bites": "knee spot",
+   "at": {
+    "69": {
+     "knee_copper": 101.1,
+     "ankle_copper": 80.0,
+     "knee_spot": 54.6,
+     "ankle_spot": 51.0,
+     "scaled": 70.8,
+     "frame_hottest": 84.8
+    },
+    "80": {
+     "knee_copper": 112.5,
+     "ankle_copper": 101.5,
+     "knee_spot": 59.3,
+     "ankle_spot": 56.6,
+     "scaled": 77.2,
+     "frame_hottest": 93.2
+    }
+   }
+  },
+  "titanium all, rear wall too, 1.51 Nm/kg": {
+   "kg": 65.9,
+   "bites": "winding",
+   "at": {
+    "69": {
+     "knee_copper": 104.5,
+     "ankle_copper": 122.8,
+     "knee_spot": 60.0,
+     "ankle_spot": 60.4,
+     "scaled": 75.7,
+     "frame_hottest": 98.7
+    },
+    "80": {
+     "knee_copper": 122.7,
+     "ankle_copper": 220.1,
+     "knee_spot": 74.2,
+     "ankle_spot": 83.5,
+     "scaled": 119.7,
+     "frame_hottest": 159.6
+    }
+   }
+  },
+  "titanium below z 300, wall titanium, 1.2 Nm/kg": {
+   "kg": 85.1,
+   "bites": "winding",
+   "at": {
+    "69": {
+     "knee_copper": 88.0,
+     "ankle_copper": 78.6,
+     "knee_spot": 53.0,
+     "ankle_spot": 50.5,
+     "scaled": 59.8,
+     "frame_hottest": 74.0
+    },
+    "80": {
+     "knee_copper": 96.7,
+     "ankle_copper": 99.7,
+     "knee_spot": 57.1,
+     "ankle_spot": 55.8,
+     "scaled": 64.1,
+     "frame_hottest": 83.9
+    }
+   }
+  },
+  "titanium below z 300, wall titanium, 1.51 Nm/kg": {
+   "kg": 68.0,
+   "bites": "winding",
+   "at": {
+    "69": {
+     "knee_copper": 90.6,
+     "ankle_copper": 120.9,
+     "knee_spot": 57.7,
+     "ankle_spot": 59.5,
+     "scaled": 72.5,
+     "frame_hottest": 96.6
+    },
+    "80": {
+     "knee_copper": 104.5,
+     "ankle_copper": 218.5,
+     "knee_spot": 70.6,
+     "ankle_spot": 82.2,
+     "scaled": 115.8,
+     "frame_hottest": 157.0
+    }
+   }
+  },
+  "titanium, wall aluminium, foil 1 W/K a drive to it, 1.2 Nm/kg": {
+   "kg": 81.3,
+   "bites": "cover",
+   "at": {
+    "69": {
+     "knee_copper": 82.8,
+     "ankle_copper": 75.8,
+     "knee_spot": 51.6,
+     "ankle_spot": 50.8,
+     "scaled": 60.0,
+     "frame_hottest": 70.9
+    },
+    "80": {
+     "knee_copper": 93.2,
+     "ankle_copper": 90.4,
+     "knee_spot": 55.6,
+     "ankle_spot": 55.3,
+     "scaled": 65.4,
+     "frame_hottest": 78.4
+    }
+   }
+  },
+  "titanium, wall aluminium, foil 1 W/K a drive to it, 1.51 Nm/kg": {
+   "kg": 68.0,
+   "bites": "cover",
+   "at": {
+    "69": {
+     "knee_copper": 91.6,
+     "ankle_copper": 99.7,
+     "knee_spot": 56.5,
+     "ankle_spot": 57.1,
+     "scaled": 65.6,
+     "frame_hottest": 82.0
+    },
+    "80": {
+     "knee_copper": 115.0,
+     "ankle_copper": 152.6,
+     "knee_spot": 68.0,
+     "ankle_spot": 71.5,
+     "scaled": 85.1,
+     "frame_hottest": 113.1
+    }
+   }
+  }
+ },
+ "top": {
+  "all air behind the guards, old sum, knee can as today, 1.2 Nm/kg": {
+   "kg": 84.7,
+   "bites": "ankle spot",
+   "at": {
+    "69": {
+     "knee_copper": 83.7,
+     "ankle_copper": 83.3,
+     "knee_spot": 51.4,
+     "ankle_spot": 51.9,
+     "elsewhere": 51.5
+    },
+    "80": {
+     "knee_copper": 93.2,
+     "ankle_copper": 102.6,
+     "knee_spot": 55.1,
+     "ankle_spot": 56.9,
+     "elsewhere": 55.4
+    }
+   }
+  },
+  "all air behind the guards, old sum, knee can as today, 1.51 Nm/kg": {
+   "kg": 69.1,
+   "bites": "winding",
+   "at": {
+    "69": {
+     "knee_copper": 90.1,
+     "ankle_copper": 118.3,
+     "knee_spot": 55.5,
+     "ankle_spot": 59.3,
+     "elsewhere": 56.8
+    },
+    "80": {
+     "knee_copper": 111.1,
+     "ankle_copper": 203.9,
+     "knee_spot": 66.8,
+     "ankle_spot": 78.7,
+     "elsewhere": 72.2
+    }
+   }
+  },
+  "open, corrected, knee can as today, 1.2 Nm/kg": {
+   "kg": 76.0,
+   "bites": "ankle spot",
+   "at": {
+    "69": {
+     "knee_copper": 85.4,
+     "ankle_copper": 85.4,
+     "knee_spot": 55.1,
+     "ankle_spot": 55.5,
+     "elsewhere": 55.5
+    },
+    "80": {
+     "knee_copper": 95.8,
+     "ankle_copper": 107.5,
+     "knee_spot": 60.4,
+     "ankle_spot": 63.2,
+     "elsewhere": 61.3
+    }
+   }
+  },
+  "open, corrected, knee can as today, 1.51 Nm/kg": {
+   "kg": 61.8,
+   "bites": "ankle spot",
+   "at": {
+    "69": {
+     "knee_copper": 93.3,
+     "ankle_copper": 126.7,
+     "knee_spot": 61.6,
+     "ankle_spot": 68.3,
+     "elsewhere": 64.7
+    },
+    "80": {
+     "knee_copper": 118.1,
+     "ankle_copper": 220.4,
+     "knee_spot": 78.9,
+     "ankle_spot": 99.4,
+     "elsewhere": 90.6
+    }
+   }
+  },
+  "open, corrected, knee can without air, 1.2 Nm/kg": {
+   "kg": 71.4,
+   "bites": "rest of the guard",
+   "at": {
+    "69": {
+     "knee_copper": 95.5,
+     "ankle_copper": 87.4,
+     "knee_spot": 58.6,
+     "ankle_spot": 57.3,
+     "elsewhere": 58.7
+    },
+    "80": {
+     "knee_copper": 108.3,
+     "ankle_copper": 110.2,
+     "knee_spot": 64.8,
+     "ankle_spot": 65.3,
+     "elsewhere": 65.3
+    }
+   }
+  },
+  "open, corrected, knee can without air, 1.51 Nm/kg": {
+   "kg": 60.4,
+   "bites": "ankle spot",
+   "at": {
+    "69": {
+     "knee_copper": 104.7,
+     "ankle_copper": 129.3,
+     "knee_spot": 65.6,
+     "ankle_spot": 70.3,
+     "elsewhere": 67.2
+    },
+    "80": {
+     "knee_copper": 134.2,
+     "ankle_copper": 223.0,
+     "knee_spot": 84.9,
+     "ankle_spot": 102.1,
+     "elsewhere": 93.9
+    }
+   }
+  },
+  "shut, corrected, knee can as today, 1.2 Nm/kg": {
+   "kg": 86.5,
+   "bites": "ankle spot",
+   "at": {
+    "69": {
+     "knee_copper": 83.7,
+     "ankle_copper": 75.9,
+     "knee_spot": 51.5,
+     "ankle_spot": 50.9,
+     "elsewhere": 51.4
+    },
+    "80": {
+     "knee_copper": 93.0,
+     "ankle_copper": 92.3,
+     "knee_spot": 55.5,
+     "ankle_spot": 55.7,
+     "elsewhere": 55.6
+    }
+   }
+  },
+  "shut, corrected, knee can as today, 1.51 Nm/kg": {
+   "kg": 69.8,
+   "bites": "winding",
+   "at": {
+    "69": {
+     "knee_copper": 89.5,
+     "ankle_copper": 105.1,
+     "knee_spot": 56.3,
+     "ankle_spot": 58.1,
+     "elsewhere": 56.8
+    },
+    "80": {
+     "knee_copper": 108.1,
+     "ankle_copper": 174.0,
+     "knee_spot": 68.4,
+     "ankle_spot": 75.9,
+     "elsewhere": 72.0
+    }
+   }
+  },
+  "shut, corrected, knee can without air, 1.2 Nm/kg": {
+   "kg": 83.2,
+   "bites": "knee spot",
+   "at": {
+    "69": {
+     "knee_copper": 93.0,
+     "ankle_copper": 77.5,
+     "knee_spot": 53.7,
+     "ankle_spot": 52.2,
+     "elsewhere": 53.4
+    },
+    "80": {
+     "knee_copper": 104.3,
+     "ankle_copper": 94.3,
+     "knee_spot": 58.2,
+     "ankle_spot": 57.3,
+     "elsewhere": 58.1
+    }
+   }
+  },
+  "shut, corrected, knee can without air, 1.51 Nm/kg": {
+   "kg": 69.2,
+   "bites": "winding",
+   "at": {
+    "69": {
+     "knee_copper": 99.6,
+     "ankle_copper": 107.0,
+     "knee_spot": 58.7,
+     "ankle_spot": 59.5,
+     "elsewhere": 59.0
+    },
+    "80": {
+     "knee_copper": 121.8,
+     "ankle_copper": 177.3,
+     "knee_spot": 71.9,
+     "ankle_spot": 78.1,
+     "elsewhere": 74.3
+    }
+   }
+  },
+  "open, corrected, knee can without air, inlet 10 K over the room, 1.2 Nm/kg": {
+   "kg": 66.8,
+   "bites": "rest of the guard",
+   "at": {
+    "69": {
+     "knee_copper": 98.0,
+     "ankle_copper": 90.5,
+     "knee_spot": 60.8,
+     "ankle_spot": 59.6,
+     "elsewhere": 60.9
+    },
+    "80": {
+     "knee_copper": 110.9,
+     "ankle_copper": 113.7,
+     "knee_spot": 67.1,
+     "ankle_spot": 67.7,
+     "elsewhere": 67.6
+    }
+   }
+  },
+  "open, corrected, knee can without air, inlet 10 K over the room, 1.51 Nm/kg": {
+   "kg": 56.9,
+   "bites": "ankle spot",
+   "at": {
+    "69": {
+     "knee_copper": 107.3,
+     "ankle_copper": 133.1,
+     "knee_spot": 68.0,
+     "ankle_spot": 72.8,
+     "elsewhere": 69.8
+    },
+    "80": {
+     "knee_copper": 136.9,
+     "ankle_copper": 225.7,
+     "knee_spot": 87.3,
+     "ankle_spot": 104.4,
+     "elsewhere": 96.5
+    }
+   }
+  }
+ },
+ "doubt": {
+  "films as they are": {
+   "knee": 57.8,
+   "ankle": 56.6,
+   "elsewhere": 57.6
+  },
+  "films x 0.7": {
+   "knee": 57.1,
+   "ankle": 55.8,
+   "elsewhere": 56.6
+  },
+  "films x 1.4": {
+   "knee": 58.8,
+   "ankle": 57.8,
+   "elsewhere": 58.9
+  },
+  "air 5 K warmer, frame's mean the same": {
+   "knee": 60.1,
+   "ankle": 58.6
+  },
+  "lump sum's guard": 56.2
+ }
+}

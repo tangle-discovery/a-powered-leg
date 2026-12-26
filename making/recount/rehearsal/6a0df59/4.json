@@ -1,0 +1,61 @@
+{
+ "solids_of": "6a0df59",
+ "name": "The heaviest wearer for an unbroken hour on the level at 30 C in long trousers",
+ "unit": "kg",
+ "theirs": 87,
+ "low": 81,
+ "high": 95,
+ "with_middle_figures": 86,
+ "what_ends_it": "battery's cells too warm",
+ "what_ends_it_in_percent_of_draws": {
+  "battery's cells too warm": 85,
+  "ankle motor's winding": 15,
+  "battery empty": 0
+ },
+ "after_the_hour": {
+  "60": {
+   "frame": 49.53,
+   "around": 35.08,
+   "skin": 43.75,
+   "ankle_winding": 65.75,
+   "knee_winding": 54.89,
+   "knee_housing": 52.01,
+   "cell": 46.03,
+   "hours": 1.95,
+   "heat_W": 37.55,
+   "battery_W": 42.71,
+   "W_per_K": 1.35,
+   "done": 0.7
+  },
+  "80": {
+   "frame": 58.7,
+   "around": 37.46,
+   "skin": 50.2,
+   "ankle_winding": 96.01,
+   "knee_winding": 67.08,
+   "knee_housing": 61.93,
+   "cell": 54.91,
+   "hours": 1.36,
+   "heat_W": 55.17,
+   "battery_W": 61.37,
+   "W_per_K": 1.35,
+   "done": 0.7
+  },
+  "100": {
+   "frame": 81.14,
+   "around": 43.29,
+   "skin": 66.0,
+   "ankle_winding": 175.52,
+   "knee_winding": 94.23,
+   "knee_housing": 85.52,
+   "cell": 79.27,
+   "hours": 0.81,
+   "heat_W": 98.32,
+   "battery_W": 103.01,
+   "W_per_K": 1.35,
+   "done": 0.7
+  }
+ },
+ "would_worry_me_percent": 20,
+ "not_counted": "how hot a hand may find the covers; see skin"
+}

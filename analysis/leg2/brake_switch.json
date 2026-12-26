@@ -1,0 +1,171 @@
+{
+ "about": "python analysis/leg2/brake_switch.py      the switch of the knee's brake coil: how fast it closes with one diode and with two, where the coil's energy goes when the pack is gone, how far a wearer sinks until the brake holds, and whether the thin supply wire is guarded. A few seconds; writes brake_switch.json.",
+ "hold_A": 2.5,
+ "closing_ms": {
+  "one_diode_across_the_coil": {
+   "cold coil, gap .05": {
+    "moves": 4.0,
+    "touches": 6.5,
+    "half": 11.9,
+    "nine_tenths": 22.4
+   },
+   "coil 80 C": {
+    "moves": 4.0,
+    "touches": 6.4,
+    "half": 11.4,
+    "nine_tenths": 21.4
+   },
+   "gap .03, shim squeezed": {
+    "moves": 5.8,
+    "touches": 8.8,
+    "half": 14.1,
+    "nine_tenths": 24.7
+   },
+   "lining worn .15": {
+    "moves": 4.0,
+    "touches": 7.4,
+    "half": 11.1,
+    "nine_tenths": 19.0
+   }
+  },
+  "two_diodes_back_to_42_V": {
+   "cold coil, gap .05": {
+    "moves": 3.8,
+    "touches": 5.8,
+    "half": 8.5,
+    "nine_tenths": 15.0
+   },
+   "coil 80 C": {
+    "moves": 3.8,
+    "touches": 5.8,
+    "half": 8.5,
+    "nine_tenths": 15.0
+   },
+   "gap .03, shim squeezed": {
+    "moves": 5.8,
+    "touches": 8.3,
+    "half": 11.0,
+    "nine_tenths": 17.5
+   },
+   "lining worn .15": {
+    "moves": 3.8,
+    "touches": 6.2,
+    "half": 8.0,
+    "nine_tenths": 12.3
+   }
+  },
+  "two_diodes_back_to_30_V": {
+   "cold coil, gap .05": {
+    "moves": 3.8,
+    "touches": 5.8,
+    "half": 8.5,
+    "nine_tenths": 15.0
+   },
+   "coil 80 C": {
+    "moves": 3.8,
+    "touches": 5.8,
+    "half": 8.5,
+    "nine_tenths": 15.0
+   },
+   "gap .03, shim squeezed": {
+    "moves": 5.8,
+    "touches": 8.3,
+    "half": 11.0,
+    "nine_tenths": 17.5
+   },
+   "lining worn .15": {
+    "moves": 3.8,
+    "touches": 6.2,
+    "half": 8.0,
+    "nine_tenths": 12.3
+   }
+  },
+  "worst_nine_tenths": {
+   "one": 24.7,
+   "two": 17.5
+  },
+  "worst_half": {
+   "one": 14.1,
+   "two": 11.0
+  },
+  "why_not_faster": "more volts do not help: the currents in the solid iron set the pace"
+ },
+ "opening_ms": {
+  "rows": {
+   "42 V, cold coil": {
+    "disc_free": 10.9,
+    "wide_open": 12.5
+   },
+   "30 V, coil 100 C": {
+    "disc_free": 10.9,
+    "wide_open": 12.5
+   },
+   "30 V, coil 100 C, lining worn .10": {
+    "disc_free": 18.0,
+    "wide_open": 21.6
+   }
+  },
+  "left_out": "time until the board gives the order; what stays in the iron; the screw still pressing on the disc. Nothing measured: count with twice the slowest row, as for closing"
+ },
+ "program_dead": {
+  "watchdog_ms": 4.4,
+  "until_nine_tenths_ms": {
+   "two": 21.9,
+   "one": 29.1
+  },
+  "sinks_mm_at_most": {
+   "two": 2.4,
+   "one": 4.2
+  },
+  "knee_bends_deg_at_most": {
+   "from 10 deg": {
+    "two": 3.2,
+    "one": 5.2
+   },
+   "from 20 deg": {
+    "two": 1.8,
+    "one": 3.1
+   },
+   "from 40 deg": {
+    "two": 0.9,
+    "one": 1.6
+   }
+  },
+  "rule": "free fall of the whole body from rest, as if nothing held the knee: worse than any real case from rest. A knee that already bends fast is not covered: how much he sinks then is the walker's question"
+ },
+ "pack_gone": {
+  "coil_J": {
+   "opening, 8 A": 0.315,
+   "held, 2.5 A": 0.099
+  },
+  "volts": {
+   "into the leg's two large capacitors, 1120 uF": 48.2,
+   "feed's fuse blown, only this board's 19 uF of ceramics at half value": 261
+  },
+  "so": "alone the board would go past 100 V: D1, SMAJ45A, takes it at up to 72.7 V. It is made for 400 W over a millisecond; this pulse is .3 J in several ms"
+ },
+ "heat_W": {
+  "coil_20C": 2.92,
+  "coil_100C": 3.83,
+  "freewheel_diode": 1.42,
+  "freewheel_transistor": 0.06,
+  "shunt": 0.06
+ },
+ "supply_wire": {
+  "length_m": 0.3,
+  "short_A": {
+   "0.5 mm2": 246,
+   "1.0 mm2": 262
+  },
+  "ms_to_200C": {
+   "0.5 mm2": 97,
+   "1.0 mm2": 343
+  },
+  "at_100_A_ms": {
+   "0.5 mm2": 586,
+   "1.0 mm2": 2346
+  },
+  "pack_ohm": "0.15 with its transistors, assumed",
+  "verdict": "the pack's main fuse is not chosen and must pass 35 A for seconds; a common 40 A blade fuse is allowed about 100 ms at six times and seconds at 2.5 times its current (from memory). It does not guard 0.5 mm2, and at 100 A not even 1 mm2. The guard board cuts a hard short first, but a wire must not hang on that alone: a 3 A fuse at the beginning of the wire"
+ }
+}

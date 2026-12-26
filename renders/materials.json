@@ -1,0 +1,1273 @@
+{
+ "about": "Finishes for the pictures and the page. Made by renders/materials.py; colours chosen by eye, not measured.",
+ "view": {
+  "tone": "AgX",
+  "three": "renderer.toneMapping = THREE.AgXToneMapping",
+  "note": "the pictures add Blender's 'Medium High Contrast' look; the page needs a little more contrast or a darker surround to match"
+ },
+ "tiles": {
+  "twill": {
+   "normalMap": "tex/twill_normal.png",
+   "roughnessMap": "tex/twill_rough.png",
+   "size_mm": 16.0,
+   "map": "wrap"
+  },
+  "weave": {
+   "normalMap": "tex/weave_normal.png",
+   "roughnessMap": "tex/weave_rough.png",
+   "size_mm": 7.2,
+   "map": "box"
+  },
+  "machined": {
+   "normalMap": "tex/machined_normal.png",
+   "roughnessMap": "tex/machined_rough.png",
+   "size_mm": 9.6,
+   "map": "box"
+  },
+  "grain": {
+   "normalMap": "tex/grain_normal.png",
+   "roughnessMap": "tex/grain_rough.png",
+   "size_mm": 6.0,
+   "map": "box"
+  },
+  "plies": {
+   "normalMap": "tex/plies_normal.png",
+   "roughnessMap": "tex/plies_rough.png",
+   "size_mm": 4.48,
+   "map": "box"
+  }
+ },
+ "finishes": {
+  "al_milled": {
+   "linear": [
+    0.45,
+    0.46,
+    0.475
+   ],
+   "rough": [
+    0.24,
+    0.36
+   ],
+   "metal": 1.0,
+   "tile": "machined",
+   "note": "bare machined aluminium",
+   "three": {
+    "color": "#b3b5b7",
+    "metalness": 1.0,
+    "roughness": 0.36,
+    "normalMap": "tex/machined_normal.png",
+    "roughnessMap": "tex/machined_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "al_bead": {
+   "linear": [
+    0.36,
+    0.37,
+    0.385
+   ],
+   "rough": [
+    0.34,
+    0.48
+   ],
+   "metal": 1.0,
+   "tile": "grain",
+   "note": "bead-blasted aluminium",
+   "three": {
+    "color": "#a2a4a7",
+    "metalness": 1.0,
+    "roughness": 0.48,
+    "normalMap": "tex/grain_normal.png",
+    "roughnessMap": "tex/grain_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "ti": {
+   "linear": [
+    0.3,
+    0.29,
+    0.275
+   ],
+   "rough": [
+    0.24,
+    0.4
+   ],
+   "metal": 1.0,
+   "tile": "machined",
+   "three": {
+    "color": "#95938f",
+    "metalness": 1.0,
+    "roughness": 0.4,
+    "normalMap": "tex/machined_normal.png",
+    "roughnessMap": "tex/machined_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "steel": {
+   "linear": [
+    0.33,
+    0.327,
+    0.32
+   ],
+   "rough": [
+    0.2,
+    0.34
+   ],
+   "metal": 1.0,
+   "tile": "machined",
+   "three": {
+    "color": "#9b9b99",
+    "metalness": 1.0,
+    "roughness": 0.34,
+    "normalMap": "tex/machined_normal.png",
+    "roughnessMap": "tex/machined_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "steel_ground": {
+   "linear": [
+    0.45,
+    0.447,
+    0.44
+   ],
+   "rough": [
+    0.07,
+    0.17
+   ],
+   "metal": 1.0,
+   "three": {
+    "color": "#b3b2b1",
+    "metalness": 1.0,
+    "roughness": 0.12
+   }
+  },
+  "brass": {
+   "linear": [
+    0.52,
+    0.37,
+    0.17
+   ],
+   "rough": [
+    0.18,
+    0.34
+   ],
+   "metal": 1.0,
+   "tile": "machined",
+   "three": {
+    "color": "#bfa473",
+    "metalness": 1.0,
+    "roughness": 0.34,
+    "normalMap": "tex/machined_normal.png",
+    "roughnessMap": "tex/machined_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "bronze": {
+   "linear": [
+    0.36,
+    0.22,
+    0.115
+   ],
+   "rough": [
+    0.24,
+    0.42
+   ],
+   "metal": 1.0,
+   "tile": "machined",
+   "three": {
+    "color": "#a2815f",
+    "metalness": 1.0,
+    "roughness": 0.42,
+    "normalMap": "tex/machined_normal.png",
+    "roughnessMap": "tex/machined_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "copper_bar": {
+   "linear": [
+    0.78,
+    0.4,
+    0.26
+   ],
+   "rough": [
+    0.2,
+    0.38
+   ],
+   "metal": 1.0,
+   "tile": "machined",
+   "three": {
+    "color": "#e5aa8b",
+    "metalness": 1.0,
+    "roughness": 0.38,
+    "normalMap": "tex/machined_normal.png",
+    "roughnessMap": "tex/machined_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "copper_wire": {
+   "linear": [
+    0.46,
+    0.165,
+    0.055
+   ],
+   "rough": [
+    0.2,
+    0.36
+   ],
+   "metal": 1.0,
+   "coat": [
+    0.7,
+    0.09
+   ],
+   "note": "enamelled winding wire: copper under varnish",
+   "three": {
+    "color": "#b57142",
+    "metalness": 1.0,
+    "roughness": 0.28,
+    "clearcoat": 0.7,
+    "clearcoatRoughness": 0.09
+   }
+  },
+  "magnet": {
+   "linear": [
+    0.42,
+    0.41,
+    0.395
+   ],
+   "rough": [
+    0.13,
+    0.26
+   ],
+   "metal": 1.0,
+   "note": "nickel plated",
+   "three": {
+    "color": "#adaca9",
+    "metalness": 1.0,
+    "roughness": 0.195
+   }
+  },
+  "nickel": {
+   "linear": [
+    0.46,
+    0.435,
+    0.39
+   ],
+   "rough": [
+    0.17,
+    0.34
+   ],
+   "metal": 1.0,
+   "three": {
+    "color": "#b5b0a8",
+    "metalness": 1.0,
+    "roughness": 0.255
+   }
+  },
+  "laminations": {
+   "linear": [
+    0.23,
+    0.23,
+    0.245
+   ],
+   "rough": [
+    0.36,
+    0.36
+   ],
+   "metal": 1.0,
+   "tile": "plies",
+   "three": {
+    "color": "#848488",
+    "metalness": 1.0,
+    "roughness": 0.36,
+    "normalMap": "tex/plies_normal.png",
+    "roughnessMap": "tex/plies_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "solder": {
+   "linear": [
+    0.66,
+    0.665,
+    0.67
+   ],
+   "rough": [
+    0.13,
+    0.34
+   ],
+   "metal": 1.0,
+   "three": {
+    "color": "#d4d5d6",
+    "metalness": 1.0,
+    "roughness": 0.235
+   }
+  },
+  "pcb_gold": {
+   "linear": [
+    0.9,
+    0.63,
+    0.27
+   ],
+   "rough": [
+    0.18,
+    0.32
+   ],
+   "metal": 1.0,
+   "three": {
+    "color": "#f3d08e",
+    "metalness": 1.0,
+    "roughness": 0.25
+   }
+  },
+  "al_black": {
+   "linear": [
+    0.0145,
+    0.0147,
+    0.0158
+   ],
+   "rough": [
+    0.3,
+    0.42
+   ],
+   "metal": 0.0,
+   "ior": 1.52,
+   "tile": "grain",
+   "edge": {
+    "linear": [
+     0.62,
+     0.62,
+     0.63
+    ],
+    "width_mm": 0.28,
+    "amount": 0.35
+   },
+   "note": "black anodised over a fine blast; corners rubbed bare in places",
+   "three": {
+    "color": "#202022",
+    "metalness": 0.0,
+    "roughness": 0.42,
+    "ior": 1.52,
+    "normalMap": "tex/grain_normal.png",
+    "roughnessMap": "tex/grain_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "al_titan": {
+   "linear": [
+    0.205,
+    0.192,
+    0.175
+   ],
+   "rough": [
+    0.34,
+    0.46
+   ],
+   "metal": 0.75,
+   "tile": "grain",
+   "edge": {
+    "linear": [
+     0.62,
+     0.61,
+     0.59
+    ],
+    "width_mm": 0.28,
+    "amount": 0.3
+   },
+   "note": "aluminium, fine blast, anodised a warm titanium grey: the second tone, for the load-bearing frame",
+   "three": {
+    "color": "#7d7974",
+    "metalness": 0.75,
+    "roughness": 0.46,
+    "normalMap": "tex/grain_normal.png",
+    "roughnessMap": "tex/grain_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "paint_titan": {
+   "linear": [
+    0.205,
+    0.192,
+    0.175
+   ],
+   "rough": [
+    0.36,
+    0.5
+   ],
+   "metal": 0.0,
+   "tile": "grain",
+   "coat": [
+    0.25,
+    0.32
+   ],
+   "note": "satin paint in the colour of al_titan, for carbon laminate and plastic: no metal; a scratch shows the dark primer",
+   "three": {
+    "color": "#7d7974",
+    "metalness": 0.0,
+    "roughness": 0.5,
+    "clearcoat": 0.25,
+    "clearcoatRoughness": 0.32,
+    "normalMap": "tex/grain_normal.png",
+    "roughnessMap": "tex/grain_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "steel_black": {
+   "linear": [
+    0.017,
+    0.017,
+    0.0185
+   ],
+   "rough": [
+    0.28,
+    0.44
+   ],
+   "metal": 0.0,
+   "ior": 1.52,
+   "coat": [
+    0.25,
+    0.2
+   ],
+   "tile": "grain",
+   "edge": {
+    "linear": [
+     0.4,
+     0.39,
+     0.38
+    ],
+    "width_mm": 0.28,
+    "amount": 0.35
+   },
+   "note": "black oxide, oiled",
+   "three": {
+    "color": "#232325",
+    "metalness": 0.0,
+    "roughness": 0.44,
+    "ior": 1.52,
+    "clearcoat": 0.25,
+    "clearcoatRoughness": 0.2,
+    "normalMap": "tex/grain_normal.png",
+    "roughnessMap": "tex/grain_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "carbon": {
+   "linear": [
+    0.018,
+    0.018,
+    0.02
+   ],
+   "rough": [
+    0.3,
+    0.46
+   ],
+   "metal": 0.0,
+   "coat": [
+    1.0,
+    0.045
+   ],
+   "coat_ior": 1.55,
+   "tile": "twill",
+   "note": "2x2 twill, tows 2 mm, under clear resin",
+   "three": {
+    "color": "#242427",
+    "metalness": 0.0,
+    "roughness": 0.46,
+    "clearcoat": 1.0,
+    "clearcoatRoughness": 0.045,
+    "normalMap": "tex/twill_normal.png",
+    "roughnessMap": "tex/twill_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "carbon_satin": {
+   "linear": [
+    0.018,
+    0.018,
+    0.02
+   ],
+   "rough": [
+    0.34,
+    0.5
+   ],
+   "metal": 0.0,
+   "coat": [
+    0.18,
+    0.34
+   ],
+   "coat_ior": 1.5,
+   "tile": "twill",
+   "note": "the same laminate, peel-ply blasted to satin: foot blades. A flat glossy blade throws one white sheet of light",
+   "three": {
+    "color": "#242427",
+    "metalness": 0.0,
+    "roughness": 0.5,
+    "clearcoat": 0.18,
+    "clearcoatRoughness": 0.34,
+    "normalMap": "tex/twill_normal.png",
+    "roughnessMap": "tex/twill_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "carbon_edge": {
+   "linear": [
+    0.028,
+    0.028,
+    0.029
+   ],
+   "rough": [
+    0.52,
+    0.52
+   ],
+   "metal": 0.0,
+   "tile": "plies",
+   "note": "cut laminate: plies 0.28 mm apart",
+   "three": {
+    "color": "#2f2f30",
+    "metalness": 0.0,
+    "roughness": 0.52,
+    "normalMap": "tex/plies_normal.png",
+    "roughnessMap": "tex/plies_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "rubber": {
+   "linear": [
+    0.014,
+    0.014,
+    0.0145
+   ],
+   "rough": [
+    0.48,
+    0.72
+   ],
+   "metal": 0.0,
+   "tile": "grain",
+   "three": {
+    "color": "#1f1f20",
+    "metalness": 0.0,
+    "roughness": 0.72,
+    "normalMap": "tex/grain_normal.png",
+    "roughnessMap": "tex/grain_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "rubber_orange": {
+   "linear": [
+    0.72,
+    0.13,
+    0.012
+   ],
+   "rough": [
+    0.52,
+    0.52
+   ],
+   "metal": 0.0,
+   "tile": "grain",
+   "three": {
+    "color": "#dd651d",
+    "metalness": 0.0,
+    "roughness": 0.52,
+    "normalMap": "tex/grain_normal.png",
+    "roughnessMap": "tex/grain_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "plastic_black": {
+   "linear": [
+    0.017,
+    0.017,
+    0.018
+   ],
+   "rough": [
+    0.44,
+    0.44
+   ],
+   "metal": 0.0,
+   "tile": "grain",
+   "three": {
+    "color": "#232324",
+    "metalness": 0.0,
+    "roughness": 0.44,
+    "normalMap": "tex/grain_normal.png",
+    "roughnessMap": "tex/grain_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "plastic_white": {
+   "linear": [
+    0.6,
+    0.59,
+    0.55
+   ],
+   "rough": [
+    0.42,
+    0.42
+   ],
+   "metal": 0.0,
+   "sss": [
+    0.15,
+    0.002
+   ],
+   "three": {
+    "color": "#cbcac4",
+    "metalness": 0.0,
+    "roughness": 0.42
+   }
+  },
+  "nylon": {
+   "linear": [
+    0.026,
+    0.027,
+    0.029
+   ],
+   "rough": [
+    0.66,
+    0.66
+   ],
+   "metal": 0.0,
+   "tile": "grain",
+   "three": {
+    "color": "#2d2e30",
+    "metalness": 0.0,
+    "roughness": 0.66,
+    "normalMap": "tex/grain_normal.png",
+    "roughnessMap": "tex/grain_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "silicone": {
+   "linear": [
+    0.36,
+    0.345,
+    0.31
+   ],
+   "rough": [
+    0.58,
+    0.58
+   ],
+   "metal": 0.0,
+   "sss": [
+    0.6,
+    0.006
+   ],
+   "note": "the liner's gel: cloudy, a little yellow, powdered dull",
+   "three": {
+    "color": "#a29f97",
+    "metalness": 0.0,
+    "roughness": 0.58
+   }
+  },
+  "silicone_dark": {
+   "linear": [
+    0.03,
+    0.031,
+    0.034
+   ],
+   "rough": [
+    0.4,
+    0.4
+   ],
+   "metal": 0.0,
+   "sss": [
+    0.15,
+    0.002
+   ],
+   "note": "inner socket and brim: dark, so that the leg is the brightest thing",
+   "three": {
+    "color": "#303134",
+    "metalness": 0.0,
+    "roughness": 0.4
+   }
+  },
+  "ptfe": {
+   "linear": [
+    0.68,
+    0.68,
+    0.66
+   ],
+   "rough": [
+    0.42,
+    0.42
+   ],
+   "metal": 0.0,
+   "sss": [
+    0.3,
+    0.003
+   ],
+   "three": {
+    "color": "#d7d7d4",
+    "metalness": 0.0,
+    "roughness": 0.42
+   }
+  },
+  "foam": {
+   "linear": [
+    0.078,
+    0.078,
+    0.08
+   ],
+   "rough": [
+    0.92,
+    0.92
+   ],
+   "metal": 0.0,
+   "tile": "grain",
+   "note": "polyurethane, lighter than the rubber under it",
+   "three": {
+    "color": "#4f4f50",
+    "metalness": 0.0,
+    "roughness": 0.92,
+    "normalMap": "tex/grain_normal.png",
+    "roughnessMap": "tex/grain_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "fabric": {
+   "linear": [
+    0.055,
+    0.057,
+    0.062
+   ],
+   "rough": [
+    0.9,
+    0.9
+   ],
+   "metal": 0.0,
+   "sheen": [
+    0.4,
+    0.45
+   ],
+   "tile": "weave",
+   "three": {
+    "color": "#424446",
+    "metalness": 0.0,
+    "roughness": 0.9,
+    "sheen": 0.4,
+    "sheenRoughness": 0.45,
+    "normalMap": "tex/weave_normal.png",
+    "roughnessMap": "tex/weave_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "label": {
+   "linear": [
+    0.62,
+    0.62,
+    0.6
+   ],
+   "rough": [
+    0.38,
+    0.38
+   ],
+   "metal": 0.0,
+   "three": {
+    "color": "#cececb",
+    "metalness": 0.0,
+    "roughness": 0.38
+   }
+  },
+  "chip": {
+   "linear": [
+    0.017,
+    0.017,
+    0.018
+   ],
+   "rough": [
+    0.48,
+    0.48
+   ],
+   "metal": 0.0,
+   "three": {
+    "color": "#232324",
+    "metalness": 0.0,
+    "roughness": 0.48
+   }
+  },
+  "ceramic": {
+   "linear": [
+    0.4,
+    0.33,
+    0.25
+   ],
+   "rough": [
+    0.42,
+    0.42
+   ],
+   "metal": 0.0,
+   "three": {
+    "color": "#aa9b89",
+    "metalness": 0.0,
+    "roughness": 0.42
+   }
+  },
+  "pcb": {
+   "linear": [
+    0.01,
+    0.014,
+    0.013
+   ],
+   "rough": [
+    0.36,
+    0.36
+   ],
+   "metal": 0.0,
+   "coat": [
+    0.55,
+    0.16
+   ],
+   "three": {
+    "color": "#191f1e",
+    "metalness": 0.0,
+    "roughness": 0.36,
+    "clearcoat": 0.55,
+    "clearcoatRoughness": 0.16
+   }
+  },
+  "cell_wrap": {
+   "linear": [
+    0.045,
+    0.075,
+    0.095
+   ],
+   "rough": [
+    0.26,
+    0.26
+   ],
+   "metal": 0.0,
+   "coat": [
+    0.4,
+    0.12
+   ],
+   "three": {
+    "color": "#3c4d57",
+    "metalness": 0.0,
+    "roughness": 0.26,
+    "clearcoat": 0.4,
+    "clearcoatRoughness": 0.12
+   }
+  },
+  "spring_paint": {
+   "linear": [
+    0.022,
+    0.022,
+    0.024
+   ],
+   "rough": [
+    0.36,
+    0.36
+   ],
+   "metal": 0.0,
+   "coat": [
+    0.5,
+    0.15
+   ],
+   "note": "was orange; the design language keeps orange for what a hand touches",
+   "three": {
+    "color": "#29292b",
+    "metalness": 0.0,
+    "roughness": 0.36,
+    "clearcoat": 0.5,
+    "clearcoatRoughness": 0.15
+   }
+  },
+  "paint_orange": {
+   "linear": [
+    0.72,
+    0.13,
+    0.012
+   ],
+   "rough": [
+    0.38,
+    0.38
+   ],
+   "metal": 0.0,
+   "three": {
+    "color": "#dd651d",
+    "metalness": 0.0,
+    "roughness": 0.38
+   }
+  },
+  "heatshrink": {
+   "linear": [
+    0.013,
+    0.013,
+    0.014
+   ],
+   "rough": [
+    0.34,
+    0.34
+   ],
+   "metal": 0.0,
+   "three": {
+    "color": "#1e1e1f",
+    "metalness": 0.0,
+    "roughness": 0.34
+   }
+  },
+  "cable_black": {
+   "linear": [
+    0.016,
+    0.016,
+    0.017
+   ],
+   "rough": [
+    0.34,
+    0.52
+   ],
+   "metal": 0.0,
+   "coat": [
+    0.15,
+    0.3
+   ],
+   "three": {
+    "color": "#222223",
+    "metalness": 0.0,
+    "roughness": 0.43,
+    "clearcoat": 0.15,
+    "clearcoatRoughness": 0.3
+   }
+  },
+  "cable_white": {
+   "linear": [
+    0.56,
+    0.55,
+    0.51
+   ],
+   "rough": [
+    0.34,
+    0.52
+   ],
+   "metal": 0.0,
+   "coat": [
+    0.15,
+    0.3
+   ],
+   "note": "white silicone wire, a little yellowed",
+   "three": {
+    "color": "#c5c4bd",
+    "metalness": 0.0,
+    "roughness": 0.43,
+    "clearcoat": 0.15,
+    "clearcoatRoughness": 0.3
+   }
+  },
+  "cable_red": {
+   "linear": [
+    0.3,
+    0.017,
+    0.012
+   ],
+   "rough": [
+    0.34,
+    0.52
+   ],
+   "metal": 0.0,
+   "coat": [
+    0.15,
+    0.3
+   ],
+   "three": {
+    "color": "#95231d",
+    "metalness": 0.0,
+    "roughness": 0.43,
+    "clearcoat": 0.15,
+    "clearcoatRoughness": 0.3
+   }
+  },
+  "cable_blue": {
+   "linear": [
+    0.017,
+    0.055,
+    0.17
+   ],
+   "rough": [
+    0.34,
+    0.52
+   ],
+   "metal": 0.0,
+   "coat": [
+    0.15,
+    0.3
+   ],
+   "three": {
+    "color": "#234273",
+    "metalness": 0.0,
+    "roughness": 0.43,
+    "clearcoat": 0.15,
+    "clearcoatRoughness": 0.3
+   }
+  },
+  "cable_orange": {
+   "linear": [
+    0.62,
+    0.13,
+    0.015
+   ],
+   "rough": [
+    0.34,
+    0.52
+   ],
+   "metal": 0.0,
+   "coat": [
+    0.15,
+    0.3
+   ],
+   "three": {
+    "color": "#ce6521",
+    "metalness": 0.0,
+    "roughness": 0.43,
+    "clearcoat": 0.15,
+    "clearcoatRoughness": 0.3
+   }
+  },
+  "braid_steel": {
+   "linear": [
+    0.38,
+    0.375,
+    0.37
+   ],
+   "rough": [
+    0.3,
+    0.3
+   ],
+   "metal": 1.0,
+   "tile": "weave",
+   "three": {
+    "color": "#a6a5a4",
+    "metalness": 1.0,
+    "roughness": 0.3,
+    "normalMap": "tex/weave_normal.png",
+    "roughnessMap": "tex/weave_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "braid_nylon": {
+   "linear": [
+    0.018,
+    0.018,
+    0.019
+   ],
+   "rough": [
+    0.5,
+    0.5
+   ],
+   "metal": 0.0,
+   "tile": "weave",
+   "three": {
+    "color": "#242426",
+    "metalness": 0.0,
+    "roughness": 0.5,
+    "normalMap": "tex/weave_normal.png",
+    "roughnessMap": "tex/weave_rough.png",
+    "normalScale": [
+     1,
+     1
+    ]
+   }
+  },
+  "glass": {
+   "linear": [
+    0.93,
+    0.97,
+    0.96
+   ],
+   "rough": [
+    0.03,
+    0.03
+   ],
+   "metal": 0.0,
+   "transmission": 1.0,
+   "ior": 1.5,
+   "three": {
+    "color": "#f7fcfa",
+    "metalness": 0.0,
+    "roughness": 0.03,
+    "ior": 1.5,
+    "transmission": 1.0,
+    "thickness": 0.0015
+   }
+  },
+  "pane_clear": {
+   "linear": [
+    0.93,
+    0.94,
+    0.94
+   ],
+   "rough": [
+    0.05,
+    0.05
+   ],
+   "metal": 0.0,
+   "transmission": 0.98,
+   "ior": 1.49,
+   "note": "clear plastic pane, 1 mm, coated against glare",
+   "three": {
+    "color": "#f7f8f8",
+    "metalness": 0.0,
+    "roughness": 0.05,
+    "ior": 1.49,
+    "transmission": 0.98,
+    "thickness": 0.0015
+   }
+  },
+  "pane_smoke": {
+   "linear": [
+    0.62,
+    0.63,
+    0.64
+   ],
+   "rough": [
+    0.05,
+    0.05
+   ],
+   "metal": 0.0,
+   "transmission": 0.96,
+   "ior": 1.49,
+   "note": "clear plastic pane, lightly smoked, 1 mm: lets 60 of 100 parts of light through (chosen by eye)",
+   "three": {
+    "color": "#ced0d1",
+    "metalness": 0.0,
+    "roughness": 0.05,
+    "ior": 1.49,
+    "transmission": 0.96,
+    "thickness": 0.0015
+   }
+  },
+  "kapton": {
+   "linear": [
+    0.62,
+    0.24,
+    0.018
+   ],
+   "rough": [
+    0.16,
+    0.16
+   ],
+   "metal": 0.0,
+   "transmission": 0.55,
+   "ior": 1.65,
+   "three": {
+    "color": "#ce8624",
+    "metalness": 0.0,
+    "roughness": 0.16,
+    "ior": 1.65,
+    "transmission": 0.55,
+    "thickness": 0.0015
+   }
+  },
+  "grease": {
+   "linear": [
+    0.42,
+    0.27,
+    0.08
+   ],
+   "rough": [
+    0.14,
+    0.14
+   ],
+   "metal": 0.0,
+   "transmission": 0.6,
+   "ior": 1.47,
+   "three": {
+    "color": "#ad8e50",
+    "metalness": 0.0,
+    "roughness": 0.14,
+    "ior": 1.47,
+    "transmission": 0.6,
+    "thickness": 0.0015
+   }
+  },
+  "led": {
+   "linear": [
+    0.8,
+    0.85,
+    0.8
+   ],
+   "rough": [
+    0.2,
+    0.2
+   ],
+   "metal": 0.0,
+   "emission": [
+    [
+     0.55,
+     1.0,
+     0.62
+    ],
+    2.5
+   ],
+   "three": {
+    "color": "#e7ede7",
+    "metalness": 0.0,
+    "roughness": 0.2,
+    "emissive": "#c4ffce",
+    "emissiveIntensity": 2.5
+   }
+  }
+ }
+}

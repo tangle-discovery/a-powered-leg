@@ -1,0 +1,5 @@
+#!/bin/sh
+# sh walker/train/films.sh : the four motions for the films, from the walker as it lies here: walking, a stumble that is caught, a fall charged to a mistake, a stop. Which cases: check/pick_films.mjs. Every file carries network, commit, seed, number of the case, and whether the network passed its gate (read from the files). A fall by the leg itself is not among them; the case is printed.
+set -e; W=$(cd "$(dirname "$0")/.." && pwd); cd "$W"; [ -z "$(git status --porcelain -- src rig.mjs motion.mjs check/gated.mjs mistakes.json)" ] || { echo "the walker lies here in a state that is in no commit"; exit 1; }; COMMIT=$(git log -1 --format=%h -- src rig.mjs motion.mjs mistakes.json); export COMMIT; mkdir -p motion build
+node check/pick_films.mjs . mistakes.json | tee build/films.txt; node motion.mjs powered walk motion/powered-walk.json; node motion.mjs powered stop motion/powered-stop.json; CASE=$(awk '$1=="trip"{print $2}' build/films.txt) node motion.mjs powered any motion/powered-trip.json
+set -- $(awk '$1=="mistake"&&$2!="none"{print $2, $3}' build/films.txt); [ -z "$1" ] || MISTAKE=$1 node motion.mjs powered any motion/powered-mistake.json x 0 "$2"

@@ -1,0 +1,46 @@
+[
+ {
+  "load": 2.0,
+  "nodes": 41,
+  "angle": 55.48,
+  "angle_exact": 55.48,
+  "x": 0.7672,
+  "x_exact": 0.7674,
+  "y": 0.5739,
+  "y_exact": 0.5738,
+  "square_to_tip_within_deg": 5.287343778384454e-06
+ },
+ {
+  "load": 2.0,
+  "nodes": 81,
+  "angle": 55.48,
+  "angle_exact": 55.48,
+  "x": 0.7673,
+  "x_exact": 0.7674,
+  "y": 0.5739,
+  "y_exact": 0.5738,
+  "square_to_tip_within_deg": 3.182907522233567e-06
+ },
+ {
+  "load": 13.75,
+  "nodes": 41,
+  "angle": -61.18,
+  "angle_exact": 180.0,
+  "x": 0.6544,
+  "x_exact": 0.0,
+  "y": -0.7025,
+  "y_exact": 0.457,
+  "square_to_tip_within_deg": 266.74810842257915
+ },
+ {
+  "load": 13.75,
+  "nodes": 81,
+  "angle": 234.6,
+  "angle_exact": 180.0,
+  "x": -0.402,
+  "x_exact": 0.0,
+  "y": -0.003,
+  "y_exact": 0.457,
+  "square_to_tip_within_deg": 64.54474247211617
+ }
+]

@@ -1,0 +1,6309 @@
+{
+ "solids_of_commit": "6a0df59",
+ "condition": "with the space behind the knee closed; that part is drawn, its leak not yet measured; limits count the air behind the guards as in the leg with its knee top shut, which is decided but not drawn; the leg as drawn today (open there) carries less, 4 to 13 kg by a quick sum",
+ "made_from": "f74634b0b088",
+ "kind": "computed",
+ "assumed": {
+  "FLOW": {
+   "gap": 0.004,
+   "wide": 0.062,
+   "high": 0.175,
+   "fin": 0.0,
+   "fin_pitch": 0.004,
+   "fin_thick": 0.001,
+   "inside": false,
+   "share": 0.5,
+   "field_W_K": 0.84,
+   "field_Pa_2": 72.0,
+   "inlet_K": 0.0,
+   "clog": 1.0,
+   "closed": true,
+   "shroud": 0.004,
+   "inner_h": 6.0,
+   "filter_Pa_s_l": 8.3,
+   "eta": 0.2,
+   "film_x": 1.0,
+   "field_x": 1.0,
+   "flow_x": 1.0,
+   "two": false,
+   "line": false,
+   "full": false,
+   "fan_W": null,
+   "plate": false,
+   "one_side": false,
+   "board_share": 0.333,
+   "inlet_cloth_K": 0.0,
+   "foil_e": 0.2,
+   "guard_in": 0.9,
+   "still_in": 0.9,
+   "rest_hidden": false,
+   "zones": false,
+   "low_cm2": 32.0,
+   "low_l_s": 0.08,
+   "low_gap": 0.008,
+   "foil_cm2": 200.0,
+   "top_cm2": 38.0,
+   "top_frame_cm2": 24.0,
+   "top_gap": 0.008,
+   "pane": 0.39,
+   "frame_out": null,
+   "circles": false,
+   "cap_cm2": 0.0,
+   "cap_e": 0.2,
+   "circles_kind": "outline of 6a0df59, a side, measured on the frame's outward faces: 139 cm2 between the fans' outlet at z 443 and the lowest way back in at 170, of which the lowest 44, where the air leaves to the side, count half; still behind 6 mm: 33 below, 21 above, 22 of the half; 30 cm2 behind the two hollow caps, 6 mm, bright film inside (0.2 when aged, assumed)",
+   "kind": "gap from the lead's drawing, mean width and the swept height from the lowest window up, 0.175, from the frame's owner; high: how much of the height the air sweeps; inside: the share `share` of the air past the cans, through a shroud of 4 mm over 70 % of them, and along the frame's inner face at 6 W/m2K; field_W_K: from the stages' finned plate to the air, 0.84 at 1.3 l/s with a pitch of 4 mm and a weak blower, and its pressure: boards' owner's hand sum, air_ways.py, not solved; inlet_K: air drawn in again, over the room; clog: filter's resistance over a clean one; closed: the stages' plate stands inside, in the stream, the shell closed over it (decided 24 December): nothing leaves outward and no hand reaches it; two: two inlets, decided 24 December: board_share of the air goes to the drive stages' ribbed block alone (_block), the rest from the top down behind the guards and past the cans, all out at the heel; line: one way for all the air instead, asked for later that day: stages' block, past the knee can and the frames' inner faces, then half behind each guard from the top down, then past the ankle can, over `high`, the rest of the guard not swept; inlet_cloth_K: the air under trousers is that much warmer than the room at the high inlet, warmed by the leg's skin (flow helper, first seconds of a coarse solution); foil_e, foil_cm2: emissivity and area of an aged metallised film behind the calf shell, full: both fans at full speed, 4.08 W by their sheet, all of it heat in the stream; fan_W: watts of the fans otherwise, twofans.json; plate: the drive stages' plate of onelayout.py instead of the solved block; one_side: one of two fans dead, each feeding its own side: all the air behind one guard, the other still; zones: the frame's outer face in three parts, a side: low_cm2 round the ankle ear, low_gap wide, swept by low_l_s that runs on down from the duct; top_cm2 round the knee disc (top_frame_cm2 of it frame, the rest ring nut) behind still air, top_gap wide; the rest swept (frame's owner, by hand from the outline); rest_hidden: the part of the frame no air sweeps lies where no hand gets, it still sheds heat; still_in: of the inner face of a guard no air sweeps; guard_in: of the inner face of the guard's opaque wall; pane: share of the guard that is clear, always as black as plastic is to heat rays (picture-maker's sketch: 83 of 211 cm2 a side); the pane is then the warmest place; frame_out: of the frame's outer face, None for black: assumed; filter 25 Pa at 3 l/s, 20 % from battery to air: assumed; films and pressure: textbook laminar channels with their entrance (Hausen's form), from memory; above Re 2300 the film is therefore on the low side and so is the pressure"
+  },
+  "FIELD": {
+   "m2": 0.0086,
+   "rib": 0.006,
+   "pitch": 0.006,
+   "thick": 0.0015,
+   "long": 0.107,
+   "posts_W_K": 0.004,
+   "back": 3.0,
+   "board_K_W": 3.1,
+   "out_shorts": 0.335,
+   "out_cloth": 0.054,
+   "out_still": 0.13,
+   "source": "analysis/leg2/shin_field.py and its json, rows with ribs of 6 mm, unlucky film; board over field per stage watt from the same rows; still air in shorts: assumed"
+  }
+ },
+ "spread": {
+  "film_x": [
+   0.7,
+   1.4
+  ],
+  "field_x": [
+   0.5,
+   1.5
+  ],
+  "fan_x": [
+   0.7,
+   1.0
+  ],
+  "filter_x": [
+   1.0,
+   4.0
+  ],
+  "duct_x": [
+   0.8,
+   1.5
+  ],
+  "rear_cm2": [
+   1.5,
+   1.6
+  ],
+  "inner_h": [
+   0.5,
+   1.7
+  ],
+  "stage_losses": [
+   0.6896551724137931,
+   1.0
+  ],
+  "board_K_W": [
+   0.8,
+   1.4
+  ],
+  "drag_still": [
+   0.75,
+   1.25
+  ],
+  "drag_speed": [
+   0.6,
+   3.0
+  ],
+  "needle": [
+   0.7,
+   2.0
+  ],
+  "screw_mu": [
+   0.8,
+   1.6
+  ],
+  "winding_to_can": [
+   0.7,
+   1.5
+  ],
+  "can_to_frame": [
+   0.6,
+   1.4
+  ],
+  "cloth": [
+   0.6,
+   1.6
+  ],
+  "film": [
+   0.75,
+   1.4
+  ],
+  "inner_air": [
+   0.7,
+   1.4
+  ],
+  "brake_W": [
+   0.75,
+   2.25
+  ],
+  "emissivity": [
+   0.85,
+   1.1
+  ],
+  "inlet_x": [
+   0.6,
+   2.0
+  ],
+  "foil_x": [
+   0.5,
+   1.5
+  ]
+ },
+ "draws": 100,
+ "draws_chosen_way_30_C": 160,
+ "air": {
+  "one line, 1.0 l/s": {
+   "C": 1.148,
+   "h_gap": 20.796,
+   "frame_area_x": 1.0,
+   "G_field": 0.84,
+   "stage_W_K": 0.6,
+   "Pa": 56.756,
+   "W": 2.0,
+   "gap_m_s": 2.5,
+   "Re": 1212.121
+  },
+  "one line, 1.3 l/s": {
+   "C": 1.492,
+   "h_gap": 21.9,
+   "frame_area_x": 1.0,
+   "G_field": 0.84,
+   "stage_W_K": 0.67,
+   "Pa": 85.644,
+   "W": 2.0,
+   "gap_m_s": 3.25,
+   "Re": 1575.758
+  }
+ },
+ "hour": {
+  "blower dead | room 20, shorts, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 70,
+     "knee_housing": 65,
+     "ankle_winding": 68,
+     "ankle_housing": 65,
+     "frame": 61,
+     "cells": 30,
+     "stage": 75,
+     "inside_air": 49,
+     "covers": 27,
+     "calf_shell": 30,
+     "foot": 27,
+     "touched_C": 40
+    },
+    "80": {
+     "knee_winding": 94,
+     "knee_housing": 87,
+     "ankle_winding": 99,
+     "ankle_housing": 89,
+     "frame": 81,
+     "cells": 37,
+     "stage": 90,
+     "inside_air": 61,
+     "covers": 31,
+     "calf_shell": 35,
+     "foot": 30,
+     "touched_C": 50
+    },
+    "100": {
+     "knee_winding": 150,
+     "knee_housing": 137,
+     "ankle_winding": 185,
+     "ankle_housing": 153,
+     "frame": 131,
+     "cells": 63,
+     "stage": 121,
+     "inside_air": 93,
+     "covers": 43,
+     "calf_shell": 49,
+     "foot": 37,
+     "touched_C": 78
+    }
+   }
+  },
+  "blower dead | room 20, shorts, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 79,
+     "knee_housing": 74,
+     "ankle_winding": 84,
+     "ankle_housing": 77,
+     "frame": 71,
+     "cells": 34,
+     "stage": 82,
+     "inside_air": 54,
+     "covers": 29,
+     "calf_shell": 32,
+     "foot": 28,
+     "touched_C": 44
+    },
+    "80": {
+     "knee_winding": 133,
+     "knee_housing": 124,
+     "ankle_winding": 174,
+     "ankle_housing": 143,
+     "frame": 121,
+     "cells": 59,
+     "stage": 113,
+     "inside_air": 87,
+     "covers": 41,
+     "calf_shell": 46,
+     "foot": 36,
+     "touched_C": 72
+    },
+    "100": {
+     "knee_winding": 183,
+     "knee_housing": 167,
+     "ankle_winding": 231,
+     "ankle_housing": 189,
+     "frame": 161,
+     "cells": 86,
+     "stage": 140,
+     "inside_air": 114,
+     "covers": 54,
+     "calf_shell": 59,
+     "foot": 43,
+     "touched_C": 97
+    }
+   }
+  },
+  "blower dead | room 20, trousers, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 74,
+     "knee_housing": 70,
+     "ankle_winding": 73,
+     "ankle_housing": 69,
+     "frame": 66,
+     "cells": 34,
+     "stage": 77,
+     "inside_air": 54,
+     "covers": 34,
+     "calf_shell": 37,
+     "foot": 27,
+     "touched_C": 51
+    },
+    "80": {
+     "knee_winding": 101,
+     "knee_housing": 93,
+     "ankle_winding": 106,
+     "ankle_housing": 96,
+     "frame": 89,
+     "cells": 43,
+     "stage": 93,
+     "inside_air": 69,
+     "covers": 42,
+     "calf_shell": 46,
+     "foot": 31,
+     "touched_C": 67
+    },
+    "100": {
+     "knee_winding": 165,
+     "knee_housing": 151,
+     "ankle_winding": 203,
+     "ankle_housing": 168,
+     "frame": 145,
+     "cells": 74,
+     "stage": 126,
+     "inside_air": 110,
+     "covers": 64,
+     "calf_shell": 70,
+     "foot": 39,
+     "touched_C": 110
+    }
+   }
+  },
+  "blower dead | room 20, trousers, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 85,
+     "knee_housing": 80,
+     "ankle_winding": 90,
+     "ankle_housing": 83,
+     "frame": 76,
+     "cells": 39,
+     "stage": 84,
+     "inside_air": 61,
+     "covers": 38,
+     "calf_shell": 41,
+     "foot": 29,
+     "touched_C": 58
+    },
+    "80": {
+     "knee_winding": 146,
+     "knee_housing": 137,
+     "ankle_winding": 190,
+     "ankle_housing": 156,
+     "frame": 134,
+     "cells": 70,
+     "stage": 118,
+     "inside_air": 102,
+     "covers": 60,
+     "calf_shell": 65,
+     "foot": 37,
+     "touched_C": 101
+    },
+    "100": {
+     "knee_winding": 201,
+     "knee_housing": 185,
+     "ankle_winding": 247,
+     "ankle_housing": 205,
+     "frame": 178,
+     "cells": 101,
+     "stage": 148,
+     "inside_air": 136,
+     "covers": 84,
+     "calf_shell": 87,
+     "foot": 45,
+     "touched_C": 137
+    }
+   }
+  },
+  "blower dead | room 30, shorts, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 80,
+     "knee_housing": 76,
+     "ankle_winding": 79,
+     "ankle_housing": 75,
+     "frame": 72,
+     "cells": 40,
+     "stage": 85,
+     "inside_air": 59,
+     "covers": 37,
+     "calf_shell": 39,
+     "foot": 37,
+     "touched_C": 50
+    },
+    "80": {
+     "knee_winding": 105,
+     "knee_housing": 98,
+     "ankle_winding": 111,
+     "ankle_housing": 101,
+     "frame": 93,
+     "cells": 48,
+     "stage": 101,
+     "inside_air": 72,
+     "covers": 41,
+     "calf_shell": 45,
+     "foot": 40,
+     "touched_C": 61
+    },
+    "100": {
+     "knee_winding": 167,
+     "knee_housing": 152,
+     "ankle_winding": 205,
+     "ankle_housing": 169,
+     "frame": 146,
+     "cells": 76,
+     "stage": 133,
+     "inside_air": 107,
+     "covers": 55,
+     "calf_shell": 60,
+     "foot": 48,
+     "touched_C": 92
+    }
+   }
+  },
+  "blower dead | room 30, shorts, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 90,
+     "knee_housing": 85,
+     "ankle_winding": 96,
+     "ankle_housing": 88,
+     "frame": 81,
+     "cells": 44,
+     "stage": 92,
+     "inside_air": 65,
+     "covers": 39,
+     "calf_shell": 42,
+     "foot": 39,
+     "touched_C": 55
+    },
+    "80": {
+     "knee_winding": 148,
+     "knee_housing": 139,
+     "ankle_winding": 193,
+     "ankle_housing": 159,
+     "frame": 135,
+     "cells": 73,
+     "stage": 126,
+     "inside_air": 100,
+     "covers": 52,
+     "calf_shell": 57,
+     "foot": 47,
+     "touched_C": 85
+    },
+    "100": {
+     "knee_winding": 195,
+     "knee_housing": 178,
+     "ankle_winding": 241,
+     "ankle_housing": 199,
+     "frame": 172,
+     "cells": 97,
+     "stage": 151,
+     "inside_air": 125,
+     "covers": 64,
+     "calf_shell": 68,
+     "foot": 53,
+     "touched_C": 108
+    }
+   }
+  },
+  "blower dead | room 30, trousers, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 85,
+     "knee_housing": 80,
+     "ankle_winding": 84,
+     "ankle_housing": 80,
+     "frame": 76,
+     "cells": 44,
+     "stage": 87,
+     "inside_air": 64,
+     "covers": 44,
+     "calf_shell": 47,
+     "foot": 38,
+     "touched_C": 62
+    },
+    "80": {
+     "knee_winding": 113,
+     "knee_housing": 105,
+     "ankle_winding": 119,
+     "ankle_housing": 108,
+     "frame": 100,
+     "cells": 54,
+     "stage": 104,
+     "inside_air": 81,
+     "covers": 52,
+     "calf_shell": 57,
+     "foot": 41,
+     "touched_C": 79
+    },
+    "100": {
+     "knee_winding": 183,
+     "knee_housing": 168,
+     "ankle_winding": 220,
+     "ankle_housing": 184,
+     "frame": 161,
+     "cells": 89,
+     "stage": 140,
+     "inside_air": 124,
+     "covers": 78,
+     "calf_shell": 83,
+     "foot": 50,
+     "touched_C": 126
+    }
+   }
+  },
+  "blower dead | room 30, trousers, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 96,
+     "knee_housing": 91,
+     "ankle_winding": 102,
+     "ankle_housing": 94,
+     "frame": 87,
+     "cells": 49,
+     "stage": 95,
+     "inside_air": 72,
+     "covers": 48,
+     "calf_shell": 52,
+     "foot": 39,
+     "touched_C": 70
+    },
+    "80": {
+     "knee_winding": 162,
+     "knee_housing": 153,
+     "ankle_winding": 209,
+     "ankle_housing": 173,
+     "frame": 150,
+     "cells": 84,
+     "stage": 131,
+     "inside_air": 116,
+     "covers": 73,
+     "calf_shell": 78,
+     "foot": 48,
+     "touched_C": 116
+    },
+    "100": {
+     "knee_winding": 214,
+     "knee_housing": 197,
+     "ankle_winding": 259,
+     "ankle_housing": 217,
+     "frame": 190,
+     "cells": 113,
+     "stage": 159,
+     "inside_air": 148,
+     "covers": 95,
+     "calf_shell": 98,
+     "foot": 56,
+     "touched_C": 150
+    }
+   }
+  },
+  "no blower, no guard | room 20, shorts, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 64,
+     "knee_housing": 59,
+     "ankle_winding": 62,
+     "ankle_housing": 59,
+     "frame": 55,
+     "cells": 30,
+     "stage": 94,
+     "inside_air": 48,
+     "covers": 27,
+     "calf_shell": 30,
+     "foot": 26,
+     "touched_C": 55
+    },
+    "80": {
+     "knee_winding": 84,
+     "knee_housing": 77,
+     "ankle_winding": 89,
+     "ankle_housing": 80,
+     "frame": 72,
+     "cells": 37,
+     "stage": 114,
+     "inside_air": 59,
+     "covers": 30,
+     "calf_shell": 36,
+     "foot": 29,
+     "touched_C": 72
+    },
+    "100": {
+     "knee_winding": 131,
+     "knee_housing": 119,
+     "ankle_winding": 162,
+     "ankle_housing": 133,
+     "frame": 112,
+     "cells": 59,
+     "stage": 151,
+     "inside_air": 87,
+     "covers": 41,
+     "calf_shell": 50,
+     "foot": 35,
+     "touched_C": 112
+    }
+   }
+  },
+  "no blower, no guard | room 20, shorts, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 72,
+     "knee_housing": 67,
+     "ankle_winding": 77,
+     "ankle_housing": 69,
+     "frame": 63,
+     "cells": 34,
+     "stage": 103,
+     "inside_air": 53,
+     "covers": 28,
+     "calf_shell": 33,
+     "foot": 27,
+     "touched_C": 63
+    },
+    "80": {
+     "knee_winding": 116,
+     "knee_housing": 108,
+     "ankle_winding": 154,
+     "ankle_housing": 125,
+     "frame": 104,
+     "cells": 56,
+     "stage": 142,
+     "inside_air": 81,
+     "covers": 39,
+     "calf_shell": 47,
+     "foot": 34,
+     "touched_C": 104
+    },
+    "100": {
+     "knee_winding": 160,
+     "knee_housing": 146,
+     "ankle_winding": 210,
+     "ankle_housing": 168,
+     "frame": 139,
+     "cells": 83,
+     "stage": 179,
+     "inside_air": 107,
+     "covers": 51,
+     "calf_shell": 61,
+     "foot": 40,
+     "touched_C": 139
+    }
+   }
+  },
+  "no blower, no guard | room 20, trousers, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 73,
+     "knee_housing": 68,
+     "ankle_winding": 71,
+     "ankle_housing": 67,
+     "frame": 64,
+     "cells": 34,
+     "stage": 98,
+     "inside_air": 56,
+     "covers": 34,
+     "calf_shell": 40,
+     "foot": 27,
+     "touched_C": 64
+    },
+    "80": {
+     "knee_winding": 98,
+     "knee_housing": 91,
+     "ankle_winding": 103,
+     "ankle_housing": 93,
+     "frame": 86,
+     "cells": 43,
+     "stage": 119,
+     "inside_air": 71,
+     "covers": 42,
+     "calf_shell": 50,
+     "foot": 31,
+     "touched_C": 86
+    },
+    "100": {
+     "knee_winding": 159,
+     "knee_housing": 145,
+     "ankle_winding": 196,
+     "ankle_housing": 162,
+     "frame": 139,
+     "cells": 74,
+     "stage": 162,
+     "inside_air": 111,
+     "covers": 64,
+     "calf_shell": 78,
+     "foot": 38,
+     "touched_C": 139
+    }
+   }
+  },
+  "no blower, no guard | room 20, trousers, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 82,
+     "knee_housing": 78,
+     "ankle_winding": 88,
+     "ankle_housing": 80,
+     "frame": 74,
+     "cells": 39,
+     "stage": 107,
+     "inside_air": 63,
+     "covers": 38,
+     "calf_shell": 45,
+     "foot": 29,
+     "touched_C": 74
+    },
+    "80": {
+     "knee_winding": 140,
+     "knee_housing": 132,
+     "ankle_winding": 183,
+     "ankle_housing": 150,
+     "frame": 129,
+     "cells": 69,
+     "stage": 152,
+     "inside_air": 103,
+     "covers": 60,
+     "calf_shell": 72,
+     "foot": 37,
+     "touched_C": 129
+    },
+    "100": {
+     "knee_winding": 195,
+     "knee_housing": 178,
+     "ankle_winding": 241,
+     "ankle_housing": 199,
+     "frame": 172,
+     "cells": 101,
+     "stage": 192,
+     "inside_air": 138,
+     "covers": 84,
+     "calf_shell": 98,
+     "foot": 44,
+     "touched_C": 172
+    }
+   }
+  },
+  "no blower, no guard | room 30, shorts, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 74,
+     "knee_housing": 69,
+     "ankle_winding": 73,
+     "ankle_housing": 69,
+     "frame": 65,
+     "cells": 40,
+     "stage": 105,
+     "inside_air": 58,
+     "covers": 37,
+     "calf_shell": 40,
+     "foot": 36,
+     "touched_C": 65
+    },
+    "80": {
+     "knee_winding": 96,
+     "knee_housing": 88,
+     "ankle_winding": 100,
+     "ankle_housing": 91,
+     "frame": 83,
+     "cells": 47,
+     "stage": 125,
+     "inside_air": 70,
+     "covers": 41,
+     "calf_shell": 46,
+     "foot": 39,
+     "touched_C": 83
+    },
+    "100": {
+     "knee_winding": 146,
+     "knee_housing": 133,
+     "ankle_winding": 180,
+     "ankle_housing": 148,
+     "frame": 126,
+     "cells": 73,
+     "stage": 165,
+     "inside_air": 100,
+     "covers": 52,
+     "calf_shell": 61,
+     "foot": 46,
+     "touched_C": 126
+    }
+   }
+  },
+  "no blower, no guard | room 30, shorts, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 82,
+     "knee_housing": 77,
+     "ankle_winding": 88,
+     "ankle_housing": 80,
+     "frame": 73,
+     "cells": 44,
+     "stage": 114,
+     "inside_air": 63,
+     "covers": 39,
+     "calf_shell": 43,
+     "foot": 37,
+     "touched_C": 73
+    },
+    "80": {
+     "knee_winding": 130,
+     "knee_housing": 122,
+     "ankle_winding": 171,
+     "ankle_housing": 140,
+     "frame": 118,
+     "cells": 69,
+     "stage": 155,
+     "inside_air": 94,
+     "covers": 50,
+     "calf_shell": 58,
+     "foot": 44,
+     "touched_C": 118
+    },
+    "100": {
+     "knee_winding": 172,
+     "knee_housing": 157,
+     "ankle_winding": 221,
+     "ankle_housing": 179,
+     "frame": 150,
+     "cells": 94,
+     "stage": 190,
+     "inside_air": 118,
+     "covers": 62,
+     "calf_shell": 71,
+     "foot": 50,
+     "touched_C": 150
+    }
+   }
+  },
+  "no blower, no guard | room 30, trousers, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 83,
+     "knee_housing": 78,
+     "ankle_winding": 82,
+     "ankle_housing": 78,
+     "frame": 74,
+     "cells": 44,
+     "stage": 108,
+     "inside_air": 66,
+     "covers": 44,
+     "calf_shell": 50,
+     "foot": 37,
+     "touched_C": 74
+    },
+    "80": {
+     "knee_winding": 110,
+     "knee_housing": 102,
+     "ankle_winding": 115,
+     "ankle_housing": 105,
+     "frame": 97,
+     "cells": 54,
+     "stage": 131,
+     "inside_air": 82,
+     "covers": 53,
+     "calf_shell": 61,
+     "foot": 41,
+     "touched_C": 97
+    },
+    "100": {
+     "knee_winding": 176,
+     "knee_housing": 161,
+     "ankle_winding": 213,
+     "ankle_housing": 178,
+     "frame": 155,
+     "cells": 88,
+     "stage": 177,
+     "inside_air": 126,
+     "covers": 77,
+     "calf_shell": 92,
+     "foot": 49,
+     "touched_C": 155
+    }
+   }
+  },
+  "no blower, no guard | room 30, trousers, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 93,
+     "knee_housing": 89,
+     "ankle_winding": 99,
+     "ankle_housing": 91,
+     "frame": 85,
+     "cells": 49,
+     "stage": 118,
+     "inside_air": 73,
+     "covers": 48,
+     "calf_shell": 55,
+     "foot": 39,
+     "touched_C": 85
+    },
+    "80": {
+     "knee_winding": 156,
+     "knee_housing": 147,
+     "ankle_winding": 203,
+     "ankle_housing": 167,
+     "frame": 144,
+     "cells": 84,
+     "stage": 166,
+     "inside_air": 117,
+     "covers": 73,
+     "calf_shell": 85,
+     "foot": 47,
+     "touched_C": 144
+    },
+    "100": {
+     "knee_winding": 207,
+     "knee_housing": 190,
+     "ankle_winding": 252,
+     "ankle_housing": 211,
+     "frame": 184,
+     "cells": 114,
+     "stage": 204,
+     "inside_air": 150,
+     "covers": 95,
+     "calf_shell": 110,
+     "foot": 55,
+     "touched_C": 184
+    }
+   }
+  },
+  "one line, 1.0 l/s | room 20, shorts, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 95,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 88,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 95,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 57,
+     "knee_housing": 52,
+     "ankle_winding": 56,
+     "ankle_housing": 52,
+     "frame": 49,
+     "cells": 28,
+     "stage": 31,
+     "inside_air": 38,
+     "covers": 25,
+     "calf_shell": 26,
+     "foot": 25,
+     "touched_C": 33,
+     "out_C": 39.8,
+     "field_W": 6.5,
+     "frame_W": 11.9,
+     "cans_W": 6.3,
+     "inner_face_W": 3.8
+    },
+    "80": {
+     "knee_winding": 73,
+     "knee_housing": 66,
+     "ankle_winding": 77,
+     "ankle_housing": 69,
+     "frame": 62,
+     "cells": 33,
+     "stage": 34,
+     "inside_air": 46,
+     "covers": 28,
+     "calf_shell": 29,
+     "foot": 28,
+     "touched_C": 39,
+     "out_C": 48.5,
+     "field_W": 8.2,
+     "frame_W": 18.7,
+     "cans_W": 9.7,
+     "inner_face_W": 5.8
+    },
+    "100": {
+     "knee_winding": 107,
+     "knee_housing": 96,
+     "ankle_winding": 135,
+     "ankle_housing": 109,
+     "frame": 92,
+     "cells": 52,
+     "stage": 39,
+     "inside_air": 65,
+     "covers": 35,
+     "calf_shell": 37,
+     "foot": 33,
+     "touched_C": 54,
+     "out_C": 68.5,
+     "field_W": 11.7,
+     "frame_W": 35.6,
+     "cans_W": 17.6,
+     "inner_face_W": 10.7
+    }
+   }
+  },
+  "one line, 1.0 l/s | room 20, shorts, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 76,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 72,
+    "bites": "winding"
+   },
+   "no_touch_rule": {
+    "kg": 77,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 62,
+     "knee_housing": 58,
+     "ankle_winding": 67,
+     "ankle_housing": 61,
+     "frame": 55,
+     "cells": 31,
+     "stage": 32,
+     "inside_air": 42,
+     "covers": 26,
+     "calf_shell": 27,
+     "foot": 26,
+     "touched_C": 36,
+     "out_C": 43.8,
+     "field_W": 7.3,
+     "frame_W": 15.0,
+     "cans_W": 7.9,
+     "inner_face_W": 4.7
+    },
+    "80": {
+     "knee_winding": 95,
+     "knee_housing": 88,
+     "ankle_winding": 129,
+     "ankle_housing": 103,
+     "frame": 86,
+     "cells": 50,
+     "stage": 38,
+     "inside_air": 62,
+     "covers": 34,
+     "calf_shell": 35,
+     "foot": 32,
+     "touched_C": 51,
+     "out_C": 64.5,
+     "field_W": 10.9,
+     "frame_W": 32.1,
+     "cans_W": 16.0,
+     "inner_face_W": 9.8
+    },
+    "100": {
+     "knee_winding": 130,
+     "knee_housing": 118,
+     "ankle_winding": 181,
+     "ankle_housing": 141,
+     "frame": 115,
+     "cells": 75,
+     "stage": 44,
+     "inside_air": 82,
+     "covers": 44,
+     "calf_shell": 44,
+     "foot": 37,
+     "touched_C": 66,
+     "out_C": 84.3,
+     "field_W": 14.1,
+     "frame_W": 50.2,
+     "cans_W": 23.7,
+     "inner_face_W": 14.6
+    }
+   }
+  },
+  "one line, 1.0 l/s | room 20, trousers, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 91,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 69,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 93,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 61,
+     "knee_housing": 56,
+     "ankle_winding": 60,
+     "ankle_housing": 56,
+     "frame": 53,
+     "cells": 31,
+     "stage": 36,
+     "inside_air": 43,
+     "covers": 30,
+     "calf_shell": 32,
+     "foot": 26,
+     "touched_C": 41,
+     "out_C": 44.9,
+     "field_W": 6.5,
+     "frame_W": 10.8,
+     "cans_W": 6.0,
+     "inner_face_W": 3.6
+    },
+    "80": {
+     "knee_winding": 78,
+     "knee_housing": 71,
+     "ankle_winding": 83,
+     "ankle_housing": 74,
+     "frame": 67,
+     "cells": 38,
+     "stage": 39,
+     "inside_air": 52,
+     "covers": 36,
+     "calf_shell": 37,
+     "foot": 28,
+     "touched_C": 49,
+     "out_C": 54.5,
+     "field_W": 8.3,
+     "frame_W": 17.3,
+     "cans_W": 9.5,
+     "inner_face_W": 5.8
+    },
+    "100": {
+     "knee_winding": 115,
+     "knee_housing": 103,
+     "ankle_winding": 145,
+     "ankle_housing": 117,
+     "frame": 100,
+     "cells": 61,
+     "stage": 45,
+     "inside_air": 76,
+     "covers": 50,
+     "calf_shell": 51,
+     "foot": 34,
+     "touched_C": 69,
+     "out_C": 77.4,
+     "field_W": 12.1,
+     "frame_W": 34.1,
+     "cans_W": 18.0,
+     "inner_face_W": 11.1
+    }
+   }
+  },
+  "one line, 1.0 l/s | room 20, trousers, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 73,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 58,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 74,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 67,
+     "knee_housing": 62,
+     "ankle_winding": 72,
+     "ankle_housing": 65,
+     "frame": 59,
+     "cells": 35,
+     "stage": 37,
+     "inside_air": 47,
+     "covers": 33,
+     "calf_shell": 34,
+     "foot": 27,
+     "touched_C": 44,
+     "out_C": 49.4,
+     "field_W": 7.3,
+     "frame_W": 13.8,
+     "cans_W": 7.6,
+     "inner_face_W": 4.6
+    },
+    "80": {
+     "knee_winding": 102,
+     "knee_housing": 95,
+     "ankle_winding": 138,
+     "ankle_housing": 111,
+     "frame": 93,
+     "cells": 58,
+     "stage": 44,
+     "inside_air": 71,
+     "covers": 48,
+     "calf_shell": 48,
+     "foot": 33,
+     "touched_C": 65,
+     "out_C": 72.9,
+     "field_W": 11.2,
+     "frame_W": 30.7,
+     "cans_W": 16.3,
+     "inner_face_W": 10.1
+    },
+    "100": {
+     "knee_winding": 140,
+     "knee_housing": 127,
+     "ankle_winding": 192,
+     "ankle_housing": 151,
+     "frame": 124,
+     "cells": 87,
+     "stage": 49,
+     "inside_air": 96,
+     "covers": 66,
+     "calf_shell": 63,
+     "foot": 38,
+     "touched_C": 86,
+     "out_C": 94.8,
+     "field_W": 14.7,
+     "frame_W": 47.7,
+     "cans_W": 24.2,
+     "inner_face_W": 15.2
+    }
+   }
+  },
+  "one line, 1.0 l/s | room 30, shorts, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 91,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 61,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 91,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 67,
+     "knee_housing": 62,
+     "ankle_winding": 66,
+     "ankle_housing": 62,
+     "frame": 59,
+     "cells": 38,
+     "stage": 41,
+     "inside_air": 48,
+     "covers": 35,
+     "calf_shell": 36,
+     "foot": 35,
+     "touched_C": 44,
+     "out_C": 50.0,
+     "field_W": 6.5,
+     "frame_W": 12.4,
+     "cans_W": 6.4,
+     "inner_face_W": 3.8
+    },
+    "80": {
+     "knee_winding": 84,
+     "knee_housing": 77,
+     "ankle_winding": 89,
+     "ankle_housing": 80,
+     "frame": 73,
+     "cells": 44,
+     "stage": 44,
+     "inside_air": 57,
+     "covers": 38,
+     "calf_shell": 39,
+     "foot": 38,
+     "touched_C": 50,
+     "out_C": 59.2,
+     "field_W": 8.3,
+     "frame_W": 19.6,
+     "cans_W": 10.0,
+     "inner_face_W": 6.0
+    },
+    "100": {
+     "knee_winding": 122,
+     "knee_housing": 110,
+     "ankle_winding": 153,
+     "ankle_housing": 124,
+     "frame": 106,
+     "cells": 65,
+     "stage": 50,
+     "inside_air": 78,
+     "covers": 47,
+     "calf_shell": 48,
+     "foot": 43,
+     "touched_C": 66,
+     "out_C": 81.3,
+     "field_W": 12.1,
+     "frame_W": 38.7,
+     "cans_W": 18.7,
+     "inner_face_W": 11.4
+    }
+   }
+  },
+  "one line, 1.0 l/s | room 30, shorts, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 72,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 52,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 72,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 73,
+     "knee_housing": 68,
+     "ankle_winding": 79,
+     "ankle_housing": 71,
+     "frame": 66,
+     "cells": 41,
+     "stage": 42,
+     "inside_air": 52,
+     "covers": 36,
+     "calf_shell": 37,
+     "foot": 37,
+     "touched_C": 46,
+     "out_C": 54.3,
+     "field_W": 7.3,
+     "frame_W": 15.7,
+     "cans_W": 8.0,
+     "inner_face_W": 4.8
+    },
+    "80": {
+     "knee_winding": 109,
+     "knee_housing": 101,
+     "ankle_winding": 146,
+     "ankle_housing": 118,
+     "frame": 100,
+     "cells": 63,
+     "stage": 49,
+     "inside_air": 74,
+     "covers": 45,
+     "calf_shell": 46,
+     "foot": 42,
+     "touched_C": 63,
+     "out_C": 77.0,
+     "field_W": 11.2,
+     "frame_W": 34.9,
+     "cans_W": 17.0,
+     "inner_face_W": 10.4
+    },
+    "100": {
+     "knee_winding": 144,
+     "knee_housing": 130,
+     "ankle_winding": 196,
+     "ankle_housing": 154,
+     "frame": 128,
+     "cells": 87,
+     "stage": 54,
+     "inside_air": 93,
+     "covers": 55,
+     "calf_shell": 55,
+     "foot": 47,
+     "touched_C": 78,
+     "out_C": 96.0,
+     "field_W": 14.3,
+     "frame_W": 52.7,
+     "cans_W": 24.3,
+     "inner_face_W": 14.9
+    }
+   }
+  },
+  "one line, 1.0 l/s | room 30, trousers, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 79,
+    "bites": "guard"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 90,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 71,
+     "knee_housing": 67,
+     "ankle_winding": 70,
+     "ankle_housing": 67,
+     "frame": 63,
+     "cells": 41,
+     "stage": 46,
+     "inside_air": 53,
+     "covers": 40,
+     "calf_shell": 42,
+     "foot": 36,
+     "touched_C": 51,
+     "out_C": 55.2,
+     "field_W": 6.5,
+     "frame_W": 11.1,
+     "cans_W": 6.1,
+     "inner_face_W": 3.7
+    },
+    "80": {
+     "knee_winding": 89,
+     "knee_housing": 82,
+     "ankle_winding": 95,
+     "ankle_housing": 85,
+     "frame": 78,
+     "cells": 49,
+     "stage": 49,
+     "inside_air": 63,
+     "covers": 46,
+     "calf_shell": 48,
+     "foot": 39,
+     "touched_C": 60,
+     "out_C": 65.4,
+     "field_W": 8.4,
+     "frame_W": 18.1,
+     "cans_W": 9.8,
+     "inner_face_W": 6.0
+    },
+    "100": {
+     "knee_winding": 130,
+     "knee_housing": 118,
+     "ankle_winding": 163,
+     "ankle_housing": 133,
+     "frame": 114,
+     "cells": 74,
+     "stage": 56,
+     "inside_air": 89,
+     "covers": 63,
+     "calf_shell": 63,
+     "foot": 44,
+     "touched_C": 83,
+     "out_C": 90.8,
+     "field_W": 12.5,
+     "frame_W": 36.8,
+     "cans_W": 19.1,
+     "inner_face_W": 11.9
+    }
+   }
+  },
+  "one line, 1.0 l/s | room 30, trousers, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 66,
+    "bites": "guard"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 71,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 78,
+     "knee_housing": 73,
+     "ankle_winding": 84,
+     "ankle_housing": 76,
+     "frame": 70,
+     "cells": 45,
+     "stage": 47,
+     "inside_air": 58,
+     "covers": 43,
+     "calf_shell": 45,
+     "foot": 37,
+     "touched_C": 55,
+     "out_C": 60.0,
+     "field_W": 7.4,
+     "frame_W": 14.3,
+     "cans_W": 7.8,
+     "inner_face_W": 4.8
+    },
+    "80": {
+     "knee_winding": 117,
+     "knee_housing": 109,
+     "ankle_winding": 156,
+     "ankle_housing": 126,
+     "frame": 107,
+     "cells": 71,
+     "stage": 54,
+     "inside_air": 84,
+     "covers": 60,
+     "calf_shell": 60,
+     "foot": 43,
+     "touched_C": 78,
+     "out_C": 85.9,
+     "field_W": 11.6,
+     "frame_W": 33.1,
+     "cans_W": 17.3,
+     "inner_face_W": 10.8
+    },
+    "100": {
+     "knee_winding": 154,
+     "knee_housing": 140,
+     "ankle_winding": 206,
+     "ankle_housing": 164,
+     "frame": 137,
+     "cells": 100,
+     "stage": 60,
+     "inside_air": 108,
+     "covers": 78,
+     "calf_shell": 74,
+     "foot": 49,
+     "touched_C": 99,
+     "out_C": 107.1,
+     "field_W": 14.9,
+     "frame_W": 49.7,
+     "cans_W": 24.9,
+     "inner_face_W": 15.7
+    }
+   }
+  },
+  "one line, 1.3 l/s | room 20, shorts, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 96,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 92,
+    "bites": "winding"
+   },
+   "no_touch_rule": {
+    "kg": 96,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 55,
+     "knee_housing": 51,
+     "ankle_winding": 54,
+     "ankle_housing": 50,
+     "frame": 47,
+     "cells": 27,
+     "stage": 30,
+     "inside_air": 37,
+     "covers": 24,
+     "calf_shell": 26,
+     "foot": 25,
+     "touched_C": 32,
+     "out_C": 36.7,
+     "field_W": 6.5,
+     "frame_W": 12.7,
+     "cans_W": 6.6,
+     "inner_face_W": 4.1
+    },
+    "80": {
+     "knee_winding": 70,
+     "knee_housing": 64,
+     "ankle_winding": 75,
+     "ankle_housing": 66,
+     "frame": 60,
+     "cells": 33,
+     "stage": 32,
+     "inside_air": 45,
+     "covers": 27,
+     "calf_shell": 29,
+     "foot": 27,
+     "touched_C": 37,
+     "out_C": 44.0,
+     "field_W": 8.2,
+     "frame_W": 19.8,
+     "cans_W": 10.1,
+     "inner_face_W": 6.2
+    },
+    "100": {
+     "knee_winding": 103,
+     "knee_housing": 92,
+     "ankle_winding": 130,
+     "ankle_housing": 105,
+     "frame": 88,
+     "cells": 51,
+     "stage": 37,
+     "inside_air": 63,
+     "covers": 35,
+     "calf_shell": 36,
+     "foot": 32,
+     "touched_C": 50,
+     "out_C": 60.6,
+     "field_W": 11.7,
+     "frame_W": 37.2,
+     "cans_W": 18.1,
+     "inner_face_W": 11.2
+    }
+   }
+  },
+  "one line, 1.3 l/s | room 20, shorts, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 78,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 75,
+    "bites": "winding"
+   },
+   "no_touch_rule": {
+    "kg": 78,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 60,
+     "knee_housing": 56,
+     "ankle_winding": 65,
+     "ankle_housing": 59,
+     "frame": 53,
+     "cells": 31,
+     "stage": 31,
+     "inside_air": 41,
+     "covers": 26,
+     "calf_shell": 27,
+     "foot": 26,
+     "touched_C": 34,
+     "out_C": 40.1,
+     "field_W": 7.3,
+     "frame_W": 16.0,
+     "cans_W": 8.2,
+     "inner_face_W": 5.1
+    },
+    "80": {
+     "knee_winding": 92,
+     "knee_housing": 85,
+     "ankle_winding": 124,
+     "ankle_housing": 99,
+     "frame": 83,
+     "cells": 49,
+     "stage": 36,
+     "inside_air": 60,
+     "covers": 34,
+     "calf_shell": 35,
+     "foot": 31,
+     "touched_C": 47,
+     "out_C": 57.2,
+     "field_W": 10.8,
+     "frame_W": 33.7,
+     "cans_W": 16.5,
+     "inner_face_W": 10.3
+    },
+    "100": {
+     "knee_winding": 126,
+     "knee_housing": 114,
+     "ankle_winding": 176,
+     "ankle_housing": 136,
+     "frame": 111,
+     "cells": 74,
+     "stage": 41,
+     "inside_air": 79,
+     "covers": 44,
+     "calf_shell": 43,
+     "foot": 36,
+     "touched_C": 60,
+     "out_C": 74.0,
+     "field_W": 14.1,
+     "frame_W": 52.5,
+     "cans_W": 24.5,
+     "inner_face_W": 15.3
+    }
+   }
+  },
+  "one line, 1.3 l/s | room 20, trousers, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 92,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 74,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 93,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 59,
+     "knee_housing": 55,
+     "ankle_winding": 58,
+     "ankle_housing": 54,
+     "frame": 51,
+     "cells": 31,
+     "stage": 35,
+     "inside_air": 42,
+     "covers": 30,
+     "calf_shell": 31,
+     "foot": 26,
+     "touched_C": 39,
+     "out_C": 41.6,
+     "field_W": 6.5,
+     "frame_W": 11.7,
+     "cans_W": 6.3,
+     "inner_face_W": 3.9
+    },
+    "80": {
+     "knee_winding": 75,
+     "knee_housing": 68,
+     "ankle_winding": 80,
+     "ankle_housing": 71,
+     "frame": 65,
+     "cells": 38,
+     "stage": 37,
+     "inside_air": 51,
+     "covers": 35,
+     "calf_shell": 36,
+     "foot": 28,
+     "touched_C": 47,
+     "out_C": 49.6,
+     "field_W": 8.3,
+     "frame_W": 18.6,
+     "cans_W": 9.9,
+     "inner_face_W": 6.2
+    },
+    "100": {
+     "knee_winding": 111,
+     "knee_housing": 99,
+     "ankle_winding": 139,
+     "ankle_housing": 113,
+     "frame": 95,
+     "cells": 59,
+     "stage": 43,
+     "inside_air": 73,
+     "covers": 49,
+     "calf_shell": 49,
+     "foot": 33,
+     "touched_C": 66,
+     "out_C": 68.4,
+     "field_W": 12.0,
+     "frame_W": 36.1,
+     "cans_W": 18.5,
+     "inner_face_W": 11.6
+    }
+   }
+  },
+  "one line, 1.3 l/s | room 20, trousers, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 74,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 62,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 75,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 65,
+     "knee_housing": 60,
+     "ankle_winding": 70,
+     "ankle_housing": 63,
+     "frame": 57,
+     "cells": 35,
+     "stage": 36,
+     "inside_air": 46,
+     "covers": 33,
+     "calf_shell": 34,
+     "foot": 27,
+     "touched_C": 42,
+     "out_C": 45.3,
+     "field_W": 7.3,
+     "frame_W": 14.9,
+     "cans_W": 8.0,
+     "inner_face_W": 4.9
+    },
+    "80": {
+     "knee_winding": 99,
+     "knee_housing": 91,
+     "ankle_winding": 133,
+     "ankle_housing": 107,
+     "frame": 89,
+     "cells": 57,
+     "stage": 42,
+     "inside_air": 69,
+     "covers": 47,
+     "calf_shell": 47,
+     "foot": 32,
+     "touched_C": 62,
+     "out_C": 64.6,
+     "field_W": 11.1,
+     "frame_W": 32.5,
+     "cans_W": 16.8,
+     "inner_face_W": 10.6
+    },
+    "100": {
+     "knee_winding": 135,
+     "knee_housing": 122,
+     "ankle_winding": 186,
+     "ankle_housing": 145,
+     "frame": 119,
+     "cells": 86,
+     "stage": 47,
+     "inside_air": 92,
+     "covers": 65,
+     "calf_shell": 61,
+     "foot": 37,
+     "touched_C": 82,
+     "out_C": 83.0,
+     "field_W": 14.7,
+     "frame_W": 50.6,
+     "cans_W": 25.0,
+     "inner_face_W": 15.9
+    }
+   }
+  },
+  "one line, 1.3 l/s | room 30, shorts, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 92,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 68,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 92,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 65,
+     "knee_housing": 61,
+     "ankle_winding": 64,
+     "ankle_housing": 61,
+     "frame": 58,
+     "cells": 38,
+     "stage": 40,
+     "inside_air": 48,
+     "covers": 34,
+     "calf_shell": 36,
+     "foot": 35,
+     "touched_C": 42,
+     "out_C": 46.9,
+     "field_W": 6.6,
+     "frame_W": 13.2,
+     "cans_W": 6.7,
+     "inner_face_W": 4.1
+    },
+    "80": {
+     "knee_winding": 82,
+     "knee_housing": 75,
+     "ankle_winding": 87,
+     "ankle_housing": 78,
+     "frame": 71,
+     "cells": 44,
+     "stage": 42,
+     "inside_air": 56,
+     "covers": 37,
+     "calf_shell": 39,
+     "foot": 38,
+     "touched_C": 48,
+     "out_C": 54.6,
+     "field_W": 8.4,
+     "frame_W": 20.8,
+     "cans_W": 10.4,
+     "inner_face_W": 6.4
+    },
+    "100": {
+     "knee_winding": 118,
+     "knee_housing": 106,
+     "ankle_winding": 148,
+     "ankle_housing": 120,
+     "frame": 102,
+     "cells": 64,
+     "stage": 48,
+     "inside_air": 76,
+     "covers": 46,
+     "calf_shell": 47,
+     "foot": 43,
+     "touched_C": 62,
+     "out_C": 72.9,
+     "field_W": 12.0,
+     "frame_W": 40.4,
+     "cans_W": 19.2,
+     "inner_face_W": 11.9
+    }
+   }
+  },
+  "one line, 1.3 l/s | room 30, shorts, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 73,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 58,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 73,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 71,
+     "knee_housing": 67,
+     "ankle_winding": 77,
+     "ankle_housing": 69,
+     "frame": 64,
+     "cells": 41,
+     "stage": 41,
+     "inside_air": 51,
+     "covers": 36,
+     "calf_shell": 37,
+     "foot": 36,
+     "touched_C": 44,
+     "out_C": 50.5,
+     "field_W": 7.4,
+     "frame_W": 16.7,
+     "cans_W": 8.4,
+     "inner_face_W": 5.2
+    },
+    "80": {
+     "knee_winding": 106,
+     "knee_housing": 98,
+     "ankle_winding": 142,
+     "ankle_housing": 114,
+     "frame": 96,
+     "cells": 62,
+     "stage": 47,
+     "inside_air": 72,
+     "covers": 45,
+     "calf_shell": 45,
+     "foot": 42,
+     "touched_C": 59,
+     "out_C": 69.3,
+     "field_W": 11.1,
+     "frame_W": 36.5,
+     "cans_W": 17.5,
+     "inner_face_W": 10.9
+    },
+    "100": {
+     "knee_winding": 139,
+     "knee_housing": 126,
+     "ankle_winding": 190,
+     "ankle_housing": 149,
+     "frame": 123,
+     "cells": 86,
+     "stage": 51,
+     "inside_air": 91,
+     "covers": 54,
+     "calf_shell": 53,
+     "foot": 47,
+     "touched_C": 72,
+     "out_C": 85.4,
+     "field_W": 14.3,
+     "frame_W": 55.1,
+     "cans_W": 25.1,
+     "inner_face_W": 15.7
+    }
+   }
+  },
+  "one line, 1.3 l/s | room 30, trousers, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 82,
+    "bites": "guard"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 90,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 70,
+     "knee_housing": 65,
+     "ankle_winding": 69,
+     "ankle_housing": 65,
+     "frame": 62,
+     "cells": 41,
+     "stage": 45,
+     "inside_air": 52,
+     "covers": 40,
+     "calf_shell": 41,
+     "foot": 36,
+     "touched_C": 49,
+     "out_C": 51.9,
+     "field_W": 6.5,
+     "frame_W": 12.0,
+     "cans_W": 6.4,
+     "inner_face_W": 3.9
+    },
+    "80": {
+     "knee_winding": 87,
+     "knee_housing": 79,
+     "ankle_winding": 92,
+     "ankle_housing": 83,
+     "frame": 76,
+     "cells": 48,
+     "stage": 48,
+     "inside_air": 62,
+     "covers": 46,
+     "calf_shell": 47,
+     "foot": 38,
+     "touched_C": 58,
+     "out_C": 60.4,
+     "field_W": 8.4,
+     "frame_W": 19.4,
+     "cans_W": 10.2,
+     "inner_face_W": 6.4
+    },
+    "100": {
+     "knee_winding": 126,
+     "knee_housing": 113,
+     "ankle_winding": 158,
+     "ankle_housing": 128,
+     "frame": 110,
+     "cells": 73,
+     "stage": 54,
+     "inside_air": 86,
+     "covers": 61,
+     "calf_shell": 61,
+     "foot": 44,
+     "touched_C": 80,
+     "out_C": 81.2,
+     "field_W": 12.4,
+     "frame_W": 38.9,
+     "cans_W": 19.7,
+     "inner_face_W": 12.4
+    }
+   }
+  },
+  "one line, 1.3 l/s | room 30, trousers, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 69,
+    "bites": "guard"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 71,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 76,
+     "knee_housing": 71,
+     "ankle_winding": 81,
+     "ankle_housing": 74,
+     "frame": 68,
+     "cells": 45,
+     "stage": 46,
+     "inside_air": 57,
+     "covers": 43,
+     "calf_shell": 44,
+     "foot": 37,
+     "touched_C": 53,
+     "out_C": 55.8,
+     "field_W": 7.4,
+     "frame_W": 15.4,
+     "cans_W": 8.2,
+     "inner_face_W": 5.1
+    },
+    "80": {
+     "knee_winding": 113,
+     "knee_housing": 105,
+     "ankle_winding": 151,
+     "ankle_housing": 122,
+     "frame": 103,
+     "cells": 70,
+     "stage": 52,
+     "inside_air": 82,
+     "covers": 59,
+     "calf_shell": 58,
+     "foot": 43,
+     "touched_C": 75,
+     "out_C": 77.1,
+     "field_W": 11.5,
+     "frame_W": 35.1,
+     "cans_W": 17.9,
+     "inner_face_W": 11.3
+    },
+    "100": {
+     "knee_winding": 148,
+     "knee_housing": 135,
+     "ankle_winding": 201,
+     "ankle_housing": 158,
+     "frame": 132,
+     "cells": 98,
+     "stage": 57,
+     "inside_air": 104,
+     "covers": 77,
+     "calf_shell": 72,
+     "foot": 48,
+     "touched_C": 95,
+     "out_C": 95.0,
+     "field_W": 14.9,
+     "frame_W": 52.8,
+     "cans_W": 25.7,
+     "inner_face_W": 16.4
+    }
+   }
+  }
+ },
+ "day": {
+  "blower dead | room 20, shorts, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 64,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 64,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 64,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 53,
+     "knee_housing": 48,
+     "ankle_winding": 57,
+     "ankle_housing": 47,
+     "frame": 44,
+     "cells": 30,
+     "stage": 62,
+     "inside_air": 40,
+     "covers": 28,
+     "calf_shell": 27,
+     "foot": 26,
+     "touched_C": 31
+    },
+    "80": {
+     "knee_winding": 67,
+     "knee_housing": 57,
+     "ankle_winding": 71,
+     "ankle_housing": 59,
+     "frame": 54,
+     "cells": 34,
+     "stage": 69,
+     "inside_air": 45,
+     "covers": 30,
+     "calf_shell": 30,
+     "foot": 28,
+     "touched_C": 36
+    },
+    "100": {
+     "knee_winding": 91,
+     "knee_housing": 74,
+     "ankle_winding": 103,
+     "ankle_housing": 84,
+     "frame": 71,
+     "cells": 42,
+     "stage": 80,
+     "inside_air": 56,
+     "covers": 35,
+     "calf_shell": 34,
+     "foot": 32,
+     "touched_C": 45
+    }
+   }
+  },
+  "blower dead | room 20, shorts, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 53,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 53,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 53,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 57,
+     "knee_housing": 52,
+     "ankle_winding": 65,
+     "ankle_housing": 54,
+     "frame": 49,
+     "cells": 32,
+     "stage": 65,
+     "inside_air": 42,
+     "covers": 29,
+     "calf_shell": 28,
+     "foot": 27,
+     "touched_C": 33
+    },
+    "80": {
+     "knee_winding": 80,
+     "knee_housing": 69,
+     "ankle_winding": 101,
+     "ankle_housing": 81,
+     "frame": 67,
+     "cells": 41,
+     "stage": 77,
+     "inside_air": 53,
+     "covers": 34,
+     "calf_shell": 33,
+     "foot": 31,
+     "touched_C": 43
+    },
+    "100": {
+     "knee_winding": 107,
+     "knee_housing": 89,
+     "ankle_winding": 144,
+     "ankle_housing": 110,
+     "frame": 88,
+     "cells": 54,
+     "stage": 91,
+     "inside_air": 67,
+     "covers": 42,
+     "calf_shell": 39,
+     "foot": 36,
+     "touched_C": 53
+    }
+   }
+  },
+  "blower dead | room 20, trousers, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 60,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 60,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 60,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 56,
+     "knee_housing": 51,
+     "ankle_winding": 61,
+     "ankle_housing": 51,
+     "frame": 48,
+     "cells": 36,
+     "stage": 63,
+     "inside_air": 44,
+     "covers": 33,
+     "calf_shell": 32,
+     "foot": 27,
+     "touched_C": 39
+    },
+    "80": {
+     "knee_winding": 72,
+     "knee_housing": 62,
+     "ankle_winding": 77,
+     "ankle_housing": 64,
+     "frame": 58,
+     "cells": 41,
+     "stage": 71,
+     "inside_air": 51,
+     "covers": 37,
+     "calf_shell": 35,
+     "foot": 30,
+     "touched_C": 46
+    },
+    "100": {
+     "knee_winding": 99,
+     "knee_housing": 81,
+     "ankle_winding": 112,
+     "ankle_housing": 91,
+     "frame": 78,
+     "cells": 53,
+     "stage": 84,
+     "inside_air": 64,
+     "covers": 46,
+     "calf_shell": 43,
+     "foot": 35,
+     "touched_C": 59
+    }
+   }
+  },
+  "blower dead | room 20, trousers, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 50,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 50,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 50,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 61,
+     "knee_housing": 55,
+     "ankle_winding": 69,
+     "ankle_housing": 58,
+     "frame": 53,
+     "cells": 38,
+     "stage": 67,
+     "inside_air": 47,
+     "covers": 35,
+     "calf_shell": 33,
+     "foot": 29,
+     "touched_C": 42
+    },
+    "80": {
+     "knee_winding": 87,
+     "knee_housing": 75,
+     "ankle_winding": 108,
+     "ankle_housing": 87,
+     "frame": 73,
+     "cells": 51,
+     "stage": 81,
+     "inside_air": 61,
+     "covers": 44,
+     "calf_shell": 41,
+     "foot": 34,
+     "touched_C": 56
+    },
+    "100": {
+     "knee_winding": 118,
+     "knee_housing": 98,
+     "ankle_winding": 154,
+     "ankle_housing": 119,
+     "frame": 97,
+     "cells": 68,
+     "stage": 96,
+     "inside_air": 78,
+     "covers": 56,
+     "calf_shell": 51,
+     "foot": 39,
+     "touched_C": 73
+    }
+   }
+  },
+  "blower dead | room 30, shorts, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 63,
+     "knee_housing": 58,
+     "ankle_winding": 68,
+     "ankle_housing": 57,
+     "frame": 54,
+     "cells": 40,
+     "stage": 72,
+     "inside_air": 50,
+     "covers": 37,
+     "calf_shell": 37,
+     "foot": 36,
+     "touched_C": 41
+    },
+    "80": {
+     "knee_winding": 78,
+     "knee_housing": 68,
+     "ankle_winding": 83,
+     "ankle_housing": 70,
+     "frame": 64,
+     "cells": 44,
+     "stage": 79,
+     "inside_air": 55,
+     "covers": 40,
+     "calf_shell": 39,
+     "foot": 38,
+     "touched_C": 46
+    },
+    "100": {
+     "knee_winding": 103,
+     "knee_housing": 85,
+     "ankle_winding": 117,
+     "ankle_housing": 96,
+     "frame": 82,
+     "cells": 53,
+     "stage": 91,
+     "inside_air": 66,
+     "covers": 45,
+     "calf_shell": 44,
+     "foot": 43,
+     "touched_C": 55
+    }
+   }
+  },
+  "blower dead | room 30, shorts, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 67,
+     "knee_housing": 62,
+     "ankle_winding": 76,
+     "ankle_housing": 64,
+     "frame": 59,
+     "cells": 42,
+     "stage": 75,
+     "inside_air": 52,
+     "covers": 39,
+     "calf_shell": 38,
+     "foot": 37,
+     "touched_C": 44
+    },
+    "80": {
+     "knee_winding": 91,
+     "knee_housing": 80,
+     "ankle_winding": 114,
+     "ankle_housing": 93,
+     "frame": 78,
+     "cells": 51,
+     "stage": 88,
+     "inside_air": 64,
+     "covers": 44,
+     "calf_shell": 43,
+     "foot": 42,
+     "touched_C": 53
+    },
+    "100": {
+     "knee_winding": 119,
+     "knee_housing": 100,
+     "ankle_winding": 157,
+     "ankle_housing": 121,
+     "frame": 99,
+     "cells": 65,
+     "stage": 101,
+     "inside_air": 78,
+     "covers": 52,
+     "calf_shell": 49,
+     "foot": 46,
+     "touched_C": 64
+    }
+   }
+  },
+  "blower dead | room 30, trousers, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 67,
+     "knee_housing": 61,
+     "ankle_winding": 72,
+     "ankle_housing": 61,
+     "frame": 58,
+     "cells": 45,
+     "stage": 74,
+     "inside_air": 54,
+     "covers": 43,
+     "calf_shell": 42,
+     "foot": 37,
+     "touched_C": 49
+    },
+    "80": {
+     "knee_winding": 83,
+     "knee_housing": 72,
+     "ankle_winding": 88,
+     "ankle_housing": 75,
+     "frame": 69,
+     "cells": 51,
+     "stage": 81,
+     "inside_air": 61,
+     "covers": 47,
+     "calf_shell": 46,
+     "foot": 40,
+     "touched_C": 56
+    },
+    "100": {
+     "knee_winding": 112,
+     "knee_housing": 93,
+     "ankle_winding": 127,
+     "ankle_housing": 104,
+     "frame": 90,
+     "cells": 64,
+     "stage": 95,
+     "inside_air": 75,
+     "covers": 56,
+     "calf_shell": 54,
+     "foot": 45,
+     "touched_C": 71
+    }
+   }
+  },
+  "blower dead | room 30, trousers, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 72,
+     "knee_housing": 66,
+     "ankle_winding": 81,
+     "ankle_housing": 68,
+     "frame": 63,
+     "cells": 48,
+     "stage": 77,
+     "inside_air": 57,
+     "covers": 45,
+     "calf_shell": 43,
+     "foot": 39,
+     "touched_C": 52
+    },
+    "80": {
+     "knee_winding": 99,
+     "knee_housing": 87,
+     "ankle_winding": 123,
+     "ankle_housing": 100,
+     "frame": 85,
+     "cells": 62,
+     "stage": 91,
+     "inside_air": 72,
+     "covers": 55,
+     "calf_shell": 52,
+     "foot": 44,
+     "touched_C": 68
+    },
+    "100": {
+     "knee_winding": 130,
+     "knee_housing": 110,
+     "ankle_winding": 168,
+     "ankle_housing": 131,
+     "frame": 108,
+     "cells": 79,
+     "stage": 106,
+     "inside_air": 89,
+     "covers": 66,
+     "calf_shell": 62,
+     "foot": 50,
+     "touched_C": 85
+    }
+   }
+  },
+  "no blower, no guard | room 20, shorts, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 50,
+     "knee_housing": 45,
+     "ankle_winding": 54,
+     "ankle_housing": 44,
+     "frame": 41,
+     "cells": 31,
+     "stage": 85,
+     "inside_air": 41,
+     "covers": 28,
+     "calf_shell": 29,
+     "foot": 25,
+     "touched_C": 41
+    },
+    "80": {
+     "knee_winding": 62,
+     "knee_housing": 53,
+     "ankle_winding": 66,
+     "ankle_housing": 55,
+     "frame": 49,
+     "cells": 35,
+     "stage": 95,
+     "inside_air": 46,
+     "covers": 30,
+     "calf_shell": 31,
+     "foot": 27,
+     "touched_C": 49
+    },
+    "100": {
+     "knee_winding": 83,
+     "knee_housing": 68,
+     "ankle_winding": 96,
+     "ankle_housing": 77,
+     "frame": 64,
+     "cells": 42,
+     "stage": 110,
+     "inside_air": 55,
+     "covers": 35,
+     "calf_shell": 35,
+     "foot": 30,
+     "touched_C": 64
+    }
+   }
+  },
+  "no blower, no guard | room 20, shorts, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 53,
+     "knee_housing": 48,
+     "ankle_winding": 61,
+     "ankle_housing": 50,
+     "frame": 45,
+     "cells": 33,
+     "stage": 89,
+     "inside_air": 44,
+     "covers": 29,
+     "calf_shell": 30,
+     "foot": 26,
+     "touched_C": 45
+    },
+    "80": {
+     "knee_winding": 73,
+     "knee_housing": 63,
+     "ankle_winding": 93,
+     "ankle_housing": 74,
+     "frame": 61,
+     "cells": 41,
+     "stage": 106,
+     "inside_air": 53,
+     "covers": 34,
+     "calf_shell": 34,
+     "foot": 29,
+     "touched_C": 61
+    },
+    "100": {
+     "knee_winding": 97,
+     "knee_housing": 81,
+     "ankle_winding": 134,
+     "ankle_housing": 100,
+     "frame": 78,
+     "cells": 53,
+     "stage": 124,
+     "inside_air": 66,
+     "covers": 41,
+     "calf_shell": 40,
+     "foot": 33,
+     "touched_C": 78
+    }
+   }
+  },
+  "no blower, no guard | room 20, trousers, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 56,
+     "knee_housing": 50,
+     "ankle_winding": 60,
+     "ankle_housing": 50,
+     "frame": 47,
+     "cells": 39,
+     "stage": 90,
+     "inside_air": 48,
+     "covers": 35,
+     "calf_shell": 34,
+     "foot": 27,
+     "touched_C": 47
+    },
+    "80": {
+     "knee_winding": 71,
+     "knee_housing": 61,
+     "ankle_winding": 75,
+     "ankle_housing": 63,
+     "frame": 57,
+     "cells": 44,
+     "stage": 101,
+     "inside_air": 54,
+     "covers": 39,
+     "calf_shell": 38,
+     "foot": 30,
+     "touched_C": 57
+    },
+    "100": {
+     "knee_winding": 97,
+     "knee_housing": 79,
+     "ankle_winding": 109,
+     "ankle_housing": 89,
+     "frame": 76,
+     "cells": 55,
+     "stage": 120,
+     "inside_air": 67,
+     "covers": 48,
+     "calf_shell": 47,
+     "foot": 34,
+     "touched_C": 76
+    }
+   }
+  },
+  "no blower, no guard | room 20, trousers, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 60,
+     "knee_housing": 54,
+     "ankle_winding": 68,
+     "ankle_housing": 57,
+     "frame": 52,
+     "cells": 41,
+     "stage": 95,
+     "inside_air": 50,
+     "covers": 37,
+     "calf_shell": 36,
+     "foot": 28,
+     "touched_C": 52
+    },
+    "80": {
+     "knee_winding": 85,
+     "knee_housing": 73,
+     "ankle_winding": 106,
+     "ankle_housing": 85,
+     "frame": 72,
+     "cells": 53,
+     "stage": 115,
+     "inside_air": 64,
+     "covers": 46,
+     "calf_shell": 45,
+     "foot": 33,
+     "touched_C": 72
+    },
+    "100": {
+     "knee_winding": 115,
+     "knee_housing": 96,
+     "ankle_winding": 151,
+     "ankle_housing": 116,
+     "frame": 94,
+     "cells": 70,
+     "stage": 138,
+     "inside_air": 81,
+     "covers": 58,
+     "calf_shell": 56,
+     "foot": 38,
+     "touched_C": 94
+    }
+   }
+  },
+  "no blower, no guard | room 30, shorts, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 60,
+     "knee_housing": 55,
+     "ankle_winding": 64,
+     "ankle_housing": 54,
+     "frame": 51,
+     "cells": 41,
+     "stage": 95,
+     "inside_air": 51,
+     "covers": 38,
+     "calf_shell": 38,
+     "foot": 35,
+     "touched_C": 51
+    },
+    "80": {
+     "knee_winding": 73,
+     "knee_housing": 63,
+     "ankle_winding": 77,
+     "ankle_housing": 65,
+     "frame": 59,
+     "cells": 45,
+     "stage": 105,
+     "inside_air": 56,
+     "covers": 40,
+     "calf_shell": 41,
+     "foot": 37,
+     "touched_C": 59
+    },
+    "100": {
+     "knee_winding": 95,
+     "knee_housing": 79,
+     "ankle_winding": 109,
+     "ankle_housing": 88,
+     "frame": 75,
+     "cells": 52,
+     "stage": 121,
+     "inside_air": 66,
+     "covers": 45,
+     "calf_shell": 45,
+     "foot": 40,
+     "touched_C": 75
+    }
+   }
+  },
+  "no blower, no guard | room 30, shorts, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 63,
+     "knee_housing": 58,
+     "ankle_winding": 72,
+     "ankle_housing": 60,
+     "frame": 55,
+     "cells": 43,
+     "stage": 100,
+     "inside_air": 54,
+     "covers": 39,
+     "calf_shell": 39,
+     "foot": 36,
+     "touched_C": 55
+    },
+    "80": {
+     "knee_winding": 84,
+     "knee_housing": 74,
+     "ankle_winding": 106,
+     "ankle_housing": 86,
+     "frame": 71,
+     "cells": 51,
+     "stage": 116,
+     "inside_air": 64,
+     "covers": 44,
+     "calf_shell": 44,
+     "foot": 40,
+     "touched_C": 71
+    },
+    "100": {
+     "knee_winding": 108,
+     "knee_housing": 91,
+     "ankle_winding": 146,
+     "ankle_housing": 111,
+     "frame": 89,
+     "cells": 64,
+     "stage": 135,
+     "inside_air": 76,
+     "covers": 51,
+     "calf_shell": 50,
+     "foot": 43,
+     "touched_C": 89
+    }
+   }
+  },
+  "no blower, no guard | room 30, trousers, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 66,
+     "knee_housing": 60,
+     "ankle_winding": 71,
+     "ankle_housing": 60,
+     "frame": 57,
+     "cells": 48,
+     "stage": 101,
+     "inside_air": 58,
+     "covers": 45,
+     "calf_shell": 44,
+     "foot": 37,
+     "touched_C": 57
+    },
+    "80": {
+     "knee_winding": 82,
+     "knee_housing": 71,
+     "ankle_winding": 87,
+     "ankle_housing": 73,
+     "frame": 67,
+     "cells": 54,
+     "stage": 112,
+     "inside_air": 64,
+     "covers": 49,
+     "calf_shell": 49,
+     "foot": 40,
+     "touched_C": 67
+    },
+    "100": {
+     "knee_winding": 109,
+     "knee_housing": 91,
+     "ankle_winding": 124,
+     "ankle_housing": 101,
+     "frame": 87,
+     "cells": 66,
+     "stage": 131,
+     "inside_air": 78,
+     "covers": 58,
+     "calf_shell": 58,
+     "foot": 44,
+     "touched_C": 87
+    }
+   }
+  },
+  "no blower, no guard | room 30, trousers, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "longer_touch": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "no_touch_rule": {
+    "kg": 0,
+    "bites": "board"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 71,
+     "knee_housing": 65,
+     "ankle_winding": 79,
+     "ankle_housing": 67,
+     "frame": 62,
+     "cells": 51,
+     "stage": 106,
+     "inside_air": 61,
+     "covers": 47,
+     "calf_shell": 46,
+     "foot": 38,
+     "touched_C": 62
+    },
+    "80": {
+     "knee_winding": 97,
+     "knee_housing": 85,
+     "ankle_winding": 120,
+     "ankle_housing": 98,
+     "frame": 83,
+     "cells": 64,
+     "stage": 126,
+     "inside_air": 75,
+     "covers": 56,
+     "calf_shell": 56,
+     "foot": 43,
+     "touched_C": 83
+    },
+    "100": {
+     "knee_winding": 127,
+     "knee_housing": 107,
+     "ankle_winding": 164,
+     "ankle_housing": 128,
+     "frame": 105,
+     "cells": 81,
+     "stage": 149,
+     "inside_air": 92,
+     "covers": 68,
+     "calf_shell": 67,
+     "foot": 49,
+     "touched_C": 105
+    }
+   }
+  },
+  "one line, 1.0 l/s | room 20, shorts, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 120,
+    "bites": null
+   },
+   "longer_touch": {
+    "kg": 120,
+    "bites": null
+   },
+   "no_touch_rule": {
+    "kg": 120,
+    "bites": null
+   },
+   "at": {
+    "60": {
+     "knee_winding": 44,
+     "knee_housing": 39,
+     "ankle_winding": 48,
+     "ankle_housing": 39,
+     "frame": 37,
+     "cells": 26,
+     "stage": 29,
+     "inside_air": 32,
+     "covers": 24,
+     "calf_shell": 24,
+     "foot": 24,
+     "touched_C": 28,
+     "out_C": 32.2,
+     "field_W": 5.6,
+     "frame_W": 5.9,
+     "cans_W": 3.4,
+     "inner_face_W": 1.7
+    },
+    "80": {
+     "knee_winding": 54,
+     "knee_housing": 46,
+     "ankle_winding": 58,
+     "ankle_housing": 48,
+     "frame": 43,
+     "cells": 29,
+     "stage": 31,
+     "inside_air": 36,
+     "covers": 26,
+     "calf_shell": 26,
+     "foot": 25,
+     "touched_C": 31,
+     "out_C": 36.5,
+     "field_W": 6.8,
+     "frame_W": 8.6,
+     "cans_W": 5.0,
+     "inner_face_W": 2.6
+    },
+    "100": {
+     "knee_winding": 70,
+     "knee_housing": 56,
+     "ankle_winding": 83,
+     "ankle_housing": 65,
+     "frame": 54,
+     "cells": 35,
+     "stage": 34,
+     "inside_air": 42,
+     "covers": 29,
+     "calf_shell": 28,
+     "foot": 27,
+     "touched_C": 36,
+     "out_C": 44.0,
+     "field_W": 8.7,
+     "frame_W": 13.9,
+     "cans_W": 8.0,
+     "inner_face_W": 4.3
+    }
+   }
+  },
+  "one line, 1.0 l/s | room 20, shorts, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 104,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 104,
+    "bites": "winding"
+   },
+   "no_touch_rule": {
+    "kg": 104,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 46,
+     "knee_housing": 42,
+     "ankle_winding": 54,
+     "ankle_housing": 44,
+     "frame": 39,
+     "cells": 28,
+     "stage": 30,
+     "inside_air": 34,
+     "covers": 25,
+     "calf_shell": 25,
+     "foot": 24,
+     "touched_C": 29,
+     "out_C": 34.3,
+     "field_W": 6.1,
+     "frame_W": 7.2,
+     "cans_W": 4.2,
+     "inner_face_W": 2.1
+    },
+    "80": {
+     "knee_winding": 61,
+     "knee_housing": 53,
+     "ankle_winding": 81,
+     "ankle_housing": 63,
+     "frame": 51,
+     "cells": 34,
+     "stage": 34,
+     "inside_air": 41,
+     "covers": 29,
+     "calf_shell": 28,
+     "foot": 27,
+     "touched_C": 34,
+     "out_C": 42.5,
+     "field_W": 8.2,
+     "frame_W": 12.8,
+     "cans_W": 7.4,
+     "inner_face_W": 4.0
+    },
+    "100": {
+     "knee_winding": 79,
+     "knee_housing": 66,
+     "ankle_winding": 117,
+     "ankle_housing": 85,
+     "frame": 65,
+     "cells": 45,
+     "stage": 37,
+     "inside_air": 50,
+     "covers": 34,
+     "calf_shell": 31,
+     "foot": 29,
+     "touched_C": 41,
+     "out_C": 52.2,
+     "field_W": 10.4,
+     "frame_W": 20.0,
+     "cans_W": 11.3,
+     "inner_face_W": 6.1
+    }
+   }
+  },
+  "one line, 1.0 l/s | room 20, trousers, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 116,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 99,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 116,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 48,
+     "knee_housing": 43,
+     "ankle_winding": 52,
+     "ankle_housing": 43,
+     "frame": 41,
+     "cells": 30,
+     "stage": 34,
+     "inside_air": 36,
+     "covers": 28,
+     "calf_shell": 28,
+     "foot": 25,
+     "touched_C": 34,
+     "out_C": 36.9,
+     "field_W": 5.5,
+     "frame_W": 5.2,
+     "cans_W": 3.1,
+     "inner_face_W": 1.5
+    },
+    "80": {
+     "knee_winding": 58,
+     "knee_housing": 50,
+     "ankle_winding": 63,
+     "ankle_housing": 52,
+     "frame": 47,
+     "cells": 33,
+     "stage": 36,
+     "inside_air": 40,
+     "covers": 31,
+     "calf_shell": 30,
+     "foot": 26,
+     "touched_C": 38,
+     "out_C": 41.5,
+     "field_W": 6.7,
+     "frame_W": 7.8,
+     "cans_W": 4.8,
+     "inner_face_W": 2.5
+    },
+    "100": {
+     "knee_winding": 75,
+     "knee_housing": 61,
+     "ankle_winding": 88,
+     "ankle_housing": 70,
+     "frame": 58,
+     "cells": 41,
+     "stage": 40,
+     "inside_air": 48,
+     "covers": 36,
+     "calf_shell": 34,
+     "foot": 28,
+     "touched_C": 44,
+     "out_C": 49.8,
+     "field_W": 8.7,
+     "frame_W": 12.9,
+     "cans_W": 7.9,
+     "inner_face_W": 4.2
+    }
+   }
+  },
+  "one line, 1.0 l/s | room 20, trousers, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 96,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 82,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 96,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 50,
+     "knee_housing": 46,
+     "ankle_winding": 58,
+     "ankle_housing": 48,
+     "frame": 44,
+     "cells": 32,
+     "stage": 35,
+     "inside_air": 38,
+     "covers": 29,
+     "calf_shell": 29,
+     "foot": 25,
+     "touched_C": 36,
+     "out_C": 39.1,
+     "field_W": 6.1,
+     "frame_W": 6.5,
+     "cans_W": 3.9,
+     "inner_face_W": 2.0
+    },
+    "80": {
+     "knee_winding": 65,
+     "knee_housing": 57,
+     "ankle_winding": 87,
+     "ankle_housing": 68,
+     "frame": 56,
+     "cells": 40,
+     "stage": 39,
+     "inside_air": 46,
+     "covers": 35,
+     "calf_shell": 33,
+     "foot": 28,
+     "touched_C": 43,
+     "out_C": 48.1,
+     "field_W": 8.2,
+     "frame_W": 11.9,
+     "cans_W": 7.3,
+     "inner_face_W": 3.9
+    },
+    "100": {
+     "knee_winding": 85,
+     "knee_housing": 71,
+     "ankle_winding": 123,
+     "ankle_housing": 91,
+     "frame": 70,
+     "cells": 53,
+     "stage": 43,
+     "inside_air": 57,
+     "covers": 43,
+     "calf_shell": 39,
+     "foot": 31,
+     "touched_C": 51,
+     "out_C": 58.6,
+     "field_W": 10.5,
+     "frame_W": 18.6,
+     "cans_W": 11.2,
+     "inner_face_W": 6.2
+    }
+   }
+  },
+  "one line, 1.0 l/s | room 30, shorts, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 109,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 92,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 109,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 54,
+     "knee_housing": 50,
+     "ankle_winding": 59,
+     "ankle_housing": 49,
+     "frame": 47,
+     "cells": 36,
+     "stage": 39,
+     "inside_air": 42,
+     "covers": 34,
+     "calf_shell": 34,
+     "foot": 34,
+     "touched_C": 38,
+     "out_C": 42.4,
+     "field_W": 5.6,
+     "frame_W": 6.1,
+     "cans_W": 3.4,
+     "inner_face_W": 1.7
+    },
+    "80": {
+     "knee_winding": 65,
+     "knee_housing": 56,
+     "ankle_winding": 69,
+     "ankle_housing": 59,
+     "frame": 53,
+     "cells": 39,
+     "stage": 41,
+     "inside_air": 46,
+     "covers": 36,
+     "calf_shell": 36,
+     "foot": 35,
+     "touched_C": 41,
+     "out_C": 46.8,
+     "field_W": 6.8,
+     "frame_W": 9.1,
+     "cans_W": 5.1,
+     "inner_face_W": 2.7
+    },
+    "100": {
+     "knee_winding": 81,
+     "knee_housing": 68,
+     "ankle_winding": 96,
+     "ankle_housing": 77,
+     "frame": 65,
+     "cells": 46,
+     "stage": 45,
+     "inside_air": 53,
+     "covers": 39,
+     "calf_shell": 38,
+     "foot": 37,
+     "touched_C": 46,
+     "out_C": 54.9,
+     "field_W": 8.8,
+     "frame_W": 14.8,
+     "cans_W": 8.4,
+     "inner_face_W": 4.4
+    }
+   }
+  },
+  "one line, 1.0 l/s | room 30, shorts, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 89,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 76,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 89,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 57,
+     "knee_housing": 52,
+     "ankle_winding": 65,
+     "ankle_housing": 55,
+     "frame": 50,
+     "cells": 38,
+     "stage": 40,
+     "inside_air": 44,
+     "covers": 35,
+     "calf_shell": 35,
+     "foot": 34,
+     "touched_C": 39,
+     "out_C": 44.5,
+     "field_W": 6.2,
+     "frame_W": 7.5,
+     "cans_W": 4.2,
+     "inner_face_W": 2.2
+    },
+    "80": {
+     "knee_winding": 72,
+     "knee_housing": 64,
+     "ankle_winding": 94,
+     "ankle_housing": 75,
+     "frame": 62,
+     "cells": 45,
+     "stage": 44,
+     "inside_air": 51,
+     "covers": 39,
+     "calf_shell": 38,
+     "foot": 37,
+     "touched_C": 45,
+     "out_C": 53.2,
+     "field_W": 8.3,
+     "frame_W": 13.6,
+     "cans_W": 7.7,
+     "inner_face_W": 4.1
+    },
+    "100": {
+     "knee_winding": 91,
+     "knee_housing": 77,
+     "ankle_winding": 130,
+     "ankle_housing": 97,
+     "frame": 76,
+     "cells": 56,
+     "stage": 48,
+     "inside_air": 61,
+     "covers": 44,
+     "calf_shell": 41,
+     "foot": 40,
+     "touched_C": 52,
+     "out_C": 63.0,
+     "field_W": 10.5,
+     "frame_W": 21.0,
+     "cans_W": 11.6,
+     "inner_face_W": 6.3
+    }
+   }
+  },
+  "one line, 1.0 l/s | room 30, trousers, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 104,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 59,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 104,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 58,
+     "knee_housing": 54,
+     "ankle_winding": 63,
+     "ankle_housing": 53,
+     "frame": 51,
+     "cells": 40,
+     "stage": 44,
+     "inside_air": 46,
+     "covers": 38,
+     "calf_shell": 38,
+     "foot": 35,
+     "touched_C": 44,
+     "out_C": 47.1,
+     "field_W": 5.5,
+     "frame_W": 5.3,
+     "cans_W": 3.1,
+     "inner_face_W": 1.5
+    },
+    "80": {
+     "knee_winding": 69,
+     "knee_housing": 61,
+     "ankle_winding": 74,
+     "ankle_housing": 63,
+     "frame": 57,
+     "cells": 44,
+     "stage": 46,
+     "inside_air": 50,
+     "covers": 41,
+     "calf_shell": 40,
+     "foot": 36,
+     "touched_C": 48,
+     "out_C": 51.9,
+     "field_W": 6.8,
+     "frame_W": 8.1,
+     "cans_W": 4.9,
+     "inner_face_W": 2.5
+    },
+    "100": {
+     "knee_winding": 87,
+     "knee_housing": 72,
+     "ankle_winding": 102,
+     "ankle_housing": 82,
+     "frame": 70,
+     "cells": 51,
+     "stage": 50,
+     "inside_air": 59,
+     "covers": 46,
+     "calf_shell": 44,
+     "foot": 39,
+     "touched_C": 55,
+     "out_C": 60.8,
+     "field_W": 8.9,
+     "frame_W": 13.6,
+     "cans_W": 8.3,
+     "inner_face_W": 4.4
+    }
+   }
+  },
+  "one line, 1.0 l/s | room 30, trousers, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 84,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 50,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 84,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 61,
+     "knee_housing": 56,
+     "ankle_winding": 69,
+     "ankle_housing": 59,
+     "frame": 54,
+     "cells": 42,
+     "stage": 45,
+     "inside_air": 48,
+     "covers": 39,
+     "calf_shell": 39,
+     "foot": 36,
+     "touched_C": 46,
+     "out_C": 49.4,
+     "field_W": 6.1,
+     "frame_W": 6.7,
+     "cans_W": 4.0,
+     "inner_face_W": 2.0
+    },
+    "80": {
+     "knee_winding": 77,
+     "knee_housing": 68,
+     "ankle_winding": 100,
+     "ankle_housing": 80,
+     "frame": 67,
+     "cells": 50,
+     "stage": 49,
+     "inside_air": 57,
+     "covers": 45,
+     "calf_shell": 43,
+     "foot": 38,
+     "touched_C": 54,
+     "out_C": 59.0,
+     "field_W": 8.3,
+     "frame_W": 12.5,
+     "cans_W": 7.6,
+     "inner_face_W": 4.1
+    },
+    "100": {
+     "knee_winding": 97,
+     "knee_housing": 83,
+     "ankle_winding": 136,
+     "ankle_housing": 102,
+     "frame": 82,
+     "cells": 64,
+     "stage": 53,
+     "inside_air": 68,
+     "covers": 53,
+     "calf_shell": 49,
+     "foot": 41,
+     "touched_C": 63,
+     "out_C": 69.6,
+     "field_W": 10.6,
+     "frame_W": 19.4,
+     "cans_W": 11.5,
+     "inner_face_W": 6.4
+    }
+   }
+  },
+  "one line, 1.3 l/s | room 20, shorts, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 120,
+    "bites": null
+   },
+   "longer_touch": {
+    "kg": 120,
+    "bites": null
+   },
+   "no_touch_rule": {
+    "kg": 120,
+    "bites": null
+   },
+   "at": {
+    "60": {
+     "knee_winding": 43,
+     "knee_housing": 38,
+     "ankle_winding": 47,
+     "ankle_housing": 38,
+     "frame": 36,
+     "cells": 26,
+     "stage": 28,
+     "inside_air": 31,
+     "covers": 24,
+     "calf_shell": 24,
+     "foot": 23,
+     "touched_C": 27,
+     "out_C": 30.4,
+     "field_W": 5.7,
+     "frame_W": 6.3,
+     "cans_W": 3.6,
+     "inner_face_W": 1.9
+    },
+    "80": {
+     "knee_winding": 52,
+     "knee_housing": 45,
+     "ankle_winding": 56,
+     "ankle_housing": 47,
+     "frame": 41,
+     "cells": 28,
+     "stage": 30,
+     "inside_air": 35,
+     "covers": 26,
+     "calf_shell": 25,
+     "foot": 25,
+     "touched_C": 29,
+     "out_C": 34.0,
+     "field_W": 6.9,
+     "frame_W": 9.3,
+     "cans_W": 5.3,
+     "inner_face_W": 2.9
+    },
+    "100": {
+     "knee_winding": 68,
+     "knee_housing": 55,
+     "ankle_winding": 81,
+     "ankle_housing": 63,
+     "frame": 52,
+     "cells": 34,
+     "stage": 33,
+     "inside_air": 41,
+     "covers": 29,
+     "calf_shell": 28,
+     "foot": 27,
+     "touched_C": 34,
+     "out_C": 40.4,
+     "field_W": 8.8,
+     "frame_W": 14.9,
+     "cans_W": 8.4,
+     "inner_face_W": 4.6
+    }
+   }
+  },
+  "one line, 1.3 l/s | room 20, shorts, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 107,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 107,
+    "bites": "winding"
+   },
+   "no_touch_rule": {
+    "kg": 107,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 45,
+     "knee_housing": 41,
+     "ankle_winding": 52,
+     "ankle_housing": 43,
+     "frame": 38,
+     "cells": 27,
+     "stage": 29,
+     "inside_air": 33,
+     "covers": 25,
+     "calf_shell": 25,
+     "foot": 24,
+     "touched_C": 28,
+     "out_C": 32.1,
+     "field_W": 6.2,
+     "frame_W": 7.7,
+     "cans_W": 4.4,
+     "inner_face_W": 2.4
+    },
+    "80": {
+     "knee_winding": 59,
+     "knee_housing": 51,
+     "ankle_winding": 79,
+     "ankle_housing": 61,
+     "frame": 50,
+     "cells": 34,
+     "stage": 32,
+     "inside_air": 40,
+     "covers": 28,
+     "calf_shell": 27,
+     "foot": 26,
+     "touched_C": 33,
+     "out_C": 39.0,
+     "field_W": 8.3,
+     "frame_W": 13.7,
+     "cans_W": 7.8,
+     "inner_face_W": 4.3
+    },
+    "100": {
+     "knee_winding": 77,
+     "knee_housing": 64,
+     "ankle_winding": 115,
+     "ankle_housing": 83,
+     "frame": 63,
+     "cells": 45,
+     "stage": 36,
+     "inside_air": 49,
+     "covers": 33,
+     "calf_shell": 31,
+     "foot": 29,
+     "touched_C": 39,
+     "out_C": 47.3,
+     "field_W": 10.7,
+     "frame_W": 21.3,
+     "cans_W": 11.8,
+     "inner_face_W": 6.6
+    }
+   }
+  },
+  "one line, 1.3 l/s | room 20, trousers, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 118,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 104,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 118,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 47,
+     "knee_housing": 42,
+     "ankle_winding": 51,
+     "ankle_housing": 42,
+     "frame": 39,
+     "cells": 30,
+     "stage": 33,
+     "inside_air": 35,
+     "covers": 28,
+     "calf_shell": 27,
+     "foot": 25,
+     "touched_C": 33,
+     "out_C": 35.0,
+     "field_W": 5.6,
+     "frame_W": 5.7,
+     "cans_W": 3.3,
+     "inner_face_W": 1.7
+    },
+    "80": {
+     "knee_winding": 57,
+     "knee_housing": 49,
+     "ankle_winding": 61,
+     "ankle_housing": 51,
+     "frame": 46,
+     "cells": 33,
+     "stage": 35,
+     "inside_air": 39,
+     "covers": 30,
+     "calf_shell": 29,
+     "foot": 26,
+     "touched_C": 36,
+     "out_C": 38.9,
+     "field_W": 6.9,
+     "frame_W": 8.5,
+     "cans_W": 5.1,
+     "inner_face_W": 2.7
+    },
+    "100": {
+     "knee_winding": 73,
+     "knee_housing": 60,
+     "ankle_winding": 86,
+     "ankle_housing": 68,
+     "frame": 57,
+     "cells": 40,
+     "stage": 38,
+     "inside_air": 47,
+     "covers": 35,
+     "calf_shell": 33,
+     "foot": 28,
+     "touched_C": 42,
+     "out_C": 45.8,
+     "field_W": 8.9,
+     "frame_W": 14.0,
+     "cans_W": 8.3,
+     "inner_face_W": 4.6
+    }
+   }
+  },
+  "one line, 1.3 l/s | room 20, trousers, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 99,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 86,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 99,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 49,
+     "knee_housing": 45,
+     "ankle_winding": 57,
+     "ankle_housing": 47,
+     "frame": 42,
+     "cells": 31,
+     "stage": 34,
+     "inside_air": 37,
+     "covers": 29,
+     "calf_shell": 28,
+     "foot": 25,
+     "touched_C": 34,
+     "out_C": 36.9,
+     "field_W": 6.2,
+     "frame_W": 7.0,
+     "cans_W": 4.2,
+     "inner_face_W": 2.2
+    },
+    "80": {
+     "knee_winding": 64,
+     "knee_housing": 56,
+     "ankle_winding": 85,
+     "ankle_housing": 66,
+     "frame": 54,
+     "cells": 39,
+     "stage": 37,
+     "inside_air": 45,
+     "covers": 34,
+     "calf_shell": 32,
+     "foot": 27,
+     "touched_C": 40,
+     "out_C": 44.4,
+     "field_W": 8.4,
+     "frame_W": 12.9,
+     "cans_W": 7.6,
+     "inner_face_W": 4.2
+    },
+    "100": {
+     "knee_winding": 83,
+     "knee_housing": 69,
+     "ankle_winding": 121,
+     "ankle_housing": 88,
+     "frame": 68,
+     "cells": 52,
+     "stage": 41,
+     "inside_air": 56,
+     "covers": 42,
+     "calf_shell": 38,
+     "foot": 30,
+     "touched_C": 49,
+     "out_C": 53.2,
+     "field_W": 10.8,
+     "frame_W": 20.2,
+     "cans_W": 11.8,
+     "inner_face_W": 6.6
+    }
+   }
+  },
+  "one line, 1.3 l/s | room 30, shorts, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 112,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 98,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 112,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 53,
+     "knee_housing": 49,
+     "ankle_winding": 58,
+     "ankle_housing": 48,
+     "frame": 46,
+     "cells": 36,
+     "stage": 39,
+     "inside_air": 41,
+     "covers": 34,
+     "calf_shell": 34,
+     "foot": 33,
+     "touched_C": 37,
+     "out_C": 40.5,
+     "field_W": 5.7,
+     "frame_W": 6.5,
+     "cans_W": 3.7,
+     "inner_face_W": 1.9
+    },
+    "80": {
+     "knee_winding": 63,
+     "knee_housing": 55,
+     "ankle_winding": 68,
+     "ankle_housing": 57,
+     "frame": 52,
+     "cells": 39,
+     "stage": 40,
+     "inside_air": 45,
+     "covers": 36,
+     "calf_shell": 35,
+     "foot": 35,
+     "touched_C": 40,
+     "out_C": 44.3,
+     "field_W": 7.0,
+     "frame_W": 9.7,
+     "cans_W": 5.5,
+     "inner_face_W": 3.0
+    },
+    "100": {
+     "knee_winding": 80,
+     "knee_housing": 66,
+     "ankle_winding": 94,
+     "ankle_housing": 75,
+     "frame": 63,
+     "cells": 45,
+     "stage": 43,
+     "inside_air": 52,
+     "covers": 39,
+     "calf_shell": 38,
+     "foot": 37,
+     "touched_C": 44,
+     "out_C": 51.1,
+     "field_W": 9.0,
+     "frame_W": 15.8,
+     "cans_W": 8.8,
+     "inner_face_W": 4.8
+    }
+   }
+  },
+  "one line, 1.3 l/s | room 30, shorts, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 91,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 81,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 91,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 55,
+     "knee_housing": 51,
+     "ankle_winding": 63,
+     "ankle_housing": 53,
+     "frame": 49,
+     "cells": 37,
+     "stage": 39,
+     "inside_air": 43,
+     "covers": 35,
+     "calf_shell": 35,
+     "foot": 34,
+     "touched_C": 38,
+     "out_C": 42.3,
+     "field_W": 6.3,
+     "frame_W": 8.1,
+     "cans_W": 4.5,
+     "inner_face_W": 2.4
+    },
+    "80": {
+     "knee_winding": 70,
+     "knee_housing": 62,
+     "ankle_winding": 93,
+     "ankle_housing": 73,
+     "frame": 61,
+     "cells": 44,
+     "stage": 43,
+     "inside_air": 51,
+     "covers": 39,
+     "calf_shell": 37,
+     "foot": 36,
+     "touched_C": 43,
+     "out_C": 49.7,
+     "field_W": 8.5,
+     "frame_W": 14.6,
+     "cans_W": 8.1,
+     "inner_face_W": 4.5
+    },
+    "100": {
+     "knee_winding": 89,
+     "knee_housing": 75,
+     "ankle_winding": 128,
+     "ankle_housing": 94,
+     "frame": 74,
+     "cells": 55,
+     "stage": 46,
+     "inside_air": 60,
+     "covers": 44,
+     "calf_shell": 41,
+     "foot": 39,
+     "touched_C": 49,
+     "out_C": 58.0,
+     "field_W": 10.7,
+     "frame_W": 22.4,
+     "cans_W": 12.2,
+     "inner_face_W": 6.8
+    }
+   }
+  },
+  "one line, 1.3 l/s | room 30, trousers, 1.2 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 106,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 68,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 106,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 57,
+     "knee_housing": 53,
+     "ankle_winding": 62,
+     "ankle_housing": 52,
+     "frame": 50,
+     "cells": 40,
+     "stage": 43,
+     "inside_air": 45,
+     "covers": 38,
+     "calf_shell": 37,
+     "foot": 35,
+     "touched_C": 43,
+     "out_C": 45.2,
+     "field_W": 5.6,
+     "frame_W": 5.8,
+     "cans_W": 3.4,
+     "inner_face_W": 1.7
+    },
+    "80": {
+     "knee_winding": 68,
+     "knee_housing": 59,
+     "ankle_winding": 72,
+     "ankle_housing": 62,
+     "frame": 56,
+     "cells": 43,
+     "stage": 45,
+     "inside_air": 50,
+     "covers": 40,
+     "calf_shell": 39,
+     "foot": 36,
+     "touched_C": 46,
+     "out_C": 49.2,
+     "field_W": 6.9,
+     "frame_W": 8.9,
+     "cans_W": 5.2,
+     "inner_face_W": 2.8
+    },
+    "100": {
+     "knee_winding": 85,
+     "knee_housing": 71,
+     "ankle_winding": 100,
+     "ankle_housing": 80,
+     "frame": 68,
+     "cells": 51,
+     "stage": 48,
+     "inside_air": 58,
+     "covers": 45,
+     "calf_shell": 43,
+     "foot": 38,
+     "touched_C": 53,
+     "out_C": 56.7,
+     "field_W": 9.0,
+     "frame_W": 14.8,
+     "cans_W": 8.7,
+     "inner_face_W": 4.8
+    }
+   }
+  },
+  "one line, 1.3 l/s | room 30, trousers, 1.51 Nm/kg": {
+   "a_minutes_touch": {
+    "kg": 86,
+    "bites": "winding"
+   },
+   "longer_touch": {
+    "kg": 57,
+    "bites": "guard"
+   },
+   "no_touch_rule": {
+    "kg": 86,
+    "bites": "winding"
+   },
+   "at": {
+    "60": {
+     "knee_winding": 60,
+     "knee_housing": 55,
+     "ankle_winding": 68,
+     "ankle_housing": 58,
+     "frame": 53,
+     "cells": 41,
+     "stage": 44,
+     "inside_air": 47,
+     "covers": 39,
+     "calf_shell": 38,
+     "foot": 35,
+     "touched_C": 44,
+     "out_C": 47.1,
+     "field_W": 6.2,
+     "frame_W": 7.3,
+     "cans_W": 4.2,
+     "inner_face_W": 2.3
+    },
+    "80": {
+     "knee_winding": 75,
+     "knee_housing": 67,
+     "ankle_winding": 98,
+     "ankle_housing": 78,
+     "frame": 65,
+     "cells": 50,
+     "stage": 48,
+     "inside_air": 56,
+     "covers": 45,
+     "calf_shell": 43,
+     "foot": 38,
+     "touched_C": 51,
+     "out_C": 55.1,
+     "field_W": 8.5,
+     "frame_W": 13.6,
+     "cans_W": 8.0,
+     "inner_face_W": 4.4
+    },
+    "100": {
+     "knee_winding": 95,
+     "knee_housing": 80,
+     "ankle_winding": 134,
+     "ankle_housing": 100,
+     "frame": 79,
+     "cells": 63,
+     "stage": 51,
+     "inside_air": 66,
+     "covers": 52,
+     "calf_shell": 48,
+     "foot": 40,
+     "touched_C": 60,
+     "out_C": 64.1,
+     "field_W": 10.9,
+     "frame_W": 21.0,
+     "cans_W": 12.1,
+     "inner_face_W": 6.8
+    }
+   }
+  }
+ },
+ "evening_stairs": {
+  "blower dead | 100 kg, room 20, trousers, hour at 1.2 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 74,
+    "ankle": 74
+   },
+   "frame_C": 61,
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 74,
+    "winding_C": 67,
+    "share": 0.02,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 1.0,
+    "asked": 121.6,
+    "most_short_Nm": 120.6,
+    "bites": "board",
+    "board_C": 74,
+    "winding_C": 67,
+    "share": 0.04,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 0.6,
+    "asked": 121.6,
+    "most_short_Nm": 121.1,
+    "bites": "board",
+    "board_C": 74,
+    "winding_C": 66,
+    "share": 0.03,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 0.4,
+    "asked": 121.6,
+    "most_short_Nm": 121.2,
+    "bites": "board",
+    "board_C": 74,
+    "winding_C": 66,
+    "share": 0.03,
+    "ankle_Nm": 34.8,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "blower dead | 100 kg, room 20, trousers, hour at 1.51 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 74,
+    "ankle": 75
+   },
+   "frame_C": 62,
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 74,
+    "winding_C": 67,
+    "share": 0.02,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 0.7,
+    "asked": 121.6,
+    "most_short_Nm": 120.9,
+    "bites": "board",
+    "board_C": 74,
+    "winding_C": 68,
+    "share": 0.03,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 0.8,
+    "asked": 121.6,
+    "most_short_Nm": 120.9,
+    "bites": "board",
+    "board_C": 74,
+    "winding_C": 67,
+    "share": 0.03,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 0.4,
+    "asked": 121.6,
+    "most_short_Nm": 121.2,
+    "bites": "board",
+    "board_C": 74,
+    "winding_C": 66,
+    "share": 0.03,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "blower dead | 100 kg, room 30, trousers, hour at 1.2 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 77,
+    "ankle": 76
+   },
+   "frame_C": 65,
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 76,
+    "winding_C": 70,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 75,
+    "winding_C": 70,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 75,
+    "winding_C": 69,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 75,
+    "winding_C": 68,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "blower dead | 100 kg, room 30, trousers, hour at 1.51 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 77,
+    "ankle": 77
+   },
+   "frame_C": 66,
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 77,
+    "winding_C": 71,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 76,
+    "winding_C": 71,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 76,
+    "winding_C": 70,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 75,
+    "winding_C": 69,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "blower dead | 80 kg, room 20, trousers, hour at 1.2 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 74,
+    "ankle": 74
+   },
+   "frame_C": 59,
+   "0.25 min": {
+    "knee_Nm": 3.6,
+    "asked": 97.3,
+    "most_short_Nm": 93.7,
+    "bites": "board",
+    "board_C": 74,
+    "winding_C": 65,
+    "share": 0.05,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 74,
+    "winding_C": 65,
+    "share": 0.03,
+    "ankle_Nm": 34.6,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 0.7,
+    "asked": 97.3,
+    "most_short_Nm": 96.6,
+    "bites": "board",
+    "board_C": 74,
+    "winding_C": 65,
+    "share": 0.03,
+    "ankle_Nm": 34.7,
+    "ankle_asked": 94.3
+   },
+   "10 min": {
+    "knee_Nm": 0.9,
+    "asked": 97.3,
+    "most_short_Nm": 96.4,
+    "bites": "board",
+    "board_C": 74,
+    "winding_C": 64,
+    "share": 0.03,
+    "ankle_Nm": 34.8,
+    "ankle_asked": 94.3
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8
+   }
+  },
+  "blower dead | 80 kg, room 20, trousers, hour at 1.51 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 74,
+    "ankle": 74
+   },
+   "frame_C": 61,
+   "0.25 min": {
+    "knee_Nm": 1.5,
+    "asked": 97.3,
+    "most_short_Nm": 95.8,
+    "bites": "board",
+    "board_C": 74,
+    "winding_C": 66,
+    "share": 0.04,
+    "ankle_Nm": 36.4,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 0.3,
+    "asked": 97.3,
+    "most_short_Nm": 97.0,
+    "bites": "board",
+    "board_C": 74,
+    "winding_C": 66,
+    "share": 0.03,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 1.4,
+    "asked": 97.3,
+    "most_short_Nm": 95.9,
+    "bites": "board",
+    "board_C": 74,
+    "winding_C": 66,
+    "share": 0.04,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "10 min": {
+    "knee_Nm": 0.4,
+    "asked": 97.3,
+    "most_short_Nm": 96.9,
+    "bites": "board",
+    "board_C": 74,
+    "winding_C": 65,
+    "share": 0.03,
+    "ankle_Nm": 34.6,
+    "ankle_asked": 94.3
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8
+   }
+  },
+  "blower dead | 80 kg, room 30, trousers, hour at 1.2 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 76,
+    "ankle": 75
+   },
+   "frame_C": 62,
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 75,
+    "winding_C": 67,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 74,
+    "winding_C": 68,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 74,
+    "winding_C": 67,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "10 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 74,
+    "winding_C": 66,
+    "share": 0.02,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8
+   }
+  },
+  "blower dead | 80 kg, room 30, trousers, hour at 1.51 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 76,
+    "ankle": 76
+   },
+   "frame_C": 64,
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 76,
+    "winding_C": 69,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 75,
+    "winding_C": 69,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 75,
+    "winding_C": 69,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "10 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 74,
+    "winding_C": 68,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8
+   }
+  },
+  "no blower, no guard | 100 kg, room 20, trousers, hour at 1.2 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 87,
+    "ankle": 87
+   },
+   "frame_C": 54,
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 86,
+    "winding_C": 59,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 86,
+    "winding_C": 59,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 86,
+    "winding_C": 58,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 87,
+    "winding_C": 57,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "no blower, no guard | 100 kg, room 20, trousers, hour at 1.51 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 88,
+    "ankle": 88
+   },
+   "frame_C": 55,
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 88,
+    "winding_C": 60,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 87,
+    "winding_C": 60,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 87,
+    "winding_C": 60,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 88,
+    "winding_C": 58,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "no blower, no guard | 100 kg, room 30, trousers, hour at 1.2 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 92,
+    "ankle": 91
+   },
+   "frame_C": 60,
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 91,
+    "winding_C": 65,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 91,
+    "winding_C": 65,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 91,
+    "winding_C": 65,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 92,
+    "winding_C": 64,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "no blower, no guard | 100 kg, room 30, trousers, hour at 1.51 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 93,
+    "ankle": 92
+   },
+   "frame_C": 61,
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 92,
+    "winding_C": 66,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 92,
+    "winding_C": 66,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 92,
+    "winding_C": 66,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 0.0,
+    "asked": 121.6,
+    "most_short_Nm": 121.6,
+    "bites": "board",
+    "board_C": 93,
+    "winding_C": 65,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "no blower, no guard | 80 kg, room 20, trousers, hour at 1.2 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 85,
+    "ankle": 85
+   },
+   "frame_C": 52,
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 84,
+    "winding_C": 57,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 84,
+    "winding_C": 57,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 84,
+    "winding_C": 57,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "10 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 85,
+    "winding_C": 56,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8
+   }
+  },
+  "no blower, no guard | 80 kg, room 20, trousers, hour at 1.51 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 86,
+    "ankle": 86
+   },
+   "frame_C": 53,
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 86,
+    "winding_C": 58,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 85,
+    "winding_C": 58,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 86,
+    "winding_C": 58,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "10 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 86,
+    "winding_C": 57,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8
+   }
+  },
+  "no blower, no guard | 80 kg, room 30, trousers, hour at 1.2 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 90,
+    "ankle": 90
+   },
+   "frame_C": 58,
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 89,
+    "winding_C": 63,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 89,
+    "winding_C": 63,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 89,
+    "winding_C": 63,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "10 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 90,
+    "winding_C": 63,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8
+   }
+  },
+  "no blower, no guard | 80 kg, room 30, trousers, hour at 1.51 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 91,
+    "ankle": 91
+   },
+   "frame_C": 59,
+   "0.25 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 90,
+    "winding_C": 64,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 90,
+    "winding_C": 65,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 90,
+    "winding_C": 64,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "10 min": {
+    "knee_Nm": 0.0,
+    "asked": 97.3,
+    "most_short_Nm": 97.3,
+    "bites": "board",
+    "board_C": 91,
+    "winding_C": 64,
+    "share": 0.0,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8
+   }
+  },
+  "one line, 1.0 l/s | 100 kg, room 20, trousers, hour at 1.2 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 53,
+    "ankle": 51
+   },
+   "frame_C": 76,
+   "0.25 min": {
+    "knee_Nm": 90.0,
+    "asked": 121.6,
+    "most_short_Nm": 33.7,
+    "bites": "battery sag",
+    "board_C": 58,
+    "winding_C": 102,
+    "share": 1.0,
+    "ankle_Nm": 72.3,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 72.2,
+    "asked": 121.6,
+    "most_short_Nm": 49.4,
+    "bites": "copper",
+    "board_C": 61,
+    "winding_C": 114,
+    "share": 0.62,
+    "ankle_Nm": 67.2,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 64.7,
+    "asked": 121.6,
+    "most_short_Nm": 56.9,
+    "bites": "copper",
+    "board_C": 60,
+    "winding_C": 114,
+    "share": 0.55,
+    "ankle_Nm": 38.6,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 58.8,
+    "asked": 121.6,
+    "most_short_Nm": 62.9,
+    "bites": "copper",
+    "board_C": 57,
+    "winding_C": 115,
+    "share": 0.5,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "one line, 1.0 l/s | 100 kg, room 20, trousers, hour at 1.51 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 54,
+    "ankle": 52
+   },
+   "frame_C": 77,
+   "0.25 min": {
+    "knee_Nm": 89.9,
+    "asked": 121.6,
+    "most_short_Nm": 33.8,
+    "bites": "battery sag",
+    "board_C": 58,
+    "winding_C": 103,
+    "share": 1.0,
+    "ankle_Nm": 66.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 70.8,
+    "asked": 121.6,
+    "most_short_Nm": 50.8,
+    "bites": "copper",
+    "board_C": 61,
+    "winding_C": 114,
+    "share": 0.61,
+    "ankle_Nm": 61.9,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 64.2,
+    "asked": 121.6,
+    "most_short_Nm": 57.4,
+    "bites": "copper",
+    "board_C": 60,
+    "winding_C": 114,
+    "share": 0.55,
+    "ankle_Nm": 36.4,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 58.7,
+    "asked": 121.6,
+    "most_short_Nm": 62.9,
+    "bites": "copper",
+    "board_C": 57,
+    "winding_C": 115,
+    "share": 0.5,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "one line, 1.0 l/s | 100 kg, room 30, trousers, hour at 1.2 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 61,
+    "ankle": 56
+   },
+   "frame_C": 76,
+   "0.25 min": {
+    "knee_Nm": 89.8,
+    "asked": 121.6,
+    "most_short_Nm": 33.9,
+    "bites": "battery sag",
+    "board_C": 65,
+    "winding_C": 103,
+    "share": 1.0,
+    "ankle_Nm": 47.8,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 69.9,
+    "asked": 121.6,
+    "most_short_Nm": 51.7,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 114,
+    "share": 0.6,
+    "ankle_Nm": 39.7,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 64.0,
+    "asked": 121.6,
+    "most_short_Nm": 57.6,
+    "bites": "copper",
+    "board_C": 67,
+    "winding_C": 114,
+    "share": 0.55,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 56.3,
+    "asked": 121.6,
+    "most_short_Nm": 65.3,
+    "bites": "copper",
+    "board_C": 66,
+    "winding_C": 115,
+    "share": 0.48,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "one line, 1.0 l/s | 100 kg, room 30, trousers, hour at 1.51 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 61,
+    "ankle": 57
+   },
+   "frame_C": 77,
+   "0.25 min": {
+    "knee_Nm": 89.8,
+    "asked": 121.6,
+    "most_short_Nm": 33.9,
+    "bites": "battery sag",
+    "board_C": 66,
+    "winding_C": 103,
+    "share": 1.0,
+    "ankle_Nm": 45.7,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 69.6,
+    "asked": 121.6,
+    "most_short_Nm": 52.0,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 114,
+    "share": 0.6,
+    "ankle_Nm": 37.8,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 63.9,
+    "asked": 121.6,
+    "most_short_Nm": 57.8,
+    "bites": "copper",
+    "board_C": 67,
+    "winding_C": 114,
+    "share": 0.55,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 56.2,
+    "asked": 121.6,
+    "most_short_Nm": 65.5,
+    "bites": "copper",
+    "board_C": 66,
+    "winding_C": 115,
+    "share": 0.48,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "one line, 1.0 l/s | 80 kg, room 20, trousers, hour at 1.2 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 50,
+    "ankle": 51
+   },
+   "frame_C": 67,
+   "0.25 min": {
+    "knee_Nm": 92.6,
+    "asked": 97.3,
+    "most_short_Nm": 7.0,
+    "bites": "battery sag",
+    "board_C": 53,
+    "winding_C": 85,
+    "share": 1.0,
+    "ankle_Nm": 94.3,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 90.8,
+    "asked": 97.3,
+    "most_short_Nm": 8.7,
+    "bites": "battery sag",
+    "board_C": 58,
+    "winding_C": 96,
+    "share": 1.0,
+    "ankle_Nm": 94.3,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 89.0,
+    "asked": 97.3,
+    "most_short_Nm": 10.5,
+    "bites": "copper",
+    "board_C": 61,
+    "winding_C": 109,
+    "share": 0.86,
+    "ankle_Nm": 88.7,
+    "ankle_asked": 94.3
+   },
+   "10 min": {
+    "knee_Nm": 67.7,
+    "asked": 97.3,
+    "most_short_Nm": 29.6,
+    "bites": "copper",
+    "board_C": 57,
+    "winding_C": 113,
+    "share": 0.58,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8
+   }
+  },
+  "one line, 1.0 l/s | 80 kg, room 20, trousers, hour at 1.51 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 51,
+    "ankle": 52
+   },
+   "frame_C": 75,
+   "0.25 min": {
+    "knee_Nm": 91.3,
+    "asked": 97.3,
+    "most_short_Nm": 8.2,
+    "bites": "battery sag",
+    "board_C": 55,
+    "winding_C": 93,
+    "share": 1.0,
+    "ankle_Nm": 82.8,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 89.5,
+    "asked": 97.3,
+    "most_short_Nm": 9.9,
+    "bites": "battery sag",
+    "board_C": 59,
+    "winding_C": 105,
+    "share": 1.0,
+    "ankle_Nm": 78.3,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 76.3,
+    "asked": 97.3,
+    "most_short_Nm": 21.0,
+    "bites": "copper",
+    "board_C": 59,
+    "winding_C": 112,
+    "share": 0.66,
+    "ankle_Nm": 46.6,
+    "ankle_asked": 94.3
+   },
+   "10 min": {
+    "knee_Nm": 67.5,
+    "asked": 97.3,
+    "most_short_Nm": 29.8,
+    "bites": "copper",
+    "board_C": 56,
+    "winding_C": 113,
+    "share": 0.58,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8
+   }
+  },
+  "one line, 1.0 l/s | 80 kg, room 30, trousers, hour at 1.2 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 59,
+    "ankle": 58
+   },
+   "frame_C": 75,
+   "0.25 min": {
+    "knee_Nm": 91.2,
+    "asked": 97.3,
+    "most_short_Nm": 8.3,
+    "bites": "battery sag",
+    "board_C": 63,
+    "winding_C": 94,
+    "share": 1.0,
+    "ankle_Nm": 69.1,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 89.4,
+    "asked": 97.3,
+    "most_short_Nm": 10.0,
+    "bites": "copper",
+    "board_C": 66,
+    "winding_C": 106,
+    "share": 0.99,
+    "ankle_Nm": 61.6,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 75.8,
+    "asked": 97.3,
+    "most_short_Nm": 21.5,
+    "bites": "copper",
+    "board_C": 67,
+    "winding_C": 112,
+    "share": 0.66,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "10 min": {
+    "knee_Nm": 65.2,
+    "asked": 97.3,
+    "most_short_Nm": 32.1,
+    "bites": "copper",
+    "board_C": 65,
+    "winding_C": 114,
+    "share": 0.56,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8
+   }
+  },
+  "one line, 1.0 l/s | 80 kg, room 30, trousers, hour at 1.51 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 59,
+    "ankle": 58
+   },
+   "frame_C": 75,
+   "0.25 min": {
+    "knee_Nm": 91.1,
+    "asked": 97.3,
+    "most_short_Nm": 8.4,
+    "bites": "battery sag",
+    "board_C": 63,
+    "winding_C": 94,
+    "share": 1.0,
+    "ankle_Nm": 63.5,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 89.4,
+    "asked": 97.3,
+    "most_short_Nm": 10.1,
+    "bites": "copper",
+    "board_C": 67,
+    "winding_C": 106,
+    "share": 0.98,
+    "ankle_Nm": 56.4,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 75.3,
+    "asked": 97.3,
+    "most_short_Nm": 22.0,
+    "bites": "copper",
+    "board_C": 66,
+    "winding_C": 112,
+    "share": 0.65,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "10 min": {
+    "knee_Nm": 65.0,
+    "asked": 97.3,
+    "most_short_Nm": 32.3,
+    "bites": "copper",
+    "board_C": 65,
+    "winding_C": 114,
+    "share": 0.56,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8
+   }
+  },
+  "one line, 1.3 l/s | 100 kg, room 20, trousers, hour at 1.2 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 52,
+    "ankle": 51
+   },
+   "frame_C": 76,
+   "0.25 min": {
+    "knee_Nm": 90.1,
+    "asked": 121.6,
+    "most_short_Nm": 33.6,
+    "bites": "battery sag",
+    "board_C": 56,
+    "winding_C": 101,
+    "share": 1.0,
+    "ankle_Nm": 77.8,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 74.0,
+    "asked": 121.6,
+    "most_short_Nm": 47.6,
+    "bites": "copper",
+    "board_C": 60,
+    "winding_C": 114,
+    "share": 0.64,
+    "ankle_Nm": 72.7,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 65.5,
+    "asked": 121.6,
+    "most_short_Nm": 56.1,
+    "bites": "copper",
+    "board_C": 59,
+    "winding_C": 114,
+    "share": 0.56,
+    "ankle_Nm": 42.7,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 60.0,
+    "asked": 121.6,
+    "most_short_Nm": 61.6,
+    "bites": "copper",
+    "board_C": 56,
+    "winding_C": 115,
+    "share": 0.51,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "one line, 1.3 l/s | 100 kg, room 20, trousers, hour at 1.51 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 52,
+    "ankle": 51
+   },
+   "frame_C": 76,
+   "0.25 min": {
+    "knee_Nm": 90.0,
+    "asked": 121.6,
+    "most_short_Nm": 33.7,
+    "bites": "battery sag",
+    "board_C": 57,
+    "winding_C": 102,
+    "share": 1.0,
+    "ankle_Nm": 71.5,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 72.4,
+    "asked": 121.6,
+    "most_short_Nm": 49.2,
+    "bites": "copper",
+    "board_C": 60,
+    "winding_C": 114,
+    "share": 0.63,
+    "ankle_Nm": 66.9,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 65.0,
+    "asked": 121.6,
+    "most_short_Nm": 56.6,
+    "bites": "copper",
+    "board_C": 59,
+    "winding_C": 114,
+    "share": 0.56,
+    "ankle_Nm": 40.6,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 60.0,
+    "asked": 121.6,
+    "most_short_Nm": 61.6,
+    "bites": "copper",
+    "board_C": 56,
+    "winding_C": 115,
+    "share": 0.51,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "one line, 1.3 l/s | 100 kg, room 30, trousers, hour at 1.2 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 61,
+    "ankle": 57
+   },
+   "frame_C": 77,
+   "0.25 min": {
+    "knee_Nm": 89.7,
+    "asked": 121.6,
+    "most_short_Nm": 34.0,
+    "bites": "battery sag",
+    "board_C": 65,
+    "winding_C": 104,
+    "share": 1.0,
+    "ankle_Nm": 57.8,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 68.6,
+    "asked": 121.6,
+    "most_short_Nm": 53.0,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 114,
+    "share": 0.59,
+    "ankle_Nm": 54.0,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 63.0,
+    "asked": 121.6,
+    "most_short_Nm": 58.6,
+    "bites": "copper",
+    "board_C": 66,
+    "winding_C": 114,
+    "share": 0.54,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 56.5,
+    "asked": 121.6,
+    "most_short_Nm": 65.1,
+    "bites": "copper",
+    "board_C": 64,
+    "winding_C": 115,
+    "share": 0.48,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "one line, 1.3 l/s | 100 kg, room 30, trousers, hour at 1.51 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 61,
+    "ankle": 57
+   },
+   "frame_C": 77,
+   "0.25 min": {
+    "knee_Nm": 89.7,
+    "asked": 121.6,
+    "most_short_Nm": 34.0,
+    "bites": "battery sag",
+    "board_C": 65,
+    "winding_C": 104,
+    "share": 1.0,
+    "ankle_Nm": 54.6,
+    "ankle_asked": 117.9
+   },
+   "1 min": {
+    "knee_Nm": 68.1,
+    "asked": 121.6,
+    "most_short_Nm": 53.5,
+    "bites": "copper",
+    "board_C": 68,
+    "winding_C": 114,
+    "share": 0.58,
+    "ankle_Nm": 51.0,
+    "ankle_asked": 117.9
+   },
+   "3 min": {
+    "knee_Nm": 62.8,
+    "asked": 121.6,
+    "most_short_Nm": 58.8,
+    "bites": "copper",
+    "board_C": 66,
+    "winding_C": 114,
+    "share": 0.54,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "10 min": {
+    "knee_Nm": 56.4,
+    "asked": 121.6,
+    "most_short_Nm": 65.2,
+    "bites": "copper",
+    "board_C": 64,
+    "winding_C": 115,
+    "share": 0.48,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 117.9
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8,
+    "100 kg copper": 14.0
+   }
+  },
+  "one line, 1.3 l/s | 80 kg, room 20, trousers, hour at 1.2 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 48,
+    "ankle": 49
+   },
+   "frame_C": 65,
+   "0.25 min": {
+    "knee_Nm": 92.9,
+    "asked": 97.3,
+    "most_short_Nm": 6.6,
+    "bites": "battery sag",
+    "board_C": 52,
+    "winding_C": 82,
+    "share": 1.0,
+    "ankle_Nm": 94.3,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 91.2,
+    "asked": 97.3,
+    "most_short_Nm": 8.3,
+    "bites": "battery sag",
+    "board_C": 56,
+    "winding_C": 94,
+    "share": 1.0,
+    "ankle_Nm": 94.3,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 89.4,
+    "asked": 97.3,
+    "most_short_Nm": 10.1,
+    "bites": "copper",
+    "board_C": 59,
+    "winding_C": 106,
+    "share": 0.98,
+    "ankle_Nm": 91.5,
+    "ankle_asked": 94.3
+   },
+   "10 min": {
+    "knee_Nm": 69.1,
+    "asked": 97.3,
+    "most_short_Nm": 28.2,
+    "bites": "copper",
+    "board_C": 56,
+    "winding_C": 113,
+    "share": 0.59,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8
+   }
+  },
+  "one line, 1.3 l/s | 80 kg, room 20, trousers, hour at 1.51 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 50,
+    "ankle": 52
+   },
+   "frame_C": 74,
+   "0.25 min": {
+    "knee_Nm": 91.4,
+    "asked": 97.3,
+    "most_short_Nm": 8.1,
+    "bites": "battery sag",
+    "board_C": 53,
+    "winding_C": 93,
+    "share": 1.0,
+    "ankle_Nm": 87.2,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 89.6,
+    "asked": 97.3,
+    "most_short_Nm": 9.8,
+    "bites": "battery sag",
+    "board_C": 57,
+    "winding_C": 104,
+    "share": 1.0,
+    "ankle_Nm": 82.7,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 77.3,
+    "asked": 97.3,
+    "most_short_Nm": 20.0,
+    "bites": "copper",
+    "board_C": 58,
+    "winding_C": 112,
+    "share": 0.67,
+    "ankle_Nm": 50.6,
+    "ankle_asked": 94.3
+   },
+   "10 min": {
+    "knee_Nm": 68.8,
+    "asked": 97.3,
+    "most_short_Nm": 28.5,
+    "bites": "copper",
+    "board_C": 55,
+    "winding_C": 113,
+    "share": 0.59,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8
+   }
+  },
+  "one line, 1.3 l/s | 80 kg, room 30, trousers, hour at 1.2 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 58,
+    "ankle": 58
+   },
+   "frame_C": 75,
+   "0.25 min": {
+    "knee_Nm": 91.2,
+    "asked": 97.3,
+    "most_short_Nm": 8.3,
+    "bites": "battery sag",
+    "board_C": 62,
+    "winding_C": 94,
+    "share": 1.0,
+    "ankle_Nm": 78.3,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 89.4,
+    "asked": 97.3,
+    "most_short_Nm": 10.1,
+    "bites": "copper",
+    "board_C": 66,
+    "winding_C": 106,
+    "share": 0.99,
+    "ankle_Nm": 73.0,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 74.6,
+    "asked": 97.3,
+    "most_short_Nm": 22.7,
+    "bites": "copper",
+    "board_C": 66,
+    "winding_C": 112,
+    "share": 0.65,
+    "ankle_Nm": 36.9,
+    "ankle_asked": 94.3
+   },
+   "10 min": {
+    "knee_Nm": 65.0,
+    "asked": 97.3,
+    "most_short_Nm": 32.3,
+    "bites": "copper",
+    "board_C": 64,
+    "winding_C": 114,
+    "share": 0.56,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8
+   }
+  },
+  "one line, 1.3 l/s | 80 kg, room 30, trousers, hour at 1.51 Nm/kg": {
+   "boards_at_the_foot_C": {
+    "knee": 58,
+    "ankle": 58
+   },
+   "frame_C": 76,
+   "0.25 min": {
+    "knee_Nm": 91.0,
+    "asked": 97.3,
+    "most_short_Nm": 8.5,
+    "bites": "battery sag",
+    "board_C": 62,
+    "winding_C": 95,
+    "share": 1.0,
+    "ankle_Nm": 71.8,
+    "ankle_asked": 94.3
+   },
+   "1 min": {
+    "knee_Nm": 89.3,
+    "asked": 97.3,
+    "most_short_Nm": 10.2,
+    "bites": "copper",
+    "board_C": 66,
+    "winding_C": 107,
+    "share": 0.96,
+    "ankle_Nm": 67.9,
+    "ankle_asked": 94.3
+   },
+   "3 min": {
+    "knee_Nm": 74.0,
+    "asked": 97.3,
+    "most_short_Nm": 23.3,
+    "bites": "copper",
+    "board_C": 66,
+    "winding_C": 112,
+    "share": 0.64,
+    "ankle_Nm": 35.1,
+    "ankle_asked": 94.3
+   },
+   "10 min": {
+    "knee_Nm": 64.8,
+    "asked": 97.3,
+    "most_short_Nm": 32.5,
+    "bites": "copper",
+    "board_C": 64,
+    "winding_C": 114,
+    "share": 0.55,
+    "ankle_Nm": 34.5,
+    "ankle_asked": 94.3
+   },
+   "knee_on_the_flat_W": {
+    "80 kg copper": 8.8,
+    "80 kg all": 22.8
+   }
+  }
+ },
+ "band": {
+  "one line, 1.0 l/s | room 20, trousers, 1.2 Nm/kg": {
+   "kg_5": 83,
+   "kg_25": 89,
+   "kg_50": 90,
+   "kg_75": 91,
+   "kg_95": 93,
+   "kg_5_sure_between": [
+    81,
+    85
+   ],
+   "carries_80_kg": 1.0,
+   "bites": {
+    "guard": 0.13,
+    "winding": 0.87
+   },
+   "what_moves_it": {
+    "needle": -0.48,
+    "drag_speed": -0.35,
+    "film_x": 0.29,
+    "drag_still": -0.29,
+    "winding_to_can": -0.27,
+    "fan_x": 0.24
+   }
+  },
+  "one line, 1.0 l/s | room 20, trousers, 1.51 Nm/kg": {
+   "kg_5": 70,
+   "kg_25": 71,
+   "kg_50": 72,
+   "kg_75": 73,
+   "kg_95": 75,
+   "kg_5_sure_between": [
+    68,
+    70
+   ],
+   "carries_80_kg": 0.01,
+   "bites": {
+    "guard": 0.01,
+    "winding": 0.99
+   },
+   "what_moves_it": {
+    "needle": -0.42,
+    "winding_to_can": -0.42,
+    "drag_speed": -0.35,
+    "film_x": 0.33,
+    "drag_still": -0.27,
+    "inlet_x": -0.22
+   }
+  },
+  "one line, 1.0 l/s | room 30, trousers, 1.2 Nm/kg": {
+   "kg_5": 69,
+   "kg_25": 75,
+   "kg_50": 78,
+   "kg_75": 81,
+   "kg_95": 83,
+   "kg_5_sure_between": [
+    66,
+    70
+   ],
+   "carries_80_kg": 0.39,
+   "bites": {
+    "guard": 0.93,
+    "winding": 0.07
+   },
+   "what_moves_it": {
+    "drag_speed": -0.5,
+    "needle": -0.44,
+    "duct_x": -0.42,
+    "drag_still": -0.35,
+    "cloth": -0.26,
+    "can_to_frame": -0.2
+   }
+  },
+  "one line, 1.0 l/s | room 30, trousers, 1.51 Nm/kg": {
+   "kg_5": 58,
+   "kg_25": 63,
+   "kg_50": 65,
+   "kg_75": 67,
+   "kg_95": 70,
+   "kg_5_sure_between": [
+    55,
+    59
+   ],
+   "carries_80_kg": 0.0,
+   "bites": {
+    "guard": 0.89,
+    "shells": 0.01,
+    "winding": 0.11
+   },
+   "what_moves_it": {
+    "drag_speed": -0.49,
+    "needle": -0.46,
+    "duct_x": -0.4,
+    "drag_still": -0.37,
+    "cloth": -0.27,
+    "emissivity": -0.23
+   }
+  },
+  "one line, 1.0 l/s, speed rubbing drawn flat in the factor | room 30, trousers, 1.2 Nm/kg": {
+   "kg_5": 67,
+   "kg_25": 74,
+   "kg_50": 76,
+   "kg_75": 80,
+   "kg_95": 82,
+   "kg_5_sure_between": [
+    64,
+    70
+   ],
+   "carries_80_kg": 0.32,
+   "bites": {
+    "guard": 0.94,
+    "winding": 0.06
+   },
+   "what_moves_it": {
+    "drag_speed": -0.53,
+    "needle": -0.43,
+    "duct_x": -0.39,
+    "drag_still": -0.36,
+    "cloth": -0.26,
+    "can_to_frame": -0.21
+   }
+  },
+  "one line, 1.0 l/s, speed rubbing drawn flat in the factor | room 30, trousers, 1.51 Nm/kg": {
+   "kg_5": 56,
+   "kg_25": 62,
+   "kg_50": 64,
+   "kg_75": 66,
+   "kg_95": 69,
+   "kg_5_sure_between": [
+    54,
+    59
+   ],
+   "carries_80_kg": 0.0,
+   "bites": {
+    "guard": 0.9,
+    "shells": 0.01,
+    "winding": 0.09
+   },
+   "what_moves_it": {
+    "drag_speed": -0.54,
+    "needle": -0.44,
+    "duct_x": -0.4,
+    "drag_still": -0.36,
+    "cloth": -0.27,
+    "emissivity": -0.22
+   }
+  }
+ }
+}

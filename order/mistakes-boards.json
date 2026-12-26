@@ -1,0 +1,200 @@
+{
+ "about": "What a wrong step at pack or boards does to the wearer. Nothing here was tried on a leg. Where a program acts, read: what it is meant to do (analysis/leg2/states.json); no program is written.",
+ "mistakes": [
+  {
+   "id": "cell_sensor_off",
+   "mistake": "The second temperature bead was not glued into the valley behind the lower middle cell; it hangs free in the pack's air",
+   "part": "battery/ntc_bead",
+   "nothing": false,
+   "changes": [
+    {
+     "parameter": "cell_sensor_reads_low_K",
+     "right": 0,
+     "wrong": 8
+    }
+   ],
+   "what_happens": "It reads the pack's air, a few kelvin under the cell. 80 kg at an easy walk: nothing, the cell stays at 53 C. 100 kg on stairs without end: the cell passes 60 C after about 9 minutes and nobody warns; at 11 minutes it is at 70. The cells age fast and the maker's limit is broken. Seen at the end test: with a warm finger on the case's foot the second reading must rise before the first.",
+   "from": "minutes from the sums' owner; 8 K low assumed"
+  },
+  {
+   "id": "latch_open",
+   "mistake": "Our own mistake, found on 24 December by rehearsing the hand and not by any check of overlap or order: the pack's hooks stood only 0.2 mm behind their keepers, and their springs turned them away from it",
+   "part": "battery/latch_left",
+   "nothing": false,
+   "changes": [
+    {
+     "parameter": "tooth_behind_keeper_mm",
+     "right": 1.1,
+     "wrong": 0.2
+    }
+   ],
+   "what_happens": "Nothing held the pack but the friction of its contacts and the cover. On stairs it could slide 0.3 mm, with the cover open it fell out: the supply goes, the brake closes in mid stride. Drawn anew: teeth 1.1 mm deep, pushed in by their springs, leaning on the rail's end.",
+   "from": "measured on the solids"
+  },
+  {
+   "id": "latch_not_home",
+   "mistake": "One latch of the pack is not home when the cover is shut",
+   "part": "battery/latch_left",
+   "nothing": false,
+   "changes": [],
+   "what_happens": "WISHED, not drawn yet: a rib inside the battery cover stands where an arm that is not home would be, so the cover does not close. Today it closes over it, and only the orange mark told him.",
+   "from": "agreed in words with the lead, to settle with the covers' owner"
+  },
+  {
+   "id": "lead_count_not_reset",
+   "mistake": "The moving motor leads were changed, but the count of their bends was not set back",
+   "part": "loom/knee_phase_1",
+   "nothing": false,
+   "changes": [
+    {
+     "parameter": "lead_bends_counted",
+     "right": "0",
+     "wrong": "old count"
+    }
+   ],
+   "what_happens": "The leg goes on asking for new leads, with orange light and buzz at each switch-on. No harm, but a light that is always on teaches the wearer not to look, and then the next warning is missed. Found at the end of the change: the workshop switches off and on, and the light must be green.",
+   "from": "assumed"
+  },
+  {
+   "id": "lead_count_reset_only",
+   "mistake": "The count of the bends was set back, but the old leads stayed in",
+   "part": "loom/knee_phase_1",
+   "nothing": false,
+   "changes": [
+    {
+     "parameter": "bends_on_the_leads_at_reset",
+     "right": 0,
+     "wrong": "one full count"
+    }
+   ],
+   "what_happens": "The worst of the two: the leg is silent for another full count, and its last net warns only when nearly all strands at one spot are gone (motor_leads). A lead may then part in a step: that motor has no more push, at the knee the brake holds. The leg cannot find this out, old and new leads measure alike. Only the paper can: the old leads go back into the bag of the new ones, and the bag's number is written into the service record before the count is set back.",
+   "from": "computed in analysis/leg2/lead_wear.py; the bag is a proposal"
+  },
+  {
+   "id": "plate_pad_missing",
+   "mistake": "A thermal pad was left out under one drive",
+   "part": "boards/plate_pad",
+   "nothing": false,
+   "changes": [],
+   "what_happens": "Half a millimetre of air lies between transistors and plate. That board reads 68 C within a minute or two of stairs, the leg warns and goes passive again and again.",
+   "from": "assumed from the minutes with dead fans"
+  },
+  {
+   "id": "fan_plug_forgotten",
+   "mistake": "One fan's plug was not pushed home",
+   "part": "boards/fan_frame",
+   "nothing": false,
+   "changes": [],
+   "what_happens": "No speed signal: the leg warns at once and runs the other fan full. Flat walking holds, stairs only about 1.3 floors.",
+   "from": "analysis/leg2/onelayout.py"
+  },
+  {
+   "id": "plate_seal_missing",
+   "mistake": "The soft strip on one side of the plate was forgotten",
+   "part": "boards/plate_seal",
+   "nothing": false,
+   "changes": [],
+   "what_happens": "Air goes round the plate's edge instead of along the ribs. Not computed how much; the fans run faster and louder.",
+   "from": "assumed"
+  },
+  {
+   "id": "precharge_missing",
+   "mistake": "The pack's precharge does not work and the main transistors close at once",
+   "part": "battery/precharge_res",
+   "nothing": false,
+   "changes": [
+    {
+     "parameter": "inrush_A",
+     "right": 0.6,
+     "wrong": 400
+    }
+   ],
+   "what_happens": "About 1.3 mF of empty capacitors meet 42 V through some 0.1 ohm: a spark of a few hundred amperes at the pack's socket. Its sprung contacts pit with every change of the pack, later they weld or lose contact.",
+   "from": "analysis/leg2/states.py, 42 V / 0.1 ohm, assumed resistance"
+  },
+  {
+   "id": "capacitor_reversed",
+   "mistake": "One of the two large capacitors was soldered in the wrong way round",
+   "part": "boards/cap_can",
+   "nothing": false,
+   "changes": [
+    {
+     "parameter": "heat_in_can_K",
+     "right": 0,
+     "wrong": 2.4
+    }
+   ],
+   "what_happens": "At switch-on the pack fills the leg slowly through 74 ohm. A capacitor put in backwards lets the current through instead of filling, so the voltage stays low; the pack takes this for a short, stops, tries twice more and stays off, blinking. Nothing is heard, the brake stays shut, the leg does not start. At most 6 W for 0.6 s, three times: the can warms by under 3 K, too little to burst it. The stripe on the can marks minus; the capacitor is changed, not turned round: it is damaged.",
+   "from": "computed: 42 V, 74 ohm, can of 5 g at 0.9 J/gK. That a reversed can holds the voltage under 20 % is assumed, not tested"
+  },
+  {
+   "id": "brake_switch_shorted",
+   "mistake": "One of the two switches of the knee brake's coil is burnt through and stays on",
+   "part": "boards/p_son33_b",
+   "nothing": false,
+   "changes": [
+    {
+     "parameter": "coil_A_with_one_switch_on",
+     "right": 0,
+     "wrong": 2.5
+    }
+   ],
+   "what_happens": "Nobody notices while walking: the other switch still opens and shuts the brake. At the next switch-on the board turns each switch on by itself for a moment. With one alone no current may flow; now it does. Buzz three times, red light, brake shut, the leg does not walk. With one switch only, as this board was drawn until 24 December, the same fault would hold the brake open, and nothing could have shut it.",
+   "from": "v2/circuits/main.json, our own circuit; its parts are drawn, nothing built"
+  },
+  {
+   "id": "watchdog_silent",
+   "mistake": "The main board's program stops in mid stride",
+   "part": "boards/p_ddf8_b",
+   "nothing": false,
+   "changes": [
+    {
+     "parameter": "permission_ms",
+     "right": "always",
+     "wrong": 4.4
+    }
+   ],
+   "what_happens": "The watchdog misses its pulse and takes the brake's permission away after 4.4 ms at the latest; 17.5 ms later the brake holds with nine tenths of its force. Standing still on the leg he sinks 2.4 mm at the most. In the computed stumbles the hip sinks 9 mm at the most before the knee stands. In the plain worst case, 100 kg dropping on a knee bent 60 degrees, it is 86 mm at 200 degrees a second, and at 300 the knee folds: the brake slips. With the foot in the air the knee goes stiff in the swing: in the computed stumbles 7 in 10 then fell at 80 kg and 8 in 10 at 100 kg, and everybody whose knee was bent 60 degrees; with the foot loaded about 1 in 8 at 80 kg and 1 in 6 at 100 kg. With the board alive nobody fell (walker/check/board_dies.log: computed, the walker has passed no gate yet). The motors follow their last order for 10 ms, then their own time limit joins their leads: knee and ankle turn only slowly and heavily, no push, and the toes may catch the ground. Buzzer and lights hang on the same program and stay silent: the stiff knee is the only sign.",
+   "from": "analysis/leg2/brake_switch.py; the motors' 10 ms is a setting we ask for, 100 ms as delivered"
+  },
+  {
+   "id": "pack_wire_broken",
+   "mistake": "The thin wire between pack and main board is broken or its contact is bent",
+   "part": "boards/bat_key",
+   "nothing": false,
+   "changes": [
+    {
+     "parameter": "pack_word_every_ms",
+     "right": 100,
+     "wrong": "never"
+    }
+   ],
+   "what_happens": "The leg walks on. After half a second without a word from the pack: two buzzes, orange light, push at the toe and lift on stairs fade to half within 30 s, because nobody knows how warm the cells are. Holding and brake stay as they are. The pack never switches off because of it. Set down and switched off, the leg cannot be switched on again by its key.",
+   "from": "analysis/leg2/pack_wire.py; the wire is drawn at pack and socket; from there to the boards it is the loom's, not drawn yet"
+  },
+  {
+   "id": "charge_switch_shorted",
+   "mistake": "One of the switches between the pack and the open charge pins at the knee is burnt through",
+   "part": "boards/q_b",
+   "nothing": false,
+   "changes": [
+    {
+     "parameter": "pins_V",
+     "right": 0,
+     "wrong": 0
+    }
+   ],
+   "what_happens": "Nothing to feel: a second switch in the other pole still keeps the pins dead. At the next switch-on the node opens each one by itself and finds it: orange light, no charging until it is repaired.",
+   "from": "v2/circuits/node.json, our own circuit; its parts are drawn, nothing built"
+  },
+  {
+   "id": "capacitor_reversed_no_precharge",
+   "mistake": "The same capacitor the wrong way round, and the pack's slow filling does not work either",
+   "part": "boards/cap_can",
+   "nothing": false,
+   "changes": [],
+   "what_happens": "The full 42 V stand on it backwards. Within a second or so it bursts at its scored top: a bang or a sharp hiss, white vapour and a bitter smell. The pack's quick cut-off or its main fuse ends the current; the leg stays off, brake shut. Out of the room, do not breathe it, do not switch on again.",
+   "from": "time, sound and smell assumed; nothing tested. Needs two faults at once"
+  }
+ ]
+}

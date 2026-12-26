@@ -1,0 +1,329 @@
+{
+"gap_mm": 1.0,
+"moving": [
+[
+"loom/knee_enc_end_1",
+"loom/brake_lead_2",
+"knee 20",
+-0.46
+],
+[
+"loom/knee_enc_end_4",
+"loom/brake_lead_2",
+"knee 30",
+-0.41
+],
+[
+"loom/knee_enc_end_4",
+"loom/brake_lead_1",
+"knee 40",
+-0.41
+],
+[
+"loom/knee_enc_end_3",
+"loom/brake_lead_1",
+"knee 80",
+-0.41
+],
+[
+"loom/knee_enc_end_6",
+"loom/brake_lead_2",
+"knee 70",
+-0.4
+],
+[
+"loom/knee_enc_end_5",
+"loom/brake_lead_2",
+"knee 40",
+-0.4
+],
+[
+"loom/knee_enc_end_3",
+"loom/brake_lead_2",
+"knee 30",
+-0.39
+],
+[
+"loom/knee_enc_end_3",
+"loom/knee_enc_1",
+"knee 20",
+-0.36
+],
+[
+"loom/knee_enc_end_2",
+"loom/brake_lead_1",
+"knee 20",
+-0.36
+],
+[
+"loom/knee_enc_end_2",
+"loom/brake_lead_2",
+"knee 20",
+-0.33
+],
+[
+"loom/knee_enc_end_5",
+"loom/brake_lead_1",
+"knee 60",
+-0.32
+],
+[
+"loom/knee_enc_end_1",
+"loom/brake_lead_1",
+"knee 90",
+-0.31
+],
+[
+"loom/knee_enc_end_7",
+"loom/brake_lead_2",
+"knee 60",
+-0.31
+],
+[
+"loom/knee_enc_end_4",
+"loom/knee_enc_2",
+"knee 50",
+-0.31
+],
+[
+"kdrive/brake_plug",
+"loom/tie_149",
+"knee 60",
+-0.28
+],
+[
+"loom/knee_enc_end_4",
+"loom/knee_enc_3",
+"knee 60",
+-0.27
+],
+[
+"loom/b2_pin",
+"loom/tie_149",
+"knee 30",
+-0.15
+],
+[
+"loom/knee_enc_end_6",
+"loom/knee_enc_4",
+"knee 60",
+-0.14
+],
+[
+"loom/knee_enc_end_5",
+"loom/knee_enc_3",
+"knee 60",
+-0.12
+],
+[
+"loom/knee_enc_end_6",
+"loom/knee_enc_5",
+"knee 60",
+-0.1
+],
+[
+"loom/knee_enc_end_4",
+"loom/knee_enc_5",
+"knee 80",
+-0.1
+],
+[
+"loom/knee_enc_end_5",
+"loom/knee_enc_2",
+"knee 60",
+-0.07
+],
+[
+"loom/knee_enc_end_5",
+"loom/knee_enc_4",
+"knee 30",
+-0.04
+],
+[
+"loom/brake_lead_end_1",
+"loom/tie_149",
+"knee 30",
+0.0
+],
+[
+"loom/knee_enc_end_4",
+"loom/knee_enc_1",
+"knee 50",
+0.0
+],
+[
+"loom/knee_enc_end_6",
+"loom/brake_lead_1",
+"knee 50",
+0.0
+],
+[
+"loom/knee_lead_2_end_1",
+"loom/knee_lead_1",
+"knee 50",
+0.0
+],
+[
+"loom/e7_plug",
+"loom/tie_111",
+"knee 60",
+0.06
+],
+[
+"loom/knee_enc_end_7",
+"loom/knee_enc_5",
+"knee 60",
+0.14
+],
+[
+"loom/knee_enc_end_7",
+"loom/knee_enc_4",
+"knee 60",
+0.21
+],
+[
+"loom/knee_lead_3_end_1",
+"loom/knee_lead_2",
+"knee 60",
+0.24
+],
+[
+"kdrive/can",
+"frame/frame_left",
+"knee 10",
+0.35
+],
+[
+"kdrive/can",
+"frame/frame_right",
+"knee 10",
+0.35
+],
+[
+"loom/knee_enc_end_5",
+"loom/knee_enc_1",
+"knee 60",
+0.37
+],
+[
+"kdrive/eye_bush",
+"knee/thrust_washer",
+"knee 10",
+0.38
+],
+[
+"loom/knee_enc_end_7",
+"loom/brake_lead_1",
+"knee 60",
+0.57
+],
+[
+"loom/knee_enc_end_4",
+"loom/knee_enc_6",
+"knee 10",
+0.6
+],
+[
+"loom/knee_enc_end_5",
+"loom/tie_111",
+"knee 100",
+0.65
+],
+[
+"loom/knee_enc_end_5",
+"loom/knee_enc_6",
+"knee 10",
+0.66
+],
+[
+"loom/knee_enc_end_4",
+"loom/knee_enc_7",
+"knee 30",
+0.67
+],
+[
+"kdrive/eye",
+"knee/head",
+"knee 60",
+0.7
+],
+[
+"loom/knee_enc_end_1",
+"loom/knee_enc_2",
+"knee 100",
+0.74
+],
+[
+"loom/knee_enc_end_4",
+"loom/tie_111",
+"knee 100",
+0.78
+],
+[
+"kdrive/motor_plug",
+"loom/pclip_far",
+"knee 60",
+0.79
+],
+[
+"loom/knee_enc_end_5",
+"loom/knee_enc_7",
+"knee 10",
+0.79
+],
+[
+"loom/knee_enc_end_6",
+"loom/knee_enc_3",
+"knee 60",
+0.84
+],
+[
+"loom/knee_enc_end_6",
+"loom/knee_enc_2",
+"knee 60",
+0.86
+],
+[
+"kdrive/can",
+"loom/brake_lead_2",
+"knee 90",
+0.89
+],
+[
+"loom/release_sheath_end_1",
+"frame/frame_left",
+"knee 113",
+0.91
+],
+[
+"loom/knee_enc_end_3",
+"loom/knee_enc_4",
+"knee 10",
+0.92
+],
+[
+"loom/b2_plug",
+"battery/rail",
+"knee 60",
+0.96
+],
+[
+"kdrive/motor_plug",
+"loom/lining_far",
+"knee 60",
+0.97
+],
+[
+"loom/brake_lead_end_2",
+"loom/brake_lead_1",
+"knee 113",
+0.99
+],
+[
+"kdrive/motor_plug",
+"battery/case_back",
+"knee 60",
+0.99
+]
+]
+}

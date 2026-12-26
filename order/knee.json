@@ -1,0 +1,4959 @@
+{
+ "kinds": {
+  "head": {
+   "does": "Carries the thigh: holds pyramid, shaft and crank pin in one piece.",
+   "without": "Nothing joins socket and shin; the wearer has no knee.",
+   "made": [
+    "7075-T6 aluminium block, 90 x 75 x 75",
+    "five-axis milling from two clampings, bores of shaft and crank pin in the same clamping",
+    "keyway broached right through, 4.4 mm way for the thigh cable drilled from the chamber to the shaft, clamp slit sawn last",
+    "bead blast, clear anodise, bores masked",
+    "coordinate measuring machine: distance and parallelism of shaft and pin bore; plug gauges"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "distance shaft to crank pin 54 from v2/layout.py; walls chosen, no strength shown here (analysis/leg2 owns that)",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Milled, then blasted and anodised black: satin, even. In the pockets the steps of the ball cutter still show as faint arcs, floors rounded into the walls at 0.7 to 0.9; outer edges broken 0.6 to 0.8. Number and LEFT cut 0.25 deep, with bare grey floors. Bores of shaft and pin masked: bright metal with fine turning lines. The saw slit has straight feed lines.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "shaft": {
+   "does": "The axis the whole leg bends about; hollow so that it is light.",
+   "without": "The head has nothing to turn on: the shin falls off at the first step.",
+   "made": [
+    "bar of 42CrMo4 steel",
+    "turned, bored 11",
+    "keyway milled, 4 mm hole for the thigh cable drilled at a slant through the top wall, its edges broken 0.3 and polished (not drawn), M16 x 1 threads cut at both ends",
+    "hardened and tempered, journals ground to 20 h5",
+    "micrometer, run-out between centres"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "diameter 20 and length from v2/layout.py",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Seats ground, bright, with fine lines round them; between them turned and darker brown-grey from hardening. A 0.25 deep undercut beside each shoulder, where the grinding wheel runs out, and a relief before each thread. Thread start chamfered, five milled slots in each end face.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "key": {
+   "does": "Carries knee torque from head to shaft if the clamp slips.",
+   "without": "Clamp alone holds the turn; if it slips, the end cap and angle magnets turn against the head and the leg reads a wrong knee angle.",
+   "made": [
+    "bought",
+    "cold drawn key steel 6 x 6",
+    "sawn to 28, ends broken",
+    "none: used as drawn",
+    "micrometer; must slide in the shaft with thumb pressure"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Drawn steel, dull grey, long die lines along it; ends sawn and broken with a file.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "clamp_screw": {
+   "does": "Closes the slit so that the head grips the shaft without play.",
+   "without": "The head knocks on the shaft at every heel strike; the wearer hears a click and the key wears.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dull black with a thin film of oil; forged head with a soft rounded rim, sharp hexagon with a small burr at its mouth, rolled thread smooth and slightly shiny on its crests.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "washer_m5": {
+   "does": "Spreads the clamp screw on soft aluminium.",
+   "without": "The head of the screw digs in and the clamp loses its grip after some days.",
+   "made": [
+    "bought",
+    "steel strip",
+    "stamped, tumbled",
+    "zinc flake or bare",
+    "thickness by micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Punched: one edge slightly rolled over, the other with a fine break line; tumbled dull grey zinc.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "brg_outer": {
+   "does": "Outer track of the knee bearing; sits in the frame.",
+   "without": "The balls have nothing to run on and the shaft cuts into the frame.",
+   "made": [
+    "bought",
+    "bearing steel tube or bar",
+    "turned, groove rough cut",
+    "hardened, ground, groove honed",
+    "roundness and noise test by the maker"
+   ],
+   "size": {
+    "from": "published",
+    "note": "20 x 37 x 9: SKF 61904-2RS1, C 6.37 kN, C0 3.65 kN. Loads against it: making/knee_bearing.py",
+    "link": "https://www.skf.com/binaries/pub12/Images/0901d196802809de-Rolling-bearings---17000_1-EN_tcm_12-121486.pdf"
+   },
+   "mass_g": null,
+   "looks": "Ground: bright, with fine lines running round it that break the light into a narrow streak; edges broken 0.2. Side faces ground in a cross pattern; number etched by the maker, not drawn.",
+   "supply": {
+    "as": "bought",
+    "maker": "SKF",
+    "number": "61904-2RS1",
+    "link": "https://www.skf.com/binaries/pub12/Images/0901d196802809de-Rolling-bearings---17000_1-EN_tcm_12-121486.pdf"
+   }
+  },
+  "brg_inner": {
+   "does": "Inner track of the knee bearing; turns with the shaft.",
+   "without": "As with the outer ring: no rolling, the knee grinds.",
+   "made": [
+    "bought",
+    "bearing steel tube or bar",
+    "turned, groove rough cut",
+    "hardened, ground, groove honed",
+    "roundness and noise test by the maker"
+   ],
+   "size": {
+    "from": "published",
+    "note": "20 x 37 x 9: SKF 61904-2RS1",
+    "link": "https://www.skf.com/binaries/pub12/Images/0901d196802809de-Rolling-bearings---17000_1-EN_tcm_12-121486.pdf"
+   },
+   "mass_g": null,
+   "looks": "Ground: bright, with fine lines running round it that break the light into a narrow streak; edges broken 0.2. Side faces ground in a cross pattern.",
+   "supply": {
+    "as": "bought",
+    "maker": "SKF",
+    "number": "61904-2RS1",
+    "link": "https://www.skf.com/binaries/pub12/Images/0901d196802809de-Rolling-bearings---17000_1-EN_tcm_12-121486.pdf"
+   }
+  },
+  "brg_ball": {
+   "does": "Rolls between the rings and carries the load from thigh to shin.",
+   "without": "With one ball missing the others carry more and the knee ticks; with none the ring drops 1 mm.",
+   "made": [
+    "bought",
+    "bearing steel wire",
+    "cold headed between two dies, flash ground off",
+    "hardened, lapped between plates",
+    "diameter sorted, eddy current for cracks"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "11 balls of 4.762 (3/16 inch): the maker prints neither. Computed from its C0 = 3.65 kN and f0 = 15 (C0 = f0 x count x d squared gives 3.74 kN) and from what can be filled: python making/knee_bearing.py",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Lapped to a mirror; under a film of grease, and out of sight once the seals are in.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "brg_cage": {
+   "does": "Keeps the balls apart.",
+   "without": "Balls run together on one side, rub on each other and the knee gets rough.",
+   "made": [
+    "bought",
+    "nylon granules",
+    "injection moulded, pockets open to one side",
+    "flash removed",
+    "a ball snapped in and out of each pocket"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "flex": {
+    "how": "springs",
+    "mm": 0.7
+   },
+   "looks": "Off-white nylon, slightly see-through, satin; small gate mark on one side, not drawn.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "brg_shield": {
+   "does": "Rubber lip on a steel disc: keeps grit out and grease in.",
+   "without": "Sand from the street reaches the balls; the knee crunches after some weeks.",
+   "made": [
+    "bought",
+    "steel strip and rubber compound",
+    "disc punched, rubber moulded on it with a lip",
+    "edge pressed into the groove of the outer ring",
+    "drag of the lip by turning the ring with a weight on a thread"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "part of the bought bearing, sheet of the maker: how hard its lip presses is not told in the open; drawn without squeeze",
+    "link": ""
+   },
+   "mass_g": null,
+   "flex": {
+    "how": "springs",
+    "mm": 0.6
+   },
+   "looks": "Matt black rubber, smooth, a fine parting ring near the outer edge; the lip shines where it touches the ring.",
+   "squeezed": {
+    "not": "part of the bought bearing: how hard its lip presses, its maker does not tell in the open"
+   },
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "spacer_left": {
+   "does": "Holds the inner ring at its distance from the shaft shoulder.",
+   "without": "The shaft walks sideways and the head rubs on the angle sensor.",
+   "made": [
+    "bearing steel tube",
+    "turned",
+    "hardened, both faces ground parallel in one setting",
+    "micrometer at four places"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Ground: bright, with fine lines running round it that break the light into a narrow streak; edges broken 0.2.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "shim_02": {
+   "does": "Sets the last 0.2 mm so that the spring washer is pressed by the right amount.",
+   "without": "Either side play, felt as a knock, or a knee that turns stiffly.",
+   "made": [
+    "bought",
+    "hard brass foil 0.2",
+    "punched",
+    "burrs rolled flat",
+    "micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "0.2 each; a workshop picks the number after measuring the stack",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Rolled brass, yellow, fine lines in one direction; punched edges.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "wave_washer": {
+   "does": "Presses the bearings lightly together so that no ball ever hangs loose.",
+   "without": "The knee rattles when the foot is in the air.",
+   "made": [
+    "bought",
+    "spring steel strip",
+    "stamped and curved",
+    "hardened and tempered",
+    "height under test load"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Spring steel, blue-grey from tempering, satin; punched edges, slightly rounded.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "spacer_right": {
+   "does": "Holds the inner ring at its distance from the shaft shoulder.",
+   "without": "The shaft walks sideways and the head rubs on the angle sensor.",
+   "made": [
+    "bearing steel tube",
+    "turned",
+    "hardened, both faces ground parallel in one setting",
+    "micrometer at four places"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Ground: bright, with fine lines running round it that break the light into a narrow streak; edges broken 0.2.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "shaft_nut": {
+   "does": "Clamps the inner ring to the shaft; its ground collar is what the frame's outer seal runs on.",
+   "without": "The shaft can slide sideways out of the bearing; the knee gets loose, then locks askew.",
+   "made": [
+    "bearing steel bar",
+    "turned, flange and collar in one clamping",
+    "M16 x 1 cut, four pin holes drilled in the face",
+    "hardened, collar ground to 20",
+    "thread gauge, run-out of the collar"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "flange 22.9 presses only on the inner ring. What turns it loose, python making/nut_lock.py: 0.26 Nm on the left = 0.10 from the frame's seal rubbing on the collar (assumed) + 0.16 from the inner ring creeping on the shaft (friction 0.15 x washer force 100 N x 10.7 mm, both assumed). Thread friction holds 0.12, so nut_lock has to hold it",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Flange turned and dark from hardening; the collar ground bright because a seal runs on it. Four drilled holes with broken rims, light scratches round them from the pin spanner.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "nut_lock": {
+   "does": "Ties the shaft nut to the shaft: one tab in a slot of the shaft, one finger in a hole of the nut.",
+   "without": "Only a drop of thread lock holds the nut. Each step drags at it both ways; when it walks off, the knee knocks from side to side.",
+   "made": [
+    "spring steel strip 0.4",
+    "punched with five fingers, inner tab bent down",
+    "hardened and tempered",
+    "thickness; the tab must enter the slot by hand"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "python making/nut_lock.py. Reaches the left nut: 0.26 Nm = 0.10 from the seal on its collar (assumed) + 0.16 from the creeping bearing ring (friction 0.15 x 100 N x 10.7 mm). One finger holds 0.98 Nm, 3.7 times that",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Blue-grey spring steel 0.4, punched: one edge rolled over, one with a fine burr. One finger is bent into the nut and bright at the bend.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "endcap_left": {
+   "does": "Closes the shaft on the left, shows the knee angle, and keeps the lock plate in its slot.",
+   "without": "Rain runs into the hollow shaft; the lock plate can lift out, and then only thread lock holds the shaft nut.",
+   "made": [
+    "6061 aluminium bar",
+    "turned, slot milled, 4 mm middle hole and a 3 mm slot from it to the edge for the thigh cable, degree marks engraved",
+    "bead blast, black or clear anodise",
+    "thread gauge, look at the marks"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine blasted, silver-grey anodised, even like frosted glass. KNEE, KN-0232 L and the degree marks cut 0.2 to 0.3 deep with sharp bright rims. The coin slot shows cutter lines along it and rubbed edges.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "endcap_right": {
+   "does": "Closes the shaft on the right and keeps the lock plate in its slot.",
+   "without": "Rain runs into the hollow shaft; the lock plate can lift out, and then only thread lock holds the shaft nut.",
+   "made": [
+    "6061 aluminium bar",
+    "turned, two pin holes drilled",
+    "bead blast, anodise",
+    "thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine blasted, silver-grey anodised. R and KN-0233 cut 0.2 deep. Two pin holes with polished rims from the key.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "endcap_oring": {
+   "does": "Seals the right end cap.",
+   "without": "Sweat and rain creep along the thread and rust the shaft from inside.",
+   "made": [
+    "bought",
+    "rubber cord",
+    "moulded in a ring mould",
+    "flash removed by freezing and tumbling",
+    "size on a cone"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "free: 1.0 cord, 10 bore; groove leaves 0.85 on the solids: squeezed 0.15, 15 per cent; the squeeze of 10 to 30 per cent usual for a ring that does not move is from memory, no handbook could be opened. Only on the right: the left cap is slit for the thigh cable, there the silicone plug on the cable seals the bore",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt black rubber, smooth, with a hair-thin parting line round it, not drawn; a wet gleam of grease.",
+   "squeezed": {
+    "free": 1.0,
+    "gap": 0.85,
+    "mm": 0.15,
+    "percent": 15,
+    "by": "our own choice; NASA SP-8119 table V, opened by the drives' owner, gives 16.5 to 26 % for resting rings of 1.78 cord",
+    "between": [
+     "knee/endcap_right",
+     "knee/shaft"
+    ]
+   },
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "index_mark": {
+   "does": "Points at the degree marks.",
+   "without": "The angle scale cannot be read; the leg works.",
+   "made": [
+    "two-part paint",
+    "stencil on the cap",
+    "cured in air",
+    "looked at with a magnifier"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Orange paint, slightly raised, edges a little soft from the stencil.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "pin_bush": {
+   "does": "What the crank pin sits in; can be changed when worn.",
+   "without": "The hard pin hammers the soft head oval; the knee gains free play that no motor can hold.",
+   "made": [
+    "bought",
+    "tin bronze bar or tube",
+    "turned",
+    "reamed to 10 H7 after pressing in",
+    "plug gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "10 inside from v2/layout.py; plain so that it can be pressed in from outside",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Bronze, warm brown-yellow; reamed bore bright with fine lines round it, rims broken 0.3.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "thrust_washer": {
+   "does": "Keeps the rod eye off the cheeks of the head.",
+   "without": "Metal rubs on metal at every step; it squeaks and sheds grey dust.",
+   "made": [
+    "bought",
+    "PTFE compound sheet",
+    "punched or turned 1.0 thick",
+    "none",
+    "micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "bore 10.8 on a pin of 10: the ring of room under it takes the grease from the pin and leads it to the eye's bush, which is slit along its length, and to the bush in the head",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Brownish-white PTFE, waxy, sheared edge a little rounded.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "crank_pin": {
+   "does": "Takes the push of the ball screw into the head: this is where the motor straightens the knee.",
+   "without": "The motor turns and nothing moves; standing on a bent knee, the wearer falls.",
+   "made": [
+    "42CrMo4 bar",
+    "turned, bored for grease, two ring grooves",
+    "two grease holes 1.2 drilled under the thrust washers, edges broken and polished",
+    "hardened, ground to 10 h6",
+    "micrometer, crack test with dye"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "diameter 10 from v2/layout.py",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Ground: bright, with fine lines running round it that break the light into a narrow streak; edges broken 0.2. Two sharp ring grooves; three grease holes with polished rims.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "pin_washer": {
+   "does": "Lets the circlip press on the whole edge of the cheek.",
+   "without": "The thin circlip cuts into the aluminium.",
+   "made": [
+    "bought",
+    "steel strip",
+    "stamped",
+    "tumbled",
+    "thickness by micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Punched: one edge slightly rolled over, the other with a fine break line; tumbled dull grey zinc.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "pin_circlip": {
+   "does": "Stops the crank pin from walking out sideways.",
+   "without": "The pin can creep out; then drive and head are no longer joined. On the level he walks on even so, in our computed walk; the knee folds once it is bent under load.",
+   "made": [
+    "bought",
+    "spring steel strip",
+    "stamped",
+    "hardened, tempered, black oxide",
+    "must snap audibly and turn stiffly in its groove"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "flex": {
+    "how": "springs",
+    "mm": 0.75
+   },
+   "looks": "Dull black, punched: one face with rounded edge, one sharp. Two small holes with scratches from the pliers.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "grease_nipple": {
+   "does": "Lets a grease gun reach the crank pin.",
+   "without": "The bush runs dry; stiff and squeaking after some months.",
+   "made": [
+    "bought",
+    "brass bar",
+    "turned, ball and spring pressed in",
+    "none",
+    "opens at the pressure of a hand gun"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "Service: hand gun every six months and after every wetting through; push slowly until fresh grease shows at both washers beside the eye, then wipe it off. The way: pin bore, two holes under the washers, then the slit of the eye's bush. Nothing at one washer: that side is blocked, the pin comes out and is cleaned. How fast the bush wears dry, and so the six months, no one has measured on this knee",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Turned brass, yellow, fine tool lines; hexagon with light spanner marks; a drop of amber grease at its mouth.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "grease_plug": {
+   "does": "Closes the far end of the grease bore.",
+   "without": "Grease comes out on the far side and not at the bush.",
+   "made": [
+    "bought",
+    "brass bar",
+    "turned, thread cut, hexagon broached",
+    "none",
+    "thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Turned brass; broached hexagon with straight lines down its flats.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "pyramid": {
+   "does": "The standard coupling: four sloping faces that four screws of the socket's collar pull down and tilt.",
+   "without": "The socket cannot be fastened or aligned; no wearer.",
+   "made": [
+    "Ti-6Al-4V bar",
+    "turned dome and flange, four faces milled in one clamping",
+    "bore and bolt holes",
+    "bead blast",
+    "angle gauge on the faces, crack test with dye"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "drawn after the well-known shape; no maker's drawing was measured",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Titanium, warm grey. Four faces milled, with fine even cutter lines across them; dome turned, with lines round it and polished in a band where the collar rubs. Edges broken 0.7 to 0.9. KN-0210 Ti cut 0.2 deep in the flange. Four small bright dents appear where the set screws press; not drawn.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "pyramid_screw": {
+   "does": "Holds the pyramid on the head.",
+   "without": "The whole leg hangs on the dowel: it parts from the socket in the first swing.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dull black with a thin film of oil; forged head with a soft rounded rim, sharp hexagon with a small burr at its mouth, rolled thread smooth and slightly shiny on its crests.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "pyramid_washer": {
+   "does": "Spreads the screw head.",
+   "without": "Screw heads settle into the titanium and loosen.",
+   "made": [
+    "bought",
+    "steel tube",
+    "parted off and ground",
+    "hardened",
+    "micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Ground: bright, with fine lines running round it that break the light into a narrow streak; edges broken 0.2.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "pyramid_plug": {
+   "does": "Closes the hollow pyramid and lets the thigh cable through its middle.",
+   "without": "Sweat from the socket drips through onto the keyway.",
+   "made": [
+    "6061 aluminium bar",
+    "turned, hexagon, ring groove and 5 mm middle hole",
+    "black anodise",
+    "groove depth"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Turned, black anodised, satin; broached hexagon.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "plug_grommet": {
+   "does": "Rubber sleeve round the thigh cable in the plug: keeps sweat out of the knee and the cable off the metal edge.",
+   "without": "The edge of the hole saws through the cable's jacket; sweat follows the cable down to the key.",
+   "made": [
+    "bought",
+    "rubber compound",
+    "moulded",
+    "flash removed",
+    "a cable end pushed through"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "bore 3.0, neck 4.9 in a hole of 5.0, so it is held by its two collars and not by squeeze; squeezed 0.1 of its wall of 0.95 all round, 10 per cent, by a cable sleeve of 3.2 or more; assumed. That sleeve is soft too",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Black rubber, matt, a collar at each end; a little shine where the cable rubs.",
+   "squeezed": {
+    "not": "held by its two collars; the cable sleeve it presses on is soft as well"
+   },
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "plug_oring": {
+   "does": "Seals and holds the plug.",
+   "without": "The plug rattles and falls into the collar.",
+   "made": [
+    "bought",
+    "rubber compound",
+    "moulded",
+    "flash removed",
+    "size on a cone"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "free: 1.0 cord, 11 bore; room 0.88 on the solids: squeezed 0.12, 12 per cent; the squeeze of 10 to 30 per cent usual for a ring that does not move is from memory, no handbook could be opened",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt black rubber, smooth, with a hair-thin parting line round it, not drawn; a wet gleam of grease.",
+   "squeezed": {
+    "free": 1.0,
+    "gap": 0.88,
+    "mm": 0.12,
+    "percent": 12,
+    "by": "our own choice; NASA SP-8119 table V, opened by the drives' owner, gives 16.5 to 26 % for resting rings of 1.78 cord; a little less here, it only keeps sweat back and holds the plug",
+    "between": [
+     "knee/pyramid_plug",
+     "knee/pyramid"
+    ]
+   },
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "dowel_pyramid": {
+   "does": "Fixes the turn of the pyramid on the head to one place.",
+   "without": "The pyramid can shift by the play of its screws; the foot points out by a degree and nobody knows why.",
+   "made": [
+    "bought",
+    "bearing steel wire",
+    "cut, ends rounded",
+    "hardened and ground to 4 m6",
+    "micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Ground: bright, with fine lines running round it that break the light into a narrow streak; edges broken 0.2. Ends rounded.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "magnet_carrier": {
+   "does": "Holds the ring of magnets on the shaft.",
+   "without": "The angle sensor has nothing to read.",
+   "made": [
+    "6061 aluminium bar",
+    "turned, trough for the magnets",
+    "bead blast, clear anodise",
+    "run-out of the trough"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine blasted, silver-grey anodised; turning lines round the trough.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "magnet_north": {
+   "does": "Twelve pairs of poles that tell the sensor how far the knee has turned.",
+   "without": "One missing: the angle jumps once in each pass and the motor jerks. All missing: the leg goes to its safe state.",
+   "made": [
+    "bought",
+    "NdFeB powder",
+    "pressed in a field and sintered",
+    "ground to the segment, nickel plated",
+    "magnetised through the thickness, field checked with a Hall probe"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Nickel plated, bright silver with a slight yellow cast; small chips at the corners are usual, not drawn.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "magnet_south": {
+   "does": "Twelve pairs of poles that tell the sensor how far the knee has turned.",
+   "without": "One missing: the angle jumps once in each pass and the motor jerks. All missing: the leg goes to its safe state.",
+   "made": [
+    "bought",
+    "NdFeB powder",
+    "pressed in a field and sintered",
+    "ground to the segment, nickel plated",
+    "magnetised through the thickness, field checked with a Hall probe"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Nickel plated, bright silver; same as its neighbour, only the poles are turned.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "sensor_cup": {
+   "does": "Holds the board next to the magnets, closes the frame's bore.",
+   "without": "The board hangs on its cable; dirt and iron dust reach the magnets.",
+   "made": [
+    "6061 aluminium bar",
+    "turned, window for the plug milled",
+    "black anodise",
+    "depth gauge: air gap to the magnets"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Black anodised over turning lines that run round it; window milled with 1 mm cutter corners; edges broken. The sealing face is finer and shinier.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "sensor_board": {
+   "does": "Carries the angle chips; its tail holds the tie of the cable.",
+   "without": "No knee angle: the controller must not drive the motor.",
+   "made": [
+    "bought",
+    "glass cloth and epoxy with copper",
+    "drilled, plated, etched, solder mask",
+    "routed to shape, slots for the tie",
+    "electrical test, optical inspection"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dark solder mask, satin; copper tracks show as faint ridges, not drawn. Routed edge pale and fibrous, with the glass cloth showing; three notches open to the rim.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "hall_chip": {
+   "does": "Reads the magnet field, three times for a vote.",
+   "without": "With one dead the other two outvote it; with two dead the leg stops driving.",
+   "made": [
+    "bought",
+    "silicon wafer",
+    "patterned, sawn, packed in resin",
+    "electrical test by its maker",
+    "optical inspection after soldering"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt black epoxy with a laser-grey number and a dot at pin 1, not drawn; bright tin at its feet.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "sensor_mcu": {
+   "does": "Turns three field values into one angle and checks them.",
+   "without": "The main board gets no angle.",
+   "made": [
+    "bought",
+    "silicon wafer",
+    "patterned, sawn, packed in resin",
+    "electrical test by its maker",
+    "optical inspection after soldering"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "contacts": {
+    "1": "3.3 V, the end at x -1.9 of the plug",
+    "2": "data out",
+    "3": "data in",
+    "4": "ground"
+   },
+   "looks": "Matt black epoxy with a laser-grey number and a dot at pin 1, not drawn; bright tin at its feet.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "cap_0402": {
+   "does": "Keeps the supply of each chip steady.",
+   "without": "Noise on the angle: a fine tremble in the motor.",
+   "made": [
+    "bought",
+    "ceramic tape and metal ink",
+    "printed, stacked, pressed, cut, fired",
+    "electrical test by its maker",
+    "optical inspection after soldering"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Tan ceramic with bright tinned ends in small hollow fillets of solder.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "res_0603": {
+   "does": "Set levels and end the data line.",
+   "without": "Data errors when the motor switches.",
+   "made": [
+    "bought",
+    "ceramic plate",
+    "resistor film printed and fired, trimmed by laser, broken into chips",
+    "electrical test by its maker",
+    "optical inspection after soldering"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Black glass top with white digits, not drawn; bright tinned ends in small hollow fillets of solder.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "sensor_pad": {
+   "does": "Bare gold ring under the screw: earth of the board.",
+   "without": "The board picks up noise from the motor cable.",
+   "made": [
+    "part of the board: copper foil",
+    "etched",
+    "nickel and gold by dipping",
+    "looked at under a microscope"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Gold, slightly grainy, flat; a pressed bright ring under the screw head.",
+   "supply": {
+    "as": "with",
+    "part of": "part of the board: copper foil"
+   }
+  },
+  "sensor_connector": {
+   "does": "Lets the sensor cable be unplugged.",
+   "without": "The cable would have to be cut to take the leg apart.",
+   "made": [
+    "bought",
+    "nylon granules",
+    "injection moulded",
+    "none",
+    "latch force"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Off-white nylon, satin; fine parting line and gate mark, not drawn.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "connector_pin": {
+   "does": "Carries one signal through the plug.",
+   "without": "That signal is missing; the leg refuses to start.",
+   "made": [
+    "bought",
+    "bronze strip",
+    "stamped",
+    "gold flash",
+    "pull test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Gold flash on bronze, bright; punched edges.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "sensor_screw": {
+   "does": "Holds sensor cup and board on the frame.",
+   "without": "The gap to the magnets changes with each step; the angle wanders.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dull black with a thin film of oil; forged head with a soft rounded rim, sharp hexagon with a small burr at its mouth, rolled thread smooth and slightly shiny on its crests.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "sensor_oring": {
+   "does": "Seals the cup on the frame.",
+   "without": "Water from the bearing side reaches the board.",
+   "made": [
+    "bought",
+    "rubber cord",
+    "moulded",
+    "flash removed",
+    "size on a cone"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "free: 1.2 cord, 35.5 bore; room 1.0 between cup and frame on the solids: squeezed 0.2, 17 per cent; the squeeze of 10 to 30 per cent usual for a ring that does not move is from memory, no handbook could be opened",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt black rubber, smooth, with a hair-thin parting line round it, not drawn; a wet gleam of grease.",
+   "squeezed": {
+    "free": 1.2,
+    "gap": 1.0,
+    "mm": 0.2,
+    "percent": 17,
+    "by": "our own choice; NASA SP-8119 table V, opened by the drives' owner, gives 16.5 to 26 % for resting rings of 1.78 cord",
+    "between": [
+     "knee/sensor_cup",
+     "frame/frame_right"
+    ]
+   },
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "stop_arch": {
+   "does": "Ties the two frames in front of the knee, and its bar carries the bumpers and the hard stop that end the knee's travel.",
+   "without": "The knee bends backwards or drives into the calf; the ball screw becomes the stop and breaks.",
+   "made": [
+    "Ti-6Al-4V plate, 90 x 48 x 24",
+    "five-axis milling from two clampings, seats of the bumpers and both soles in the same one",
+    "M5 and M4 threads milled, slots cut with a 3 mm ball cutter, dowel holes reamed",
+    "none: bare, edges broken",
+    "height gauge on the seats, distance and squareness of the soles, crack test with dye"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "One piece because of a sum: the stop pushes with up to 7.7 kN, above and behind where two M4 screws once held a separate bar; they would have had to pull with about 13 kN each and can take 8.5. Now each foot sits 9.4 deep in a pocket of the frame: a ledge below, a wall behind, a wall in a slot in front and a rib above its front half carry it; two dowels of 5 mm a side place it, an M5 and an M4 a side only clamp. The hole of the M4 opens by about 1 mm3 into the room round the bearing boss. Strength of the arch and its feet: not solved, the run was stopped before its answer (making/arch_fe.py).",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Bare titanium, warm grey, milled from the solid: cutter lines run along the arch, small steps show in the hollows behind the bar, edges broken 0.6. Seats of the bumpers and soles of the feet finer and brighter. KN-0240 Ti cut 0.2 deep underneath.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "extension_bumper": {
+   "does": "Softens the end of straightening, 100 times a minute.",
+   "without": "Each step ends in a metal click that runs up into the stump.",
+   "made": [
+    "bought",
+    "polyurethane, two parts",
+    "cast in a mould",
+    "trimmed",
+    "hardness with a Shore gauge"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "2.0 thick, touches as the knee comes straight and is squeezed 0.58, 29 per cent, when the steel stops one degree further; pushes back with about 450 N each then (making/knee_soft.py, good to a factor of two)",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Amber to black polyurethane, satin like its mould; rim trimmed by knife, faintly wavy. A flattened shiny ring where the head meets it.",
+   "squeezed": {
+    "free": 2.0,
+    "gap": 1.42,
+    "mm": 0.58,
+    "percent": 29,
+    "by": "making/knee_soft.py: at the steel end, one degree past straight. Drawn free, just touching",
+    "between": [
+     "knee/bumper_plate",
+     "knee/head"
+    ]
+   },
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "bumper_plate": {
+   "does": "Keeps the bumper flat.",
+   "without": "The rubber creeps round the screw and gets thin.",
+   "made": [
+    "steel strip",
+    "punched",
+    "edges rolled",
+    "looked at"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Punched: one edge slightly rolled over, the other with a fine break line; tumbled dull grey zinc.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "bumper_screw": {
+   "does": "Holds the extension bumper.",
+   "without": "The bumper falls into the leg and jams the drive.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dull black with a thin film of oil; forged head with a soft rounded rim, sharp hexagon with a small burr at its mouth, rolled thread smooth and slightly shiny on its crests.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "flex_plate": {
+   "does": "The hard end of bending: the head lands on it at 112 degrees, flat, before anything soft or electric is reached.",
+   "without": "In a deep kneel the head would land on the sensor board, and a little later the drive on the battery.",
+   "made": [
+    "tool steel strip",
+    "wedge milled, window and two countersunk holes milled in the same clamping",
+    "hardened and tempered to about 45 HRC, face ground",
+    "the angle of its face against the head, blue paste"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "lands at 112 on the solids (2.4 thick, face through the knee axis); the socket's collar then still stands 4.4 from the fan collars of the covers. Kneeling with the whole weight and a fall: making/knee_facts.json",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Hardened steel, brown-grey; the face ground, fine lines across it, a polished patch where the head has landed.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "flexion_bumper": {
+   "does": "Touches at 107 degrees, five before the steel, and takes the knock out of the landing.",
+   "without": "Kneeling ends with a tick; the steel still holds.",
+   "made": [
+    "bought",
+    "rubber compound",
+    "moulded with a round edge",
+    "bonded into the window of its wedge",
+    "peel test on one of each batch"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "6.7 long, 2.3 proud of the steel, the rest in its pocket; squeezed 2.35, 35 per cent, when the steel stops at 112; gives up 26 mm3 and has 49 mm3 of room round it; pushes back with about 26 N only: it stops the knock, not the knee (making/knee_soft.py, good to a factor of two)",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Black rubber, matt, edges rounded; thin flash trimmed at the edge.",
+   "squeezed": {
+    "not": "stops a knock, seals nothing: free until 107 degrees, squeezed 2.35 of 6.7 at the steel stop at 112 (making/knee_soft.py)"
+   },
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "flex_screw": {
+   "does": "Holds the wedge in its seat; its head lies under the steel face, so the blow never reaches it.",
+   "without": "The wedge comes loose and lies crooked under the head.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dull black with a thin film of oil; forged head with a soft rounded rim, sharp hexagon with a small burr at its mouth, rolled thread smooth and slightly shiny on its crests.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "hard_stop_screw": {
+   "does": "The last stop when the bumpers are crushed; sets how straight the knee gets.",
+   "without": "A stumble bends the knee backwards by the thickness of the rubber.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, thread rolled",
+    "hardened to class 45H, the usual hard class for set screws",
+    "go and no-go gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "M5 x 15 with flat point, class 45H (450 Vickers: from memory; a shop's search line says the same, its page could not be opened). It is only pressed: 7683 N on 14.2 mm2 is 541 MPa. In a class of tensile screws it would have to be 10.9 or better",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dull black set screw; its flat tip is hammered bright.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "hard_stop_nut": {
+   "does": "Locks the hard stop where it was set.",
+   "without": "The stop turns by itself; one day the knee is no longer straight.",
+   "made": [
+    "bought",
+    "steel hexagon bar",
+    "turned, tapped",
+    "zinc flake",
+    "faced down in the workshop from 2.7 to 2.0 thick, so that the tip of the stop screw stands 0.8 proud and meets the head, not the nut; thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Zinc, light grey; corners of the hexagon chamfered, rubbed bright by the spanner.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "stop_button": {
+   "does": "What the hard stop strikes, so that it is not the soft head.",
+   "without": "The screw digs a hole into the aluminium and the knee gets more over-straight each week.",
+   "made": [
+    "bought",
+    "bearing steel bar",
+    "turned",
+    "hardened, ground",
+    "hardness test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Ground: bright, with fine lines running round it that break the light into a narrow streak; edges broken 0.2. A small polished dent in the middle where the stop screw strikes, not drawn.",
+   "supply": {
+    "as": "bought"
+   }
+  }
+ },
+ "steps": [
+  {
+   "id": "knee.010",
+   "bench": "knee shaft",
+   "add": [
+    "knee/shaft"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "shaft lies in a V block",
+   "torque_Nm": null,
+   "why": "everything else sits on it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.012",
+   "bench": "knee shaft",
+   "add": [
+    "knee/key"
+   ],
+   "along": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "thumb and a brass drift, from above",
+   "torque_Nm": null,
+   "why": "the key must be in the shaft before the shaft goes through the head: the keyway of the head is open to both ends",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.020",
+   "bench": "knee bearing left",
+   "add": [
+    "knee/brg_outer[0]"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "ring stands on the bench",
+   "torque_Nm": null,
+   "why": "bearings are bought whole; these steps say how their maker builds one",
+   "source": "how a ball bearing is filled: a workshop could not, its maker does"
+  },
+  {
+   "id": "knee.021",
+   "bench": "knee bearing left",
+   "add": [
+    "knee/brg_inner[0]"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "inner ring laid in aside, until its shoulder touches the outer one",
+   "torque_Nm": null,
+   "why": "opens a crescent on the other side, wider than a ball",
+   "source": "the order in which a ball bearing is filled; a workshop could",
+   "offset": [
+    -2.83,
+    0.0,
+    0.0
+   ],
+   "held": {
+    "until": "knee.024",
+    "by": "a bearing maker's jig"
+   }
+  },
+  {
+   "id": "knee.02101",
+   "bench": "knee bearing left",
+   "add": [
+    "knee/brg_ball[5]"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, through the crescent",
+   "torque_Nm": null,
+   "why": "the outermost balls first",
+   "source": "a workshop could",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "turned": {
+    "pivot": [
+     0.0,
+     39.5,
+     500.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "deg": -163.6364
+   },
+   "held": {
+    "until": "knee.024",
+    "by": "the grease in the groove"
+   }
+  },
+  {
+   "id": "knee.02102",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[5]",
+   "by": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "into the groove",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02103",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[5]",
+   "pivot": [
+    0.0,
+    39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "deg": 96.9,
+   "hand": "thin brass rod",
+   "why": "makes room for the next",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02104",
+   "bench": "knee bearing left",
+   "add": [
+    "knee/brg_ball[6]"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, through the crescent",
+   "torque_Nm": null,
+   "why": "the outermost balls first",
+   "source": "a workshop could",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "turned": {
+    "pivot": [
+     0.0,
+     39.5,
+     500.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "deg": 163.6364
+   },
+   "held": {
+    "until": "knee.024",
+    "by": "the grease in the groove"
+   }
+  },
+  {
+   "id": "knee.02105",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[6]",
+   "by": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "into the groove",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02106",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[6]",
+   "pivot": [
+    0.0,
+    39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "deg": -96.9,
+   "hand": "thin brass rod",
+   "why": "makes room for the next",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02107",
+   "bench": "knee bearing left",
+   "add": [
+    "knee/brg_ball[4]"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, through the crescent",
+   "torque_Nm": null,
+   "why": "the outermost balls first",
+   "source": "a workshop could",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "turned": {
+    "pivot": [
+     0.0,
+     39.5,
+     500.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "deg": -130.9091
+   },
+   "held": {
+    "until": "knee.024",
+    "by": "the grease in the groove"
+   }
+  },
+  {
+   "id": "knee.02108",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[4]",
+   "by": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "into the groove",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02109",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[4]",
+   "pivot": [
+    0.0,
+    39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "deg": 77.6,
+   "hand": "thin brass rod",
+   "why": "makes room for the next",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02110",
+   "bench": "knee bearing left",
+   "add": [
+    "knee/brg_ball[7]"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, through the crescent",
+   "torque_Nm": null,
+   "why": "the outermost balls first",
+   "source": "a workshop could",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "turned": {
+    "pivot": [
+     0.0,
+     39.5,
+     500.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "deg": 130.9091
+   },
+   "held": {
+    "until": "knee.024",
+    "by": "the grease in the groove"
+   }
+  },
+  {
+   "id": "knee.02111",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[7]",
+   "by": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "into the groove",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02112",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[7]",
+   "pivot": [
+    0.0,
+    39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "deg": -77.6,
+   "hand": "thin brass rod",
+   "why": "makes room for the next",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02113",
+   "bench": "knee bearing left",
+   "add": [
+    "knee/brg_ball[3]"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, through the crescent",
+   "torque_Nm": null,
+   "why": "the outermost balls first",
+   "source": "a workshop could",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "turned": {
+    "pivot": [
+     0.0,
+     39.5,
+     500.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "deg": -98.1818
+   },
+   "held": {
+    "until": "knee.024",
+    "by": "the grease in the groove"
+   }
+  },
+  {
+   "id": "knee.02114",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[3]",
+   "by": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "into the groove",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02115",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[3]",
+   "pivot": [
+    0.0,
+    39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "deg": 58.3,
+   "hand": "thin brass rod",
+   "why": "makes room for the next",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02116",
+   "bench": "knee bearing left",
+   "add": [
+    "knee/brg_ball[8]"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, through the crescent",
+   "torque_Nm": null,
+   "why": "the outermost balls first",
+   "source": "a workshop could",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "turned": {
+    "pivot": [
+     0.0,
+     39.5,
+     500.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "deg": 98.1818
+   },
+   "held": {
+    "until": "knee.024",
+    "by": "the grease in the groove"
+   }
+  },
+  {
+   "id": "knee.02117",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[8]",
+   "by": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "into the groove",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02118",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[8]",
+   "pivot": [
+    0.0,
+    39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "deg": -58.3,
+   "hand": "thin brass rod",
+   "why": "makes room for the next",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02119",
+   "bench": "knee bearing left",
+   "add": [
+    "knee/brg_ball[2]"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, through the crescent",
+   "torque_Nm": null,
+   "why": "the outermost balls first",
+   "source": "a workshop could",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "turned": {
+    "pivot": [
+     0.0,
+     39.5,
+     500.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "deg": -65.4545
+   },
+   "held": {
+    "until": "knee.024",
+    "by": "the grease in the groove"
+   }
+  },
+  {
+   "id": "knee.02120",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[2]",
+   "by": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "into the groove",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02121",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[2]",
+   "pivot": [
+    0.0,
+    39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "deg": 39.0,
+   "hand": "thin brass rod",
+   "why": "makes room for the next",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02122",
+   "bench": "knee bearing left",
+   "add": [
+    "knee/brg_ball[9]"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, through the crescent",
+   "torque_Nm": null,
+   "why": "the outermost balls first",
+   "source": "a workshop could",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "turned": {
+    "pivot": [
+     0.0,
+     39.5,
+     500.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "deg": 65.4545
+   },
+   "held": {
+    "until": "knee.024",
+    "by": "the grease in the groove"
+   }
+  },
+  {
+   "id": "knee.02123",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[9]",
+   "by": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "into the groove",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02124",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[9]",
+   "pivot": [
+    0.0,
+    39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "deg": -39.0,
+   "hand": "thin brass rod",
+   "why": "makes room for the next",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02125",
+   "bench": "knee bearing left",
+   "add": [
+    "knee/brg_ball[1]"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, through the crescent",
+   "torque_Nm": null,
+   "why": "the outermost balls first",
+   "source": "a workshop could",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "turned": {
+    "pivot": [
+     0.0,
+     39.5,
+     500.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "deg": -32.7273
+   },
+   "held": {
+    "until": "knee.024",
+    "by": "the grease in the groove"
+   }
+  },
+  {
+   "id": "knee.02126",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[1]",
+   "by": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "into the groove",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02127",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[1]",
+   "pivot": [
+    0.0,
+    39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "deg": 19.7,
+   "hand": "thin brass rod",
+   "why": "makes room for the next",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02128",
+   "bench": "knee bearing left",
+   "add": [
+    "knee/brg_ball[10]"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, through the crescent",
+   "torque_Nm": null,
+   "why": "the outermost balls first",
+   "source": "a workshop could",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "turned": {
+    "pivot": [
+     0.0,
+     39.5,
+     500.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "deg": 32.7273
+   },
+   "held": {
+    "until": "knee.024",
+    "by": "the grease in the groove"
+   }
+  },
+  {
+   "id": "knee.02129",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[10]",
+   "by": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "into the groove",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02130",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[10]",
+   "pivot": [
+    0.0,
+    39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "deg": -19.7,
+   "hand": "thin brass rod",
+   "why": "makes room for the next",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02131",
+   "bench": "knee bearing left",
+   "add": [
+    "knee/brg_ball[0]"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, through the crescent",
+   "torque_Nm": null,
+   "why": "the outermost balls first",
+   "source": "a workshop could",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "turned": {
+    "pivot": [
+     0.0,
+     39.5,
+     500.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "deg": 0.0
+   },
+   "held": {
+    "until": "knee.024",
+    "by": "the grease in the groove"
+   }
+  },
+  {
+   "id": "knee.02132",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[0]",
+   "by": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "into the groove",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02133",
+   "bench": "knee bearing left",
+   "move": "knee/brg_inner[0]",
+   "by": [
+    2.83,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "the last ball is in: the ring goes to the middle and can no longer leave",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02134",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[5]",
+   "pivot": [
+    0.0,
+    39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "deg": 66.7364,
+   "hand": "thin brass rod",
+   "why": "spread evenly, so that the cage fits",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02135",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[6]",
+   "pivot": [
+    0.0,
+    39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "deg": -66.7364,
+   "hand": "thin brass rod",
+   "why": "spread evenly, so that the cage fits",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02136",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[4]",
+   "pivot": [
+    0.0,
+    39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "deg": 53.3091,
+   "hand": "thin brass rod",
+   "why": "spread evenly, so that the cage fits",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02137",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[7]",
+   "pivot": [
+    0.0,
+    39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "deg": -53.3091,
+   "hand": "thin brass rod",
+   "why": "spread evenly, so that the cage fits",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02138",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[3]",
+   "pivot": [
+    0.0,
+    39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "deg": 39.8818,
+   "hand": "thin brass rod",
+   "why": "spread evenly, so that the cage fits",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02139",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[8]",
+   "pivot": [
+    0.0,
+    39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "deg": -39.8818,
+   "hand": "thin brass rod",
+   "why": "spread evenly, so that the cage fits",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02140",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[2]",
+   "pivot": [
+    0.0,
+    39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "deg": 26.4545,
+   "hand": "thin brass rod",
+   "why": "spread evenly, so that the cage fits",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02141",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[9]",
+   "pivot": [
+    0.0,
+    39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "deg": -26.4545,
+   "hand": "thin brass rod",
+   "why": "spread evenly, so that the cage fits",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02142",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[1]",
+   "pivot": [
+    0.0,
+    39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "deg": 13.0273,
+   "hand": "thin brass rod",
+   "why": "spread evenly, so that the cage fits",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.02143",
+   "bench": "knee bearing left",
+   "move": "knee/brg_ball[10]",
+   "pivot": [
+    0.0,
+    39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "deg": -13.0273,
+   "hand": "thin brass rod",
+   "why": "spread evenly, so that the cage fits",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.024",
+   "bench": "knee bearing left",
+   "add": [
+    "knee/brg_cage[0]"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed in from one side with a ring: the open pockets spread and snap over the balls",
+   "torque_Nm": null,
+   "why": "holds the spacing the balls were just given",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.025",
+   "bench": "knee bearing left",
+   "add": [
+    "knee/brg_shield[0]"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "bent",
+   "because": "rubber on a thin disc: its rim is squeezed over the edge and springs into the groove",
+   "hand": "ring tool of the bearing maker",
+   "torque_Nm": null,
+   "why": "last: grease is in, and nothing gets in or out afterwards",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.026",
+   "bench": "knee bearing left",
+   "add": [
+    "knee/brg_shield[1]"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "bent",
+   "because": "rubber on a thin disc: its rim is squeezed over the edge and springs into the groove",
+   "hand": "ring tool of the bearing maker",
+   "torque_Nm": null,
+   "why": "last: grease is in, and nothing gets in or out afterwards",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.040",
+   "bench": "knee bearing right",
+   "add": [
+    "knee/brg_outer[1]"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "ring stands on the bench",
+   "torque_Nm": null,
+   "why": "bearings are bought whole; these steps say how their maker builds one",
+   "source": "how a ball bearing is filled: a workshop could not, its maker does"
+  },
+  {
+   "id": "knee.041",
+   "bench": "knee bearing right",
+   "add": [
+    "knee/brg_inner[1]"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "inner ring laid in aside, until its shoulder touches the outer one",
+   "torque_Nm": null,
+   "why": "opens a crescent on the other side, wider than a ball",
+   "source": "the order in which a ball bearing is filled; a workshop could",
+   "offset": [
+    -2.83,
+    0.0,
+    0.0
+   ],
+   "held": {
+    "until": "knee.044",
+    "by": "a bearing maker's jig"
+   }
+  },
+  {
+   "id": "knee.04101",
+   "bench": "knee bearing right",
+   "add": [
+    "knee/brg_ball[16]"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, through the crescent",
+   "torque_Nm": null,
+   "why": "the outermost balls first",
+   "source": "a workshop could",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "turned": {
+    "pivot": [
+     0.0,
+     -39.5,
+     500.0
+    ],
+    "axis": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "deg": -163.6364
+   },
+   "held": {
+    "until": "knee.044",
+    "by": "the grease in the groove"
+   }
+  },
+  {
+   "id": "knee.04102",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[16]",
+   "by": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "into the groove",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04103",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[16]",
+   "pivot": [
+    0.0,
+    -39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "deg": 96.9,
+   "hand": "thin brass rod",
+   "why": "makes room for the next",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04104",
+   "bench": "knee bearing right",
+   "add": [
+    "knee/brg_ball[17]"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, through the crescent",
+   "torque_Nm": null,
+   "why": "the outermost balls first",
+   "source": "a workshop could",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "turned": {
+    "pivot": [
+     0.0,
+     -39.5,
+     500.0
+    ],
+    "axis": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "deg": 163.6364
+   },
+   "held": {
+    "until": "knee.044",
+    "by": "the grease in the groove"
+   }
+  },
+  {
+   "id": "knee.04105",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[17]",
+   "by": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "into the groove",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04106",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[17]",
+   "pivot": [
+    0.0,
+    -39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "deg": -96.9,
+   "hand": "thin brass rod",
+   "why": "makes room for the next",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04107",
+   "bench": "knee bearing right",
+   "add": [
+    "knee/brg_ball[15]"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, through the crescent",
+   "torque_Nm": null,
+   "why": "the outermost balls first",
+   "source": "a workshop could",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "turned": {
+    "pivot": [
+     0.0,
+     -39.5,
+     500.0
+    ],
+    "axis": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "deg": -130.9091
+   },
+   "held": {
+    "until": "knee.044",
+    "by": "the grease in the groove"
+   }
+  },
+  {
+   "id": "knee.04108",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[15]",
+   "by": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "into the groove",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04109",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[15]",
+   "pivot": [
+    0.0,
+    -39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "deg": 77.6,
+   "hand": "thin brass rod",
+   "why": "makes room for the next",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04110",
+   "bench": "knee bearing right",
+   "add": [
+    "knee/brg_ball[18]"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, through the crescent",
+   "torque_Nm": null,
+   "why": "the outermost balls first",
+   "source": "a workshop could",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "turned": {
+    "pivot": [
+     0.0,
+     -39.5,
+     500.0
+    ],
+    "axis": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "deg": 130.9091
+   },
+   "held": {
+    "until": "knee.044",
+    "by": "the grease in the groove"
+   }
+  },
+  {
+   "id": "knee.04111",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[18]",
+   "by": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "into the groove",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04112",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[18]",
+   "pivot": [
+    0.0,
+    -39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "deg": -77.6,
+   "hand": "thin brass rod",
+   "why": "makes room for the next",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04113",
+   "bench": "knee bearing right",
+   "add": [
+    "knee/brg_ball[14]"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, through the crescent",
+   "torque_Nm": null,
+   "why": "the outermost balls first",
+   "source": "a workshop could",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "turned": {
+    "pivot": [
+     0.0,
+     -39.5,
+     500.0
+    ],
+    "axis": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "deg": -98.1818
+   },
+   "held": {
+    "until": "knee.044",
+    "by": "the grease in the groove"
+   }
+  },
+  {
+   "id": "knee.04114",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[14]",
+   "by": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "into the groove",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04115",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[14]",
+   "pivot": [
+    0.0,
+    -39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "deg": 58.3,
+   "hand": "thin brass rod",
+   "why": "makes room for the next",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04116",
+   "bench": "knee bearing right",
+   "add": [
+    "knee/brg_ball[19]"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, through the crescent",
+   "torque_Nm": null,
+   "why": "the outermost balls first",
+   "source": "a workshop could",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "turned": {
+    "pivot": [
+     0.0,
+     -39.5,
+     500.0
+    ],
+    "axis": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "deg": 98.1818
+   },
+   "held": {
+    "until": "knee.044",
+    "by": "the grease in the groove"
+   }
+  },
+  {
+   "id": "knee.04117",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[19]",
+   "by": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "into the groove",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04118",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[19]",
+   "pivot": [
+    0.0,
+    -39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "deg": -58.3,
+   "hand": "thin brass rod",
+   "why": "makes room for the next",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04119",
+   "bench": "knee bearing right",
+   "add": [
+    "knee/brg_ball[13]"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, through the crescent",
+   "torque_Nm": null,
+   "why": "the outermost balls first",
+   "source": "a workshop could",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "turned": {
+    "pivot": [
+     0.0,
+     -39.5,
+     500.0
+    ],
+    "axis": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "deg": -65.4545
+   },
+   "held": {
+    "until": "knee.044",
+    "by": "the grease in the groove"
+   }
+  },
+  {
+   "id": "knee.04120",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[13]",
+   "by": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "into the groove",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04121",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[13]",
+   "pivot": [
+    0.0,
+    -39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "deg": 39.0,
+   "hand": "thin brass rod",
+   "why": "makes room for the next",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04122",
+   "bench": "knee bearing right",
+   "add": [
+    "knee/brg_ball[20]"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, through the crescent",
+   "torque_Nm": null,
+   "why": "the outermost balls first",
+   "source": "a workshop could",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "turned": {
+    "pivot": [
+     0.0,
+     -39.5,
+     500.0
+    ],
+    "axis": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "deg": 65.4545
+   },
+   "held": {
+    "until": "knee.044",
+    "by": "the grease in the groove"
+   }
+  },
+  {
+   "id": "knee.04123",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[20]",
+   "by": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "into the groove",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04124",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[20]",
+   "pivot": [
+    0.0,
+    -39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "deg": -39.0,
+   "hand": "thin brass rod",
+   "why": "makes room for the next",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04125",
+   "bench": "knee bearing right",
+   "add": [
+    "knee/brg_ball[12]"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, through the crescent",
+   "torque_Nm": null,
+   "why": "the outermost balls first",
+   "source": "a workshop could",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "turned": {
+    "pivot": [
+     0.0,
+     -39.5,
+     500.0
+    ],
+    "axis": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "deg": -32.7273
+   },
+   "held": {
+    "until": "knee.044",
+    "by": "the grease in the groove"
+   }
+  },
+  {
+   "id": "knee.04126",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[12]",
+   "by": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "into the groove",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04127",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[12]",
+   "pivot": [
+    0.0,
+    -39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "deg": 19.7,
+   "hand": "thin brass rod",
+   "why": "makes room for the next",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04128",
+   "bench": "knee bearing right",
+   "add": [
+    "knee/brg_ball[21]"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, through the crescent",
+   "torque_Nm": null,
+   "why": "the outermost balls first",
+   "source": "a workshop could",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "turned": {
+    "pivot": [
+     0.0,
+     -39.5,
+     500.0
+    ],
+    "axis": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "deg": 32.7273
+   },
+   "held": {
+    "until": "knee.044",
+    "by": "the grease in the groove"
+   }
+  },
+  {
+   "id": "knee.04129",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[21]",
+   "by": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "into the groove",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04130",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[21]",
+   "pivot": [
+    0.0,
+    -39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "deg": -19.7,
+   "hand": "thin brass rod",
+   "why": "makes room for the next",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04131",
+   "bench": "knee bearing right",
+   "add": [
+    "knee/brg_ball[11]"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, through the crescent",
+   "torque_Nm": null,
+   "why": "the outermost balls first",
+   "source": "a workshop could",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "turned": {
+    "pivot": [
+     0.0,
+     -39.5,
+     500.0
+    ],
+    "axis": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "deg": 0.0
+   },
+   "held": {
+    "until": "knee.044",
+    "by": "the grease in the groove"
+   }
+  },
+  {
+   "id": "knee.04132",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[11]",
+   "by": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "into the groove",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04133",
+   "bench": "knee bearing right",
+   "move": "knee/brg_inner[1]",
+   "by": [
+    2.83,
+    0.0,
+    0.0
+   ],
+   "hand": "thin brass rod",
+   "why": "the last ball is in: the ring goes to the middle and can no longer leave",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04134",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[16]",
+   "pivot": [
+    0.0,
+    -39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "deg": 66.7364,
+   "hand": "thin brass rod",
+   "why": "spread evenly, so that the cage fits",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04135",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[17]",
+   "pivot": [
+    0.0,
+    -39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "deg": -66.7364,
+   "hand": "thin brass rod",
+   "why": "spread evenly, so that the cage fits",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04136",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[15]",
+   "pivot": [
+    0.0,
+    -39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "deg": 53.3091,
+   "hand": "thin brass rod",
+   "why": "spread evenly, so that the cage fits",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04137",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[18]",
+   "pivot": [
+    0.0,
+    -39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "deg": -53.3091,
+   "hand": "thin brass rod",
+   "why": "spread evenly, so that the cage fits",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04138",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[14]",
+   "pivot": [
+    0.0,
+    -39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "deg": 39.8818,
+   "hand": "thin brass rod",
+   "why": "spread evenly, so that the cage fits",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04139",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[19]",
+   "pivot": [
+    0.0,
+    -39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "deg": -39.8818,
+   "hand": "thin brass rod",
+   "why": "spread evenly, so that the cage fits",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04140",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[13]",
+   "pivot": [
+    0.0,
+    -39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "deg": 26.4545,
+   "hand": "thin brass rod",
+   "why": "spread evenly, so that the cage fits",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04141",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[20]",
+   "pivot": [
+    0.0,
+    -39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "deg": -26.4545,
+   "hand": "thin brass rod",
+   "why": "spread evenly, so that the cage fits",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04142",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[12]",
+   "pivot": [
+    0.0,
+    -39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "deg": 13.0273,
+   "hand": "thin brass rod",
+   "why": "spread evenly, so that the cage fits",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.04143",
+   "bench": "knee bearing right",
+   "move": "knee/brg_ball[21]",
+   "pivot": [
+    0.0,
+    -39.5,
+    500.0
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "deg": -13.0273,
+   "hand": "thin brass rod",
+   "why": "spread evenly, so that the cage fits",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.044",
+   "bench": "knee bearing right",
+   "add": [
+    "knee/brg_cage[1]"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed in from one side with a ring: the open pockets spread and snap over the balls",
+   "torque_Nm": null,
+   "why": "holds the spacing the balls were just given",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.045",
+   "bench": "knee bearing right",
+   "add": [
+    "knee/brg_shield[2]"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "bent",
+   "because": "rubber on a thin disc: its rim is squeezed over the edge and springs into the groove",
+   "hand": "ring tool of the bearing maker",
+   "torque_Nm": null,
+   "why": "last: grease is in, and nothing gets in or out afterwards",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.046",
+   "bench": "knee bearing right",
+   "add": [
+    "knee/brg_shield[3]"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "bent",
+   "because": "rubber on a thin disc: its rim is squeezed over the edge and springs into the groove",
+   "hand": "ring tool of the bearing maker",
+   "torque_Nm": null,
+   "why": "last: grease is in, and nothing gets in or out afterwards",
+   "source": "the order in which a ball bearing is filled; a workshop could"
+  },
+  {
+   "id": "knee.100",
+   "bench": "knee head",
+   "add": [
+    "knee/head"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "head stands on its pyramid deck in a soft vice",
+   "torque_Nm": null,
+   "why": "everything is added to it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.102",
+   "bench": "knee head",
+   "add": [
+    "knee/pin_bush[0]"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "arbor press, bush from outside with bonding fluid",
+   "torque_Nm": null,
+   "why": "pressed and reamed while the bore is still open from both sides",
+   "source": "a workshop could",
+   "tool": {
+    "name": "press mandrel",
+    "d": 13,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "knee.103",
+   "bench": "knee head",
+   "add": [
+    "knee/pin_bush[1]"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "arbor press, bush from outside with bonding fluid",
+   "torque_Nm": null,
+   "why": "as the other side; both reamed in one pass afterwards",
+   "source": "a workshop could",
+   "tool": {
+    "name": "press mandrel",
+    "d": 13,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "knee.104",
+   "bench": "knee head",
+   "add": [
+    "knee/stop_button"
+   ],
+   "along": [
+    0.4067,
+    0.0,
+    0.9135
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed in with a drift through a soft jaw",
+   "torque_Nm": null,
+   "why": "the bar of the stops hides it later",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.105",
+   "bench": "knee head",
+   "add": [
+    "knee/dowel_pyramid"
+   ],
+   "along": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "light press",
+   "torque_Nm": null,
+   "why": "the pyramid finds its place on it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.110",
+   "bench": "knee head",
+   "add": [
+    "bench:knee shaft"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "shaft pushed by hand from the left, slit wedged open",
+   "torque_Nm": null,
+   "why": "key first, clamp screws after: a closed clamp does not let the shaft pass",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.112",
+   "bench": "knee head",
+   "add": [
+    "knee/washer_m5",
+    "knee/clamp_screw"
+   ],
+   "along": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "from above, past the deck",
+   "torque_Nm": 6,
+   "why": "grips the shaft once its middle is measured",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex key 4",
+    "d": 4.6,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "knee.120",
+   "bench": "knee head",
+   "add": [
+    "knee/magnet_carrier"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pushed on with a plastic sleeve from the right",
+   "torque_Nm": null,
+   "why": "sits against the shoulder of the shaft",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push sleeve",
+    "d": 27,
+    "l": 60,
+    "at": "head",
+    "bore": 22.4
+   }
+  },
+  {
+   "id": "knee.120b",
+   "bench": "knee head",
+   "add": [
+    "knee/magnet_north",
+    "knee/magnet_south"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "brass tweezers; north and south in turn, a drop of glue under each",
+   "torque_Nm": null,
+   "why": "on the shaft already, so that the finished ring can be turned past a probe; a wrong pole is still easy to change",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.121",
+   "bench": "knee head",
+   "add": [
+    "knee/spacer_right"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pushed on by hand",
+   "torque_Nm": null,
+   "why": "after the carrier: it holds it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.122",
+   "bench": "knee head",
+   "add": [
+    "knee/shim_02[2]"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, a film of grease holds it",
+   "torque_Nm": null,
+   "why": "last on this side before the frame",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.123",
+   "bench": "knee head",
+   "add": [
+    "knee/spacer_left"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pushed on by hand",
+   "torque_Nm": null,
+   "why": "against the shaft shoulder",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.124",
+   "bench": "knee head",
+   "add": [
+    "knee/shim_02[0]"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, grease holds it",
+   "torque_Nm": null,
+   "why": "gives the spring washer a flat seat",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.125",
+   "bench": "knee head",
+   "add": [
+    "knee/wave_washer"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pushed on by hand",
+   "torque_Nm": null,
+   "why": "between two shims, so that it does not scratch",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.126",
+   "bench": "knee head",
+   "add": [
+    "knee/shim_02[1]"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, grease holds it",
+   "torque_Nm": null,
+   "why": "the bearing ring presses on it later",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.130",
+   "bench": "knee pyramid plug",
+   "add": [
+    "knee/pyramid_plug"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "held in the fingers",
+   "torque_Nm": null,
+   "why": "first",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.131",
+   "bench": "knee pyramid plug",
+   "add": [
+    "knee/plug_oring"
+   ],
+   "way": "bent",
+   "because": "rubber ring stretched over the rim into its groove",
+   "hand": "fingers, a little grease",
+   "torque_Nm": null,
+   "why": "before the plug goes in",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.132",
+   "bench": "knee pyramid plug",
+   "add": [
+    "knee/plug_grommet"
+   ],
+   "way": "bent",
+   "because": "rubber: its thick end is folded and pulled through the hole",
+   "hand": "fingers, soap water",
+   "torque_Nm": null,
+   "why": "before the plug is screwed in; the cable is pushed through it later",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.140",
+   "bench": "knee head",
+   "add": [
+    "knee/pyramid"
+   ],
+   "along": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "set down on the dowel",
+   "torque_Nm": null,
+   "why": "the head is still in the vice and the screws are free from above",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.141",
+   "bench": "knee head",
+   "add": [
+    "knee/pyramid_washer",
+    "knee/pyramid_screw"
+   ],
+   "along": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "from above, crosswise",
+   "torque_Nm": 6,
+   "why": "the socket covers them later",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex key 4",
+    "d": 4.6,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "knee.142",
+   "bench": "knee head",
+   "add": [
+    "bench:knee pyramid plug"
+   ],
+   "along": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "thumb",
+   "torque_Nm": null,
+   "why": "keeps dirt out from here on",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.150",
+   "bench": "knee sensor board",
+   "add": [
+    "knee/sensor_board"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "bare board in a frame of the printer",
+   "torque_Nm": null,
+   "why": "first",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.151",
+   "bench": "knee sensor board",
+   "add": [
+    "knee/sensor_pad"
+   ],
+   "way": "laid",
+   "because": "the gold ring is grown on the board by its maker",
+   "hand": "none: board factory",
+   "torque_Nm": null,
+   "why": "part of the bare board",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.152",
+   "bench": "knee sensor board",
+   "add": [
+    "knee/hall_chip"
+   ],
+   "way": "soldered",
+   "because": "set into solder paste by a placing machine and soldered in the oven, all in one pass",
+   "hand": "placing machine",
+   "torque_Nm": null,
+   "why": "small parts first, the plug last, then the oven once",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.153",
+   "bench": "knee sensor board",
+   "add": [
+    "knee/sensor_mcu"
+   ],
+   "way": "soldered",
+   "because": "set into solder paste by a placing machine and soldered in the oven, all in one pass",
+   "hand": "placing machine",
+   "torque_Nm": null,
+   "why": "small parts first, the plug last, then the oven once",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.154",
+   "bench": "knee sensor board",
+   "add": [
+    "knee/cap_0402"
+   ],
+   "way": "soldered",
+   "because": "set into solder paste by a placing machine and soldered in the oven, all in one pass",
+   "hand": "placing machine",
+   "torque_Nm": null,
+   "why": "small parts first, the plug last, then the oven once",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.155",
+   "bench": "knee sensor board",
+   "add": [
+    "knee/res_0603"
+   ],
+   "way": "soldered",
+   "because": "set into solder paste by a placing machine and soldered in the oven, all in one pass",
+   "hand": "placing machine",
+   "torque_Nm": null,
+   "why": "small parts first, the plug last, then the oven once",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.156",
+   "bench": "knee sensor board",
+   "add": [
+    "knee/sensor_connector"
+   ],
+   "way": "soldered",
+   "because": "set into solder paste by a placing machine and soldered in the oven, all in one pass",
+   "hand": "placing machine",
+   "torque_Nm": null,
+   "why": "small parts first, the plug last, then the oven once",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.157",
+   "bench": "knee sensor board",
+   "add": [
+    "knee/connector_pin"
+   ],
+   "way": "soldered",
+   "because": "set into solder paste by a placing machine and soldered in the oven, all in one pass",
+   "hand": "placing machine",
+   "torque_Nm": null,
+   "why": "small parts first, the plug last, then the oven once",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.160",
+   "bench": "knee sensor",
+   "add": [
+    "knee/sensor_cup"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "cup lies open on the bench",
+   "torque_Nm": null,
+   "why": "first",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.161",
+   "bench": "knee sensor",
+   "add": [
+    "knee/sensor_oring"
+   ],
+   "way": "bent",
+   "because": "rubber ring stretched into its groove",
+   "hand": "fingers, grease",
+   "torque_Nm": null,
+   "why": "before the cup is on the frame",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.162",
+   "bench": "knee sensor",
+   "add": [
+    "bench:knee sensor board"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "held by the edge, tail through the window of the cup",
+   "torque_Nm": null,
+   "why": "needs its three screws only once the cup stands on the frame",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.170",
+   "bench": "knee stop bar",
+   "add": [
+    "knee/stop_arch"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "the arch lies upside down in a soft vice",
+   "torque_Nm": null,
+   "why": "on the bench every screw can be reached; between the frames there is no room for a fist",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.174",
+   "bench": "knee stop bar",
+   "add": [
+    "knee/flex_plate"
+   ],
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "under the rubber",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.175",
+   "bench": "knee stop bar",
+   "add": [
+    "knee/flexion_bumper"
+   ],
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "the maker bonds it into its wedge; drawn as its own piece",
+   "torque_Nm": null,
+   "why": "rubber in its window",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.176",
+   "bench": "knee stop bar",
+   "add": [
+    "knee/flex_screw"
+   ],
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "driver",
+   "torque_Nm": 0.25,
+   "why": "heads end up under the steel face: draw a fingernail over it",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex driver 1.3",
+    "d": 2.0,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "knee.171",
+   "bench": "knee stop bar",
+   "add": [
+    "knee/bumper_plate"
+   ],
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "under the rubber",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.172",
+   "bench": "knee stop bar",
+   "add": [
+    "knee/extension_bumper"
+   ],
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "on its plate",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.173",
+   "bench": "knee stop bar",
+   "add": [
+    "knee/bumper_screw"
+   ],
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "driver from the side of the rubber",
+   "torque_Nm": 0.5,
+   "why": "holds plate and rubber",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex driver 1.5",
+    "d": 2.4,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "knee.177",
+   "bench": "knee stop bar",
+   "add": [
+    "knee/hard_stop_screw"
+   ],
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "hex key from the top of the screw",
+   "torque_Nm": null,
+   "why": "set roughly; the last adjustment is made on the finished leg",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex key 2.5",
+    "d": 3.0,
+    "l": 50,
+    "at": "head"
+   }
+  },
+  {
+   "id": "knee.178",
+   "bench": "knee stop bar",
+   "add": [
+    "knee/hard_stop_nut"
+   ],
+   "along_own": [
+    0,
+    0,
+    -1
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "tube socket over the screw, hex key through it",
+   "torque_Nm": 3,
+   "why": "locks the screw",
+   "source": "a workshop could",
+   "tool": {
+    "name": "tube socket 8",
+    "d": 11.0,
+    "l": 40,
+    "at": "head",
+    "bore": 5.3
+   }
+  },
+  {
+   "id": "knee.300",
+   "bench": "leg",
+   "add": [
+    "bench:knee sensor"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "cup held by its rim, from inside the open frame",
+   "torque_Nm": null,
+   "why": "only from inside, and only while the left frame is off (contract, row 1)",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.301",
+   "bench": "leg",
+   "add": [
+    "knee/sensor_screw"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "driver from inside",
+   "torque_Nm": 0.3,
+   "why": "nothing stands in front yet",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex driver 1.3",
+    "d": 2.0,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "knee.305",
+   "bench": "leg",
+   "add": [
+    "bench:knee stop bar"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "a thin coat of jointing compound for titanium on aluminium on ledges, walls and dowels; arch held at its left foot, right foot slid sideways into the pocket of the frame and over its two dowels",
+   "torque_Nm": null,
+   "why": "after the sensor, whose screws the arch would hide. The pocket carries it; the frame's flush screws come next and only clamp. Before they are drawn tight: a feeler gauge of 0.05 must not go in between foot and ledge on either side; if it does, a brass shim of that thickness goes on the low ledge. Compound and the frame's unbroken anodising keep sweat from making a battery of the two metals (from memory; no maker's sheet opened)",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.320",
+   "bench": "leg",
+   "way": "straight",
+   "because": "",
+   "hand": "one hand on the push tube, the other holds the rim of the gaiter in the slot of the right collar",
+   "torque_Nm": null,
+   "why": "the rod eye stands where the right cheek of the head must pass; 6 degrees back it is clear, at 4 it is not",
+   "source": "a workshop could",
+   "move": "bench:knee drive",
+   "pivot": [
+    -30.0,
+    0.0,
+    308.0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "deg": -6,
+   "stays": {
+    "pieces": [
+     "kdrive/gaiter_hoop",
+     "kdrive/gaiter"
+    ],
+    "because": "the hem lies in the right collar's slot; only the bead turns with the drive"
+   },
+   "tails": {
+    "pieces": [
+     "kdrive/gaiter"
+    ],
+    "because": "knitted cloth, it folds and gives half its length; laid, not solved: analysis/leg2/gaiter.py"
+   }
+  },
+  {
+   "id": "knee.325",
+   "bench": "leg",
+   "add": [
+    "bench:knee head"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "head held by the pyramid, shaft first through the bore of the right frame",
+   "torque_Nm": null,
+   "why": "bearings, nuts and caps are not on it: they come from outside",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.330",
+   "bench": "leg",
+   "way": "straight",
+   "because": "",
+   "hand": "push tube guided by two fingers, the rim of the gaiter still held in its slot",
+   "torque_Nm": null,
+   "why": "the eye swings in between the cheeks from behind",
+   "source": "a workshop could",
+   "move": "bench:knee drive",
+   "pivot": [
+    -30.0,
+    0.0,
+    308.0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "deg": 6,
+   "stays": {
+    "pieces": [
+     "kdrive/gaiter_hoop",
+     "kdrive/gaiter"
+    ],
+    "because": "the hem lies in the right collar's slot; only the bead turns with the drive"
+   },
+   "tails": {
+    "pieces": [
+     "kdrive/gaiter"
+    ],
+    "because": "knitted cloth, it folds and gives half its length; laid, not solved: analysis/leg2/gaiter.py"
+   }
+  },
+  {
+   "id": "knee.331",
+   "bench": "leg",
+   "add": [
+    "knee/thrust_washer"
+   ],
+   "along": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "slid in from behind on a film of grease, pushed home with a thin blade",
+   "torque_Nm": null,
+   "why": "only once the eye stands between the cheeks",
+   "source": "a workshop could",
+   "tool": {
+    "name": "push blade",
+    "d": 0.9,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "knee.402",
+   "bench": "leg",
+   "add": [
+    "bench:knee bearing right"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "sleeve that presses on both rings at once, drawn in by a threaded rod through the hollow shaft",
+   "torque_Nm": null,
+   "why": "seat and shaft both fit: pushing on one ring alone would drive the force through the balls",
+   "source": "https://www.nsk.com/tools-resources/mantenance/bearing-mounting/",
+   "tool": {
+    "name": "mounting sleeve on both rings",
+    "d": 36.6,
+    "l": 60,
+    "at": "body",
+    "bore": 20.6
+   }
+  },
+  {
+   "id": "knee.403",
+   "bench": "leg",
+   "add": [
+    "bench:knee bearing left"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "the same sleeve from the left",
+   "torque_Nm": null,
+   "why": "after the right one, which now holds the shaft in the middle",
+   "source": "https://cdn.skfmediahub.skf.com/api/public/0901d1968024f02a/pdf_preview_medium/0901d1968024f02a_pdf_preview_medium.pdf",
+   "tool": {
+    "name": "mounting sleeve on both rings",
+    "d": 36.6,
+    "l": 60,
+    "at": "body",
+    "bore": 20.6
+   }
+  },
+  {
+   "id": "knee.404",
+   "bench": "leg",
+   "add": [
+    "knee/shaft_nut[1]"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "pin spanner from outside, a drop of thread lock",
+   "torque_Nm": 20,
+   "why": "right first; it sets where the shaft stands",
+   "source": "a workshop could",
+   "tool": {
+    "name": "pin socket, four pins",
+    "d": 20,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "knee.405",
+   "bench": "leg",
+   "add": [
+    "knee/shaft_nut[0]"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "pin spanner from outside, a drop of thread lock",
+   "torque_Nm": 20,
+   "why": "left second: it squeezes the wave washer",
+   "source": "a workshop could",
+   "tool": {
+    "name": "pin socket, four pins",
+    "d": 20,
+    "l": 60,
+    "at": "head"
+   }
+  },
+  {
+   "id": "knee.406",
+   "bench": "leg",
+   "add": [
+    "knee/nut_lock[0]"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "inner tab into a slot of the shaft, then the one finger that stands over a hole of the nut is pressed in with a punch",
+   "torque_Nm": null,
+   "why": "if no finger meets a hole the nut goes on by up to 3.6 degrees, never back",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.407",
+   "bench": "leg",
+   "add": [
+    "knee/nut_lock[1]"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "as on the left",
+   "torque_Nm": null,
+   "why": "the end cap covers it next",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.410",
+   "bench": "knee end cap left",
+   "add": [
+    "knee/endcap_left"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "first",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.411",
+   "bench": "knee end cap left",
+   "add": [
+    "knee/index_mark"
+   ],
+   "way": "laid",
+   "because": "painted through a stencil",
+   "hand": "brush",
+   "torque_Nm": null,
+   "why": "before the cap is on",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.415",
+   "bench": "knee end cap right",
+   "add": [
+    "knee/endcap_right"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "first",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.417",
+   "bench": "knee end cap right",
+   "add": [
+    "knee/endcap_oring"
+   ],
+   "way": "bent",
+   "because": "rubber ring rolled over the thread into its place",
+   "hand": "fingers, grease",
+   "torque_Nm": null,
+   "why": "before the cap is turned in",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.420",
+   "bench": "leg",
+   "add": [
+    "bench:knee end cap left"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "a coin",
+   "torque_Nm": 1,
+   "why": "after the frame's seal and cap: it stands proud of them",
+   "source": "a workshop could",
+   "tails": {
+    "pieces": [
+     "loom/thigh_top_1",
+     "loom/thigh_top_2",
+     "loom/thigh_top_3",
+     "loom/thigh_top_4"
+    ],
+    "because": "the four thin wires come out of the shaft and lie loose: they are held in the middle hole while the cap is turned on over them, and laid in its slot afterwards"
+   }
+  },
+  {
+   "id": "knee.421",
+   "bench": "leg",
+   "add": [
+    "bench:knee end cap right"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "pin key",
+   "torque_Nm": 1,
+   "why": "after the frame's seal and cap",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.430",
+   "bench": "knee crank pin",
+   "add": [
+    "knee/crank_pin"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pin in soft jaws",
+   "torque_Nm": null,
+   "why": "first",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.431",
+   "bench": "knee crank pin",
+   "add": [
+    "knee/grease_plug"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "hex key",
+   "torque_Nm": null,
+   "why": "closes the bore from its far end",
+   "source": "a workshop could",
+   "tool": {
+    "name": "hex key 2",
+    "d": 2.4,
+    "l": 50,
+    "at": "head"
+   }
+  },
+  {
+   "id": "knee.432",
+   "bench": "knee crank pin",
+   "add": [
+    "knee/grease_nipple"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "turns",
+   "because": "",
+   "hand": "spanner",
+   "torque_Nm": null,
+   "why": "smaller than the pin, so it can pass the bushes later",
+   "source": "a workshop could",
+   "tool": {
+    "name": "socket 7",
+    "d": 10,
+    "l": 50,
+    "at": "head"
+   }
+  },
+  {
+   "id": "knee.440",
+   "bench": "leg",
+   "add": [
+    "bench:knee crank pin"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pushed through by hand from the left while the push tube is lifted into line",
+   "torque_Nm": null,
+   "why": "joins drive and head; from now on the cradle can go",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.441",
+   "bench": "leg",
+   "add": [
+    "knee/pin_washer[0]"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "under the circlip",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.442",
+   "bench": "leg",
+   "add": [
+    "knee/pin_washer[1]"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "under the circlip",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.443",
+   "bench": "leg",
+   "add": [
+    "knee/pin_circlip[0]"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "bent",
+   "because": "opened with circlip pliers, passed over the end of the pin and let go in the groove",
+   "hand": "circlip pliers",
+   "torque_Nm": null,
+   "why": "last: they hold the pin",
+   "source": "a workshop could"
+  },
+  {
+   "id": "knee.444",
+   "bench": "leg",
+   "add": [
+    "knee/pin_circlip[1]"
+   ],
+   "along": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "way": "bent",
+   "because": "opened with circlip pliers, passed over the end of the pin and let go in the groove",
+   "hand": "circlip pliers",
+   "torque_Nm": null,
+   "why": "last: they hold the pin",
+   "source": "a workshop could"
+  }
+ ],
+ "fits": [
+  {
+   "a": "knee/shaft",
+   "b": "knee/shaft_nut",
+   "kind": "thread",
+   "max_mm3": 32,
+   "why": "M16 x 1: thread cut into the metal; the drawing lets the flanks overlap"
+  },
+  {
+   "a": "knee/shaft",
+   "b": "knee/endcap_left",
+   "kind": "thread",
+   "max_mm3": 4,
+   "why": "fine thread in the bore: thread cut into the metal; the drawing lets the flanks overlap"
+  },
+  {
+   "a": "knee/shaft",
+   "b": "knee/endcap_right",
+   "kind": "thread",
+   "max_mm3": 4,
+   "why": "fine thread in the bore: thread cut into the metal; the drawing lets the flanks overlap"
+  },
+  {
+   "a": "knee/stop_arch",
+   "b": "knee/hard_stop_screw",
+   "kind": "thread",
+   "max_mm3": 20,
+   "why": "M5: thread cut into the metal; the drawing lets the flanks overlap"
+  },
+  {
+   "a": "knee/hard_stop_screw",
+   "b": "knee/hard_stop_nut",
+   "kind": "thread",
+   "max_mm3": 3,
+   "why": "M5: thread cut into the metal; the drawing lets the flanks overlap"
+  },
+  {
+   "a": "knee/head",
+   "b": "knee/clamp_screw",
+   "kind": "thread",
+   "max_mm3": 3,
+   "why": "M5: thread cut into the metal; the drawing lets the flanks overlap"
+  },
+  {
+   "a": "knee/stop_arch",
+   "b": "knee/flex_screw",
+   "kind": "thread",
+   "max_mm3": 2,
+   "why": "M2: thread cut into the metal; the drawing lets the flanks overlap"
+  },
+  {
+   "a": "knee/stop_arch",
+   "b": "knee/bumper_screw",
+   "kind": "thread",
+   "max_mm3": 6,
+   "why": "M2.5: thread cut into the metal; the drawing lets the flanks overlap"
+  },
+  {
+   "a": "knee/crank_pin",
+   "b": "knee/grease_plug",
+   "kind": "thread",
+   "max_mm3": 16,
+   "why": "M4.5 x 0.5: thread cut into the metal; the drawing lets the flanks overlap"
+  },
+  {
+   "a": "knee/head",
+   "b": "knee/dowel_pyramid",
+   "kind": "press",
+   "max_mm3": 1,
+   "why": "pressed into the head, 4 m6 in a reamed hole; it slides in the pyramid. Drawn .02 free"
+  },
+  {
+   "a": "knee/sensor_board",
+   "b": "knee/sensor_pad",
+   "kind": "glue",
+   "max_mm3": 1,
+   "why": "copper and gold grown on the board by its maker"
+  },
+  {
+   "a": "knee/endcap_left",
+   "b": "knee/index_mark",
+   "kind": "glue",
+   "max_mm3": 1,
+   "why": "paint, dried on the cap"
+  },
+  {
+   "a": "frame/frame_right",
+   "b": "knee/sensor_screw",
+   "kind": "thread",
+   "max_mm3": 5,
+   "why": "M2: thread cut into the metal; the drawing lets the flanks overlap. The frame must have its hole (1.6) first"
+  },
+  {
+   "a": "covers/cap_screw_m25",
+   "b": "knee/head",
+   "kind": "thread",
+   "max_mm3": 5,
+   "why": "M2.5 in the four bosses of the head: thread cut into the metal; the drawing lets the flanks overlap"
+  }
+ ],
+ "holds": [
+  {
+   "held": [
+    "knee/crank_pin"
+   ],
+   "by": "knee/pin_circlip",
+   "how": "circlip",
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "spring": {
+    "pushes": "inward",
+    "why": "an outside ring: opened over the pin, it springs shut into its groove"
+   },
+   "reason": "the groove is .45 deep all round; what the standard asks for a 10 mm pin is less, about .2 (from memory). The pin pushes on it only when the bushes drag it along"
+  },
+  {
+   "held": [
+    "knee/crank_pin"
+   ],
+   "by": "knee/pin_circlip",
+   "how": "circlip",
+   "out": [
+    0,
+    -1,
+    0
+   ],
+   "spring": {
+    "pushes": "inward",
+    "why": "an outside ring: opened over the pin, it springs shut into its groove"
+   },
+   "reason": "the groove is .45 deep all round; what the standard asks for a 10 mm pin is less, about .2 (from memory). The pin pushes on it only when the bushes drag it along"
+  },
+  {
+   "held": [
+    "knee/pin_circlip[0]"
+   ],
+   "by": "knee/crank_pin",
+   "how": "circlip",
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "spring": {
+    "pushes": "inward",
+    "why": "an outside ring: opened over the pin, it springs shut into its groove"
+   },
+   "reason": "the groove is .45 deep all round; what the standard asks for a 10 mm pin is less, about .2 (from memory). The pin pushes on it only when the bushes drag it along"
+  },
+  {
+   "held": [
+    "knee/pin_circlip[1]"
+   ],
+   "by": "knee/crank_pin",
+   "how": "circlip",
+   "out": [
+    0,
+    -1,
+    0
+   ],
+   "spring": {
+    "pushes": "inward",
+    "why": "an outside ring: opened over the pin, it springs shut into its groove"
+   },
+   "reason": "the groove is .45 deep all round; what the standard asks for a 10 mm pin is less, about .2 (from memory). The pin pushes on it only when the bushes drag it along"
+  }
+ ],
+ "touches": [
+  {
+   "a": [
+    "knee/flex_plate",
+    "knee/flex_screw"
+   ],
+   "b": "knee/head",
+   "joint": "knee",
+   "from": 112.0,
+   "by": 113.0,
+   "why": "the steel end of bending: the head lands flat on both wedges at 112; their screws lie sunk 0.26 under that face and would only be met 0.4 to 0.8 degrees later"
+  }
+ ],
+ "service": [
+  {
+   "part": "knee/crank_pin with its bushes (grease)",
+   "interval": "6 months, and after every wetting through",
+   "sign": "a squeak at each step; later a small knock on stairs; dark grease at the washers",
+   "tool": "hand grease gun on knee/grease_nipple, cloth",
+   "minutes": 5,
+   "reason": "assumed. Push slowly until fresh grease shows at both washers beside the rod eye. If one stays dry its hole is blocked: the pin comes out and is cleaned"
+  },
+  {
+   "part": "knee/shaft_nut and knee/nut_lock",
+   "interval": "6 months, look",
+   "sign": "paint line over nut and shaft broken; a tick once a step",
+   "tool": "coin and pin key for the end caps",
+   "minutes": 5,
+   "reason": "computed that friction alone may not hold the left nut (making/nut_lock.py); the interval is assumed"
+  },
+  {
+   "part": "knee/brg_* (both bearings)",
+   "interval": "6 months, and after a hard fall: turn and rock the knee by hand; rough means new bearings",
+   "sign": "grating, a dent felt at the same angle each time, play to the side",
+   "tool": "bench work, the whole knee comes apart",
+   "minutes": 90,
+   "reason": "computed: a fall taken as three times a kneel loads one bearing beyond twice what it takes without dents (making/knee_bearing.py). The three is assumed and may be exceeded. A dent of about 0.002 is felt only with the drive unhooked: crank pin out, circlip pliers. Afterwards the leg is told so; proposed, no program exists yet: charger plugged in, foot unloaded, knee bent to its stop, hold the power key ten seconds: long buzz, light green. The leg believes whoever presses; it cannot tell whether anybody looked (analysis/leg2/states.json, knee_service)"
+  },
+  {
+   "part": "knee/extension_bumper and knee/flexion_bumper",
+   "interval": "1 year, look",
+   "sign": "a tick each time the knee comes straight; a crack or a set of more than 0.5 in the rubber",
+   "tool": "light, key 1.5",
+   "minutes": 10,
+   "reason": "assumed"
+  }
+ ]
+}

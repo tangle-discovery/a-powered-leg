@@ -1,0 +1,50 @@
+{
+ "solids_of_commit": "184fca7+",
+ "made_from": "d07da327a5ed",
+ "kind": "computed",
+ "case": "100 kg, stairs up, 10 % charge, star, no board limit",
+ "old_sum": {
+  "gives_Nm": 98.58108422009764,
+  "asked_Nm": 121.61999999999999,
+  "knee_deg": 57.81559818052435,
+  "lever_mm": 53.99738899834129,
+  "crank_mm": 54.0,
+  "lead_mm": 4.0,
+  "volt": 25.000035761496896,
+  "windings_C": [
+   72.0,
+   105.0
+  ]
+ },
+ "ours_made_equal": {
+  "gives_Nm": 98.97955810546874,
+  "asked_Nm": 121.61999999999999,
+  "knee_deg": 57.81559818052435,
+  "lever_mm": 53.974364922313704,
+  "crank_mm": 53.97723348464361,
+  "lead_mm": 4.0,
+  "volt": 25.0
+ },
+ "ours_with_the_needles": {
+  "gives_Nm": 94.3920849609375,
+  "asked_Nm": 121.61999999999999,
+  "knee_deg": 57.81559818052435,
+  "lever_mm": 53.974364922313704,
+  "crank_mm": 53.97723348464361,
+  "lead_mm": 4.0,
+  "volt": 25.0
+ },
+ "ours_with_the_needles_and_warm_windings": {
+  "gives_Nm": 89.56707275390625,
+  "asked_Nm": 121.61999999999999,
+  "knee_deg": 57.81559818052435,
+  "lever_mm": 53.974364922313704,
+  "crank_mm": 53.97723348464361,
+  "lead_mm": 4.0,
+  "volt": 25.0
+ },
+ "the_two_sums_differ_by_Nm": 0.4,
+ "needles_cost_Nm": 4.6,
+ "warmer_windings_cost_Nm": 4.8,
+ "measure_first": "rubbing of the thrust needles at the screw under load, and of the whole drive turned by hand and at speed"
+}

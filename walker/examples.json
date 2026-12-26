@@ -1,0 +1,13 @@
+{"about":"Mistakes for testing the engine, one for each kind of parameter; the leg's own list is order/mistakes-*.json, by the owners of the parts.",
+ "mistakes":[
+ {"id":"test_label_upside_down","part":"none","changes":[],"nothing":true},
+ {"id":"test_same_value","part":"none","changes":[{"parameter":"knee.torque_factor","right":1,"wrong":1}],"nothing":true},
+ {"id":"test_brake_slips","part":"brake","battery_dies":true,"changes":[{"parameter":"knee.brake_torque_Nm","right":3.316,"wrong":0.3}]},
+ {"id":"test_ankle_no_torque","part":"ankle motor","changes":[{"parameter":"ankle.torque_factor","right":1,"wrong":0}]},
+ {"id":"test_knee_no_torque","part":"knee motor","changes":[{"parameter":"knee.torque_factor","right":1,"wrong":0}]},
+ {"id":"test_ankle_screw_pulls_out","part":"ankle screw","changes":[{"parameter":"ankle.pull_capacity_N","right":null,"wrong":100}],"walks_on":true,"note":"made up; heel4 walks on even when the ankle can only push and never pull (100 to 1,200 N tried), so the test asks that every scene changes and that nobody falls"},
+ {"id":"test_knee_screw_gives","part":"knee screw","changes":[{"parameter":"knee.push_capacity_N","right":8602,"wrong":900}]},
+ {"id":"test_knee_sensor","part":"knee angle sensor","changes":[{"parameter":"knee.angle_error_deg","right":0,"wrong":18}]},
+ {"id":"test_hot_copper","part":"winding","changes":[{"parameter":"copper_limit_C","right":130,"wrong":32}]},
+ {"id":"test_friction","part":"knee bearing","changes":[{"parameter":"knee.friction_Nm","right":0,"wrong":150}],"note":"made up, only to try the undoing; heel4 walks on with 25 Nm in 108 of 108 scenes and with up to 120 Nm in all 12 tried"},
+ {"id":"test_loose_foot","part":"foot clamp","changes":[{"parameter":"ankle.play_deg","right":0,"wrong":10}],"walks_on":true,"note":"made up; until 24 December it 'fell' because the sum of a joint with play broke. Summed rightly heel4 walks on, with 5 to 25 degrees in 12 of 12 scenes each"}]}

@@ -1,0 +1,40 @@
+{"who":"able","i":0,"side":"trip prosthetic","at":0.6769342609099113,"base":{"ok":true,"fell":false,"t":10,"err":0.004121355470303345,"cause":"","hit":true}}
+{"who":"able","i":1,"side":"trip sound","at":0.3451466018427164,"base":{"ok":true,"fell":false,"t":10,"err":0.005566461441494752,"cause":"","hit":true}}
+{"who":"able","i":2,"side":"trip prosthetic","at":0.3603899685014039,"base":{"ok":true,"fell":false,"t":10,"err":0.00396910043290466,"cause":"","hit":true}}
+{"who":"able","i":3,"side":"trip sound","at":0.378262172441464,"base":{"ok":false,"fell":true,"t":2.4104999999988577,"cause":"the hips could not hold the trunk"}}
+{"who":"able","i":4,"side":"trip prosthetic","at":0.5449475094117224,"base":{"ok":false,"fell":true,"t":1.0105000000003375,"cause":"foot landed too short"}}
+{"who":"able","i":5,"side":"trip sound","at":0.3684419831261039,"base":{"ok":false,"fell":true,"t":2.0704999999991074,"cause":"the foot slipped"}}
+{"who":"able","i":6,"side":"trip prosthetic","at":0.4188569755479694,"base":{"ok":true,"fell":false,"t":10,"err":0.0016684501452647327,"cause":"","hit":true}}
+{"who":"able","i":7,"side":"trip sound","at":0.4036821456090548,"base":{"ok":true,"fell":false,"t":10,"err":0.0007037775938472102,"cause":"","hit":true}}
+{"who":"able","i":8,"side":"trip prosthetic","at":0.6421401387080551,"base":{"ok":true,"fell":false,"t":10,"err":0.00546665939573554,"cause":"","hit":true}}
+{"who":"able","i":9,"side":"trip sound","at":0.3092665119399317,"base":{"ok":true,"fell":false,"t":10,"err":0.002492976136271974,"cause":"","hit":true}}
+{"who":"able","i":10,"side":"trip prosthetic","at":0.4194832045561634,"base":{"ok":true,"fell":false,"t":10,"err":0.010698911077799633,"cause":"","hit":true}}
+{"who":"able","i":11,"side":"trip sound","at":0.78663095287513,"base":{"ok":true,"fell":false,"t":10,"err":0.004917964003050113,"cause":"","hit":true}}
+{"who":"able","i":12,"side":"trip prosthetic","at":0.6500356970913709,"base":{"ok":true,"fell":false,"t":10,"err":0.00001723097915029559,"cause":"","hit":true}}
+{"who":"able","i":13,"side":"trip sound","at":0.3689187533012591,"base":{"ok":true,"fell":false,"t":10,"err":0.006903035657311651,"cause":"","hit":true}}
+{"who":"able","i":14,"side":"trip prosthetic","at":0.17039453200995924,"base":{"ok":true,"fell":false,"t":10,"err":0.004072595970999404,"cause":"","hit":true}}
+{"who":"able","i":15,"side":"trip sound","at":0.19032630459871144,"base":{"ok":false,"fell":true,"t":1.529999999999152,"cause":"the foot slipped"}}
+{"who":"able","i":16,"side":"trip prosthetic","at":0.7149173922021873,"base":{"ok":true,"fell":false,"t":10,"err":0.006744080406814512,"cause":"","hit":true}}
+{"who":"able","i":17,"side":"trip sound","at":0.7049439772195183,"base":{"ok":true,"fell":false,"t":10,"err":0.004480269976526174,"cause":"","hit":true}}
+{"who":"able","i":18,"side":"trip prosthetic","at":0.6994736253656447,"base":{"ok":true,"fell":false,"t":10,"err":0.008652737071016103,"cause":"","hit":true}}
+{"who":"able","i":19,"side":"trip sound","at":0.5312778967758641,"base":{"ok":false,"fell":true,"t":0.8904999999998271,"cause":"foot landed too short"}}
+{"who":"able","i":20,"side":"trip prosthetic","at":0.5685883786552586,"base":{"ok":false,"fell":true,"t":0.9699999999994624,"cause":"foot landed too short"}}
+{"who":"able","i":21,"side":"trip sound","at":0.6552900792285801,"base":{"ok":true,"fell":false,"t":10,"err":0.01299441816822966,"cause":"","hit":true}}
+{"who":"able","i":22,"side":"trip prosthetic","at":0.45650886399438606,"base":{"ok":true,"fell":false,"t":10,"err":0.0015019622977636704,"cause":"","hit":true}}
+{"who":"able","i":23,"side":"trip sound","at":0.366049783427734,"base":{"ok":false,"fell":true,"t":1.6304999999995173,"cause":"the foot slipped"}}
+{"who":"able","i":24,"side":"trip prosthetic","at":0.5843451704317705,"base":{"ok":false,"fell":true,"t":1.0305000000001279,"cause":"the hips could not hold the trunk"}}
+{"who":"able","i":25,"side":"trip sound","at":0.21474800981348383,"base":{"ok":false,"fell":true,"t":4.070499999997859,"cause":"the foot slipped"}}
+{"who":"able","i":26,"side":"trip prosthetic","at":0.7890018912544474,"base":{"ok":true,"fell":false,"t":10,"err":0.013371072038126819,"cause":"","hit":true}}
+{"who":"able","i":27,"side":"trip sound","at":0.4296277908049524,"base":{"ok":false,"fell":true,"t":0.590500000000068,"cause":"the hips could not hold the trunk"}}
+{"who":"able","i":28,"side":"trip prosthetic","at":0.15112496686168014,"base":{"ok":true,"fell":false,"t":10,"err":0.018413567993350255,"cause":"","hit":true}}
+{"who":"able","i":29,"side":"trip sound","at":0.5289418601314537,"base":{"ok":false,"fell":true,"t":0.9299999999994846,"cause":"foot landed too short"}}
+{"who":"able","i":30,"side":"trip prosthetic","at":0.23413382630795243,"base":{"ok":true,"fell":false,"t":10,"err":0.001732467536966542,"cause":"","hit":true}}
+{"who":"able","i":31,"side":"trip sound","at":0.641467353864573,"base":{"ok":true,"fell":false,"t":10,"err":0.006776703171212262,"cause":"","hit":true}}
+{"who":"able","i":32,"side":"trip prosthetic","at":0.7371825424651616,"base":{"ok":true,"fell":false,"t":10,"err":0.001131474438513469,"cause":"","hit":true}}
+{"who":"able","i":33,"side":"trip sound","at":0.5887204847508111,"base":{"ok":false,"fell":true,"t":1.1304999999993735,"cause":"foot landed too short"}}
+{"who":"able","i":34,"side":"trip prosthetic","at":0.2192208719183691,"base":{"ok":true,"fell":false,"t":10,"err":0.008020943550820614,"cause":"","hit":true}}
+{"who":"able","i":35,"side":"trip sound","at":0.5374959400901571,"base":{"ok":false,"fell":true,"t":0.9704999999994621,"cause":"foot landed too short"}}
+{"who":"able","i":36,"side":"trip prosthetic","at":0.4756434572068975,"base":{"ok":false,"fell":true,"t":0.6099999999996619,"cause":"the hips could not hold the trunk"}}
+{"who":"able","i":37,"side":"trip sound","at":0.6746748190256767,"base":{"ok":true,"fell":false,"t":10,"err":0.0015852225260855057,"cause":"","hit":true}}
+{"who":"able","i":38,"side":"trip prosthetic","at":0.3279808567697182,"base":{"ok":false,"fell":true,"t":0.5705000000001905,"cause":"the caught foot never got past the obstacle"}}
+{"who":"able","i":39,"side":"trip sound","at":0.6080799645720981,"base":{"ok":true,"fell":false,"t":10,"err":0.005695441410221491,"cause":"","hit":true}}

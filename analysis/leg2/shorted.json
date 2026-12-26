@@ -1,0 +1,97 @@
+{
+ "about": "python analysis/leg2/shorted.py     do the knee motor's magnets stand its windings joined by the hand lever? and what the brake's magnet and release need.",
+ "magnets": {
+  "at_C": 100,
+  "remanence_T": 1.18,
+  "bend_at_T": 0.121,
+  "rows": [
+   {
+    "case": "no current",
+    "torque_Nm": -0.0,
+    "lowest_field_T": 0.745,
+    "share_of_magnet_past_the_bend_pct": 0.0
+   },
+   {
+    "case": "42 A pushing",
+    "torque_Nm": 1.75,
+    "lowest_field_T": 0.566,
+    "share_of_magnet_past_the_bend_pct": 0.0
+   },
+   {
+    "case": "73 A pushing",
+    "torque_Nm": 2.72,
+    "lowest_field_T": 0.346,
+    "share_of_magnet_past_the_bend_pct": 0.02
+   },
+   {
+    "case": "56 A, one way along the magnets",
+    "torque_Nm": -0.03,
+    "lowest_field_T": 0.574,
+    "share_of_magnet_past_the_bend_pct": 0.0
+   },
+   {
+    "case": "56 A, the other way",
+    "torque_Nm": 0.0,
+    "lowest_field_T": 0.379,
+    "share_of_magnet_past_the_bend_pct": 0.04
+   },
+   {
+    "case": "73 A, one way",
+    "torque_Nm": -0.04,
+    "lowest_field_T": 0.518,
+    "share_of_magnet_past_the_bend_pct": 0.0
+   },
+   {
+    "case": "73 A, the other way",
+    "torque_Nm": 0.01,
+    "lowest_field_T": 0.243,
+    "share_of_magnet_past_the_bend_pct": 0.2
+   }
+  ],
+  "note": "lowest: 1 % of the magnets lies below it"
+ },
+ "copper": {
+  "W_at_56A": 595,
+  "K_per_s": 18.0,
+  "note": "phase resistance half of the sheet's .193 ohm, copper at 100 C; three phases; heat capacity 33 J/K as in electric.py"
+ },
+ "brake_magnet": {
+  "turns": 80,
+  "springs_N": 330.0,
+  "rows": [
+   {
+    "gap_mm": 0.05,
+    "A_to_balance_330_N": 0.99,
+    "A_with_margin_1_5": 1.21,
+    "W_with_margin": 0.7,
+    "N_at_0_7_A": 167,
+    "N_at_2_1_A": 457
+   },
+   {
+    "gap_mm": 0.1,
+    "A_to_balance_330_N": 1.97,
+    "A_with_margin_1_5": 2.41,
+    "W_with_margin": 2.7,
+    "N_at_0_7_A": 42,
+    "N_at_2_1_A": 375
+   },
+   {
+    "gap_mm": 0.15,
+    "A_to_balance_330_N": 2.96,
+    "A_with_margin_1_5": 3.62,
+    "W_with_margin": 6.1,
+    "N_at_0_7_A": 19,
+    "N_at_2_1_A": 167
+   },
+   {
+    "gap_mm": 0.3,
+    "A_to_balance_330_N": 5.91,
+    "A_with_margin_1_5": 7.24,
+    "W_with_margin": 24.5,
+    "N_at_0_7_A": 5,
+    "N_at_2_1_A": 42
+   }
+  ],
+  "note": "air only; iron and leakage left out, so real currents are higher"
+ }
+}

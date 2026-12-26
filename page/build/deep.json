@@ -1,0 +1,330 @@
+{
+ "about": "Lengths for the way into the material (ui/deep.js). Every shape there is drawn from these. How each was read stands beside it; what nobody could read is under 'chosen' and is called a scheme on the page.",
+ "magnet": {
+  "numbers": {
+   "cell_nm": {
+    "v": [
+     0.8805,
+     1.2206
+    ],
+    "say": "The crystal cell: 0.8805 by 1.2206 millionths of a millimetre, 68 atoms, each at its measured place",
+    "source": "Crystallography Open Database, entry 1008718 (Isnard and others 1995, neutrons)",
+    "read": "table of places read through a search excerpt; the places give 68 atoms and 7.59 g/cm3"
+   },
+   "grain_mm": {
+    "v": 0.0049,
+    "say": "Grains 4.9 thousandths of a millimetre across, as in one measured magnet",
+    "source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9319959/",
+    "read": "search excerpt, page itself not opened"
+   },
+   "skin_nm": {
+    "v": 3,
+    "say": "The skin between grains: about 3 millionths of a millimetre, without order, more than 65 of 100 atoms iron or cobalt",
+    "source": "https://www.nims.go.jp/mmu/pdf/Li_STAM22_386_2021.pdf",
+    "read": "search excerpt, page itself not opened"
+   },
+   "plate_mm": {
+    "v": [
+     0.006,
+     0.006,
+     0.006
+    ],
+    "say": "Nickel, copper, nickel: 5 to 7 thousandths of a millimetre each, drawn at 6",
+    "source": "https://www.stanfordmagnets.com/coating.html",
+    "read": "search excerpt, page itself not opened; which plating the maker uses is not known"
+   }
+  },
+  "atoms": [
+   [
+    "Nd",
+    [
+     0.1415,
+     0.1415,
+     0
+    ]
+   ],
+   [
+    "Nd",
+    [
+     0.7313,
+     0.2687,
+     0
+    ]
+   ],
+   [
+    "Fe",
+    [
+     0,
+     0.5,
+     0
+    ]
+   ],
+   [
+    "Fe",
+    [
+     0.7235,
+     0.0671,
+     0.3731
+    ]
+   ],
+   [
+    "Fe",
+    [
+     0.4621,
+     0.1413,
+     0.3237
+    ]
+   ],
+   [
+    "Fe",
+    [
+     0.1826,
+     0.1826,
+     0.2535
+    ]
+   ],
+   [
+    "Fe",
+    [
+     0.4021,
+     0.4021,
+     0.2951
+    ]
+   ],
+   [
+    "Fe",
+    [
+     0,
+     0,
+     0.3856
+    ]
+   ],
+   [
+    "B",
+    [
+     0.3757,
+     0.3757,
+     0
+    ]
+   ]
+  ],
+  "chosen": "A scheme: where each single grain lies, how far it leans, and where each atom of the skin between them sits. The edges of the grains are drawn as if etched for a microscope.",
+  "drawn": {
+   "piece": "Cut open on the drawing.",
+   "plate": "Thicknesses from a dealer's table; our maker's plating is not known.",
+   "grain": "A scheme: the size as measured by others, the places chosen.",
+   "boundary": "A scheme: the thickness as measured by others, the atoms in the skin placed by lot.",
+   "atom": "Every atom at its measured place."
+  }
+ },
+ "copper": {
+  "numbers": {
+   "cell_nm": {
+    "v": [
+     0.3615,
+     0.3615
+    ],
+    "say": "The crystal cell of copper: a cube of 0.3615 millionths of a millimetre, an atom at each corner and in the middle of each side",
+    "source": "AFLOW prototype A_cF4_225_a, as shipped with pymatgen",
+    "read": "from the file itself"
+   },
+   "film_mm": {
+    "v": 0.028,
+    "say": "The varnish: 0.028 mm thick, half the difference of a bare wire of 0.0201 inch and the same wire sold varnished, 0.0223 inch",
+    "source": "https://www.zoro.com/ (Remington 24 AWG, heavy build)",
+    "read": "search excerpt, page itself not opened; another maker's wire, drawn here inside the half millimetre of ours"
+   },
+   "passes": {
+    "v": 15,
+    "say": "Fifteen layers, the middle of ten to twenty",
+    "source": "making/copper.json",
+    "read": "from the file"
+   }
+  },
+  "atoms": [
+   [
+    "Cu",
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Cu",
+    [
+     0.5,
+     0.5,
+     0
+    ]
+   ],
+   [
+    "Cu",
+    [
+     0.5,
+     0,
+     0.5
+    ]
+   ],
+   [
+    "Cu",
+    [
+     0,
+     0.5,
+     0.5
+    ]
+   ]
+  ],
+  "grain_mm": 0.02,
+  "chosen": "A scheme: the size of the grains in this wire was not found, 0.02 mm is chosen; so is where each lies and how it is turned. The rings of the varnish molecule are told, not drawn: no measured shape was found.",
+  "drawn": {
+   "piece": "Cut open on the drawing.",
+   "wire": "A scheme: the size of its grains was not found.",
+   "film": "The thickness is that of another maker's wire.",
+   "atom": "Every atom at its known place. How the grain is turned is chosen."
+  }
+ },
+ "steel": {
+  "numbers": {
+   "ball_mm": {
+    "v": 0.0005,
+    "say": "Balls of iron carbide 0.4 to 0.6 thousandths of a millimetre across, drawn at 0.5",
+    "source": "https://www.phase-trans.msm.cam.ac.uk/2026/SG-bearings.html",
+    "read": "search excerpt, page itself not opened"
+   },
+   "ball_part": {
+    "v": 0.035,
+    "say": "They fill 3 to 4 hundredths of the steel, drawn at 3.5",
+    "source": "making/steel.json and the page above",
+    "read": "from the file"
+   },
+   "big_mm": {
+    "v": 0.05,
+    "say": "The grains that stood in the heat, before the quench: 40 to 60 thousandths of a millimetre, drawn at 50",
+    "source": "https://www.phase-trans.msm.cam.ac.uk/2026/SG-bearings.html",
+    "read": "search excerpt, page itself not opened; another source gives much finer grains"
+   },
+   "carbon": {
+    "v": [
+     1.0,
+     6.69
+    ],
+    "say": "About 1 part in 100 of the steel is carbon by weight; what the little balls hold (6.69 in 100 of theirs) is taken off, the rest sits in the lattice",
+    "source": "making/steel.json; 6.69 follows from Fe3C",
+    "read": "calculated"
+   },
+   "lattice": {
+    "v": [
+     0.2867,
+     -0.0013,
+     0.0116
+    ],
+    "say": "The cell of quenched steel, in millionths of a millimetre: 0.2867 wide and high, for each part of carbon in 100 it gets 0.0013 narrower and 0.0116 taller",
+    "source": "https://www.jstage.jst.go.jp/article/isijinternational/64/2/64_ISIJINT-2023-220/_html/-char/en",
+    "read": "search excerpt, page itself not opened"
+   }
+  },
+  "atoms": [
+   [
+    "Fe",
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Fe",
+    [
+     0.5,
+     0.5,
+     0.5
+    ]
+   ]
+  ],
+  "grain_mm": 0.0006,
+  "chosen": "A scheme: how thick and how long the needles are, and where each grain, needle and little ball lies. The atoms are drawn as they stand after the quench, before the tempering lets a little carbon out. Which cell holds a carbon atom is by lot; the carbon is drawn a little larger than its gap.",
+  "drawn": {
+   "piece": "Cut open on the drawing.",
+   "big": "A scheme: the size as measured by others, the places chosen.",
+   "needle": "A scheme: the little balls in their measured size and number, the needles in a chosen size.",
+   "atom": "The iron at its measured places. Where the carbon sits is by lot."
+  }
+ },
+ "laminate": {
+  "numbers": {
+   "thread_mm": {
+    "v": 0.007,
+    "say": "A thread of carbon is 7 thousandths of a millimetre thick",
+    "source": "https://www.toraycma.com/wp-content/uploads/T700S-Data-Sheet.pdf",
+    "read": "search excerpt, page itself not opened; which thread this socket gets is not fixed"
+   },
+   "thread_part": {
+    "v": 0.59,
+    "say": "Threads fill 59 hundredths of the wall. That is the best case, pressed in an oven under pressure",
+    "source": "making/laminate.json",
+    "read": "from the file"
+   },
+   "sheet_nm": {
+    "v": 0.342,
+    "say": "Sheets of carbon 0.342 millionths of a millimetre apart",
+    "source": "making/laminate.json",
+    "read": "from the file"
+   },
+   "grain_mm": {
+    "v": 4e-06,
+    "say": "Stacks of sheets up to 4 millionths of a millimetre across, drawn at 4",
+    "source": "https://www.osti.gov/pages/servlets/purl/2326158",
+    "read": "search excerpt, page itself not opened"
+   },
+   "bond_nm": {
+    "v": 0.142,
+    "say": "Two carbon atoms of a sheet: 0.142 millionths of a millimetre apart",
+    "source": "textbook",
+    "read": "not looked up"
+   }
+  },
+  "ply_mm": 0.25,
+  "chosen": "A scheme: layers 0.25 mm thick, lying crosswise in turn. How many layers this wall gets is not fixed. Real sleeves are woven, so the threads go up and down; here they lie straight. Where each thread lies, how each stack leans and how its sheets are shifted against each other is chosen.",
+  "drawn": {
+   "piece": "Cut open on the drawing.",
+   "ply": "A scheme: the thickness of the layers is chosen.",
+   "thread": "A scheme: the thickness of the threads as their maker gives it, the places chosen.",
+   "sheet": "A scheme: the distance of the sheets as measured by others, the places chosen.",
+   "atom": "The distances are known. How the sheets lie on each other is that of graphite; in the thread they lie less orderly."
+  }
+ },
+ "cell": {
+  "numbers": {
+   "cell_nm": {
+    "v": [
+     0.287,
+     1.41879
+    ],
+    "say": "Sheets of metal and oxygen: three in 1.41879 millionths of a millimetre, metal atoms 0.287 apart",
+    "source": "making/cell.json",
+    "read": "from the file"
+   },
+   "big_mm": {
+    "v": 0.01,
+    "say": "Grains of powder about 10 thousandths of a millimetre across",
+    "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10868295",
+    "read": "search excerpt, page itself not opened; a patent's example, not this cell"
+   },
+   "grain_mm": {
+    "v": 0.00035,
+    "say": "Each is baked together from crystals of 0.2 to 0.5 thousandths of a millimetre, drawn at 0.35",
+    "source": "https://koreascience.kr/article/JAKO201408439034408.pub",
+    "read": "search excerpt, page itself not opened"
+   }
+  },
+  "foil_mm": 0.015,
+  "chosen": "The maker does not publish what is inside. On the drawing the wound band is far thicker than a real one, with fewer turns. A scheme: the foil 0.015 mm thick, how wide the pores are, where each grain lies. The oxygen is drawn at even distances between the metal; the small shift it really has was not read. One metal place in six is drawn as cobalt; aluminium sits in a few places and is not drawn.",
+  "drawn": {
+   "piece": "Cut open on the drawing. The band is drawn thicker than a real one.",
+   "coat": "A scheme: the size of the grains is that of a patent's example.",
+   "grain": "A scheme: the size as measured by others on such powder, the places chosen.",
+   "atom": "The metal and the lithium at their known places, the oxygen between them at even distances."
+  }
+ }
+}

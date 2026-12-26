@@ -1,0 +1,60 @@
+{
+ "ankle_offset_m": 0.0163,
+ "knee_offset_m": 0.0072,
+ "check": {
+  "level_ankle": {
+   "rmse_Nm_per_kg": 0.092,
+   "r": 0.99,
+   "peak_mine": 1.42,
+   "peak_published": 1.31
+  },
+  "level_knee": {
+   "rmse_Nm_per_kg": 0.118,
+   "r": 0.937,
+   "peak_mine": 0.569,
+   "peak_published": 0.395
+  },
+  "level_hip": {
+   "rmse_Nm_per_kg": 0.167,
+   "r": 0.919,
+   "peak_mine": 0.877,
+   "peak_published": 0.352
+  },
+  "up_ankle": {
+   "rmse_Nm_per_kg": 0.061,
+   "r": 0.993,
+   "peak_mine": 1.331,
+   "peak_published": 1.239
+  },
+  "up_knee": {
+   "rmse_Nm_per_kg": 0.088,
+   "r": 0.99,
+   "peak_mine": 1.288,
+   "peak_published": 1.146
+  },
+  "up_hip": {
+   "rmse_Nm_per_kg": 0.121,
+   "r": 0.945,
+   "peak_mine": 0.771,
+   "peak_published": 0.545
+  },
+  "down_ankle": {
+   "rmse_Nm_per_kg": 0.062,
+   "r": 0.993,
+   "peak_mine": 1.225,
+   "peak_published": 1.181
+  },
+  "down_knee": {
+   "rmse_Nm_per_kg": 0.116,
+   "r": 0.986,
+   "peak_mine": 1.294,
+   "peak_published": 1.212
+  },
+  "down_hip": {
+   "rmse_Nm_per_kg": 0.15,
+   "r": 0.833,
+   "peak_mine": 0.463,
+   "peak_published": 0.24
+  }
+ }
+}

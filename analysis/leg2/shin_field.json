@@ -1,0 +1,916 @@
+{
+ "source": "https://github.com/mjbots/moteus/tree/5d9c6693123a68a71894b2b1acdaa12868313307",
+ "kg": 80,
+ "film": "unlucky side",
+ "losses_x": 1.45,
+ "leak": {
+  "posts": 0.004,
+  "back": 3.0
+ },
+ "inside_C": {
+  "frame": 77.0,
+  "air": 60.0
+ },
+ "pads_W_K": {
+  "drawn": 0.029117647058823533,
+  "better": 0.04146596858638744
+ },
+ "rows": {
+  "86 cm2, ribs 0, bare, 20 C": {
+   "field_g": 58,
+   "W_K_level": 0.2,
+   "stages_W": 7.5,
+   "level": {
+    "field": 55,
+    "ankle": 68,
+    "knee": 63
+   },
+   "floors_3": {
+    "field": 57,
+    "ankle": 73,
+    "knee": 70
+   },
+   "floors_10": {
+    "field": 63,
+    "ankle": 79,
+    "knee": 75
+   },
+   "floors_to_68": 0.1,
+   "stood_still": {
+    "field": 53,
+    "ankle": 57,
+    "knee": 57
+   },
+   "field_hottest": 63
+  },
+  "86 cm2, ribs 0, bare, 30 C": {
+   "field_g": 58,
+   "W_K_level": 0.204,
+   "stages_W": 7.5,
+   "level": {
+    "field": 60,
+    "ankle": 73,
+    "knee": 68
+   },
+   "floors_3": {
+    "field": 63,
+    "ankle": 78,
+    "knee": 74
+   },
+   "floors_10": {
+    "field": 68,
+    "ankle": 83,
+    "knee": 80
+   },
+   "floors_to_68": 0.0,
+   "stood_still": {
+    "field": 57,
+    "ankle": 60,
+    "knee": 60
+   },
+   "field_hottest": 68
+  },
+  "86 cm2, ribs 0, trousers, 20 C": {
+   "field_g": 58,
+   "W_K_level": 0.057,
+   "stages_W": 7.6,
+   "level": {
+    "field": 81,
+    "ankle": 90,
+    "knee": 85
+   },
+   "floors_3": {
+    "field": 82,
+    "ankle": 95,
+    "knee": 91
+   },
+   "floors_10": {
+    "field": 86,
+    "ankle": 99,
+    "knee": 95
+   },
+   "floors_to_68": 0.0,
+   "stood_still": {
+    "field": 63,
+    "ankle": 66,
+    "knee": 66
+   },
+   "field_hottest": 86
+  },
+  "86 cm2, ribs 0, trousers, 30 C": {
+   "field_g": 58,
+   "W_K_level": 0.057,
+   "stages_W": 7.6,
+   "level": {
+    "field": 84,
+    "ankle": 92,
+    "knee": 87
+   },
+   "floors_3": {
+    "field": 85,
+    "ankle": 97,
+    "knee": 93
+   },
+   "floors_10": {
+    "field": 89,
+    "ankle": 101,
+    "knee": 98
+   },
+   "floors_to_68": 0.0,
+   "stood_still": {
+    "field": 66,
+    "ankle": 68,
+    "knee": 68
+   },
+   "field_hottest": 89
+  },
+  "86 cm2, ribs 6, bare, 20 C": {
+   "field_g": 93,
+   "W_K_level": 0.331,
+   "stages_W": 7.5,
+   "level": {
+    "field": 45,
+    "ankle": 60,
+    "knee": 55
+   },
+   "floors_3": {
+    "field": 47,
+    "ankle": 65,
+    "knee": 61
+   },
+   "floors_10": {
+    "field": 51,
+    "ankle": 69,
+    "knee": 66
+   },
+   "floors_to_68": 7.6,
+   "stood_still": {
+    "field": 53,
+    "ankle": 57,
+    "knee": 57
+   },
+   "field_hottest": 53
+  },
+  "86 cm2, ribs 6, bare, 30 C": {
+   "field_g": 93,
+   "W_K_level": 0.336,
+   "stages_W": 7.5,
+   "level": {
+    "field": 52,
+    "ankle": 66,
+    "knee": 61
+   },
+   "floors_3": {
+    "field": 54,
+    "ankle": 71,
+    "knee": 67
+   },
+   "floors_10": {
+    "field": 58,
+    "ankle": 75,
+    "knee": 71
+   },
+   "floors_to_68": 1.2,
+   "stood_still": {
+    "field": 57,
+    "ankle": 61,
+    "knee": 61
+   },
+   "field_hottest": 58
+  },
+  "86 cm2, ribs 6, trousers, 20 C": {
+   "field_g": 93,
+   "W_K_level": 0.054,
+   "stages_W": 7.6,
+   "level": {
+    "field": 82,
+    "ankle": 91,
+    "knee": 86
+   },
+   "floors_3": {
+    "field": 82,
+    "ankle": 96,
+    "knee": 92
+   },
+   "floors_10": {
+    "field": 85,
+    "ankle": 99,
+    "knee": 95
+   },
+   "floors_to_68": 0.0,
+   "stood_still": {
+    "field": 67,
+    "ankle": 69,
+    "knee": 69
+   },
+   "field_hottest": 85
+  },
+  "86 cm2, ribs 6, trousers, 30 C": {
+   "field_g": 93,
+   "W_K_level": 0.054,
+   "stages_W": 7.6,
+   "level": {
+    "field": 84,
+    "ankle": 93,
+    "knee": 88
+   },
+   "floors_3": {
+    "field": 85,
+    "ankle": 98,
+    "knee": 94
+   },
+   "floors_10": {
+    "field": 88,
+    "ankle": 101,
+    "knee": 97
+   },
+   "floors_to_68": 0.0,
+   "stood_still": {
+    "field": 69,
+    "ankle": 71,
+    "knee": 71
+   },
+   "field_hottest": 88
+  },
+  "86 cm2, ribs 9, bare, 20 C": {
+   "field_g": 110,
+   "W_K_level": 0.419,
+   "stages_W": 7.5,
+   "level": {
+    "field": 41,
+    "ankle": 56,
+    "knee": 52
+   },
+   "floors_3": {
+    "field": 43,
+    "ankle": 61,
+    "knee": 58
+   },
+   "floors_10": {
+    "field": 47,
+    "ankle": 65,
+    "knee": 62
+   },
+   "floors_to_68": null,
+   "stood_still": {
+    "field": 50,
+    "ankle": 55,
+    "knee": 55
+   },
+   "field_hottest": 50
+  },
+  "86 cm2, ribs 9, bare, 30 C": {
+   "field_g": 110,
+   "W_K_level": 0.424,
+   "stages_W": 7.5,
+   "level": {
+    "field": 48,
+    "ankle": 63,
+    "knee": 58
+   },
+   "floors_3": {
+    "field": 50,
+    "ankle": 68,
+    "knee": 64
+   },
+   "floors_10": {
+    "field": 54,
+    "ankle": 71,
+    "knee": 68
+   },
+   "floors_to_68": 3.4,
+   "stood_still": {
+    "field": 55,
+    "ankle": 59,
+    "knee": 59
+   },
+   "field_hottest": 55
+  },
+  "86 cm2, ribs 9, trousers, 20 C": {
+   "field_g": 110,
+   "W_K_level": 0.057,
+   "stages_W": 7.6,
+   "level": {
+    "field": 80,
+    "ankle": 90,
+    "knee": 85
+   },
+   "floors_3": {
+    "field": 81,
+    "ankle": 95,
+    "knee": 91
+   },
+   "floors_10": {
+    "field": 84,
+    "ankle": 97,
+    "knee": 94
+   },
+   "floors_to_68": 0.0,
+   "stood_still": {
+    "field": 67,
+    "ankle": 69,
+    "knee": 69
+   },
+   "field_hottest": 84
+  },
+  "86 cm2, ribs 9, trousers, 30 C": {
+   "field_g": 110,
+   "W_K_level": 0.058,
+   "stages_W": 7.6,
+   "level": {
+    "field": 83,
+    "ankle": 92,
+    "knee": 87
+   },
+   "floors_3": {
+    "field": 84,
+    "ankle": 97,
+    "knee": 93
+   },
+   "floors_10": {
+    "field": 86,
+    "ankle": 100,
+    "knee": 96
+   },
+   "floors_to_68": 0.0,
+   "stood_still": {
+    "field": 70,
+    "ankle": 72,
+    "knee": 72
+   },
+   "field_hottest": 86
+  },
+  "110 cm2, ribs 6, bare, 20 C": {
+   "field_g": 119,
+   "W_K_level": 0.423,
+   "stages_W": 7.5,
+   "level": {
+    "field": 41,
+    "ankle": 56,
+    "knee": 52
+   },
+   "floors_3": {
+    "field": 43,
+    "ankle": 61,
+    "knee": 58
+   },
+   "floors_10": {
+    "field": 46,
+    "ankle": 65,
+    "knee": 62
+   },
+   "floors_to_68": null,
+   "stood_still": {
+    "field": 49,
+    "ankle": 54,
+    "knee": 54
+   },
+   "field_hottest": 49
+  },
+  "110 cm2, ribs 6, bare, 30 C": {
+   "field_g": 119,
+   "W_K_level": 0.428,
+   "stages_W": 7.5,
+   "level": {
+    "field": 48,
+    "ankle": 63,
+    "knee": 58
+   },
+   "floors_3": {
+    "field": 50,
+    "ankle": 68,
+    "knee": 64
+   },
+   "floors_10": {
+    "field": 53,
+    "ankle": 71,
+    "knee": 68
+   },
+   "floors_to_68": 3.5,
+   "stood_still": {
+    "field": 54,
+    "ankle": 58,
+    "knee": 58
+   },
+   "field_hottest": 54
+  },
+  "110 cm2, ribs 6, trousers, 20 C": {
+   "field_g": 119,
+   "W_K_level": 0.068,
+   "stages_W": 7.6,
+   "level": {
+    "field": 77,
+    "ankle": 87,
+    "knee": 82
+   },
+   "floors_3": {
+    "field": 77,
+    "ankle": 91,
+    "knee": 87
+   },
+   "floors_10": {
+    "field": 80,
+    "ankle": 94,
+    "knee": 90
+   },
+   "floors_to_68": 0.0,
+   "stood_still": {
+    "field": 64,
+    "ankle": 67,
+    "knee": 67
+   },
+   "field_hottest": 80
+  },
+  "110 cm2, ribs 6, trousers, 30 C": {
+   "field_g": 119,
+   "W_K_level": 0.069,
+   "stages_W": 7.6,
+   "level": {
+    "field": 80,
+    "ankle": 89,
+    "knee": 84
+   },
+   "floors_3": {
+    "field": 80,
+    "ankle": 94,
+    "knee": 90
+   },
+   "floors_10": {
+    "field": 83,
+    "ankle": 97,
+    "knee": 93
+   },
+   "floors_to_68": 0.0,
+   "stood_still": {
+    "field": 67,
+    "ankle": 70,
+    "knee": 70
+   },
+   "field_hottest": 83
+  },
+  "86 cm2, ribs 6, bare, 30 C, pads as drawn": {
+   "field_g": 93,
+   "W_K_level": 0.335,
+   "stages_W": 7.5,
+   "level": {
+    "field": 51,
+    "ankle": 68,
+    "knee": 62
+   },
+   "floors_3": {
+    "field": 53,
+    "ankle": 73,
+    "knee": 69
+   },
+   "floors_10": {
+    "field": 57,
+    "ankle": 78,
+    "knee": 73
+   },
+   "floors_to_68": 0.2,
+   "stood_still": {
+    "field": 57,
+    "ankle": 61,
+    "knee": 61
+   },
+   "field_hottest": 58
+  },
+  "86 cm2, ribs 6, bare, 30 C, front face only": {
+   "field_g": 93,
+   "W_K_level": 0.335,
+   "stages_W": 7.5,
+   "level": {
+    "field": 51,
+    "ankle": 69,
+    "knee": 63
+   },
+   "floors_3": {
+    "field": 53,
+    "ankle": 75,
+    "knee": 70
+   },
+   "floors_10": {
+    "field": 57,
+    "ankle": 80,
+    "knee": 75
+   },
+   "floors_to_68": 0.0,
+   "stood_still": {
+    "field": 56,
+    "ankle": 61,
+    "knee": 61
+   },
+   "field_hottest": 57
+  },
+  "86 cm2, ribs 6, bare, 30 C, losses x 1": {
+   "field_g": 93,
+   "W_K_level": 0.335,
+   "stages_W": 5.1,
+   "level": {
+    "field": 48,
+    "ankle": 58,
+    "knee": 55
+   },
+   "floors_3": {
+    "field": 49,
+    "ankle": 62,
+    "knee": 59
+   },
+   "floors_10": {
+    "field": 52,
+    "ankle": 65,
+    "knee": 62
+   },
+   "floors_to_68": null,
+   "stood_still": {
+    "field": 54,
+    "ankle": 57,
+    "knee": 57
+   },
+   "field_hottest": 54
+  },
+  "86 cm2, ribs 6, bare, 30 C, film as measured": {
+   "field_g": 93,
+   "W_K_level": 0.407,
+   "stages_W": 7.5,
+   "level": {
+    "field": 49,
+    "ankle": 63,
+    "knee": 58
+   },
+   "floors_3": {
+    "field": 51,
+    "ankle": 68,
+    "knee": 64
+   },
+   "floors_10": {
+    "field": 55,
+    "ankle": 72,
+    "knee": 69
+   },
+   "floors_to_68": 2.8,
+   "stood_still": {
+    "field": 56,
+    "ankle": 60,
+    "knee": 60
+   },
+   "field_hottest": 56
+  },
+  "86 cm2, ribs 6, trousers, 30 C, fan 0.2 W/K": {
+   "field_g": 93,
+   "W_K_level": 0.25,
+   "stages_W": 7.5,
+   "level": {
+    "field": 57,
+    "ankle": 70,
+    "knee": 65
+   },
+   "floors_3": {
+    "field": 58,
+    "ankle": 74,
+    "knee": 71
+   },
+   "floors_10": {
+    "field": 60,
+    "ankle": 77,
+    "knee": 74
+   },
+   "floors_to_68": 0.0,
+   "stood_still": {
+    "field": 47,
+    "ankle": 52,
+    "knee": 52
+   },
+   "field_hottest": 60
+  },
+  "86 cm2, ribs 6, trousers, 30 C, fan 0.4 W/K": {
+   "field_g": 93,
+   "W_K_level": 0.449,
+   "stages_W": 7.5,
+   "level": {
+    "field": 48,
+    "ankle": 62,
+    "knee": 57
+   },
+   "floors_3": {
+    "field": 49,
+    "ankle": 67,
+    "knee": 63
+   },
+   "floors_10": {
+    "field": 51,
+    "ankle": 69,
+    "knee": 66
+   },
+   "floors_to_68": 5.6,
+   "stood_still": {
+    "field": 41,
+    "ankle": 47,
+    "knee": 47
+   },
+   "field_hottest": 51
+  },
+  "86 cm2, ribs 6, trousers, 30 C, fan 0.6 W/K": {
+   "field_g": 93,
+   "W_K_level": 0.647,
+   "stages_W": 7.5,
+   "level": {
+    "field": 43,
+    "ankle": 58,
+    "knee": 53
+   },
+   "floors_3": {
+    "field": 44,
+    "ankle": 63,
+    "knee": 59
+   },
+   "floors_10": {
+    "field": 46,
+    "ankle": 65,
+    "knee": 62
+   },
+   "floors_to_68": null,
+   "stood_still": {
+    "field": 38,
+    "ankle": 45,
+    "knee": 45
+   },
+   "field_hottest": 46
+  },
+  "86 cm2, ribs 6, trousers, 30 C, fan stopped, ankle at half current": {
+   "field_g": 93,
+   "W_K_level": 0.053,
+   "stages_W": 5.3,
+   "level": {
+    "field": 75,
+    "ankle": 79,
+    "knee": 80
+   },
+   "floors_3": {
+    "field": 75,
+    "ankle": 81,
+    "knee": 86
+   },
+   "floors_10": {
+    "field": 77,
+    "ankle": 83,
+    "knee": 88
+   },
+   "floors_to_68": 0.0,
+   "stood_still": {
+    "field": 66,
+    "ankle": 69,
+    "knee": 69
+   },
+   "field_hottest": 77
+  },
+  "86 cm2, ribs 6, trousers, 30 C, fan stopped, ankle motor idle": {
+   "field_g": 93,
+   "W_K_level": 0.052,
+   "stages_W": 4.1,
+   "level": {
+    "field": 70,
+    "ankle": 71,
+    "knee": 76
+   },
+   "floors_3": {
+    "field": 70,
+    "ankle": 71,
+    "knee": 81
+   },
+   "floors_10": {
+    "field": 71,
+    "ankle": 72,
+    "knee": 84
+   },
+   "floors_to_68": 0.0,
+   "stood_still": {
+    "field": 65,
+    "ankle": 67,
+    "knee": 67
+   },
+   "field_hottest": 72
+  }
+ },
+ "shorted_knee": {
+  "100": {
+   "line_A_peak_star": 3.8,
+   "low_transistors_W": 0.1,
+   "drag_at_knee_Nm": 13.6
+  },
+  "350": {
+   "line_A_peak_star": 12.3,
+   "low_transistors_W": 1.06,
+   "drag_at_knee_Nm": 41.3
+  },
+  "1000": {
+   "line_A_peak_star": 24.7,
+   "low_transistors_W": 4.28,
+   "drag_at_knee_Nm": 58.5
+  },
+  "3500": {
+   "line_A_peak_star": 31.6,
+   "low_transistors_W": 7.03,
+   "drag_at_knee_Nm": 27.4
+  }
+ },
+ "fan_stops": {
+  "level_1.25, trousers, 30 C, walks on": {
+   "start": {
+    "field": 48,
+    "ankle": 62,
+    "knee": 57
+   },
+   "minutes_to_68": 2.0,
+   "first_at_68": "ankle",
+   "minutes_to_71.4": 3.2,
+   "first_at_71.4": "ankle",
+   "minutes_to_75": 4.6,
+   "first_at_75": "ankle",
+   "after_an_hour": {
+    "field": 84,
+    "ankle": 93,
+    "knee": 88
+   }
+  },
+  "level_1.25, trousers, 30 C, passive at 68": {
+   "start": {
+    "field": 48,
+    "ankle": 62,
+    "knee": 57
+   },
+   "minutes_to_68": 2.0,
+   "first_at_68": "ankle",
+   "passive_hottest": 74.0,
+   "minutes_to_71.4": 12.7,
+   "first_at_71.4": "knee",
+   "after_an_hour": {
+    "field": 68,
+    "ankle": 70,
+    "knee": 74
+   }
+  },
+  "level_1.25, trousers, 20 C, walks on": {
+   "start": {
+    "field": 40,
+    "ankle": 55,
+    "knee": 51
+   },
+   "minutes_to_68": 3.8,
+   "first_at_68": "ankle",
+   "minutes_to_71.4": 5.0,
+   "first_at_71.4": "ankle",
+   "minutes_to_75": 6.6,
+   "first_at_75": "ankle",
+   "after_an_hour": {
+    "field": 82,
+    "ankle": 91,
+    "knee": 86
+   }
+  },
+  "level_1.25, trousers, 20 C, passive at 68": {
+   "start": {
+    "field": 40,
+    "ankle": 55,
+    "knee": 51
+   },
+   "minutes_to_68": 3.8,
+   "first_at_68": "ankle",
+   "passive_hottest": 71.8,
+   "minutes_to_71.4": 26.9,
+   "first_at_71.4": "knee",
+   "after_an_hour": {
+    "field": 66,
+    "ankle": 68,
+    "knee": 72
+   }
+  },
+  "level_1.25, bare, 30 C, walks on": {
+   "start": {
+    "field": 42,
+    "ankle": 57,
+    "knee": 52
+   },
+   "after_an_hour": {
+    "field": 52,
+    "ankle": 66,
+    "knee": 61
+   }
+  },
+  "level_1.25, bare, 30 C, passive at 68": {
+   "start": {
+    "field": 42,
+    "ankle": 57,
+    "knee": 52
+   },
+   "after_an_hour": {
+    "field": 52,
+    "ankle": 66,
+    "knee": 61
+   }
+  },
+  "stair_up, trousers, 30 C, walks on": {
+   "start": {
+    "field": 48,
+    "ankle": 62,
+    "knee": 57
+   },
+   "minutes_to_68": 0.6,
+   "first_at_68": "ankle",
+   "minutes_to_71.4": 1.1,
+   "first_at_71.4": "ankle",
+   "minutes_to_75": 1.7,
+   "first_at_75": "ankle",
+   "after_an_hour": {
+    "field": 104,
+    "ankle": 116,
+    "knee": 112
+   }
+  },
+  "stair_up, trousers, 30 C, passive at 68": {
+   "start": {
+    "field": 48,
+    "ankle": 62,
+    "knee": 57
+   },
+   "minutes_to_68": 0.6,
+   "first_at_68": "ankle",
+   "passive_hottest": 74.0,
+   "minutes_to_71.4": 13.6,
+   "first_at_71.4": "knee",
+   "after_an_hour": {
+    "field": 68,
+    "ankle": 70,
+    "knee": 74
+   }
+  },
+  "stair_up, trousers, 20 C, walks on": {
+   "start": {
+    "field": 40,
+    "ankle": 55,
+    "knee": 51
+   },
+   "minutes_to_68": 1.5,
+   "first_at_68": "ankle",
+   "minutes_to_71.4": 2.2,
+   "first_at_71.4": "ankle",
+   "minutes_to_75": 2.9,
+   "first_at_75": "ankle",
+   "after_an_hour": {
+    "field": 101,
+    "ankle": 113,
+    "knee": 110
+   }
+  },
+  "stair_up, trousers, 20 C, passive at 68": {
+   "start": {
+    "field": 40,
+    "ankle": 55,
+    "knee": 51
+   },
+   "minutes_to_68": 1.5,
+   "first_at_68": "ankle",
+   "passive_hottest": 71.8,
+   "minutes_to_71.4": 27.8,
+   "first_at_71.4": "knee",
+   "after_an_hour": {
+    "field": 66,
+    "ankle": 68,
+    "knee": 72
+   }
+  },
+  "stair_up, bare, 30 C, walks on": {
+   "start": {
+    "field": 42,
+    "ankle": 57,
+    "knee": 52
+   },
+   "minutes_to_68": 1.5,
+   "first_at_68": "ankle",
+   "minutes_to_71.4": 2.4,
+   "first_at_71.4": "ankle",
+   "minutes_to_75": 3.6,
+   "first_at_75": "ankle",
+   "after_an_hour": {
+    "field": 70,
+    "ankle": 87,
+    "knee": 83
+   }
+  },
+  "stair_up, bare, 30 C, passive at 68": {
+   "start": {
+    "field": 42,
+    "ankle": 57,
+    "knee": 52
+   },
+   "minutes_to_68": 1.5,
+   "first_at_68": "ankle",
+   "passive_hottest": 68.1,
+   "after_an_hour": {
+    "field": 51,
+    "ankle": 55,
+    "knee": 59
+   }
+  }
+ }
+}

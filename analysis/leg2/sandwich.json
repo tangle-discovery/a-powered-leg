@@ -1,0 +1,154 @@
+{
+ "pitch 3, 0.3 l/s": {
+  "W_K": 0.29,
+  "Pa": 4.2,
+  "level": {
+   "field": 58,
+   "ankle": 71,
+   "knee": 66
+  },
+  "floors_3": {
+   "field": 59,
+   "ankle": 75,
+   "knee": 72
+  },
+  "floors_10": {
+   "field": 61,
+   "ankle": 78,
+   "knee": 75
+  }
+ },
+ "pitch 3, 0.45 l/s": {
+  "W_K": 0.37,
+  "Pa": 6.9,
+  "level": {
+   "field": 54,
+   "ankle": 67,
+   "knee": 63
+  },
+  "floors_3": {
+   "field": 55,
+   "ankle": 72,
+   "knee": 68
+  },
+  "floors_10": {
+   "field": 57,
+   "ankle": 75,
+   "knee": 71
+  }
+ },
+ "pitch 3, 0.6 l/s": {
+  "W_K": 0.43,
+  "Pa": 10.2,
+  "level": {
+   "field": 52,
+   "ankle": 66,
+   "knee": 61
+  },
+  "floors_3": {
+   "field": 53,
+   "ankle": 70,
+   "knee": 67
+  },
+  "floors_10": {
+   "field": 55,
+   "ankle": 73,
+   "knee": 70
+  }
+ },
+ "pitch 3, 1.3 l/s": {
+  "W_K": 0.62,
+  "Pa": 31.3,
+  "level": {
+   "field": 48,
+   "ankle": 62,
+   "knee": 57
+  },
+  "floors_3": {
+   "field": 49,
+   "ankle": 67,
+   "knee": 63
+  },
+  "floors_10": {
+   "field": 51,
+   "ankle": 69,
+   "knee": 66
+  }
+ },
+ "pitch 4, 0.3 l/s": {
+  "W_K": 0.22,
+  "Pa": 2.1,
+  "level": {
+   "field": 62,
+   "ankle": 74,
+   "knee": 69
+  },
+  "floors_3": {
+   "field": 63,
+   "ankle": 79,
+   "knee": 75
+  },
+  "floors_10": {
+   "field": 66,
+   "ankle": 82,
+   "knee": 78
+  }
+ },
+ "pitch 4, 0.45 l/s": {
+  "W_K": 0.27,
+  "Pa": 3.8,
+  "level": {
+   "field": 59,
+   "ankle": 71,
+   "knee": 67
+  },
+  "floors_3": {
+   "field": 60,
+   "ankle": 76,
+   "knee": 72
+  },
+  "floors_10": {
+   "field": 62,
+   "ankle": 79,
+   "knee": 75
+  }
+ },
+ "pitch 4, 0.6 l/s": {
+  "W_K": 0.31,
+  "Pa": 5.7,
+  "level": {
+   "field": 57,
+   "ankle": 70,
+   "knee": 65
+  },
+  "floors_3": {
+   "field": 58,
+   "ankle": 74,
+   "knee": 71
+  },
+  "floors_10": {
+   "field": 60,
+   "ankle": 77,
+   "knee": 74
+  }
+ },
+ "pitch 4, 1.3 l/s": {
+  "W_K": 0.43,
+  "Pa": 19.8,
+  "level": {
+   "field": 52,
+   "ankle": 66,
+   "knee": 61
+  },
+  "floors_3": {
+   "field": 53,
+   "ankle": 70,
+   "knee": 67
+  },
+  "floors_10": {
+   "field": 55,
+   "ankle": 73,
+   "knee": 70
+  }
+ }
+}

@@ -1,0 +1,692 @@
+{
+ "still": {
+  "experiment": "Kuehn and Goldstein 1976: air between two level cylinders, diameters 1 to 2.6. Measure: heat moved over heat that would only be conducted",
+  "link": "https://intra.engr.ucr.edu/~vafai/Publications/2015a/Yuan.pdf (Table 3 quotes the 1976 figures; the paper itself is behind a host this box cannot reach)",
+  "correlation_link": "https://www.osti.gov/servlets/purl/805831 (equations 14 to 22, the authors' 1978 fit to their measurements)",
+  "cases": [
+   {
+    "Ra": 10000.0,
+    "meshes": [
+     {
+      "cells_across": 6,
+      "cell_mm": 2.678,
+      "keq": 2.172,
+      "miss_pct": 8.2,
+      "miss_to_fit_pct": -1.5
+     },
+     {
+      "cells_across": 9,
+      "cell_mm": 1.785,
+      "keq": 2.0886,
+      "miss_pct": 4.0,
+      "miss_to_fit_pct": -5.2
+     },
+     {
+      "cells_across": 13,
+      "cell_mm": 1.236,
+      "keq": 2.0289,
+      "miss_pct": 1.1,
+      "miss_to_fit_pct": -7.9
+     },
+     {
+      "cells_across": 18,
+      "cell_mm": 0.893,
+      "keq": 1.9986,
+      "miss_pct": -0.4,
+      "miss_to_fit_pct": -9.3
+     },
+     {
+      "cells_across": 26,
+      "cell_mm": 0.618,
+      "keq": 1.9806,
+      "miss_pct": -1.3,
+      "miss_to_fit_pct": -10.1
+     }
+    ],
+    "theirs_inner": 2.01,
+    "theirs_outer": 2.005,
+    "their_1978_fit": 2.204,
+    "another_solver": 1.978,
+    "grid": {
+     "order": 1.87,
+     "limit": 1.9625,
+     "gci_pct": 1.14
+    }
+   },
+   {
+    "Ra": 50000.0,
+    "meshes": [
+     {
+      "cells_across": 11,
+      "cell_mm": 2.498,
+      "keq": 3.2179,
+      "miss_pct": 7.3,
+      "miss_to_fit_pct": 0.6
+     },
+     {
+      "cells_across": 16,
+      "cell_mm": 1.717,
+      "keq": 3.0838,
+      "miss_pct": 2.8,
+      "miss_to_fit_pct": -3.6
+     },
+     {
+      "cells_across": 22,
+      "cell_mm": 1.249,
+      "keq": 3.018,
+      "miss_pct": 0.7,
+      "miss_to_fit_pct": -5.6
+     },
+     {
+      "cells_across": 31,
+      "cell_mm": 0.886,
+      "keq": 2.9793,
+      "miss_pct": -0.6,
+      "miss_to_fit_pct": -6.8
+     },
+     {
+      "cells_across": 44,
+      "cell_mm": 0.625,
+      "keq": 2.9588,
+      "miss_pct": -1.3,
+      "miss_to_fit_pct": -7.5
+     }
+    ],
+    "theirs_inner": 3.024,
+    "theirs_outer": 2.973,
+    "their_1978_fit": 3.198,
+    "another_solver": 2.957,
+    "grid": {
+     "order": 1.88,
+     "limit": 2.9368,
+     "gci_pct": 0.93
+    }
+   }
+  ]
+ },
+ "wind": {
+  "experiment": "Schmidt and Wenner 1941: air across one heated cylinder, NACA TM 1050, Table IV",
+  "link": "https://ntrs.nasa.gov/citations/20000043165",
+  "cases": []
+ },
+ "box": {
+  "experiment": "number test: square box, warm and cold side, de Vahl Davis 1983",
+  "link": "https://arxiv.org/pdf/physics/0305049 (Table 1 quotes it)",
+  "cases": [
+   {
+    "Ra": 10000.0,
+    "theirs": 2.243,
+    "meshes": [
+     {
+      "cells": 20,
+      "cell_mm": 1.0,
+      "Nu": 2.2952,
+      "miss_pct": 2.33
+     },
+     {
+      "cells": 40,
+      "cell_mm": 0.5,
+      "Nu": 2.2572,
+      "miss_pct": 0.63
+     },
+     {
+      "cells": 80,
+      "cell_mm": 0.25,
+      "Nu": 2.2478,
+      "miss_pct": 0.21
+     }
+    ],
+    "grid": {
+     "order": 2.02,
+     "limit": 2.2447,
+     "gci_pct": 0.17
+    }
+   },
+   {
+    "Ra": 100000.0,
+    "theirs": 4.519,
+    "meshes": [
+     {
+      "cells": 40,
+      "cell_mm": 0.5,
+      "Nu": 4.6138,
+      "miss_pct": 2.1
+     },
+     {
+      "cells": 80,
+      "cell_mm": 0.25,
+      "Nu": 4.5448,
+      "miss_pct": 0.57
+     }
+    ]
+   }
+  ]
+ },
+ "warm_tube": {
+  "experiment": "Hallman 1961: water pushed up a warm vertical tube, NASA TN D-1104, Fig. 9, points read by eye; solved here with air at the same Rayleigh number",
+  "link": "https://ntrs.nasa.gov/citations/19980235517",
+  "meshes": [
+   {
+    "cells_across": 12,
+    "cell_mm": 2.5,
+    "along": [
+     {
+      "X": 0.048,
+      "Ra": 271,
+      "Nu": 7.21,
+      "measured": [
+       6.51,
+       6.96
+      ],
+      "inside_band": false,
+      "miss_to_middle_pct": 7.0,
+      "miss_to_theory_pct": 7.3
+     },
+     {
+      "X": 0.075,
+      "Ra": 239,
+      "Nu": 6.99,
+      "measured": [
+       6.26,
+       6.91
+      ],
+      "inside_band": false,
+      "miss_to_middle_pct": 6.1,
+      "miss_to_theory_pct": 7.7
+     },
+     {
+      "X": 0.102,
+      "Ra": 213,
+      "Nu": 6.88,
+      "measured": [
+       6.2,
+       6.91
+      ],
+      "inside_band": true,
+      "miss_to_middle_pct": 4.9,
+      "miss_to_theory_pct": 9.4
+     },
+     {
+      "X": 0.129,
+      "Ra": 191,
+      "Nu": 6.71,
+      "measured": [
+       6.11,
+       6.87
+      ],
+      "inside_band": true,
+      "miss_to_middle_pct": 3.4,
+      "miss_to_theory_pct": 10.2
+     },
+     {
+      "X": 0.155,
+      "Ra": 173,
+      "Nu": 6.54,
+      "measured": [
+       6.0,
+       6.8
+      ],
+      "inside_band": true,
+      "miss_to_middle_pct": 2.2,
+      "miss_to_theory_pct": 10.4
+     }
+    ]
+   },
+   {
+    "cells_across": 16,
+    "cell_mm": 1.875,
+    "along": [
+     {
+      "X": 0.049,
+      "Ra": 269,
+      "Nu": 6.91,
+      "measured": [
+       6.5,
+       6.95
+      ],
+      "inside_band": true,
+      "miss_to_middle_pct": 2.8,
+      "miss_to_theory_pct": 3.1
+     },
+     {
+      "X": 0.075,
+      "Ra": 238,
+      "Nu": 6.71,
+      "measured": [
+       6.25,
+       6.91
+      ],
+      "inside_band": true,
+      "miss_to_middle_pct": 2.0,
+      "miss_to_theory_pct": 3.6
+     },
+     {
+      "X": 0.102,
+      "Ra": 212,
+      "Nu": 6.61,
+      "measured": [
+       6.2,
+       6.91
+      ],
+      "inside_band": true,
+      "miss_to_middle_pct": 0.9,
+      "miss_to_theory_pct": 5.4
+     },
+     {
+      "X": 0.129,
+      "Ra": 190,
+      "Nu": 6.47,
+      "measured": [
+       6.1,
+       6.87
+      ],
+      "inside_band": true,
+      "miss_to_middle_pct": -0.3,
+      "miss_to_theory_pct": 6.3
+     },
+     {
+      "X": 0.155,
+      "Ra": 172,
+      "Nu": 6.31,
+      "measured": [
+       6.0,
+       6.8
+      ],
+      "inside_band": true,
+      "miss_to_middle_pct": -1.4,
+      "miss_to_theory_pct": 6.7
+     }
+    ]
+   },
+   {
+    "cells_across": 24,
+    "cell_mm": 1.25,
+    "along": [
+     {
+      "X": 0.049,
+      "Ra": 267,
+      "Nu": 6.7,
+      "measured": [
+       6.48,
+       6.95
+      ],
+      "inside_band": true,
+      "miss_to_middle_pct": -0.3,
+      "miss_to_theory_pct": -0.0
+     },
+     {
+      "X": 0.075,
+      "Ra": 237,
+      "Nu": 6.51,
+      "measured": [
+       6.25,
+       6.91
+      ],
+      "inside_band": true,
+      "miss_to_middle_pct": -1.0,
+      "miss_to_theory_pct": 0.6
+     },
+     {
+      "X": 0.102,
+      "Ra": 211,
+      "Nu": 6.42,
+      "measured": [
+       6.2,
+       6.91
+      ],
+      "inside_band": true,
+      "miss_to_middle_pct": -2.0,
+      "miss_to_theory_pct": 2.5
+     },
+     {
+      "X": 0.13,
+      "Ra": 189,
+      "Nu": 6.29,
+      "measured": [
+       6.1,
+       6.86
+      ],
+      "inside_band": true,
+      "miss_to_middle_pct": -2.9,
+      "miss_to_theory_pct": 3.5
+     },
+     {
+      "X": 0.155,
+      "Ra": 172,
+      "Nu": 6.15,
+      "miss_to_theory_pct": 4.0
+     }
+    ]
+   }
+  ],
+  "grid_at_last_place": {
+   "order": 2.08,
+   "limit": 6.022,
+   "gci_pct": 2.6
+  }
+ },
+ "card_step": {
+  "experiment": "Armaly and others 1983: air over a step in a channel, where the stream touches down again, in step heights",
+  "link": "https://ntrs.nasa.gov/citations/19840004346",
+  "read": "points read by eye from a figure, to 0.15 step heights",
+  "worst_miss_on_the_finest_pct": -4.3,
+  "cases": {
+   "400": [
+    {
+     "cells_over_the_step_channel": 8,
+     "Re": 386,
+     "touch_down": 8.22,
+     "measured": 8.6,
+     "miss_pct": -4.4
+    },
+    {
+     "cells_over_the_step_channel": 12,
+     "Re": 383,
+     "touch_down": 8.29,
+     "measured": 8.6,
+     "miss_pct": -3.7
+    },
+    {
+     "cells_over_the_step_channel": 16,
+     "Re": 383,
+     "touch_down": 8.25,
+     "measured": 8.6,
+     "miss_pct": -4.1
+    }
+   ],
+   "100": [
+    {
+     "cells_over_the_step_channel": 8,
+     "Re": 100,
+     "touch_down": 2.93,
+     "measured": 2.95,
+     "miss_pct": -0.7
+    },
+    {
+     "cells_over_the_step_channel": 12,
+     "Re": 99,
+     "touch_down": 2.98,
+     "measured": 2.95,
+     "miss_pct": 1.0
+    },
+    {
+     "cells_over_the_step_channel": 16,
+     "Re": 99,
+     "touch_down": 2.91,
+     "measured": 2.95,
+     "miss_pct": -1.2
+    }
+   ],
+   "600": [
+    {
+     "cells_over_the_step_channel": 8,
+     "Re": 595,
+     "touch_down": 11.18,
+     "measured": 11.4,
+     "miss_pct": -1.9
+    },
+    {
+     "cells_over_the_step_channel": 12,
+     "Re": 591,
+     "touch_down": 11.56,
+     "measured": 11.4,
+     "miss_pct": 1.4
+    },
+    {
+     "cells_over_the_step_channel": 16,
+     "Re": 591,
+     "touch_down": 11.69,
+     "measured": 11.4,
+     "miss_pct": 2.5
+    }
+   ],
+   "800": [
+    {
+     "cells_over_the_step_channel": 8,
+     "Re": 794,
+     "touch_down": 12.8,
+     "measured": 14.3,
+     "miss_pct": -10.5
+    },
+    {
+     "cells_over_the_step_channel": 12,
+     "Re": 787,
+     "touch_down": 13.28,
+     "measured": 14.3,
+     "miss_pct": -7.2
+    },
+    {
+     "cells_over_the_step_channel": 16,
+     "Re": 788,
+     "touch_down": 13.69,
+     "measured": 14.3,
+     "miss_pct": -4.3
+    }
+   ]
+  }
+ },
+ "card_tube": {
+  "experiment": "Hallman 1961: water pushed up a warm vertical tube, NASA TN D-1104",
+  "link": "https://ntrs.nasa.gov/citations/19980235517",
+  "passed": false,
+  "why": "With warm air rising in the tube the card's heat stays below the measured band on every mesh. The card is therefore used only where the fans drive the air.",
+  "cases": [
+   {
+    "cells_across": 8,
+    "Ra": 200.0,
+    "Nu": 4.65,
+    "measured_band": [
+     6.17,
+     6.91
+    ],
+    "miss_to_the_middle_pct": -28.9
+   },
+   {
+    "cells_across": 12,
+    "Ra": 200.0,
+    "Nu": 5.23,
+    "measured_band": [
+     6.17,
+     6.91
+    ],
+    "miss_to_the_middle_pct": -20.0
+   },
+   {
+    "cells_across": 16,
+    "Ra": 200.0,
+    "Nu": 5.698,
+    "measured_band": [
+     6.17,
+     6.91
+    ],
+    "miss_to_the_middle_pct": -12.9
+   },
+   {
+    "cells_across": 24,
+    "Ra": 200.0,
+    "Nu": 5.89,
+    "measured_band": [
+     6.17,
+     6.91
+    ],
+    "miss_to_the_middle_pct": -9.9
+   },
+   {
+    "cells_across": 36,
+    "Ra": 200.0,
+    "Nu": 6.078,
+    "measured_band": [
+     6.17,
+     6.91
+    ],
+    "miss_to_the_middle_pct": -7.1
+   }
+  ]
+ },
+ "card_slot": {
+  "what": "number test, not an experiment: settled flow between flat walls lying aslant in the cells; exact f Re 96, Nu 7.541",
+  "cases": [
+   {
+    "cells_across": 6,
+    "slope": 0.0,
+    "friction_miss_pct": 5.3,
+    "heat_miss_pct": 5.16
+   },
+   {
+    "cells_across": 8,
+    "slope": 0.0,
+    "friction_miss_pct": 2.61,
+    "heat_miss_pct": 3.08
+   },
+   {
+    "cells_across": 11,
+    "slope": 0.0,
+    "friction_miss_pct": 1.45,
+    "heat_miss_pct": 1.77
+   },
+   {
+    "cells_across": 16,
+    "slope": 0.0,
+    "friction_miss_pct": 0.97,
+    "heat_miss_pct": 0.98
+   },
+   {
+    "cells_across": 6,
+    "slope": 0.125,
+    "friction_miss_pct": 7.29,
+    "heat_miss_pct": 7.01
+   },
+   {
+    "cells_across": 8,
+    "slope": 0.125,
+    "friction_miss_pct": 4.81,
+    "heat_miss_pct": 3.76
+   },
+   {
+    "cells_across": 11,
+    "slope": 0.125,
+    "friction_miss_pct": 1.74,
+    "heat_miss_pct": 2.47
+   },
+   {
+    "cells_across": 16,
+    "slope": 0.125,
+    "friction_miss_pct": 1.32,
+    "heat_miss_pct": 0.71
+   },
+   {
+    "cells_across": 6,
+    "slope": 0.4,
+    "friction_miss_pct": 6.29,
+    "heat_miss_pct": 12.33
+   },
+   {
+    "cells_across": 8,
+    "slope": 0.4,
+    "friction_miss_pct": 2.23,
+    "heat_miss_pct": 9.51
+   },
+   {
+    "cells_across": 11,
+    "slope": 0.4,
+    "friction_miss_pct": 1.92,
+    "heat_miss_pct": 1.7
+   },
+   {
+    "cells_across": 16,
+    "slope": 0.4,
+    "friction_miss_pct": -0.06,
+    "heat_miss_pct": -0.07
+   }
+  ]
+ },
+ "narrow_slot": {
+  "what": "number test, not an experiment: a slot 1.5 mm high and 4.5 long between two spaces 10.5 high, 5 m/s in it, flat; analysis/air/slot.py. K: total pressure lost, in speed heads of the mean speed in the slot, least and most of the means taken",
+  "card": [
+   {
+    "cells_across": 2.0,
+    "cell_mm": 0.75,
+    "K": [
+     39.77,
+     48.0
+    ],
+    "means": 3
+   },
+   {
+    "cells_across": 3.0,
+    "cell_mm": 0.5,
+    "K": [
+     15.17,
+     17.06
+    ],
+    "means": 3
+   },
+   {
+    "cells_across": 4.0,
+    "cell_mm": 0.375,
+    "K": [
+     2.03,
+     2.16
+    ],
+    "means": 3
+   },
+   {
+    "cells_across": 6.0,
+    "cell_mm": 0.25,
+    "K": [
+     1.97,
+     2.2
+    ],
+    "means": 3
+   },
+   {
+    "cells_across": 12.0,
+    "cell_mm": 0.125,
+    "K": [
+     1.74,
+     2.03
+    ],
+    "means": 3
+   }
+  ],
+  "OpenFOAM": [
+   {
+    "cells_across": 2.0,
+    "cell_mm": 0.75,
+    "K": [
+     1.52,
+     1.52
+    ],
+    "means": 1
+   },
+   {
+    "cells_across": 3.0,
+    "cell_mm": 0.5,
+    "K": [
+     1.71,
+     1.71
+    ],
+    "means": 1
+   },
+   {
+    "cells_across": 4.0,
+    "cell_mm": 0.375,
+    "K": [
+     2.08,
+     2.08
+    ],
+    "means": 1
+   },
+   {
+    "cells_across": 6.0,
+    "cell_mm": 0.25,
+    "K": [
+     1.96,
+     1.96
+    ],
+    "means": 1
+   }
+  ],
+  "reading": "The card on 2 cells loses 40 to 48 speed heads, on 3 cells 15 to 17, on 4 and more about 2. OpenFOAM loses 1.5 on 2 cells, 1.7 on 3, 2.0 to 2.1 on 4 and 6. The leg was run on the card with 2 cells across such slots, so its flows were too low and are withdrawn."
+ }
+}

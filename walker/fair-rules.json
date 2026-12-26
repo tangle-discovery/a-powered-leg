@@ -1,0 +1,16 @@
+{
+ "written": "24 December 2026, before this count was run with any powered network",
+ "question": "how many falls are the leg's fault",
+ "event": "one of four kinds in turn: block before the leg's foot, block before the sound foot (caught at 0.10 to 0.79 of the swing), shove from behind, shove from the front (100 to 300 N for 0.2 s, 1.1 m up). Nothing else is chosen afterwards",
+ "people": "the one body the drawn leg fits, 1.80 m, knee 523 mm over the floor on both sides; weight 60 to 100 kg, strength, senses and floor drawn as in rig.mjs",
+ "speed_mps": 0.8,
+ "how": "he walks on the leg until the event; that state is kept. From it he goes on four times: on the leg and on two sound legs, each without and with the event. The sound body gets its own network, and the same push or block",
+ "saved": "as at the gate: does not fall and is back at his speed at the end (outcome in src/index.js)",
+ "charged_to_the_leg": "lost on the leg, saved on two sound legs. Nothing else is charged",
+ "shown_beside_it": "all four outcomes, also those where only the leg saved him: they show how much is chance",
+ "thrown_out": "if either body would not have walked on without the event, if he fell before it, or if a block was not met. Named and counted, never replaced. If more than one in ten is thrown out, the count says nothing and is not shown as a result",
+ "limit": "the sound body takes over in mid stride from a gait that is not its own; this can only be against the sound body, so the number charged to the leg is rather too low. A practice run of 160 events pointed the other way: 4 lost after taking over, 5 in his own gait; too few to settle it. The other way round: the sound body is the second frozen walker, who hardly ever falls at such events. A real person would fall more often, so more is charged to the leg than against a real person: that errs against the leg",
+ "added_after_that_practice_run": "the result is also shown by weight, in steps of 10 kg. Events, seed and charging are unchanged",
+ "practice_seeds": "801 and up to 899",
+ "counted": { "seed": 9301, "n": 1000, "when": "once, for the frozen powered walker, after its own gate" }
+}

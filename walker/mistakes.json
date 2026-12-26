@@ -1,0 +1,8546 @@
+{
+ "about": "PRACTICE. What each recorded mistake does to the computed walker with the network heel4 (not gated), which has passed no gate. The form stays, the numbers are replaced after the gate. Another network can give another answer. Nothing here was built or tried on a person. Made by walker/check/mistakes_table.mjs",
+ "network": "heel4 (not gated)",
+ "practice": true,
+ "rules": {
+  "start": "a wearer of 1.80 m walks 2.5 s at 0.8 m/s on the right leg; from that instant the same walk goes on once with the right leg and once with the mistake",
+  "wearers_kg": [
+   80,
+   100
+  ],
+  "scenes": [
+   "level walking, 60 s",
+   "the machine's foot meets a block early in its swing (0.2)",
+   "the machine's foot meets a block in the middle of its swing (0.45)",
+   "the machine's foot meets a block late in its swing (0.7)",
+   "the sound foot meets a block early in its swing (0.3)",
+   "the sound foot meets a block late in its swing (0.6)",
+   "shove from behind, 200 N for 0.2 s",
+   "shove from the front, 180 N",
+   "shove from behind, 300 N",
+   "battery gone in mid stride",
+   "an hour on the level, 100 kg only"
+  ],
+  "counts": "a scene counts only if the wearer passes it with the right leg AND in all of 20 repeats in which he weighs 1 to 20 g more: otherwise a fall there may be chance",
+  "falls": "he falls with the mistake in at least one scene that counts. The first in the order above is named, all are listed, each with the number of falls among 20 repeats of 1 to 20 g more (the hour: once)",
+  "felt": "no fall in any scene that counts, but in level walking, or in the 20 s after the battery is gone, a measured number moves by more than 2 % and by more than twice the largest change among the 20 repeats. That a person would notice it is assumed",
+  "harmless": "its owner says it changes nothing, and the walk is the same to the last bit",
+  "not_shown": "its owner says it matters, but this walker has nothing that changes with it, or the change stays under the bounds of \"felt\"",
+  "hour": "for mistakes that do not end in a fall within 60 s on the level: 60 minutes on the level at 100 kg, copper temperatures and the minute in which the drive begins to hold back",
+  "not_done": "stairs (no network for stairs yet). Noise and grating are not in the walker"
+ },
+ "scenes_that_count": [
+  {
+   "kg": 80,
+   "scenes": [
+    "level walking, 60 s",
+    "the machine's foot meets a block early in its swing (0.2)",
+    "the machine's foot meets a block in the middle of its swing (0.45)",
+    "the machine's foot meets a block late in its swing (0.7)",
+    "the sound foot meets a block early in its swing (0.3)",
+    "the sound foot meets a block late in its swing (0.6)",
+    "shove from behind, 200 N for 0.2 s",
+    "shove from the front, 180 N",
+    "shove from behind, 300 N",
+    "battery gone in mid stride"
+   ],
+   "left_out": []
+  },
+  {
+   "kg": 100,
+   "scenes": [
+    "level walking, 60 s",
+    "the machine's foot meets a block early in its swing (0.2)",
+    "the machine's foot meets a block in the middle of its swing (0.45)",
+    "the machine's foot meets a block late in its swing (0.7)",
+    "the sound foot meets a block early in its swing (0.3)",
+    "the sound foot meets a block late in its swing (0.6)",
+    "shove from behind, 200 N for 0.2 s",
+    "shove from the front, 180 N",
+    "shove from behind, 300 N",
+    "battery gone in mid stride"
+   ],
+   "left_out": []
+  }
+ ],
+ "right_leg": {
+  "level": [
+   {
+    "kg": 80,
+    "speed, m/s": 0.778,
+    "stride time, s": 1.5,
+    "machine ankle, highest power, W/kg": 1.53,
+    "machine ankle, work done per metre, J/kg/m": 0.165,
+    "hip on the machine's side, work done per metre, J/kg/m": 0.201,
+    "sound leg (hip, knee, ankle), work done per metre, J/kg/m": 0.415,
+    "most bent machine knee, deg": 57.3,
+    "most bent machine knee under half his weight or more, deg": 18.8,
+    "time on the machine, % of stride": 61.3,
+    "time on the sound foot, % of stride": 66.7,
+    "from the battery, W": 22.2,
+    "knee motor, heat, W": 1.43,
+    "ankle motor, heat, W": 3.38
+   },
+   {
+    "kg": 100,
+    "speed, m/s": 0.781,
+    "stride time, s": 1.51,
+    "machine ankle, highest power, W/kg": 1.43,
+    "machine ankle, work done per metre, J/kg/m": 0.155,
+    "hip on the machine's side, work done per metre, J/kg/m": 0.203,
+    "sound leg (hip, knee, ankle), work done per metre, J/kg/m": 0.391,
+    "most bent machine knee, deg": 58.5,
+    "most bent machine knee under half his weight or more, deg": 14.8,
+    "time on the machine, % of stride": 61.1,
+    "time on the sound foot, % of stride": 67.6,
+    "from the battery, W": 25,
+    "knee motor, heat, W": 1.72,
+    "ankle motor, heat, W": 4.93
+   }
+  ],
+  "battery_gone": [
+   {
+    "kg": 80,
+    "speed, m/s": 0.763,
+    "stride time, s": 1.54,
+    "machine ankle, highest power, W/kg": 2.56,
+    "machine ankle, work done per metre, J/kg/m": 0.128,
+    "hip on the machine's side, work done per metre, J/kg/m": 0.413,
+    "sound leg (hip, knee, ankle), work done per metre, J/kg/m": 1.12,
+    "most bent machine knee, deg": 0,
+    "most bent machine knee under half his weight or more, deg": 0,
+    "time on the machine, % of stride": 60.3,
+    "time on the sound foot, % of stride": 63.4,
+    "from the battery, W": 0,
+    "knee motor, heat, W": 0.0775,
+    "ankle motor, heat, W": 0.332
+   },
+   {
+    "kg": 100,
+    "speed, m/s": 0.747,
+    "stride time, s": 1.53,
+    "machine ankle, highest power, W/kg": 3.57,
+    "machine ankle, work done per metre, J/kg/m": 0.112,
+    "hip on the machine's side, work done per metre, J/kg/m": 0.459,
+    "sound leg (hip, knee, ankle), work done per metre, J/kg/m": 1.21,
+    "most bent machine knee, deg": 0,
+    "most bent machine knee under half his weight or more, deg": 0,
+    "time on the machine, % of stride": 65.7,
+    "time on the sound foot, % of stride": 64.5,
+    "from the battery, W": 0,
+    "knee motor, heat, W": 0.101,
+    "ankle motor, heat, W": 0.432
+   }
+  ],
+  "hour_at_100kg": {
+   "knee_copper_C": 78,
+   "ankle_copper_C": 83,
+   "holds_back_after_min": {
+    "knee": null,
+    "ankle": null
+   },
+   "holds_back_from_C": 105
+  }
+ },
+ "the_hour_repeated_with_the_right_leg": {
+  "repeats": 20,
+  "falls": 0,
+  "counts": true
+ },
+ "counts": {
+  "not shown": 36,
+  "falls": 22,
+  "harmless": 22,
+  "felt": 25
+ },
+ "records": [
+  {
+   "id": "cell_sensor_off",
+   "file": "mistakes-boards.json",
+   "changes": [],
+   "answer": "not shown",
+   "why": "the battery's cells have no temperature here",
+   "same_bits": true
+  },
+  {
+   "id": "latch_open",
+   "file": "mistakes-boards.json",
+   "changes": [],
+   "answer": "not shown",
+   "why": "the pack's hooks; its falling out is cutPower()",
+   "same_bits": true
+  },
+  {
+   "id": "latch_not_home",
+   "file": "mistakes-boards.json",
+   "changes": [],
+   "answer": "not shown",
+   "why": "the record names no number that a walk could use",
+   "same_bits": true
+  },
+  {
+   "id": "lead_count_not_reset",
+   "file": "mistakes-boards.json",
+   "changes": [],
+   "answer": "not shown",
+   "why": "the count of bent leads is no part of a walk",
+   "same_bits": true
+  },
+  {
+   "id": "lead_count_reset_only",
+   "file": "mistakes-boards.json",
+   "changes": [],
+   "answer": "not shown",
+   "why": "the count of bent leads is no part of a walk",
+   "same_bits": true
+  },
+  {
+   "id": "plate_pad_missing",
+   "file": "mistakes-boards.json",
+   "changes": [],
+   "answer": "not shown",
+   "why": "the record names no number that a walk could use",
+   "same_bits": true
+  },
+  {
+   "id": "fan_plug_forgotten",
+   "file": "mistakes-boards.json",
+   "changes": [],
+   "answer": "not shown",
+   "why": "the record names no number that a walk could use",
+   "same_bits": true
+  },
+  {
+   "id": "plate_seal_missing",
+   "file": "mistakes-boards.json",
+   "changes": [],
+   "answer": "not shown",
+   "why": "the record names no number that a walk could use",
+   "same_bits": true
+  },
+  {
+   "id": "precharge_missing",
+   "file": "mistakes-boards.json",
+   "changes": [],
+   "answer": "not shown",
+   "why": "the moment of switching on is not walked",
+   "same_bits": true
+  },
+  {
+   "id": "capacitor_reversed",
+   "file": "mistakes-boards.json",
+   "changes": [],
+   "answer": "not shown",
+   "why": "the leg does not start: nothing is walked",
+   "same_bits": true
+  },
+  {
+   "id": "brake_switch_shorted",
+   "file": "mistakes-boards.json",
+   "changes": [],
+   "answer": "not shown",
+   "why": "found at switch-on, the leg does not start; until then the walk is the same",
+   "same_bits": true
+  },
+  {
+   "id": "watchdog_silent",
+   "file": "mistakes-boards.json",
+   "changes": [
+    {
+     "parameter": "permission_ms",
+     "right": "always",
+     "wrong": 4.4
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 43,
+    "ankle_copper_C": 68,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "the machine's foot meets a block early in its swing (0.2)",
+     "kg": 80,
+     "falls_after_s": 2.03,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the machine's foot meets a block in the middle of its swing (0.45)",
+     "kg": 80,
+     "falls_after_s": 1.7,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the sound foot meets a block early in its swing (0.3)",
+     "kg": 80,
+     "does_not_fall_but": "has not found his pace again after 10 s"
+    },
+    {
+     "scene": "the sound foot meets a block late in its swing (0.6)",
+     "kg": 80,
+     "falls_after_s": 2.86,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the machine's foot meets a block early in its swing (0.2)",
+     "kg": 100,
+     "falls_after_s": 1.76,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the machine's foot meets a block in the middle of its swing (0.45)",
+     "kg": 100,
+     "falls_after_s": 1.59,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the machine's foot meets a block late in its swing (0.7)",
+     "kg": 100,
+     "falls_after_s": 5.3,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the sound foot meets a block late in its swing (0.6)",
+     "kg": 100,
+     "falls_after_s": 2.74,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "shove from the front, 180 N",
+     "kg": 100,
+     "does_not_fall_but": "has not found his pace again after 10 s"
+    },
+    {
+     "scene": "shove from behind, 300 N",
+     "kg": 100,
+     "does_not_fall_but": "has not found his pace again after 10 s"
+    }
+   ],
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.802,
+     "percent": 3
+    },
+    {
+     "what": "stride time, s",
+     "kg": 80,
+     "right": 1.5,
+     "wrong": 0.615,
+     "percent": -59
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 0.761,
+     "percent": -50
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.0144,
+     "percent": -91
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.533,
+     "percent": 165
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 2.04,
+     "percent": 391
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 0,
+     "percent": -100
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 0,
+     "percent": -100
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 80,
+     "right": 61.3,
+     "wrong": 76.2,
+     "percent": 24
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 80,
+     "right": 66.7,
+     "wrong": 76.8,
+     "percent": 15
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 1.8,
+     "percent": -92
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 0.0921,
+     "percent": -94
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 4.47,
+     "percent": 32
+    },
+    {
+     "what": "stride time, s",
+     "kg": 100,
+     "right": 1.51,
+     "wrong": 0.625,
+     "percent": -59
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 1.01,
+     "percent": -29
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.0225,
+     "percent": -86
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.573,
+     "percent": 183
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 1.97,
+     "percent": 404
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 0,
+     "percent": -100
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 0,
+     "percent": -100
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 61.1,
+     "wrong": 73.4,
+     "percent": 20
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 100,
+     "right": 67.6,
+     "wrong": 78.6,
+     "percent": 16
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": -2.7,
+     "percent": -111
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 0.122,
+     "percent": -93
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 4.64,
+     "percent": -6
+    }
+   ]
+  },
+  {
+   "id": "pack_wire_broken",
+   "file": "mistakes-boards.json",
+   "changes": [],
+   "answer": "not shown",
+   "why": "the slow fading of the push to half is not in the walker yet",
+   "same_bits": true
+  },
+  {
+   "id": "charge_switch_shorted",
+   "file": "mistakes-boards.json",
+   "changes": [],
+   "answer": "not shown",
+   "why": "the charge pins are no part of a walk",
+   "same_bits": true
+  },
+  {
+   "id": "capacitor_reversed_no_precharge",
+   "file": "mistakes-boards.json",
+   "changes": [],
+   "answer": "not shown",
+   "why": "the record names no number that a walk could use",
+   "same_bits": true
+  },
+  {
+   "id": "one_nut_both",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.brake_torque_Nm",
+     "right": 3.316,
+     "wrong": 1.8
+    },
+    {
+     "parameter": "knee.motor_torque_max_Nm",
+     "right": 1.75,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 78,
+    "ankle_copper_C": 83,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "not shown",
+   "why": "built in, but in these scenes it stays under the bounds of \"felt\""
+  },
+  {
+   "id": "nut_no_tab",
+   "file": "mistakes-drives.json",
+   "changes": [],
+   "answer": "harmless",
+   "same_bits": true
+  },
+  {
+   "id": "nut_missing",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.pull_capacity_N",
+     "right": 2789,
+     "wrong": 0
+    },
+    {
+     "parameter": "knee.motor_torque_max_Nm",
+     "right": 1.75,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 120,
+    "ankle_copper_C": 102,
+    "holds_back_after_min": {
+     "knee": 1,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "shove from behind, 200 N for 0.2 s",
+     "kg": 80,
+     "falls_after_s": 1.63,
+     "falls_in_repeats_of_20": 20
+    }
+   ],
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.798,
+     "percent": 3
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 0.897,
+     "percent": -41
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.127,
+     "percent": -23
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.253,
+     "percent": 26
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.457,
+     "percent": 10
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 53.7,
+     "percent": -6
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 0.945,
+     "percent": -95
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 73.4,
+     "percent": 231
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 32.2,
+     "percent": 2157
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 0.816,
+     "percent": -43
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.12,
+     "percent": -23
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.222,
+     "percent": 10
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.435,
+     "percent": 11
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 54.7,
+     "percent": -7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 0.896,
+     "percent": -94
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 84.3,
+     "percent": 237
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 35.7,
+     "percent": 1978
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 5.05,
+     "percent": 2
+    }
+   ]
+  },
+  {
+   "id": "taper_missing",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.motor_torque_max_Nm",
+     "right": 1.75,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 120,
+    "ankle_copper_C": 102,
+    "holds_back_after_min": {
+     "knee": 1,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "shove from behind, 200 N for 0.2 s",
+     "kg": 80,
+     "falls_after_s": 1.63,
+     "falls_in_repeats_of_20": 20
+    }
+   ],
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.798,
+     "percent": 3
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 0.897,
+     "percent": -41
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.127,
+     "percent": -23
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.253,
+     "percent": 26
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.457,
+     "percent": 10
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 53.7,
+     "percent": -6
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 0.945,
+     "percent": -95
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 73.4,
+     "percent": 231
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 32.2,
+     "percent": 2157
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 0.816,
+     "percent": -43
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.12,
+     "percent": -23
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.222,
+     "percent": 10
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.435,
+     "percent": 11
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 54.7,
+     "percent": -7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 0.896,
+     "percent": -94
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 84.3,
+     "percent": 237
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 35.7,
+     "percent": 1978
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 5.05,
+     "percent": 2
+    }
+   ]
+  },
+  {
+   "id": "brake_key_missing",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.brake_torque_Nm",
+     "right": 3.316,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 70,
+    "ankle_copper_C": 79,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 18.4,
+     "percent": -17
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 1.69,
+     "percent": 18
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 21.2,
+     "percent": -15
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 1.98,
+     "percent": 15
+    }
+   ],
+   "cost_once_the_battery_is_gone": [
+    {
+     "what": "stride time, s",
+     "kg": 80,
+     "right": 1.54,
+     "wrong": 1.49,
+     "percent": -3
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.128,
+     "wrong": 0.142,
+     "percent": 11
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.413,
+     "wrong": 0.37,
+     "percent": -11
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 1.12,
+     "wrong": 0.958,
+     "percent": -15
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 80,
+     "right": 63.4,
+     "wrong": 65.3,
+     "percent": 3
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 0.0775,
+     "wrong": 0.435,
+     "percent": 461
+    },
+    {
+     "what": "speed, m/s",
+     "kg": 100,
+     "right": 0.747,
+     "wrong": 0.764,
+     "percent": 2
+    },
+    {
+     "what": "stride time, s",
+     "kg": 100,
+     "right": 1.53,
+     "wrong": 1.48,
+     "percent": -4
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.112,
+     "wrong": 0.121,
+     "percent": 9
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.459,
+     "wrong": 0.372,
+     "percent": -19
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 1.21,
+     "wrong": 0.887,
+     "percent": -26
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 65.7,
+     "wrong": 62.2,
+     "percent": -5
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 0.101,
+     "wrong": 0.489,
+     "percent": 384
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 0.432,
+     "wrong": 0.419,
+     "percent": -3
+    }
+   ]
+  },
+  {
+   "id": "thrust_swapped",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.push_capacity_N",
+     "right": 7091,
+     "wrong": 2789
+    },
+    {
+     "parameter": "knee.pull_capacity_N",
+     "right": 2789,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 120,
+    "ankle_copper_C": 105,
+    "holds_back_after_min": {
+     "knee": 0.8,
+     "ankle": 57.1
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.8,
+     "percent": 3
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 0.915,
+     "percent": -40
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.123,
+     "percent": -25
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.261,
+     "percent": 30
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.45,
+     "percent": 8
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 53.2,
+     "percent": -7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 1.41,
+     "percent": -92
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 118,
+     "percent": 432
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 35.8,
+     "percent": 2411
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 3.66,
+     "percent": 8
+    },
+    {
+     "what": "speed, m/s",
+     "kg": 100,
+     "right": 0.781,
+     "wrong": 0.798,
+     "percent": 2
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 0.815,
+     "percent": -43
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.117,
+     "percent": -25
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.234,
+     "percent": 15
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.432,
+     "percent": 10
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 55.1,
+     "percent": -6
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 1.71,
+     "percent": -88
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 137,
+     "percent": 450
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 42.9,
+     "percent": 2398
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 5.32,
+     "percent": 8
+    }
+   ],
+   "cost_once_the_battery_is_gone": [
+    {
+     "what": "stride time, s",
+     "kg": 80,
+     "right": 1.54,
+     "wrong": 1.5,
+     "percent": -3
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.128,
+     "wrong": 0.142,
+     "percent": 10
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.413,
+     "wrong": 0.377,
+     "percent": -9
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 1.12,
+     "wrong": 0.959,
+     "percent": -15
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 80,
+     "right": 63.4,
+     "wrong": 65.1,
+     "percent": 3
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 0.0775,
+     "wrong": 0.346,
+     "percent": 346
+    },
+    {
+     "what": "speed, m/s",
+     "kg": 100,
+     "right": 0.747,
+     "wrong": 0.763,
+     "percent": 2
+    },
+    {
+     "what": "stride time, s",
+     "kg": 100,
+     "right": 1.53,
+     "wrong": 1.48,
+     "percent": -4
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.112,
+     "wrong": 0.121,
+     "percent": 8
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.459,
+     "wrong": 0.372,
+     "percent": -19
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 1.21,
+     "wrong": 0.89,
+     "percent": -26
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 65.7,
+     "wrong": 61.9,
+     "percent": -6
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 0.101,
+     "wrong": 0.452,
+     "percent": 347
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 0.432,
+     "wrong": 0.418,
+     "percent": -3
+    }
+   ]
+  },
+  {
+   "id": "ball_bearing_reversed",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.pull_capacity_N",
+     "right": 2789,
+     "wrong": 0
+    },
+    {
+     "parameter": "knee.axial_play_mm",
+     "right": 0,
+     "wrong": 0.8
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 120,
+    "ankle_copper_C": 106,
+    "holds_back_after_min": {
+     "knee": 0.817,
+     "ankle": 53.6
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.8,
+     "percent": 3
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 0.899,
+     "percent": -41
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.126,
+     "percent": -24
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.264,
+     "percent": 31
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.456,
+     "percent": 10
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 53.1,
+     "percent": -7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 2.18,
+     "percent": -88
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 116,
+     "percent": 423
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 34.5,
+     "percent": 2318
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 3.71,
+     "percent": 10
+    },
+    {
+     "what": "speed, m/s",
+     "kg": 100,
+     "right": 0.781,
+     "wrong": 0.797,
+     "percent": 2
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 0.818,
+     "percent": -43
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.122,
+     "percent": -22
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.235,
+     "percent": 16
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.436,
+     "percent": 12
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 53.3,
+     "percent": -9
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 1.48,
+     "percent": -90
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 138,
+     "percent": 453
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 42.8,
+     "percent": 2387
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 5.4,
+     "percent": 9
+    }
+   ],
+   "cost_once_the_battery_is_gone": [
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 2.56,
+     "wrong": 4.64,
+     "percent": 82
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.413,
+     "wrong": 0.431,
+     "percent": 4
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 1.12,
+     "wrong": 1.16,
+     "percent": 4
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 80,
+     "right": 60.3,
+     "wrong": 62.8,
+     "percent": 4
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 0.0775,
+     "wrong": 0.0838,
+     "percent": 8
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 0.101,
+     "wrong": 0.107,
+     "percent": 6
+    }
+   ]
+  },
+  {
+   "id": "disc_greased",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.brake_torque_Nm",
+     "right": 3.316,
+     "wrong": 0.758
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 78,
+    "ankle_copper_C": 83,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_once_the_battery_is_gone": [
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.413,
+     "wrong": 0.428,
+     "percent": 4
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 0.0775,
+     "wrong": 0.082,
+     "percent": 6
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 0.101,
+     "wrong": 0.116,
+     "percent": 15
+    }
+   ]
+  },
+  {
+   "id": "springs_three",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.brake_torque_Nm",
+     "right": 3.316,
+     "wrong": 1.658
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 78,
+    "ankle_copper_C": 83,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "not shown",
+   "why": "built in, but in these scenes it stays under the bounds of \"felt\""
+  },
+  {
+   "id": "spring_nest",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.brake_torque_Nm",
+     "right": 3.316,
+     "wrong": 2.764
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 78,
+    "ankle_copper_C": 83,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "not shown",
+   "why": "built in, but in these scenes it stays under the bounds of \"felt\""
+  },
+  {
+   "id": "spring_one",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.brake_torque_Nm",
+     "right": 3.316,
+     "wrong": 2.913
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 78,
+    "ankle_copper_C": 83,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "not shown",
+   "why": "built in, but in these scenes it stays under the bounds of \"felt\""
+  },
+  {
+   "id": "spring_inner_one",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.brake_torque_Nm",
+     "right": 3.316,
+     "wrong": 3.167
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 78,
+    "ankle_copper_C": 83,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "not shown",
+   "why": "built in, but in these scenes it stays under the bounds of \"felt\""
+  },
+  {
+   "id": "release_tight",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.brake_torque_Nm",
+     "right": 3.316,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 70,
+    "ankle_copper_C": 79,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 18.4,
+     "percent": -17
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 1.69,
+     "percent": 18
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 21.2,
+     "percent": -15
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 1.98,
+     "percent": 15
+    }
+   ],
+   "cost_once_the_battery_is_gone": [
+    {
+     "what": "stride time, s",
+     "kg": 80,
+     "right": 1.54,
+     "wrong": 1.49,
+     "percent": -3
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.128,
+     "wrong": 0.142,
+     "percent": 11
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.413,
+     "wrong": 0.37,
+     "percent": -11
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 1.12,
+     "wrong": 0.958,
+     "percent": -15
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 80,
+     "right": 63.4,
+     "wrong": 65.3,
+     "percent": 3
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 0.0775,
+     "wrong": 0.435,
+     "percent": 461
+    },
+    {
+     "what": "speed, m/s",
+     "kg": 100,
+     "right": 0.747,
+     "wrong": 0.764,
+     "percent": 2
+    },
+    {
+     "what": "stride time, s",
+     "kg": 100,
+     "right": 1.53,
+     "wrong": 1.48,
+     "percent": -4
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.112,
+     "wrong": 0.121,
+     "percent": 9
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.459,
+     "wrong": 0.372,
+     "percent": -19
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 1.21,
+     "wrong": 0.887,
+     "percent": -26
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 65.7,
+     "wrong": 62.2,
+     "percent": -5
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 0.101,
+     "wrong": 0.489,
+     "percent": 384
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 0.432,
+     "wrong": 0.419,
+     "percent": -3
+    }
+   ]
+  },
+  {
+   "id": "release_half",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.brake_torque_Nm",
+     "right": 3.316,
+     "wrong": 1.658
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 78,
+    "ankle_copper_C": 83,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "not shown",
+   "why": "built in, but in these scenes it stays under the bounds of \"felt\""
+  },
+  {
+   "id": "gaiter_missing",
+   "file": "mistakes-drives.json",
+   "changes": [],
+   "answer": "harmless",
+   "same_bits": true
+  },
+  {
+   "id": "gaiter_torn",
+   "file": "mistakes-drives.json",
+   "changes": [],
+   "answer": "harmless",
+   "same_bits": true
+  },
+  {
+   "id": "brake_shim_missing",
+   "file": "mistakes-drives.json",
+   "changes": [],
+   "answer": "harmless",
+   "same_bits": true
+  },
+  {
+   "id": "brake_shim_three",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.brake_stays_open",
+     "right": 1,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 119,
+    "ankle_copper_C": 111,
+    "holds_back_after_min": {
+     "knee": 0.55,
+     "ankle": 28.7
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "the machine's foot meets a block late in its swing (0.7)",
+     "kg": 80,
+     "falls_after_s": 1.67,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the sound foot meets a block early in its swing (0.3)",
+     "kg": 80,
+     "falls_after_s": 1.98,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the machine's foot meets a block early in its swing (0.2)",
+     "kg": 100,
+     "falls_after_s": 9.78,
+     "falls_in_repeats_of_20": 2
+    },
+    {
+     "scene": "the machine's foot meets a block late in its swing (0.7)",
+     "kg": 100,
+     "falls_after_s": 1.17,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the sound foot meets a block early in its swing (0.3)",
+     "kg": 100,
+     "falls_after_s": 1.85,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "shove from the front, 180 N",
+     "kg": 100,
+     "falls_after_s": 4.01,
+     "falls_in_repeats_of_20": 20
+    }
+   ],
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.81,
+     "percent": 4
+    },
+    {
+     "what": "stride time, s",
+     "kg": 80,
+     "right": 1.5,
+     "wrong": 0.698,
+     "percent": -53
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 2.95,
+     "percent": 93
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.509,
+     "percent": 153
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 1.37,
+     "percent": 230
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 0,
+     "percent": -100
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 0,
+     "percent": -100
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 80,
+     "right": 61.3,
+     "wrong": 71.3,
+     "percent": 16
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 80,
+     "right": 66.7,
+     "wrong": 73.3,
+     "percent": 10
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 111,
+     "percent": 400
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 54.8,
+     "percent": 3744
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 4.1,
+     "percent": 21
+    },
+    {
+     "what": "speed, m/s",
+     "kg": 100,
+     "right": 0.781,
+     "wrong": 0.811,
+     "percent": 4
+    },
+    {
+     "what": "stride time, s",
+     "kg": 100,
+     "right": 1.51,
+     "wrong": 0.777,
+     "percent": -49
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 3.5,
+     "percent": 145
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.167,
+     "percent": 7
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.509,
+     "percent": 151
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 1.35,
+     "percent": 245
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 0,
+     "percent": -100
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 0,
+     "percent": -100
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 61.1,
+     "wrong": 73.4,
+     "percent": 20
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 100,
+     "right": 67.6,
+     "wrong": 72.5,
+     "percent": 7
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 117,
+     "percent": 368
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 54.9,
+     "percent": 3096
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 7.29,
+     "percent": 48
+    }
+   ]
+  },
+  {
+   "id": "balls_ten",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.push_capacity_N",
+     "right": 7091,
+     "wrong": 2758
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 78,
+    "ankle_copper_C": 83,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_once_the_battery_is_gone": [
+    {
+     "what": "stride time, s",
+     "kg": 80,
+     "right": 1.54,
+     "wrong": 1.5,
+     "percent": -3
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.128,
+     "wrong": 0.142,
+     "percent": 10
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.413,
+     "wrong": 0.377,
+     "percent": -9
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 1.12,
+     "wrong": 0.959,
+     "percent": -15
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 80,
+     "right": 63.4,
+     "wrong": 65.1,
+     "percent": 3
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 0.0775,
+     "wrong": 0.346,
+     "percent": 346
+    },
+    {
+     "what": "speed, m/s",
+     "kg": 100,
+     "right": 0.747,
+     "wrong": 0.763,
+     "percent": 2
+    },
+    {
+     "what": "stride time, s",
+     "kg": 100,
+     "right": 1.53,
+     "wrong": 1.48,
+     "percent": -4
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.112,
+     "wrong": 0.121,
+     "percent": 8
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.459,
+     "wrong": 0.372,
+     "percent": -19
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 1.21,
+     "wrong": 0.89,
+     "percent": -26
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 65.7,
+     "wrong": 61.9,
+     "percent": -6
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 0.101,
+     "wrong": 0.452,
+     "percent": 347
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 0.432,
+     "wrong": 0.418,
+     "percent": -3
+    }
+   ]
+  },
+  {
+   "id": "balls_three",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.push_capacity_N",
+     "right": 7091,
+     "wrong": 6303
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 78,
+    "ankle_copper_C": 83,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "not shown",
+   "why": "built in, but in these scenes it stays under the bounds of \"felt\""
+  },
+  {
+   "id": "cross_pin_missing",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.pull_capacity_N",
+     "right": 2789,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 120,
+    "ankle_copper_C": 105,
+    "holds_back_after_min": {
+     "knee": 0.8,
+     "ankle": 57.1
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.8,
+     "percent": 3
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 0.915,
+     "percent": -40
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.123,
+     "percent": -25
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.261,
+     "percent": 30
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.45,
+     "percent": 8
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 53.2,
+     "percent": -7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 1.41,
+     "percent": -92
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 118,
+     "percent": 432
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 35.8,
+     "percent": 2411
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 3.66,
+     "percent": 8
+    },
+    {
+     "what": "speed, m/s",
+     "kg": 100,
+     "right": 0.781,
+     "wrong": 0.798,
+     "percent": 2
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 0.815,
+     "percent": -43
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.117,
+     "percent": -25
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.234,
+     "percent": 15
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.432,
+     "percent": 10
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 55.1,
+     "percent": -6
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 1.71,
+     "percent": -88
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 137,
+     "percent": 450
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 42.9,
+     "percent": 2398
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 5.32,
+     "percent": 8
+    }
+   ]
+  },
+  {
+   "id": "flange_half",
+   "file": "mistakes-drives.json",
+   "changes": [],
+   "answer": "harmless",
+   "same_bits": true
+  },
+  {
+   "id": "set_screws_missing",
+   "file": "mistakes-drives.json",
+   "changes": [],
+   "answer": "harmless",
+   "same_bits": true
+  },
+  {
+   "id": "magnet_9deg",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 1,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 120,
+    "ankle_copper_C": 102,
+    "holds_back_after_min": {
+     "knee": 1,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "shove from behind, 200 N for 0.2 s",
+     "kg": 80,
+     "falls_after_s": 1.63,
+     "falls_in_repeats_of_20": 20
+    }
+   ],
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.798,
+     "percent": 3
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 0.897,
+     "percent": -41
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.127,
+     "percent": -23
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.253,
+     "percent": 26
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.457,
+     "percent": 10
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 53.7,
+     "percent": -6
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 0.945,
+     "percent": -95
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 73.4,
+     "percent": 231
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 32.2,
+     "percent": 2157
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 0.816,
+     "percent": -43
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.12,
+     "percent": -23
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.222,
+     "percent": 10
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.435,
+     "percent": 11
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 54.7,
+     "percent": -7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 0.896,
+     "percent": -94
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 84.3,
+     "percent": 237
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 35.7,
+     "percent": 1978
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 5.05,
+     "percent": 2
+    }
+   ]
+  },
+  {
+   "id": "magnet_18deg",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 1,
+     "wrong": -1
+    }
+   ],
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "level walking, 60 s",
+     "kg": 80,
+     "falls_after_s": 5.31,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the machine's foot meets a block early in its swing (0.2)",
+     "kg": 80,
+     "falls_after_s": 2.07,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the machine's foot meets a block in the middle of its swing (0.45)",
+     "kg": 80,
+     "falls_after_s": 1.26,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the machine's foot meets a block late in its swing (0.7)",
+     "kg": 80,
+     "falls_after_s": 6.18,
+     "falls_in_repeats_of_20": 12
+    },
+    {
+     "scene": "the sound foot meets a block early in its swing (0.3)",
+     "kg": 80,
+     "falls_after_s": 3.81,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the sound foot meets a block late in its swing (0.6)",
+     "kg": 80,
+     "falls_after_s": 2.63,
+     "falls_in_repeats_of_20": 19
+    },
+    {
+     "scene": "shove from behind, 200 N for 0.2 s",
+     "kg": 80,
+     "falls_after_s": 9.21,
+     "falls_in_repeats_of_20": 17
+    },
+    {
+     "scene": "shove from the front, 180 N",
+     "kg": 80,
+     "falls_after_s": 2.58,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "shove from behind, 300 N",
+     "kg": 80,
+     "falls_after_s": 4.52,
+     "falls_in_repeats_of_20": 18
+    },
+    {
+     "scene": "level walking, 60 s",
+     "kg": 100,
+     "falls_after_s": 5.32,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the machine's foot meets a block early in its swing (0.2)",
+     "kg": 100,
+     "falls_after_s": 8.63,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the machine's foot meets a block in the middle of its swing (0.45)",
+     "kg": 100,
+     "falls_after_s": 1.52,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the machine's foot meets a block late in its swing (0.7)",
+     "kg": 100,
+     "falls_after_s": 3.83,
+     "falls_in_repeats_of_20": 15
+    },
+    {
+     "scene": "the sound foot meets a block early in its swing (0.3)",
+     "kg": 100,
+     "falls_after_s": 7.9,
+     "falls_in_repeats_of_20": 12
+    },
+    {
+     "scene": "the sound foot meets a block late in its swing (0.6)",
+     "kg": 100,
+     "falls_after_s": 3.78,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "shove from behind, 200 N for 0.2 s",
+     "kg": 100,
+     "falls_after_s": 6.51,
+     "falls_in_repeats_of_20": 19
+    },
+    {
+     "scene": "shove from the front, 180 N",
+     "kg": 100,
+     "falls_after_s": 9.99,
+     "falls_in_repeats_of_20": 12
+    },
+    {
+     "scene": "shove from behind, 300 N",
+     "kg": 100,
+     "falls_after_s": 5.39,
+     "falls_in_repeats_of_20": 18
+    }
+   ]
+  },
+  {
+   "id": "magnet_3deg",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 1,
+     "wrong": 0.87
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 82,
+    "ankle_copper_C": 85,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 18.4,
+     "percent": -2
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 22.7,
+     "percent": 2
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 1.69,
+     "percent": 18
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 25.7,
+     "percent": 3
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 2.13,
+     "percent": 24
+    }
+   ]
+  },
+  {
+   "id": "rotor_magnet_flipped",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 1,
+     "wrong": 0.9
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 81,
+    "ankle_copper_C": 84,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 1.62,
+     "percent": 13
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 25.5,
+     "percent": 2
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 2.02,
+     "percent": 17
+    }
+   ]
+  },
+  {
+   "id": "phases_swapped",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 1,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 120,
+    "ankle_copper_C": 102,
+    "holds_back_after_min": {
+     "knee": 1,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "shove from behind, 200 N for 0.2 s",
+     "kg": 80,
+     "falls_after_s": 1.63,
+     "falls_in_repeats_of_20": 20
+    }
+   ],
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.798,
+     "percent": 3
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 0.897,
+     "percent": -41
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.127,
+     "percent": -23
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.253,
+     "percent": 26
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.457,
+     "percent": 10
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 53.7,
+     "percent": -6
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 0.945,
+     "percent": -95
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 73.4,
+     "percent": 231
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 32.2,
+     "percent": 2157
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 0.816,
+     "percent": -43
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.12,
+     "percent": -23
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.222,
+     "percent": 10
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.435,
+     "percent": 11
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 54.7,
+     "percent": -7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 0.896,
+     "percent": -94
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 84.3,
+     "percent": 237
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 35.7,
+     "percent": 1978
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 5.05,
+     "percent": 2
+    }
+   ]
+  },
+  {
+   "id": "wound_delta",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.torque_per_ampere",
+     "right": 0.052,
+     "wrong": 0.03
+    },
+    {
+     "parameter": "knee.current_factor",
+     "right": 1,
+     "wrong": 1.73
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 78,
+    "ankle_copper_C": 83,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "not shown",
+   "why": "built in, but in these scenes it stays under the bounds of \"felt\""
+  },
+  {
+   "id": "star_end_swapped",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 1,
+     "wrong": 0.33
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 120,
+    "ankle_copper_C": 104,
+    "holds_back_after_min": {
+     "knee": 3.9,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 1.3,
+     "percent": -15
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.118,
+     "percent": -29
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.194,
+     "percent": -4
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.442,
+     "percent": 7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 11.9,
+     "percent": -37
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 50.3,
+     "percent": 127
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 13.1,
+     "percent": 818
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 3.75,
+     "percent": 11
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.115,
+     "percent": -26
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.198,
+     "percent": -3
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.431,
+     "percent": 10
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 10.4,
+     "percent": -30
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 61.1,
+     "wrong": 63.1,
+     "percent": 3
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 56.2,
+     "percent": 125
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 14.7,
+     "percent": 754
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 5.73,
+     "percent": 16
+    }
+   ]
+  },
+  {
+   "id": "star_end_open",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 1,
+     "wrong": 0.55
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 117,
+    "ankle_copper_C": 102,
+    "holds_back_after_min": {
+     "knee": 39.2,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 1.46,
+     "percent": -4
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.151,
+     "percent": -8
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.19,
+     "percent": -6
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 15,
+     "percent": -20
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 27.2,
+     "percent": 23
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 3.55,
+     "percent": 149
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 3.31,
+     "percent": -2
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 1.52,
+     "percent": 6
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.14,
+     "percent": -10
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.193,
+     "percent": -5
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 12,
+     "percent": -18
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 31.6,
+     "percent": 26
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 4.79,
+     "percent": 179
+    }
+   ]
+  },
+  {
+   "id": "stator_unglued",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.motor_torque_max_Nm",
+     "right": 1.75,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 120,
+    "ankle_copper_C": 102,
+    "holds_back_after_min": {
+     "knee": 1,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "shove from behind, 200 N for 0.2 s",
+     "kg": 80,
+     "falls_after_s": 1.63,
+     "falls_in_repeats_of_20": 20
+    }
+   ],
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.798,
+     "percent": 3
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 0.897,
+     "percent": -41
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.127,
+     "percent": -23
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.253,
+     "percent": 26
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.457,
+     "percent": 10
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 53.7,
+     "percent": -6
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 0.945,
+     "percent": -95
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 73.4,
+     "percent": 231
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 32.2,
+     "percent": 2157
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 0.816,
+     "percent": -43
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.12,
+     "percent": -23
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.222,
+     "percent": 10
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.435,
+     "percent": 11
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 54.7,
+     "percent": -7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 0.896,
+     "percent": -94
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 84.3,
+     "percent": 237
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 35.7,
+     "percent": 1978
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 5.05,
+     "percent": 2
+    }
+   ]
+  },
+  {
+   "id": "stator_spots",
+   "file": "mistakes-drives.json",
+   "changes": [],
+   "answer": "harmless",
+   "same_bits": true
+  },
+  {
+   "id": "sensor_loose",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.winding_sensor",
+     "right": 1,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 78,
+    "ankle_copper_C": 83,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "not shown",
+   "why": "built in, but in these scenes it stays under the bounds of \"felt\""
+  },
+  {
+   "id": "knee_angle_data_swapped",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 1,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 120,
+    "ankle_copper_C": 102,
+    "holds_back_after_min": {
+     "knee": 1,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "shove from behind, 200 N for 0.2 s",
+     "kg": 80,
+     "falls_after_s": 1.63,
+     "falls_in_repeats_of_20": 20
+    }
+   ],
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.798,
+     "percent": 3
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 0.897,
+     "percent": -41
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.127,
+     "percent": -23
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.253,
+     "percent": 26
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.457,
+     "percent": 10
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 53.7,
+     "percent": -6
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 0.945,
+     "percent": -95
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 73.4,
+     "percent": 231
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 32.2,
+     "percent": 2157
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 0.816,
+     "percent": -43
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.12,
+     "percent": -23
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.222,
+     "percent": 10
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.435,
+     "percent": 11
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 54.7,
+     "percent": -7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 0.896,
+     "percent": -94
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 84.3,
+     "percent": 237
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 35.7,
+     "percent": 1978
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 5.05,
+     "percent": 2
+    }
+   ]
+  },
+  {
+   "id": "knee_angle_power_swapped",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 1,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 120,
+    "ankle_copper_C": 102,
+    "holds_back_after_min": {
+     "knee": 1,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "shove from behind, 200 N for 0.2 s",
+     "kg": 80,
+     "falls_after_s": 1.63,
+     "falls_in_repeats_of_20": 20
+    }
+   ],
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.798,
+     "percent": 3
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 0.897,
+     "percent": -41
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.127,
+     "percent": -23
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.253,
+     "percent": 26
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.457,
+     "percent": 10
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 53.7,
+     "percent": -6
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 0.945,
+     "percent": -95
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 73.4,
+     "percent": 231
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 32.2,
+     "percent": 2157
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 0.816,
+     "percent": -43
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.12,
+     "percent": -23
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.222,
+     "percent": 10
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.435,
+     "percent": 11
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 54.7,
+     "percent": -7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 0.896,
+     "percent": -94
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 84.3,
+     "percent": 237
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 35.7,
+     "percent": 1978
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 5.05,
+     "percent": 2
+    }
+   ]
+  },
+  {
+   "id": "knee_angle_magnet_loose",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 1,
+     "wrong": 0.71
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 92,
+    "ankle_copper_C": 88,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 1.46,
+     "percent": -4
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.159,
+     "percent": -3
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.194,
+     "percent": -4
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 16.1,
+     "percent": -15
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 24,
+     "percent": 8
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 2.24,
+     "percent": 57
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 1.49,
+     "percent": 4
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.149,
+     "percent": -4
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.196,
+     "percent": -3
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 14.1,
+     "percent": -4
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 27.4,
+     "percent": 10
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 2.97,
+     "percent": 73
+    }
+   ]
+  },
+  {
+   "id": "ankle_angle_data_swapped",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "ankle.torque_factor",
+     "right": 1,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 91,
+    "ankle_copper_C": 117,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": 1.52
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "shove from behind, 300 N",
+     "kg": 80,
+     "falls_after_s": 7.2,
+     "falls_in_repeats_of_20": 11
+    },
+    {
+     "scene": "shove from behind, 200 N for 0.2 s",
+     "kg": 100,
+     "falls_after_s": 8.9,
+     "falls_in_repeats_of_20": 10
+    },
+    {
+     "scene": "shove from behind, 300 N",
+     "kg": 100,
+     "does_not_fall_but": "has not found his pace again after 10 s"
+    }
+   ],
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.746,
+     "percent": -4
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 1.65,
+     "percent": 8
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.178,
+     "percent": 8
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.245,
+     "percent": 22
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.512,
+     "percent": 23
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 61.1,
+     "percent": 7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 16.6,
+     "percent": -12
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 80,
+     "right": 66.7,
+     "wrong": 71,
+     "percent": 6
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 52.7,
+     "percent": 138
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 17.4,
+     "percent": 416
+    },
+    {
+     "what": "speed, m/s",
+     "kg": 100,
+     "right": 0.781,
+     "wrong": 0.763,
+     "percent": -2
+    },
+    {
+     "what": "stride time, s",
+     "kg": 100,
+     "right": 1.51,
+     "wrong": 1.47,
+     "percent": -3
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 1.28,
+     "percent": -11
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.147,
+     "percent": -5
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.255,
+     "percent": 26
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.507,
+     "percent": 30
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 62.5,
+     "percent": 7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 13.5,
+     "percent": -9
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 61.1,
+     "wrong": 63.1,
+     "percent": 3
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 100,
+     "right": 67.6,
+     "wrong": 70.9,
+     "percent": 5
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 70.6,
+     "percent": 183
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 1.61,
+     "percent": -6
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 26.8,
+     "percent": 443
+    }
+   ]
+  },
+  {
+   "id": "ankle_angle_power_swapped",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "ankle.torque_factor",
+     "right": 1,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 91,
+    "ankle_copper_C": 117,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": 1.52
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "shove from behind, 300 N",
+     "kg": 80,
+     "falls_after_s": 7.2,
+     "falls_in_repeats_of_20": 11
+    },
+    {
+     "scene": "shove from behind, 200 N for 0.2 s",
+     "kg": 100,
+     "falls_after_s": 8.9,
+     "falls_in_repeats_of_20": 10
+    },
+    {
+     "scene": "shove from behind, 300 N",
+     "kg": 100,
+     "does_not_fall_but": "has not found his pace again after 10 s"
+    }
+   ],
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.746,
+     "percent": -4
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 1.65,
+     "percent": 8
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.178,
+     "percent": 8
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.245,
+     "percent": 22
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.512,
+     "percent": 23
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 61.1,
+     "percent": 7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 16.6,
+     "percent": -12
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 80,
+     "right": 66.7,
+     "wrong": 71,
+     "percent": 6
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 52.7,
+     "percent": 138
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 17.4,
+     "percent": 416
+    },
+    {
+     "what": "speed, m/s",
+     "kg": 100,
+     "right": 0.781,
+     "wrong": 0.763,
+     "percent": -2
+    },
+    {
+     "what": "stride time, s",
+     "kg": 100,
+     "right": 1.51,
+     "wrong": 1.47,
+     "percent": -3
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 1.28,
+     "percent": -11
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.147,
+     "percent": -5
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.255,
+     "percent": 26
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.507,
+     "percent": 30
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 62.5,
+     "percent": 7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 13.5,
+     "percent": -9
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 61.1,
+     "wrong": 63.1,
+     "percent": 3
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 100,
+     "right": 67.6,
+     "wrong": 70.9,
+     "percent": 5
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 70.6,
+     "percent": 183
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 1.61,
+     "percent": -6
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 26.8,
+     "percent": 443
+    }
+   ]
+  },
+  {
+   "id": "ankle_angle_magnet_loose",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "ankle.torque_factor",
+     "right": 1,
+     "wrong": 0.71
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 84,
+    "ankle_copper_C": 109,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": 49.8
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 1.7,
+     "percent": 11
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.186,
+     "percent": 13
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.423,
+     "percent": 2
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 16,
+     "percent": -15
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 25.4,
+     "percent": 14
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 1.46,
+     "percent": 3
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 4.83,
+     "percent": 43
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 1.63,
+     "percent": 14
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.187,
+     "percent": 20
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.207,
+     "percent": 2
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 13.1,
+     "percent": -11
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 30.1,
+     "percent": 20
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 1.54,
+     "percent": -11
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 7.31,
+     "percent": 48
+    }
+   ]
+  },
+  {
+   "id": "orders_stop_leads_joined",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "ankle.leads_joined",
+     "right": 0,
+     "wrong": 1
+    },
+    {
+     "parameter": "knee.leads_joined",
+     "right": 0,
+     "wrong": 1
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 43,
+    "ankle_copper_C": 68,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "the machine's foot meets a block early in its swing (0.2)",
+     "kg": 80,
+     "falls_after_s": 2.03,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the machine's foot meets a block in the middle of its swing (0.45)",
+     "kg": 80,
+     "falls_after_s": 1.7,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the sound foot meets a block early in its swing (0.3)",
+     "kg": 80,
+     "does_not_fall_but": "has not found his pace again after 10 s"
+    },
+    {
+     "scene": "the sound foot meets a block late in its swing (0.6)",
+     "kg": 80,
+     "falls_after_s": 2.86,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the machine's foot meets a block early in its swing (0.2)",
+     "kg": 100,
+     "falls_after_s": 1.76,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the machine's foot meets a block in the middle of its swing (0.45)",
+     "kg": 100,
+     "falls_after_s": 1.59,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the machine's foot meets a block late in its swing (0.7)",
+     "kg": 100,
+     "falls_after_s": 5.3,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the sound foot meets a block late in its swing (0.6)",
+     "kg": 100,
+     "falls_after_s": 2.74,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "shove from the front, 180 N",
+     "kg": 100,
+     "does_not_fall_but": "has not found his pace again after 10 s"
+    },
+    {
+     "scene": "shove from behind, 300 N",
+     "kg": 100,
+     "does_not_fall_but": "has not found his pace again after 10 s"
+    }
+   ],
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.802,
+     "percent": 3
+    },
+    {
+     "what": "stride time, s",
+     "kg": 80,
+     "right": 1.5,
+     "wrong": 0.615,
+     "percent": -59
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 0.761,
+     "percent": -50
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.0144,
+     "percent": -91
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.533,
+     "percent": 165
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 2.04,
+     "percent": 391
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 0,
+     "percent": -100
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 0,
+     "percent": -100
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 80,
+     "right": 61.3,
+     "wrong": 76.2,
+     "percent": 24
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 80,
+     "right": 66.7,
+     "wrong": 76.8,
+     "percent": 15
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 1.8,
+     "percent": -92
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 0.0921,
+     "percent": -94
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 4.47,
+     "percent": 32
+    },
+    {
+     "what": "stride time, s",
+     "kg": 100,
+     "right": 1.51,
+     "wrong": 0.625,
+     "percent": -59
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 1.01,
+     "percent": -29
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.0225,
+     "percent": -86
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.573,
+     "percent": 183
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 1.97,
+     "percent": 404
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 0,
+     "percent": -100
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 0,
+     "percent": -100
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 61.1,
+     "wrong": 73.4,
+     "percent": 20
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 100,
+     "right": 67.6,
+     "wrong": 78.6,
+     "percent": 16
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": -2.7,
+     "percent": -111
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 0.122,
+     "percent": -93
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 4.64,
+     "percent": -6
+    }
+   ]
+  },
+  {
+   "id": "ball_ring_greased",
+   "file": "mistakes-drives.json",
+   "changes": [],
+   "answer": "harmless",
+   "same_bits": true
+  },
+  {
+   "id": "ankle_discs_dry",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "heat.ankle_winding_C",
+     "right": 92,
+     "wrong": 101
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 78,
+    "ankle_copper_C": 90,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 2.85,
+     "percent": -16
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 4.16,
+     "percent": -16
+    }
+   ],
+   "cost_once_the_battery_is_gone": [
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 0.332,
+     "wrong": 0.266,
+     "percent": -20
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 0.432,
+     "wrong": 0.346,
+     "percent": -20
+    }
+   ]
+  },
+  {
+   "id": "knee_discs_dry",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "heat.knee_winding_C",
+     "right": 86,
+     "wrong": 92
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 80,
+    "ankle_copper_C": 83,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 1.22,
+     "percent": -15
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 1.47,
+     "percent": -15
+    }
+   ],
+   "cost_once_the_battery_is_gone": [
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 0.0775,
+     "wrong": 0.0638,
+     "percent": -18
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 0.101,
+     "wrong": 0.0832,
+     "percent": -18
+    }
+   ]
+  },
+  {
+   "id": "resin_missing",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "heat.resin",
+     "right": 1,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 80,
+    "ankle_copper_C": 96,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 1.28,
+     "percent": -10
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 2.53,
+     "percent": -25
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 1.54,
+     "percent": -10
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 3.7,
+     "percent": -25
+    }
+   ],
+   "cost_once_the_battery_is_gone": [
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 0.0775,
+     "wrong": 0.0678,
+     "percent": -13
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 0.332,
+     "wrong": 0.23,
+     "percent": -31
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 0.101,
+     "wrong": 0.0884,
+     "percent": -13
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 0.432,
+     "wrong": 0.3,
+     "percent": -31
+    }
+   ]
+  },
+  {
+   "id": "resin_bubble",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "heat.resin",
+     "right": 1,
+     "wrong": 0.75
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 78,
+    "ankle_copper_C": 86,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 1.39,
+     "percent": -3
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 3.12,
+     "percent": -8
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 1.67,
+     "percent": -3
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 4.56,
+     "percent": -8
+    }
+   ],
+   "cost_once_the_battery_is_gone": [
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 0.0775,
+     "wrong": 0.0749,
+     "percent": -3
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 0.332,
+     "wrong": 0.299,
+     "percent": -10
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 0.101,
+     "wrong": 0.0976,
+     "percent": -3
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 0.432,
+     "wrong": 0.389,
+     "percent": -10
+    }
+   ]
+  },
+  {
+   "id": "ankle_keeper_missing",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "ankle.push_capacity_N",
+     "right": 2790,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 93,
+    "ankle_copper_C": 116,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": 1.65
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "the sound foot meets a block late in its swing (0.6)",
+     "kg": 100,
+     "falls_after_s": 4.02,
+     "falls_in_repeats_of_20": 20
+    }
+   ],
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.747,
+     "percent": -4
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 1.36,
+     "percent": -11
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.144,
+     "percent": -12
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.239,
+     "percent": 19
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.502,
+     "percent": 21
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 60.3,
+     "percent": 5
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 16.1,
+     "percent": -14
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 80,
+     "right": 61.3,
+     "wrong": 59,
+     "percent": -4
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 49,
+     "percent": 121
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 16.6,
+     "percent": 392
+    },
+    {
+     "what": "speed, m/s",
+     "kg": 100,
+     "right": 0.781,
+     "wrong": 0.762,
+     "percent": -2
+    },
+    {
+     "what": "stride time, s",
+     "kg": 100,
+     "right": 1.51,
+     "wrong": 1.42,
+     "percent": -6
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 1.28,
+     "percent": -10
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.136,
+     "percent": -12
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.237,
+     "percent": 17
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.527,
+     "percent": 35
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 64.1,
+     "percent": 10
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 12.4,
+     "percent": -16
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 61.1,
+     "wrong": 59.7,
+     "percent": -2
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 100,
+     "right": 67.6,
+     "wrong": 69.9,
+     "percent": 3
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 68.9,
+     "percent": 176
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 1.93,
+     "percent": 12
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 25.8,
+     "percent": 422
+    }
+   ]
+  },
+  {
+   "id": "ankle_bearing_reversed",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "ankle.push_capacity_N",
+     "right": 2790,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 93,
+    "ankle_copper_C": 116,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": 1.65
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "the sound foot meets a block late in its swing (0.6)",
+     "kg": 100,
+     "falls_after_s": 4.02,
+     "falls_in_repeats_of_20": 20
+    }
+   ],
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.747,
+     "percent": -4
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 1.36,
+     "percent": -11
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.144,
+     "percent": -12
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.239,
+     "percent": 19
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.502,
+     "percent": 21
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 60.3,
+     "percent": 5
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 16.1,
+     "percent": -14
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 80,
+     "right": 61.3,
+     "wrong": 59,
+     "percent": -4
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 49,
+     "percent": 121
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 16.6,
+     "percent": 392
+    },
+    {
+     "what": "speed, m/s",
+     "kg": 100,
+     "right": 0.781,
+     "wrong": 0.762,
+     "percent": -2
+    },
+    {
+     "what": "stride time, s",
+     "kg": 100,
+     "right": 1.51,
+     "wrong": 1.42,
+     "percent": -6
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 1.28,
+     "percent": -10
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.136,
+     "percent": -12
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.237,
+     "percent": 17
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.527,
+     "percent": 35
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 64.1,
+     "percent": 10
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 12.4,
+     "percent": -16
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 61.1,
+     "wrong": 59.7,
+     "percent": -2
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 100,
+     "right": 67.6,
+     "wrong": 69.9,
+     "percent": 3
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 68.9,
+     "percent": 176
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 1.93,
+     "percent": 12
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 25.8,
+     "percent": 422
+    }
+   ]
+  },
+  {
+   "id": "ankle_nut_ring_missing",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "ankle.push_capacity_N",
+     "right": 2790,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 93,
+    "ankle_copper_C": 116,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": 1.65
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "the sound foot meets a block late in its swing (0.6)",
+     "kg": 100,
+     "falls_after_s": 4.02,
+     "falls_in_repeats_of_20": 20
+    }
+   ],
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.747,
+     "percent": -4
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 1.36,
+     "percent": -11
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.144,
+     "percent": -12
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.239,
+     "percent": 19
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.502,
+     "percent": 21
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 60.3,
+     "percent": 5
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 16.1,
+     "percent": -14
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 80,
+     "right": 61.3,
+     "wrong": 59,
+     "percent": -4
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 49,
+     "percent": 121
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 16.6,
+     "percent": 392
+    },
+    {
+     "what": "speed, m/s",
+     "kg": 100,
+     "right": 0.781,
+     "wrong": 0.762,
+     "percent": -2
+    },
+    {
+     "what": "stride time, s",
+     "kg": 100,
+     "right": 1.51,
+     "wrong": 1.42,
+     "percent": -6
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 1.28,
+     "percent": -10
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.136,
+     "percent": -12
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.237,
+     "percent": 17
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.527,
+     "percent": 35
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 64.1,
+     "percent": 10
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 12.4,
+     "percent": -16
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 61.1,
+     "wrong": 59.7,
+     "percent": -2
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 100,
+     "right": 67.6,
+     "wrong": 69.9,
+     "percent": 3
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 68.9,
+     "percent": 176
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 1.93,
+     "percent": 12
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 25.8,
+     "percent": 422
+    }
+   ]
+  },
+  {
+   "id": "ankle_ball_row_missing",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "ankle.pull_capacity_N",
+     "right": 5500,
+     "wrong": 3667
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 78,
+    "ankle_copper_C": 83,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "not shown",
+   "why": "built in, but in these scenes it stays under the bounds of \"felt\""
+  },
+  {
+   "id": "ankle_key_missing",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "ankle.torque_factor",
+     "right": 1,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 91,
+    "ankle_copper_C": 117,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": 1.52
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "shove from behind, 300 N",
+     "kg": 80,
+     "falls_after_s": 7.2,
+     "falls_in_repeats_of_20": 11
+    },
+    {
+     "scene": "shove from behind, 200 N for 0.2 s",
+     "kg": 100,
+     "falls_after_s": 8.9,
+     "falls_in_repeats_of_20": 10
+    },
+    {
+     "scene": "shove from behind, 300 N",
+     "kg": 100,
+     "does_not_fall_but": "has not found his pace again after 10 s"
+    }
+   ],
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.746,
+     "percent": -4
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 1.65,
+     "percent": 8
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.178,
+     "percent": 8
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.245,
+     "percent": 22
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.512,
+     "percent": 23
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 61.1,
+     "percent": 7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 16.6,
+     "percent": -12
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 80,
+     "right": 66.7,
+     "wrong": 71,
+     "percent": 6
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 52.7,
+     "percent": 138
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 17.4,
+     "percent": 416
+    },
+    {
+     "what": "speed, m/s",
+     "kg": 100,
+     "right": 0.781,
+     "wrong": 0.763,
+     "percent": -2
+    },
+    {
+     "what": "stride time, s",
+     "kg": 100,
+     "right": 1.51,
+     "wrong": 1.47,
+     "percent": -3
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 1.28,
+     "percent": -11
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.147,
+     "percent": -5
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.255,
+     "percent": 26
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.507,
+     "percent": 30
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 62.5,
+     "percent": 7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 13.5,
+     "percent": -9
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 61.1,
+     "wrong": 63.1,
+     "percent": 3
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 100,
+     "right": 67.6,
+     "wrong": 70.9,
+     "percent": 5
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 70.6,
+     "percent": 183
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 1.61,
+     "percent": -6
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 26.8,
+     "percent": 443
+    }
+   ]
+  },
+  {
+   "id": "ankle_stop_ring_missing",
+   "file": "mistakes-drives.json",
+   "changes": [],
+   "answer": "harmless",
+   "same_bits": true
+  },
+  {
+   "id": "cell_wires_swapped",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "ankle.force_sign",
+     "right": 1,
+     "wrong": -1
+    }
+   ],
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "level walking, 60 s",
+     "kg": 80,
+     "falls_after_s": 5.14,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the machine's foot meets a block in the middle of its swing (0.45)",
+     "kg": 80,
+     "falls_after_s": 4.84,
+     "falls_in_repeats_of_20": 16
+    },
+    {
+     "scene": "the machine's foot meets a block late in its swing (0.7)",
+     "kg": 80,
+     "falls_after_s": 6.62,
+     "falls_in_repeats_of_20": 15
+    },
+    {
+     "scene": "the sound foot meets a block late in its swing (0.6)",
+     "kg": 80,
+     "falls_after_s": 5.36,
+     "falls_in_repeats_of_20": 19
+    },
+    {
+     "scene": "shove from the front, 180 N",
+     "kg": 80,
+     "does_not_fall_but": "has not found his pace again after 10 s"
+    },
+    {
+     "scene": "shove from behind, 300 N",
+     "kg": 80,
+     "falls_after_s": 6.61,
+     "falls_in_repeats_of_20": 9
+    },
+    {
+     "scene": "level walking, 60 s",
+     "kg": 100,
+     "falls_after_s": 8.24,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the machine's foot meets a block early in its swing (0.2)",
+     "kg": 100,
+     "falls_after_s": 2.73,
+     "falls_in_repeats_of_20": 13
+    },
+    {
+     "scene": "the machine's foot meets a block in the middle of its swing (0.45)",
+     "kg": 100,
+     "does_not_fall_but": "has not found his pace again after 10 s"
+    },
+    {
+     "scene": "the machine's foot meets a block late in its swing (0.7)",
+     "kg": 100,
+     "does_not_fall_but": "has not found his pace again after 10 s"
+    },
+    {
+     "scene": "the sound foot meets a block early in its swing (0.3)",
+     "kg": 100,
+     "falls_after_s": 3.46,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the sound foot meets a block late in its swing (0.6)",
+     "kg": 100,
+     "falls_after_s": 3.15,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "shove from behind, 200 N for 0.2 s",
+     "kg": 100,
+     "falls_after_s": 4.17,
+     "falls_in_repeats_of_20": 17
+    },
+    {
+     "scene": "shove from the front, 180 N",
+     "kg": 100,
+     "falls_after_s": 3.21,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "shove from behind, 300 N",
+     "kg": 100,
+     "falls_after_s": 7.14,
+     "falls_in_repeats_of_20": 13
+    }
+   ]
+  },
+  {
+   "id": "ankle_phases_swapped",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "ankle.torque_factor",
+     "right": 1,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 91,
+    "ankle_copper_C": 117,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": 1.52
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "shove from behind, 300 N",
+     "kg": 80,
+     "falls_after_s": 7.2,
+     "falls_in_repeats_of_20": 11
+    },
+    {
+     "scene": "shove from behind, 200 N for 0.2 s",
+     "kg": 100,
+     "falls_after_s": 8.9,
+     "falls_in_repeats_of_20": 10
+    },
+    {
+     "scene": "shove from behind, 300 N",
+     "kg": 100,
+     "does_not_fall_but": "has not found his pace again after 10 s"
+    }
+   ],
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.746,
+     "percent": -4
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 1.65,
+     "percent": 8
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.178,
+     "percent": 8
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.245,
+     "percent": 22
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.512,
+     "percent": 23
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 61.1,
+     "percent": 7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 16.6,
+     "percent": -12
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 80,
+     "right": 66.7,
+     "wrong": 71,
+     "percent": 6
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 52.7,
+     "percent": 138
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 17.4,
+     "percent": 416
+    },
+    {
+     "what": "speed, m/s",
+     "kg": 100,
+     "right": 0.781,
+     "wrong": 0.763,
+     "percent": -2
+    },
+    {
+     "what": "stride time, s",
+     "kg": 100,
+     "right": 1.51,
+     "wrong": 1.47,
+     "percent": -3
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 1.28,
+     "percent": -11
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.147,
+     "percent": -5
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.255,
+     "percent": 26
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.507,
+     "percent": 30
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 62.5,
+     "percent": 7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 13.5,
+     "percent": -9
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 61.1,
+     "wrong": 63.1,
+     "percent": 3
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 100,
+     "right": 67.6,
+     "wrong": 70.9,
+     "percent": 5
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 70.6,
+     "percent": 183
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 1.61,
+     "percent": -6
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 26.8,
+     "percent": 443
+    }
+   ]
+  },
+  {
+   "id": "eye_nut_loose",
+   "file": "mistakes-drives.json",
+   "changes": [
+    {
+     "parameter": "ankle.play_mm",
+     "right": 0,
+     "wrong": 0.1
+    }
+   ],
+   "compared_with": "the same joint with its gap shut, not with the right leg",
+   "hour_at_100kg": {
+    "knee_copper_C": 76,
+    "ankle_copper_C": 79,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_once_the_battery_is_gone": [
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.147,
+     "wrong": 0.151,
+     "percent": 3
+    }
+   ]
+  },
+  {
+   "id": "rod_forgotten",
+   "file": "mistakes-drives.json",
+   "changes": [],
+   "answer": "harmless",
+   "same_bits": true
+  },
+  {
+   "id": "stop_rule_fails_ankle_toes_walk",
+   "file": "mistakes-drives.json",
+   "changes": [],
+   "answer": "not shown",
+   "why": "a dented track: no wear here",
+   "same_bits": true
+  },
+  {
+   "id": "stop_rule_fails_ankle_toes_free",
+   "file": "mistakes-drives.json",
+   "changes": [],
+   "answer": "not shown",
+   "why": "a dented track: no wear here",
+   "same_bits": true
+  },
+  {
+   "id": "trunnion_thread_1mm",
+   "file": "mistakes-drives.json",
+   "changes": [],
+   "answer": "harmless",
+   "same_bits": true
+  },
+  {
+   "id": "knee_lip_thin",
+   "file": "mistakes-drives.json",
+   "changes": [],
+   "answer": "harmless",
+   "same_bits": true
+  },
+  {
+   "id": "knee_trunnion_thin",
+   "file": "mistakes-drives.json",
+   "changes": [],
+   "answer": "harmless",
+   "same_bits": true
+  },
+  {
+   "id": "trunnion_screw_loose",
+   "file": "mistakes-drives.json",
+   "changes": [],
+   "answer": "harmless",
+   "same_bits": true
+  },
+  {
+   "id": "battery_cut_and_board_stops",
+   "file": "mistakes-drives.json",
+   "changes": [],
+   "answer": "harmless",
+   "same_bits": true
+  },
+  {
+   "id": "cap_can_wire_off",
+   "file": "mistakes-drives.json",
+   "changes": [],
+   "answer": "not shown",
+   "why": "what a board does above 54 V is not known",
+   "same_bits": true
+  },
+  {
+   "id": "wiper_missing",
+   "file": "mistakes-drives.json",
+   "changes": [],
+   "answer": "harmless",
+   "same_bits": true
+  },
+  {
+   "id": "high_boot",
+   "file": "mistakes-foot.json",
+   "changes": [],
+   "answer": "not shown",
+   "why": "the record names no number that a walk could use",
+   "same_bits": true
+  },
+  {
+   "id": "shoe_without_wedge",
+   "file": "mistakes-foot.json",
+   "changes": [
+    {
+     "parameter": "ankle.neutral_deg",
+     "right": 0,
+     "wrong": -4.4
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 83,
+    "ankle_copper_C": 101,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 1.26,
+     "percent": -17
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.118,
+     "percent": -29
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.188,
+     "percent": -6
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.457,
+     "percent": 10
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 60.3,
+     "percent": 5
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 15.5,
+     "percent": -18
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 80,
+     "right": 61.3,
+     "wrong": 57.8,
+     "percent": -6
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 80,
+     "right": 66.7,
+     "wrong": 70.8,
+     "percent": 6
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 33.3,
+     "percent": 50
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 1.6,
+     "percent": 12
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 6.63,
+     "percent": 96
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 1.21,
+     "percent": -15
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.122,
+     "percent": -22
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.187,
+     "percent": -8
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.402,
+     "percent": 3
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 61.7,
+     "percent": 5
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 12.6,
+     "percent": -15
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 61.1,
+     "wrong": 57.8,
+     "percent": -5
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 100,
+     "right": 67.6,
+     "wrong": 71,
+     "percent": 5
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 32,
+     "percent": 28
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 1.68,
+     "percent": -2
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 6.61,
+     "percent": 34
+    }
+   ]
+  },
+  {
+   "id": "foot_screw_loose",
+   "file": "mistakes-foot.json",
+   "changes": [],
+   "answer": "harmless",
+   "same_bits": true
+  },
+  {
+   "id": "helper_spring_missing",
+   "file": "mistakes-foot.json",
+   "changes": [
+    {
+     "parameter": "ankle.helper_spring_scale",
+     "right": 1,
+     "wrong": 0
+    },
+    {
+     "parameter": "ankle.front_stop",
+     "right": true,
+     "wrong": false
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 100,
+    "ankle_copper_C": 112,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": 18.6
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.812,
+     "percent": 4
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 1.12,
+     "percent": -27
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.157,
+     "percent": -5
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.498,
+     "percent": 20
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 13.5,
+     "percent": -28
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 80,
+     "right": 61.3,
+     "wrong": 58.3,
+     "percent": -5
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 80,
+     "right": 66.7,
+     "wrong": 72.1,
+     "percent": 8
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 32.4,
+     "percent": 46
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 2.36,
+     "percent": 66
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 5.44,
+     "percent": 61
+    },
+    {
+     "what": "speed, m/s",
+     "kg": 100,
+     "right": 0.781,
+     "wrong": 0.805,
+     "percent": 3
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 1.24,
+     "percent": -13
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.152,
+     "percent": -2
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.417,
+     "percent": 7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 11.8,
+     "percent": -20
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 61.1,
+     "wrong": 58.5,
+     "percent": -4
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 100,
+     "right": 67.6,
+     "wrong": 71.6,
+     "percent": 6
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 40.2,
+     "percent": 61
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 2.54,
+     "percent": 48
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 9.65,
+     "percent": 96
+    }
+   ],
+   "cost_once_the_battery_is_gone": [
+    {
+     "what": "stride time, s",
+     "kg": 80,
+     "right": 1.54,
+     "wrong": 0.771,
+     "percent": -50
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 2.56,
+     "wrong": 1.08,
+     "percent": -58
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.128,
+     "wrong": 0.000284,
+     "percent": -100
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.413,
+     "wrong": 0.369,
+     "percent": -11
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 1.12,
+     "wrong": 0.964,
+     "percent": -14
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 80,
+     "right": 60.3,
+     "wrong": 52.3,
+     "percent": -13
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 80,
+     "right": 63.4,
+     "wrong": 65.2,
+     "percent": 3
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 0.0775,
+     "wrong": 0.0797,
+     "percent": 3
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 0.332,
+     "wrong": 0.34,
+     "percent": 2
+    },
+    {
+     "what": "stride time, s",
+     "kg": 100,
+     "right": 1.53,
+     "wrong": 1.58,
+     "percent": 3
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.112,
+     "wrong": 0.0011,
+     "percent": -99
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.459,
+     "wrong": 0.359,
+     "percent": -22
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 1.21,
+     "wrong": 0.881,
+     "percent": -27
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 65.7,
+     "wrong": 52.7,
+     "percent": -20
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 100,
+     "right": 64.5,
+     "wrong": 66.6,
+     "percent": 3
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 0.432,
+     "wrong": 0.418,
+     "percent": -3
+    }
+   ]
+  },
+  {
+   "id": "disc_broken",
+   "file": "mistakes-foot.json",
+   "changes": [
+    {
+     "parameter": "ankle.helper_spring_scale",
+     "right": 1,
+     "wrong": 0.9
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 78,
+    "ankle_copper_C": 86,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.17,
+     "percent": 3
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 16,
+     "percent": -15
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 1.34,
+     "percent": -6
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.16,
+     "percent": 3
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 13.3,
+     "percent": -10
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 25.5,
+     "percent": 2
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 1.6,
+     "percent": -7
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 5.17,
+     "percent": 5
+    }
+   ],
+   "cost_once_the_battery_is_gone": [
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.128,
+     "wrong": 0.116,
+     "percent": -9
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 1.12,
+     "wrong": 1.15,
+     "percent": 2
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 80,
+     "right": 60.3,
+     "wrong": 62.4,
+     "percent": 3
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.112,
+     "wrong": 0.101,
+     "percent": -10
+    }
+   ]
+  },
+  {
+   "id": "end_cap_missing",
+   "file": "mistakes-foot.json",
+   "changes": [],
+   "answer": "harmless",
+   "same_bits": true
+  },
+  {
+   "id": "heel_bond_lets_go",
+   "file": "mistakes-foot.json",
+   "changes": [],
+   "answer": "harmless",
+   "same_bits": true
+  },
+  {
+   "id": "cross_bar_forgotten",
+   "file": "mistakes-foot.json",
+   "changes": [],
+   "answer": "harmless",
+   "same_bits": true
+  },
+  {
+   "id": "cross_bar_slipped",
+   "file": "mistakes-foot.json",
+   "changes": [],
+   "answer": "harmless",
+   "same_bits": true
+  },
+  {
+   "id": "knee_nut_unlocked",
+   "file": "mistakes-knee.json",
+   "changes": [],
+   "answer": "not shown",
+   "why": "the record names no number that a walk could use",
+   "same_bits": true
+  },
+  {
+   "id": "knee_bearing_missing",
+   "file": "mistakes-knee.json",
+   "changes": [
+    {
+     "parameter": "knee.friction_Nm",
+     "wrong": 8
+    },
+    {
+     "parameter": "knee.angle_error_deg",
+     "wrong": 0.8
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 77,
+    "ankle_copper_C": 82,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 1.35,
+     "percent": -11
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.154,
+     "percent": -7
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.215,
+     "percent": 7
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.425,
+     "percent": 2
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 55.8,
+     "percent": -3
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 13.8,
+     "percent": -27
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 30.8,
+     "percent": 39
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 1.38,
+     "percent": -3
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 3.28,
+     "percent": -3
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 1.29,
+     "percent": -10
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.147,
+     "percent": -6
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.211,
+     "percent": 4
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.403,
+     "percent": 3
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 11.6,
+     "percent": -22
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 34.4,
+     "percent": 38
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 1.77,
+     "percent": 3
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 4.79,
+     "percent": -3
+    }
+   ],
+   "cost_once_the_battery_is_gone": [
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.413,
+     "wrong": 0.421,
+     "percent": 2
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 1.12,
+     "wrong": 1.15,
+     "percent": 3
+    }
+   ]
+  },
+  {
+   "id": "knee_bearing_dented",
+   "file": "mistakes-knee.json",
+   "changes": [
+    {
+     "parameter": "knee.friction_Nm",
+     "wrong": 0.1
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 78,
+    "ankle_copper_C": 83,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "not shown",
+   "why": "built in, but in these scenes it stays under the bounds of \"felt\""
+  },
+  {
+   "id": "crank_pin_clips_missing",
+   "file": "mistakes-knee.json",
+   "changes": [
+    {
+     "parameter": "knee.pull_capacity_N",
+     "wrong": 0
+    },
+    {
+     "parameter": "knee.push_capacity_N",
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 120,
+    "ankle_copper_C": 102,
+    "holds_back_after_min": {
+     "knee": 1,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "shove from behind, 200 N for 0.2 s",
+     "kg": 80,
+     "falls_after_s": 1.63,
+     "falls_in_repeats_of_20": 20
+    }
+   ],
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.798,
+     "percent": 3
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 0.897,
+     "percent": -41
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.127,
+     "percent": -23
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.253,
+     "percent": 26
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.457,
+     "percent": 10
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 53.7,
+     "percent": -6
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 0.945,
+     "percent": -95
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 73.4,
+     "percent": 231
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 32.2,
+     "percent": 2157
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 0.816,
+     "percent": -43
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.12,
+     "percent": -23
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.222,
+     "percent": 10
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.435,
+     "percent": 11
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 54.7,
+     "percent": -7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 0.896,
+     "percent": -94
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 84.3,
+     "percent": 237
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 35.7,
+     "percent": 1978
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 5.05,
+     "percent": 2
+    }
+   ],
+   "cost_once_the_battery_is_gone": [
+    {
+     "what": "stride time, s",
+     "kg": 80,
+     "right": 1.54,
+     "wrong": 1.49,
+     "percent": -3
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.128,
+     "wrong": 0.142,
+     "percent": 11
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.413,
+     "wrong": 0.37,
+     "percent": -11
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 1.12,
+     "wrong": 0.958,
+     "percent": -15
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 80,
+     "right": 63.4,
+     "wrong": 65.3,
+     "percent": 3
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 0.0775,
+     "wrong": 0.435,
+     "percent": 461
+    },
+    {
+     "what": "speed, m/s",
+     "kg": 100,
+     "right": 0.747,
+     "wrong": 0.764,
+     "percent": 2
+    },
+    {
+     "what": "stride time, s",
+     "kg": 100,
+     "right": 1.53,
+     "wrong": 1.48,
+     "percent": -4
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.112,
+     "wrong": 0.121,
+     "percent": 9
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.459,
+     "wrong": 0.372,
+     "percent": -19
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 1.21,
+     "wrong": 0.887,
+     "percent": -26
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 65.7,
+     "wrong": 62.2,
+     "percent": -5
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 0.101,
+     "wrong": 0.489,
+     "percent": 384
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 0.432,
+     "wrong": 0.419,
+     "percent": -3
+    }
+   ]
+  },
+  {
+   "id": "knee_arch_on_one_side",
+   "file": "mistakes-knee.json",
+   "changes": [],
+   "answer": "not shown",
+   "why": "the record names no number that a walk could use",
+   "same_bits": true
+  },
+  {
+   "id": "crank_pin_dry",
+   "file": "mistakes-knee.json",
+   "changes": [],
+   "answer": "not shown",
+   "why": "the record names no number that a walk could use",
+   "same_bits": true
+  },
+  {
+   "id": "flexion_bumper_missing",
+   "file": "mistakes-knee.json",
+   "changes": [
+    {
+     "parameter": "knee.max_deg",
+     "wrong": 112
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 78,
+    "ankle_copper_C": 83,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "not shown",
+   "why": "built in, but in these scenes it stays under the bounds of \"felt\""
+  },
+  {
+   "id": "knee_stop_on_two_screws",
+   "file": "mistakes-knee.json",
+   "changes": [],
+   "answer": "not shown",
+   "why": "the record names no number that a walk could use",
+   "same_bits": true
+  },
+  {
+   "id": "socket_screws_loose",
+   "file": "mistakes-knee.json",
+   "changes": [
+    {
+     "parameter": "socket.play_deg",
+     "wrong": 2.6
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 77,
+    "ankle_copper_C": 84,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "stride time, s",
+     "kg": 80,
+     "right": 1.5,
+     "wrong": 1.53,
+     "percent": 2
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 1.71,
+     "percent": 12
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.19,
+     "percent": 15
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.181,
+     "percent": -10
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 54.2,
+     "percent": -5
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 13.3,
+     "percent": -29
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 80,
+     "right": 61.3,
+     "wrong": 62.7,
+     "percent": 2
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 22.9,
+     "percent": 3
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 1.12,
+     "percent": -21
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 3.3,
+     "percent": -3
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.179,
+     "percent": 15
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.186,
+     "percent": -8
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.412,
+     "percent": 5
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 54.7,
+     "percent": -7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 11.5,
+     "percent": -22
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 61.1,
+     "wrong": 64.3,
+     "percent": 5
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 26.9,
+     "percent": 7
+    }
+   ],
+   "cost_once_the_battery_is_gone": [
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.413,
+     "wrong": 0.432,
+     "percent": 5
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 1.12,
+     "wrong": 1.17,
+     "percent": 4
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 80,
+     "right": 60.3,
+     "wrong": 62.6,
+     "percent": 4
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 0.0775,
+     "wrong": 0.0827,
+     "percent": 7
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 0.101,
+     "wrong": 0.107,
+     "percent": 6
+    }
+   ]
+  },
+  {
+   "id": "loom_phases_swapped",
+   "file": "mistakes-loom.json",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 1,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 120,
+    "ankle_copper_C": 102,
+    "holds_back_after_min": {
+     "knee": 1,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "shove from behind, 200 N for 0.2 s",
+     "kg": 80,
+     "falls_after_s": 1.63,
+     "falls_in_repeats_of_20": 20
+    }
+   ],
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.798,
+     "percent": 3
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 0.897,
+     "percent": -41
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.127,
+     "percent": -23
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.253,
+     "percent": 26
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.457,
+     "percent": 10
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 53.7,
+     "percent": -6
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 0.945,
+     "percent": -95
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 73.4,
+     "percent": 231
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 32.2,
+     "percent": 2157
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 0.816,
+     "percent": -43
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.12,
+     "percent": -23
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.222,
+     "percent": 10
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.435,
+     "percent": 11
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 54.7,
+     "percent": -7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 0.896,
+     "percent": -94
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 84.3,
+     "percent": 237
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 35.7,
+     "percent": 1978
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 5.05,
+     "percent": 2
+    }
+   ]
+  },
+  {
+   "id": "plug_not_seated",
+   "file": "mistakes-loom.json",
+   "changes": [
+    {
+     "parameter": "knee.brake_opens",
+     "right": 1,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 119,
+    "ankle_copper_C": 111,
+    "holds_back_after_min": {
+     "knee": 0.55,
+     "ankle": 28.7
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "the machine's foot meets a block late in its swing (0.7)",
+     "kg": 80,
+     "falls_after_s": 1.67,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the sound foot meets a block early in its swing (0.3)",
+     "kg": 80,
+     "falls_after_s": 1.98,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the machine's foot meets a block early in its swing (0.2)",
+     "kg": 100,
+     "falls_after_s": 9.78,
+     "falls_in_repeats_of_20": 2
+    },
+    {
+     "scene": "the machine's foot meets a block late in its swing (0.7)",
+     "kg": 100,
+     "falls_after_s": 1.17,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the sound foot meets a block early in its swing (0.3)",
+     "kg": 100,
+     "falls_after_s": 1.85,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "shove from the front, 180 N",
+     "kg": 100,
+     "falls_after_s": 4.01,
+     "falls_in_repeats_of_20": 20
+    }
+   ],
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.81,
+     "percent": 4
+    },
+    {
+     "what": "stride time, s",
+     "kg": 80,
+     "right": 1.5,
+     "wrong": 0.698,
+     "percent": -53
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 2.95,
+     "percent": 93
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.509,
+     "percent": 153
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 1.37,
+     "percent": 230
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 0,
+     "percent": -100
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 0,
+     "percent": -100
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 80,
+     "right": 61.3,
+     "wrong": 71.3,
+     "percent": 16
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 80,
+     "right": 66.7,
+     "wrong": 73.3,
+     "percent": 10
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 111,
+     "percent": 400
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 54.8,
+     "percent": 3744
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 4.1,
+     "percent": 21
+    },
+    {
+     "what": "speed, m/s",
+     "kg": 100,
+     "right": 0.781,
+     "wrong": 0.811,
+     "percent": 4
+    },
+    {
+     "what": "stride time, s",
+     "kg": 100,
+     "right": 1.51,
+     "wrong": 0.777,
+     "percent": -49
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 3.5,
+     "percent": 145
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.167,
+     "percent": 7
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.509,
+     "percent": 151
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 1.35,
+     "percent": 245
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 0,
+     "percent": -100
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 0,
+     "percent": -100
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 61.1,
+     "wrong": 73.4,
+     "percent": 20
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 100,
+     "right": 67.6,
+     "wrong": 72.5,
+     "percent": 7
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 117,
+     "percent": 368
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 54.9,
+     "percent": 3096
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 7.29,
+     "percent": 48
+    }
+   ]
+  },
+  {
+   "id": "sensor_lead_broken",
+   "file": "mistakes-loom.json",
+   "changes": [
+    {
+     "parameter": "knee.weight_signal",
+     "right": 1,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 84,
+    "ankle_copper_C": 117,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": 3.38
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.701,
+     "percent": -10
+    },
+    {
+     "what": "stride time, s",
+     "kg": 80,
+     "right": 1.5,
+     "wrong": 1.76,
+     "percent": 17
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.223,
+     "percent": 35
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.185,
+     "percent": -8
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.513,
+     "percent": 24
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 28.7,
+     "percent": 53
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 80,
+     "right": 61.3,
+     "wrong": 64.8,
+     "percent": 6
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 80,
+     "right": 66.7,
+     "wrong": 55,
+     "percent": -17
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 31.5,
+     "percent": 42
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 6.85,
+     "percent": 103
+    },
+    {
+     "what": "speed, m/s",
+     "kg": 100,
+     "right": 0.781,
+     "wrong": 0.719,
+     "percent": -8
+    },
+    {
+     "what": "stride time, s",
+     "kg": 100,
+     "right": 1.51,
+     "wrong": 1.68,
+     "percent": 11
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 1.81,
+     "percent": 26
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.25,
+     "percent": 61
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.492,
+     "percent": 26
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 55.6,
+     "percent": -5
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 23.8,
+     "percent": 61
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 61.1,
+     "wrong": 67.7,
+     "percent": 11
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 100,
+     "right": 67.6,
+     "wrong": 52.5,
+     "percent": -22
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 55.5,
+     "percent": 122
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 1.58,
+     "percent": -8
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 16.8,
+     "percent": 240
+    }
+   ]
+  },
+  {
+   "id": "wire_trapped",
+   "file": "mistakes-loom.json",
+   "changes": [
+    {
+     "parameter": "knee.brake_torque_Nm",
+     "right": 3.316,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 78,
+    "ankle_copper_C": 83,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "not shown",
+   "why": "built in, but in these scenes it stays under the bounds of \"felt\""
+  },
+  {
+   "id": "tie_forgotten",
+   "file": "mistakes-loom.json",
+   "changes": [],
+   "answer": "harmless",
+   "same_bits": true
+  },
+  {
+   "id": "making_magnet",
+   "file": "making/magnet.json",
+   "changes": [
+    {
+     "parameter": "knee.torque_factor",
+     "right": 0.93,
+     "wrong": 0.59
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 108,
+    "ankle_copper_C": 93,
+    "holds_back_after_min": {
+     "knee": 53,
+     "ankle": null
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 1.47,
+     "percent": -4
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.154,
+     "percent": -7
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.191,
+     "percent": -5
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 15.3,
+     "percent": -18
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 26.1,
+     "percent": 18
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 3.09,
+     "percent": 117
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 1.52,
+     "percent": 6
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.143,
+     "percent": -8
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.193,
+     "percent": -5
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 12.3,
+     "percent": -16
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 30.1,
+     "percent": 20
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 4.16,
+     "percent": 142
+    }
+   ]
+  },
+  {
+   "id": "making_copper",
+   "file": "making/copper.json",
+   "changes": [],
+   "not_in_the_walker": [
+    "knee.motor_drag_Nm 0.017 instead of 0, at 300 rad/s",
+    "knee.motor_extra_heat_W 5.2 instead of 0, at 300 rad/s",
+    "copper.shorted_turn_warms_K_per_s 170 instead of 0, at 300 rad/s, no heat led away"
+   ],
+   "answer": "not shown",
+   "why": "the walker has no number for what it changes: knee.motor_drag_Nm 0.017 instead of 0, at 300 rad/s; knee.motor_extra_heat_W 5.2 instead of 0, at 300 rad/s; copper.shorted_turn_warms_K_per_s 170 instead of 0, at 300 rad/s, no heat led away",
+   "same_bits": true
+  }
+ ],
+ "examples": [
+  {
+   "id": "test_ankle_no_torque",
+   "file": "walker/examples.json",
+   "changes": [
+    {
+     "parameter": "ankle.torque_factor",
+     "right": 1,
+     "wrong": 0
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 91,
+    "ankle_copper_C": 117,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": 1.52
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "shove from behind, 300 N",
+     "kg": 80,
+     "falls_after_s": 7.2,
+     "falls_in_repeats_of_20": 11
+    },
+    {
+     "scene": "shove from behind, 200 N for 0.2 s",
+     "kg": 100,
+     "falls_after_s": 8.9,
+     "falls_in_repeats_of_20": 10
+    },
+    {
+     "scene": "shove from behind, 300 N",
+     "kg": 100,
+     "does_not_fall_but": "has not found his pace again after 10 s"
+    }
+   ],
+   "cost_on_the_level": [
+    {
+     "what": "speed, m/s",
+     "kg": 80,
+     "right": 0.778,
+     "wrong": 0.746,
+     "percent": -4
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 1.65,
+     "percent": 8
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.178,
+     "percent": 8
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.245,
+     "percent": 22
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.512,
+     "percent": 23
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 80,
+     "right": 57.3,
+     "wrong": 61.1,
+     "percent": 7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 16.6,
+     "percent": -12
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 80,
+     "right": 66.7,
+     "wrong": 71,
+     "percent": 6
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 52.7,
+     "percent": 138
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 17.4,
+     "percent": 416
+    },
+    {
+     "what": "speed, m/s",
+     "kg": 100,
+     "right": 0.781,
+     "wrong": 0.763,
+     "percent": -2
+    },
+    {
+     "what": "stride time, s",
+     "kg": 100,
+     "right": 1.51,
+     "wrong": 1.47,
+     "percent": -3
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 1.28,
+     "percent": -11
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.155,
+     "wrong": 0.147,
+     "percent": -5
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.255,
+     "percent": 26
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.391,
+     "wrong": 0.507,
+     "percent": 30
+    },
+    {
+     "what": "most bent machine knee, deg",
+     "kg": 100,
+     "right": 58.5,
+     "wrong": 62.5,
+     "percent": 7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 13.5,
+     "percent": -9
+    },
+    {
+     "what": "time on the machine, % of stride",
+     "kg": 100,
+     "right": 61.1,
+     "wrong": 63.1,
+     "percent": 3
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 100,
+     "right": 67.6,
+     "wrong": 70.9,
+     "percent": 5
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 70.6,
+     "percent": 183
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 1.61,
+     "percent": -6
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 26.8,
+     "percent": 443
+    }
+   ]
+  },
+  {
+   "id": "test_ankle_screw_pulls_out",
+   "file": "walker/examples.json",
+   "changes": [
+    {
+     "parameter": "ankle.pull_capacity_N",
+     "right": null,
+     "wrong": 100
+    }
+   ],
+   "hour_at_100kg": {
+    "knee_copper_C": 85,
+    "ankle_copper_C": 113,
+    "holds_back_after_min": {
+     "knee": null,
+     "ankle": 33
+    },
+    "holds_back_from_C": 105
+   },
+   "answer": "felt",
+   "cost_on_the_level": [
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 80,
+     "right": 1.53,
+     "wrong": 1.7,
+     "percent": 12
+    },
+    {
+     "what": "machine ankle, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.165,
+     "wrong": 0.19,
+     "percent": 15
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.201,
+     "wrong": 0.21,
+     "percent": 4
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.415,
+     "wrong": 0.439,
+     "percent": 6
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 80,
+     "right": 18.8,
+     "wrong": 16.5,
+     "percent": -12
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 80,
+     "right": 66.7,
+     "wrong": 69.7,
+     "percent": 4
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 80,
+     "right": 22.2,
+     "wrong": 26.9,
+     "percent": 21
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 1.43,
+     "wrong": 1.12,
+     "percent": -21
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 80,
+     "right": 3.38,
+     "wrong": 5.25,
+     "percent": 55
+    },
+    {
+     "what": "machine ankle, highest power, W/kg",
+     "kg": 100,
+     "right": 1.43,
+     "wrong": 1.26,
+     "percent": -12
+    },
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 100,
+     "right": 0.203,
+     "wrong": 0.218,
+     "percent": 7
+    },
+    {
+     "what": "most bent machine knee under half his weight or more, deg",
+     "kg": 100,
+     "right": 14.8,
+     "wrong": 13.4,
+     "percent": -9
+    },
+    {
+     "what": "time on the sound foot, % of stride",
+     "kg": 100,
+     "right": 67.6,
+     "wrong": 70.1,
+     "percent": 4
+    },
+    {
+     "what": "from the battery, W",
+     "kg": 100,
+     "right": 25,
+     "wrong": 32.6,
+     "percent": 31
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 1.72,
+     "wrong": 1.25,
+     "percent": -27
+    },
+    {
+     "what": "ankle motor, heat, W",
+     "kg": 100,
+     "right": 4.93,
+     "wrong": 8.2,
+     "percent": 66
+    }
+   ]
+  },
+  {
+   "id": "test_friction",
+   "file": "walker/examples.json",
+   "changes": [
+    {
+     "parameter": "knee.friction_Nm",
+     "right": 0,
+     "wrong": 150
+    }
+   ],
+   "answer": "falls",
+   "falls": [
+    {
+     "scene": "level walking, 60 s",
+     "kg": 80,
+     "falls_after_s": 22.4,
+     "falls_in_repeats_of_20": 19
+    },
+    {
+     "scene": "the machine's foot meets a block early in its swing (0.2)",
+     "kg": 80,
+     "does_not_fall_but": "has not found his pace again after 10 s"
+    },
+    {
+     "scene": "the machine's foot meets a block late in its swing (0.7)",
+     "kg": 80,
+     "falls_after_s": 2.22,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the sound foot meets a block early in its swing (0.3)",
+     "kg": 80,
+     "falls_after_s": 9.39,
+     "falls_in_repeats_of_20": 3
+    },
+    {
+     "scene": "the sound foot meets a block late in its swing (0.6)",
+     "kg": 80,
+     "falls_after_s": 5.94,
+     "falls_in_repeats_of_20": 5
+    },
+    {
+     "scene": "shove from behind, 300 N",
+     "kg": 80,
+     "falls_after_s": 5.33,
+     "falls_in_repeats_of_20": 8
+    },
+    {
+     "scene": "level walking, 60 s",
+     "kg": 100,
+     "falls_after_s": 31.8,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the machine's foot meets a block late in its swing (0.7)",
+     "kg": 100,
+     "falls_after_s": 1.84,
+     "falls_in_repeats_of_20": 20
+    },
+    {
+     "scene": "the sound foot meets a block early in its swing (0.3)",
+     "kg": 100,
+     "falls_after_s": 3.94,
+     "falls_in_repeats_of_20": 10
+    },
+    {
+     "scene": "shove from behind, 200 N for 0.2 s",
+     "kg": 100,
+     "falls_after_s": 9.08,
+     "falls_in_repeats_of_20": 9
+    },
+    {
+     "scene": "shove from the front, 180 N",
+     "kg": 100,
+     "falls_after_s": 3.3,
+     "falls_in_repeats_of_20": 20
+    }
+   ],
+   "cost_once_the_battery_is_gone": [
+    {
+     "what": "hip on the machine's side, work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 0.413,
+     "wrong": 0.427,
+     "percent": 3
+    },
+    {
+     "what": "sound leg (hip, knee, ankle), work done per metre, J/kg/m",
+     "kg": 80,
+     "right": 1.12,
+     "wrong": 1.15,
+     "percent": 2
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 80,
+     "right": 0.0775,
+     "wrong": 0.117,
+     "percent": 51
+    },
+    {
+     "what": "knee motor, heat, W",
+     "kg": 100,
+     "right": 0.101,
+     "wrong": 0.138,
+     "percent": 36
+    }
+   ]
+  }
+ ]
+}

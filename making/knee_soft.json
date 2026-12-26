@@ -1,0 +1,61 @@
+{
+ "extension_bumper": {
+  "touches_at_deg": -0.05,
+  "steel_at_deg": -0.97,
+  "at_the_steel": {
+   "thick_mm": 2.0,
+   "squeezed_mm": 0.58,
+   "share": 0.29,
+   "gives_way_mm3": 4.2,
+   "force_each_N": 449,
+   "bulge_each_side_mm": 0.06
+  },
+  "way_to_neighbours_mm": {
+   "hard_stop_screw": 9.0,
+   "hard_stop_nut": 8.51,
+   "flex_plate": 9.0
+  }
+ },
+ "flexion_bumper": {
+  "touches_at_deg": 107.16,
+  "steel_at_deg": 112.0,
+  "at_the_steel": {
+   "thick_mm": 6.67,
+   "squeezed_mm": 2.35,
+   "share": 0.35,
+   "gives_way_mm3": 26.3,
+   "force_each_N": 26,
+   "bulge_each_side_mm": 0.47
+  },
+  "room_in_the_window_mm3": 49.4,
+  "way_to_neighbours_mm": {
+   "flex_screw": 3.6,
+   "sensor_board": 9.0
+  }
+ },
+ "head_at_the_hard_end": {
+  "to_sensor_board_mm": 1.1,
+  "with_deg_more": 0.6
+ },
+ "endcap_oring": {
+  "cord_free_mm": 1.0,
+  "gap_mm": 0.85,
+  "squeezed_mm": 0.15,
+  "share": 0.15,
+  "note": "static; the ring is drawn as it lies squeezed; the free size is our choice"
+ },
+ "sensor_oring": {
+  "cord_free_mm": 1.2,
+  "gap_mm": 0.99,
+  "squeezed_mm": 0.21,
+  "share": 0.18,
+  "note": "static; the ring is drawn as it lies squeezed; the free size is our choice"
+ },
+ "plug_oring": {
+  "cord_free_mm": 1.0,
+  "gap_mm": 0.88,
+  "squeezed_mm": 0.12,
+  "share": 0.12,
+  "note": "static, also holds the plug; the ring is drawn as it lies squeezed; the free size is our choice"
+ }
+}

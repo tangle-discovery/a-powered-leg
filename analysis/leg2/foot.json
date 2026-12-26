@@ -1,0 +1,502 @@
+{
+ "toe_ultimate": {
+  "fx": -449,
+  "fz": 4000,
+  "x": 129.0,
+  "ankle_Nm": 475
+ },
+ "toe_proof": {
+  "fx": -224,
+  "fz": 2000,
+  "x": 129.0,
+  "ankle_Nm": 237
+ },
+ "toe_walking": {
+  "fx": -139,
+  "fz": 1242,
+  "x": 129.0,
+  "ankle_Nm": 147
+ },
+ "stumble": {
+  "fx": -295,
+  "fz": 1960,
+  "x": 91.9,
+  "ankle_Nm": 153
+ },
+ "bolts": {
+  "toe_ultimate, all four": {
+   "pull": 3772,
+   "prying": 0,
+   "sf_proof": 5.17,
+   "sf_break": 6.5,
+   "stays_shut": true,
+   "flange_needed_mm": 2.2,
+   "pressure_moves_mm": 0.0
+  },
+  "toe_ultimate, one rear screw loose": {
+   "pull": 7376,
+   "prying": 0,
+   "sf_proof": 2.64,
+   "sf_break": 3.32,
+   "stays_shut": true,
+   "flange_needed_mm": 3.0,
+   "pressure_moves_mm": 9.1
+  },
+  "toe_ultimate, one front screw loose": {
+   "pull": 4771,
+   "prying": 0,
+   "sf_proof": 4.09,
+   "sf_break": 5.14,
+   "stays_shut": true,
+   "flange_needed_mm": 2.4,
+   "pressure_moves_mm": 0.9
+  },
+  "toe_proof, all four": {
+   "pull": 1886,
+   "prying": 0,
+   "sf_proof": 10.34,
+   "sf_break": 13.0,
+   "stays_shut": true,
+   "flange_needed_mm": 1.5,
+   "pressure_moves_mm": 0.0
+  },
+  "toe_proof, one rear screw loose": {
+   "pull": 3689,
+   "prying": 0,
+   "sf_proof": 5.29,
+   "sf_break": 6.65,
+   "stays_shut": true,
+   "flange_needed_mm": 2.1,
+   "pressure_moves_mm": 9.1
+  },
+  "toe_proof, one front screw loose": {
+   "pull": 2386,
+   "prying": 0,
+   "sf_proof": 8.17,
+   "sf_break": 10.28,
+   "stays_shut": true,
+   "flange_needed_mm": 1.7,
+   "pressure_moves_mm": 0.9
+  },
+  "toe_walking, all four": {
+   "pull": 1171,
+   "prying": 0,
+   "sf_proof": 16.65,
+   "sf_break": 20.94,
+   "stays_shut": true,
+   "flange_needed_mm": 1.2,
+   "pressure_moves_mm": 0.0
+  },
+  "toe_walking, one rear screw loose": {
+   "pull": 2291,
+   "prying": 0,
+   "sf_proof": 8.51,
+   "sf_break": 10.7,
+   "stays_shut": true,
+   "flange_needed_mm": 1.7,
+   "pressure_moves_mm": 9.1
+  },
+  "toe_walking, one front screw loose": {
+   "pull": 1482,
+   "prying": 0,
+   "sf_proof": 13.16,
+   "sf_break": 16.55,
+   "stays_shut": true,
+   "flange_needed_mm": 1.3,
+   "pressure_moves_mm": 0.9
+  },
+  "stumble, all four": {
+   "pull": 1243,
+   "prying": 0,
+   "sf_proof": 15.68,
+   "sf_break": 19.72,
+   "stays_shut": true,
+   "flange_needed_mm": 1.2,
+   "pressure_moves_mm": 0.0
+  },
+  "stumble, one rear screw loose": {
+   "pull": 2441,
+   "prying": 0,
+   "sf_proof": 7.99,
+   "sf_break": 10.05,
+   "stays_shut": true,
+   "flange_needed_mm": 1.7,
+   "pressure_moves_mm": 7.1
+  },
+  "stumble, one front screw loose": {
+   "pull": 1723,
+   "prying": 0,
+   "sf_proof": 11.31,
+   "sf_break": 14.23,
+   "stays_shut": true,
+   "flange_needed_mm": 1.5,
+   "pressure_moves_mm": 0.7
+  }
+ },
+ "thread": {
+  "engaged": 6.5,
+  "strip_kN": 46.9,
+  "screw_kN": 24.5
+ },
+ "top_root": {
+  "x": 32.5,
+  "width": 51.4,
+  "thickness": 8.0
+ },
+ "hand_top": {
+  "toe_ultimate": 660,
+  "toe_proof": 330,
+  "toe_walking": 205,
+  "stumble": 183
+ },
+ "laminate": {
+  "E_along": 77364,
+  "E_across": 22676,
+  "shear": 19058,
+  "nu": 0.64,
+  "ply_factor": 1.65,
+  "compression": 597,
+  "tension": 1290
+ },
+ "carbon": {
+  "allowed_1e6": 358.2254791228807,
+  "heel_cyclic": 144,
+  "heel_sf": 2.5,
+  "top_cyclic": 205,
+  "top_sf": 1.7
+ },
+ "heel": {
+  "rubber_MPa": 5.4,
+  "blade_MPa": 468
+ },
+ "spring": {
+  "20 discs, 34 wide, 2 thick (drawn)": {
+   "angle": [
+    0.0,
+    5.0,
+    9.5,
+    13.0,
+    16.0,
+    20.0
+   ],
+   "torque": [
+    23.2,
+    37.1,
+    49.1,
+    58.0,
+    65.1,
+    73.8
+   ],
+   "force": [
+    1284,
+    2042,
+    2703,
+    3202,
+    3619,
+    4159
+   ],
+   "tension": [
+    274,
+    437,
+    595,
+    726,
+    841,
+    998
+   ],
+   "mean_life_million": [
+    79.4,
+    125.1
+   ],
+   "years_2000_strides": [
+    10.9,
+    17.1
+   ],
+   "years_busy": [
+    4.1,
+    6.4
+   ]
+  },
+  "21 discs, 31.5 wide, 2 thick (before)": {
+   "angle": [
+    0.0,
+    5.0,
+    9.5,
+    13.0,
+    16.0,
+    20.0
+   ],
+   "torque": [
+    24.2,
+    40.1,
+    53.8,
+    63.9,
+    72.2,
+    82.3
+   ],
+   "force": [
+    1342,
+    2203,
+    2959,
+    3533,
+    4014,
+    4639
+   ],
+   "tension": [
+    292,
+    482,
+    671,
+    823,
+    956,
+    1136
+   ],
+   "mean_life_million": [
+    16.5,
+    42.5
+   ],
+   "years_2000_strides": [
+    2.3,
+    5.8
+   ],
+   "years_busy": [
+    0.8,
+    2.2
+   ]
+  },
+  "24 discs, 31.5 wide, 1.75 thick": {
+   "angle": [
+    0.0,
+    5.0,
+    9.5,
+    13.0,
+    16.0,
+    20.0
+   ],
+   "torque": [
+    20.3,
+    29.5,
+    37.5,
+    43.4,
+    48.1,
+    53.9
+   ],
+   "force": [
+    1123,
+    1624,
+    2064,
+    2397,
+    2676,
+    3039
+   ],
+   "tension": [
+    322,
+    466,
+    599,
+    715,
+    817,
+    955
+   ],
+   "mean_life_million": [
+    182.1,
+    293.5
+   ],
+   "years_2000_strides": [
+    25.0,
+    40.2
+   ],
+   "years_busy": [
+    9.3,
+    15.0
+   ]
+  }
+ },
+ "broken_disc": {
+  "lower_mm": 0.72,
+  "degrees": 2.3,
+  "torque": {
+   "5.0": [
+    37,
+    31
+   ],
+   "9.5": [
+    49,
+    44
+   ],
+   "13.0": [
+    58,
+    54
+   ]
+  }
+ },
+ "stop": {
+  "stumble": {
+   "stop_N": 4469,
+   "bridge_N": 8628,
+   "pressure": 59,
+   "sf_yield_1500": 25.3
+  },
+  "toe_proof": {
+   "stop_N": 9229,
+   "bridge_N": 13388,
+   "pressure": 122,
+   "sf_yield_1500": 12.2
+  },
+  "toe_ultimate": {
+   "stop_N": 22610,
+   "bridge_N": 26769,
+   "pressure": 300,
+   "sf_yield_1500": 5.0
+  }
+ },
+ "bridge_MPa": {
+  "stumble": 146,
+  "toe_proof": 226,
+  "toe_ultimate": 453
+ },
+ "joint": {
+  "stumble": {
+   "pin_MPa": 163,
+   "shaft_MPa": 101,
+   "bearing_N": 3942,
+   "bearing_sf": 5.33
+  },
+  "toe_proof": {
+   "pin_MPa": 253,
+   "shaft_MPa": 172,
+   "bearing_N": 6637,
+   "bearing_sf": 3.16
+  },
+  "toe_ultimate": {
+   "pin_MPa": 505,
+   "shaft_MPa": 344,
+   "bearing_N": 13270,
+   "bearing_sf": 1.58
+  }
+ },
+ "washer_N": 263,
+ "sole": {
+  "heel_N_mm": 1122,
+  "ball_N_mm": 1785,
+  "heel_mm": 1.2,
+  "ball_mm": 0.7,
+  "pressure_heel": 0.75,
+  "roll": [
+   [
+    10,
+    145.1,
+    145.1
+   ],
+   [
+    15,
+    158.4,
+    158.4
+   ],
+   [
+    20,
+    171.4,
+    164.1
+   ],
+   [
+    25,
+    183.9,
+    169.0
+   ]
+  ]
+ },
+ "fe": {
+  "coarse": {
+   "T": {
+    "along": 353,
+    "at_x": 40,
+    "between_plies": 29.8,
+    "peel": 28.0
+   },
+   "F": {
+    "along": 78,
+    "at_x": 94,
+    "between_plies": 9.8,
+    "peel": 7.8
+   },
+   "toe_up_mm": 5.0,
+   "nodes": 5064
+  },
+  "fine": {
+   "T": {
+    "along": 461,
+    "at_x": 37,
+    "between_plies": 30.7,
+    "peel": 26.6
+   },
+   "F": {
+    "along": -115,
+    "at_x": 97,
+    "between_plies": 5.8,
+    "peel": 2.2
+   },
+   "toe_up_mm": 5.5,
+   "nodes": 28042
+  },
+  "finest": {
+   "T": {
+    "along": 562,
+    "at_x": 37,
+    "between_plies": 29.7,
+    "peel": 29.9
+   },
+   "F": {
+    "along": -156,
+    "at_x": 97,
+    "between_plies": 8.6,
+    "peel": 3.0
+   },
+   "toe_up_mm": 6.4,
+   "nodes": 92422
+  }
+ },
+ "shoe": {
+  "ball": [
+   8.0,
+   "foot/foot_ply_long",
+   [
+    92.0,
+    42.0,
+    14.0
+   ]
+  ],
+  "toes": [
+   8.8,
+   "foot/foot_ply_long",
+   [
+    150.0,
+    -40.0,
+    15.0
+   ]
+  ],
+  "heel and sides up to 75 above the floor: a low shoe": [
+   4.5,
+   "foot/heel_skirt",
+   [
+    -46.0,
+    29.0,
+    43.0
+   ]
+  ],
+  "shaft from 75 to 140: a high boot": [
+   -3.9,
+   "covers/guard_left",
+   [
+    -35.0,
+    37.0,
+    115.0
+   ]
+  ],
+  "shaft from 140 to 165": [
+   -3.4,
+   "covers/guard_left",
+   [
+    -36.0,
+    37.0,
+    118.0
+   ]
+  ]
+ }
+}

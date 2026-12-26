@@ -1,0 +1,1870 @@
+{
+ "solids_of_commit": "6a0df59",
+ "condition": "with the space behind the knee closed; that part is drawn, its leak not yet measured; limits count the air behind the guards as in the leg with its knee top shut, which is decided but not drawn; the leg as drawn today (open there) carries less, 4 to 13 kg by a quick sum",
+ "made_from": "f74634b0b088",
+ "kind": "computed",
+ "note": "0: not even at 40 kg; 99: over 80 kg",
+ "fans_W": {
+  "fans at full": 4.08,
+  "fans at 1.0 l/s": 2.0
+ },
+ "rows": {
+  "bare, as today": {
+   "69 kg, trousers, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 53.2,
+     "bare_guard_and_window_C": 53.2,
+     "frame_C": 68.1,
+     "hotter_winding_C": 78.2
+    },
+    "layer_warmest_sitting_C": 53.2,
+    "layer_after": {
+     "1 min": 52.9,
+     "5 min": 50.3,
+     "10 min": 47.3,
+     "20 min": 43.3,
+     "30 min": 41.0
+    },
+    "minutes_until_layer_under": {
+     "48": 9.0,
+     "44": 18.0,
+     "43": 21.5
+    },
+    "minutes_until_outer_guard_under_43": 21.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 41.5,
+      "30 min": 39.9,
+      "highest": 41.9
+     },
+     "two_layers_of_cloth": {
+      "10 min": 39.3,
+      "30 min": 38.9,
+      "highest": 39.5
+     }
+    }
+   },
+   "69 kg, trousers, fans off while sitting": {
+    "last_step": {
+     "layer_C": 53.2,
+     "bare_guard_and_window_C": 53.2,
+     "frame_C": 68.1,
+     "hotter_winding_C": 78.2
+    },
+    "layer_warmest_sitting_C": 56.1,
+    "layer_after": {
+     "1 min": 56.1,
+     "5 min": 54.7,
+     "10 min": 52.6,
+     "20 min": 49.2,
+     "30 min": 46.6
+    },
+    "minutes_until_layer_under": {
+     "48": 24.5,
+     "44": 43.5,
+     "43": 49.5
+    },
+    "minutes_until_outer_guard_under_43": 49.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 43.1,
+      "30 min": 42.6,
+      "highest": 43.5
+     },
+     "two_layers_of_cloth": {
+      "10 min": 41.0,
+      "30 min": 41.2,
+      "highest": 41.6
+     }
+    }
+   },
+   "69 kg, shorts, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 44.8,
+     "bare_guard_and_window_C": 44.8,
+     "frame_C": 63.5,
+     "hotter_winding_C": 73.4
+    },
+    "layer_warmest_sitting_C": 46.6,
+    "layer_after": {
+     "1 min": 46.2,
+     "5 min": 44.1,
+     "10 min": 41.7,
+     "20 min": 38.3,
+     "30 min": 36.4
+    },
+    "minutes_until_layer_under": {
+     "48": 0.0,
+     "44": 5.5,
+     "43": 7.5
+    },
+    "minutes_until_outer_guard_under_43": 7.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 39.4,
+      "30 min": 37.8,
+      "highest": 39.4
+     },
+     "two_layers_of_cloth": {
+      "10 min": 38.1,
+      "30 min": 37.6,
+      "highest": 38.2
+     }
+    }
+   },
+   "69 kg, shorts, fans off while sitting": {
+    "last_step": {
+     "layer_C": 44.8,
+     "bare_guard_and_window_C": 44.8,
+     "frame_C": 63.5,
+     "hotter_winding_C": 73.4
+    },
+    "layer_warmest_sitting_C": 48.5,
+    "layer_after": {
+     "1 min": 48.5,
+     "5 min": 47.3,
+     "10 min": 45.6,
+     "20 min": 43.0,
+     "30 min": 41.0
+    },
+    "minutes_until_layer_under": {
+     "48": 3.0,
+     "44": 16.0,
+     "43": 20.0
+    },
+    "minutes_until_outer_guard_under_43": 20.0,
+    "skin_C": {
+     "bare": {
+      "10 min": 41.6,
+      "30 min": 41.1,
+      "highest": 42.0
+     },
+     "two_layers_of_cloth": {
+      "10 min": 40.0,
+      "30 min": 40.1,
+      "highest": 40.6
+     }
+    }
+   },
+   "80 kg, trousers, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 58.7,
+     "bare_guard_and_window_C": 58.7,
+     "frame_C": 77.1,
+     "hotter_winding_C": 93.4
+    },
+    "layer_warmest_sitting_C": 58.7,
+    "layer_after": {
+     "1 min": 58.4,
+     "5 min": 55.0,
+     "10 min": 51.0,
+     "20 min": 45.4,
+     "30 min": 42.4
+    },
+    "minutes_until_layer_under": {
+     "48": 15.0,
+     "44": 24.5,
+     "43": 28.0
+    },
+    "minutes_until_outer_guard_under_43": 28.0,
+    "skin_C": {
+     "bare": {
+      "10 min": 42.9,
+      "30 min": 40.7,
+      "highest": 44.2
+     },
+     "two_layers_of_cloth": {
+      "10 min": 40.2,
+      "30 min": 39.4,
+      "highest": 40.4
+     }
+    }
+   },
+   "80 kg, trousers, fans off while sitting": {
+    "last_step": {
+     "layer_C": 58.7,
+     "bare_guard_and_window_C": 58.7,
+     "frame_C": 77.1,
+     "hotter_winding_C": 93.4
+    },
+    "layer_warmest_sitting_C": 62.4,
+    "layer_after": {
+     "1 min": 62.4,
+     "5 min": 60.6,
+     "10 min": 57.9,
+     "20 min": 53.5,
+     "30 min": 50.2
+    },
+    "minutes_until_layer_under": {
+     "48": 38.5,
+     "44": 59.0,
+     "43": 65.5
+    },
+    "minutes_until_outer_guard_under_43": 65.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 45.3,
+      "30 min": 44.4,
+      "highest": 45.8
+     },
+     "two_layers_of_cloth": {
+      "10 min": 42.6,
+      "30 min": 42.5,
+      "highest": 43.2
+     }
+    }
+   },
+   "80 kg, shorts, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 48.5,
+     "bare_guard_and_window_C": 48.5,
+     "frame_C": 72.0,
+     "hotter_winding_C": 87.9
+    },
+    "layer_warmest_sitting_C": 50.6,
+    "layer_after": {
+     "1 min": 50.1,
+     "5 min": 47.4,
+     "10 min": 44.4,
+     "20 min": 40.1,
+     "30 min": 37.5
+    },
+    "minutes_until_layer_under": {
+     "48": 4.5,
+     "44": 11.0,
+     "43": 13.0
+    },
+    "minutes_until_outer_guard_under_43": 13.0,
+    "skin_C": {
+     "bare": {
+      "10 min": 40.7,
+      "30 min": 38.4,
+      "highest": 40.8
+     },
+     "two_layers_of_cloth": {
+      "10 min": 38.9,
+      "30 min": 38.0,
+      "highest": 39.0
+     }
+    }
+   },
+   "80 kg, shorts, fans off while sitting": {
+    "last_step": {
+     "layer_C": 48.5,
+     "bare_guard_and_window_C": 48.5,
+     "frame_C": 72.0,
+     "hotter_winding_C": 87.9
+    },
+    "layer_warmest_sitting_C": 53.1,
+    "layer_after": {
+     "1 min": 53.0,
+     "5 min": 51.5,
+     "10 min": 49.4,
+     "20 min": 45.9,
+     "30 min": 43.4
+    },
+    "minutes_until_layer_under": {
+     "48": 14.0,
+     "44": 27.5,
+     "43": 32.0
+    },
+    "minutes_until_outer_guard_under_43": 32.0,
+    "skin_C": {
+     "bare": {
+      "10 min": 43.6,
+      "30 min": 42.6,
+      "highest": 43.9
+     },
+     "two_layers_of_cloth": {
+      "10 min": 41.4,
+      "30 min": 41.3,
+      "highest": 42.0
+     }
+    }
+   },
+   "69 kg, trousers, fans at 1.0 l/s while sitting": {
+    "last_step": {
+     "layer_C": 53.2,
+     "bare_guard_and_window_C": 53.2,
+     "frame_C": 68.1,
+     "hotter_winding_C": 78.2
+    },
+    "layer_warmest_sitting_C": 54.0,
+    "layer_after": {
+     "1 min": 53.6,
+     "5 min": 50.9,
+     "10 min": 47.9,
+     "20 min": 43.8,
+     "30 min": 41.3
+    },
+    "minutes_until_layer_under": {
+     "48": 10.0,
+     "44": 19.5,
+     "43": 23.0
+    },
+    "minutes_until_outer_guard_under_43": 23.0,
+    "skin_C": {
+     "bare": {
+      "10 min": 41.7,
+      "30 min": 40.1,
+      "highest": 42.2
+     },
+     "two_layers_of_cloth": {
+      "10 min": 39.6,
+      "30 min": 39.0,
+      "highest": 39.7
+     }
+    }
+   },
+   "80 kg, trousers, fans at 1.0 l/s while sitting": {
+    "last_step": {
+     "layer_C": 58.7,
+     "bare_guard_and_window_C": 58.7,
+     "frame_C": 77.1,
+     "hotter_winding_C": 93.4
+    },
+    "layer_warmest_sitting_C": 59.5,
+    "layer_after": {
+     "1 min": 59.0,
+     "5 min": 55.4,
+     "10 min": 51.6,
+     "20 min": 46.2,
+     "30 min": 42.9
+    },
+    "minutes_until_layer_under": {
+     "48": 16.5,
+     "44": 26.5,
+     "43": 30.0
+    },
+    "minutes_until_outer_guard_under_43": 30.0,
+    "skin_C": {
+     "bare": {
+      "10 min": 43.3,
+      "30 min": 40.9,
+      "highest": 44.6
+     },
+     "two_layers_of_cloth": {
+      "10 min": 40.5,
+      "30 min": 39.6,
+      "highest": 40.7
+     }
+    }
+   },
+   "heaviest, 1.2 Nm/kg, leg of today": [
+    82.0,
+    "guard"
+   ],
+   "heaviest, 1.2 Nm/kg, bright calf wall, washers, titanium pins": [
+    85.8,
+    "board"
+   ],
+   "heaviest, 1.51 Nm/kg, leg of today": [
+    68.6,
+    "guard"
+   ],
+   "heaviest, 1.51 Nm/kg, bright calf wall, washers, titanium pins": [
+    70.4,
+    "winding"
+   ],
+   "kg up to which the face is under 48 and 44 C at the last step, trousers": [
+    50.2,
+    0.0
+   ],
+   "kg up to which the face is under 48 and 44 C at the last step, shorts": [
+    78.7,
+    65.7
+   ]
+  },
+  "1.5 mm, 0.05 W/mK": {
+   "69 kg, trousers, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 50.9,
+     "bare_guard_and_window_C": 53.2,
+     "frame_C": 68.2,
+     "hotter_winding_C": 78.3
+    },
+    "layer_warmest_sitting_C": 50.9,
+    "layer_after": {
+     "1 min": 50.6,
+     "5 min": 48.3,
+     "10 min": 45.6,
+     "20 min": 41.8,
+     "30 min": 39.8
+    },
+    "minutes_until_layer_under": {
+     "48": 6.0,
+     "44": 14.0,
+     "43": 16.5
+    },
+    "minutes_until_outer_guard_under_43": 21.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 39.8,
+      "30 min": 39.1,
+      "highest": 40.9
+     },
+     "two_layers_of_cloth": {
+      "10 min": 38.6,
+      "30 min": 38.5,
+      "highest": 38.9
+     }
+    }
+   },
+   "69 kg, trousers, fans off while sitting": {
+    "last_step": {
+     "layer_C": 50.9,
+     "bare_guard_and_window_C": 53.2,
+     "frame_C": 68.2,
+     "hotter_winding_C": 78.3
+    },
+    "layer_warmest_sitting_C": 53.3,
+    "layer_after": {
+     "1 min": 53.3,
+     "5 min": 52.1,
+     "10 min": 50.3,
+     "20 min": 47.3,
+     "30 min": 45.0
+    },
+    "minutes_until_layer_under": {
+     "48": 18.0,
+     "44": 35.5,
+     "43": 41.5
+    },
+    "minutes_until_outer_guard_under_43": 50.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 41.5,
+      "30 min": 41.4,
+      "highest": 42.0
+     },
+     "two_layers_of_cloth": {
+      "10 min": 40.1,
+      "30 min": 40.5,
+      "highest": 40.8
+     }
+    }
+   },
+   "69 kg, shorts, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 41.9,
+     "bare_guard_and_window_C": 44.9,
+     "frame_C": 63.6,
+     "hotter_winding_C": 73.5
+    },
+    "layer_warmest_sitting_C": 44.2,
+    "layer_after": {
+     "1 min": 44.1,
+     "5 min": 42.3,
+     "10 min": 40.3,
+     "20 min": 37.4,
+     "30 min": 35.5
+    },
+    "minutes_until_layer_under": {
+     "48": 0.0,
+     "44": 1.5,
+     "43": 4.0
+    },
+    "minutes_until_outer_guard_under_43": 7.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 38.3,
+      "30 min": 37.6,
+      "highest": 38.4
+     },
+     "two_layers_of_cloth": {
+      "10 min": 37.6,
+      "30 min": 37.5,
+      "highest": 37.9
+     }
+    }
+   },
+   "69 kg, shorts, fans off while sitting": {
+    "last_step": {
+     "layer_C": 41.9,
+     "bare_guard_and_window_C": 44.9,
+     "frame_C": 63.6,
+     "hotter_winding_C": 73.5
+    },
+    "layer_warmest_sitting_C": 46.0,
+    "layer_after": {
+     "1 min": 46.0,
+     "5 min": 45.0,
+     "10 min": 43.6,
+     "20 min": 41.4,
+     "30 min": 39.7
+    },
+    "minutes_until_layer_under": {
+     "48": 0.0,
+     "44": 9.0,
+     "43": 12.5
+    },
+    "minutes_until_outer_guard_under_43": 20.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 40.3,
+      "30 min": 40.3,
+      "highest": 40.8
+     },
+     "two_layers_of_cloth": {
+      "10 min": 39.3,
+      "30 min": 39.6,
+      "highest": 39.9
+     }
+    }
+   },
+   "80 kg, trousers, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 55.7,
+     "bare_guard_and_window_C": 58.7,
+     "frame_C": 77.2,
+     "hotter_winding_C": 93.5
+    },
+    "layer_warmest_sitting_C": 55.7,
+    "layer_after": {
+     "1 min": 55.4,
+     "5 min": 52.4,
+     "10 min": 48.9,
+     "20 min": 43.9,
+     "30 min": 41.0
+    },
+    "minutes_until_layer_under": {
+     "48": 11.5,
+     "44": 20.0,
+     "43": 22.5
+    },
+    "minutes_until_outer_guard_under_43": 28.0,
+    "skin_C": {
+     "bare": {
+      "10 min": 40.8,
+      "30 min": 39.6,
+      "highest": 43.0
+     },
+     "two_layers_of_cloth": {
+      "10 min": 39.4,
+      "30 min": 38.9,
+      "highest": 39.5
+     }
+    }
+   },
+   "80 kg, trousers, fans off while sitting": {
+    "last_step": {
+     "layer_C": 55.7,
+     "bare_guard_and_window_C": 58.7,
+     "frame_C": 77.2,
+     "hotter_winding_C": 93.5
+    },
+    "layer_warmest_sitting_C": 58.9,
+    "layer_after": {
+     "1 min": 58.9,
+     "5 min": 57.4,
+     "10 min": 55.0,
+     "20 min": 51.2,
+     "30 min": 48.2
+    },
+    "minutes_until_layer_under": {
+     "48": 31.0,
+     "44": 50.5,
+     "43": 57.0
+    },
+    "minutes_until_outer_guard_under_43": 66.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 43.2,
+      "30 min": 42.9,
+      "highest": 44.3
+     },
+     "two_layers_of_cloth": {
+      "10 min": 41.4,
+      "30 min": 41.6,
+      "highest": 42.1
+     }
+    }
+   },
+   "80 kg, shorts, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 44.9,
+     "bare_guard_and_window_C": 48.5,
+     "frame_C": 72.1,
+     "hotter_winding_C": 88.0
+    },
+    "layer_warmest_sitting_C": 47.7,
+    "layer_after": {
+     "1 min": 47.4,
+     "5 min": 45.2,
+     "10 min": 42.6,
+     "20 min": 38.9,
+     "30 min": 36.5
+    },
+    "minutes_until_layer_under": {
+     "48": 0.0,
+     "44": 7.5,
+     "43": 9.5
+    },
+    "minutes_until_outer_guard_under_43": 13.0,
+    "skin_C": {
+     "bare": {
+      "10 min": 39.2,
+      "30 min": 38.1,
+      "highest": 39.5
+     },
+     "two_layers_of_cloth": {
+      "10 min": 38.3,
+      "30 min": 37.8,
+      "highest": 38.4
+     }
+    }
+   },
+   "80 kg, shorts, fans off while sitting": {
+    "last_step": {
+     "layer_C": 44.9,
+     "bare_guard_and_window_C": 48.5,
+     "frame_C": 72.1,
+     "hotter_winding_C": 88.0
+    },
+    "layer_warmest_sitting_C": 49.9,
+    "layer_after": {
+     "1 min": 49.9,
+     "5 min": 48.6,
+     "10 min": 46.8,
+     "20 min": 43.9,
+     "30 min": 41.7
+    },
+    "minutes_until_layer_under": {
+     "48": 7.0,
+     "44": 20.0,
+     "43": 24.0
+    },
+    "minutes_until_outer_guard_under_43": 32.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 41.8,
+      "30 min": 41.5,
+      "highest": 42.3
+     },
+     "two_layers_of_cloth": {
+      "10 min": 40.4,
+      "30 min": 40.6,
+      "highest": 41.0
+     }
+    }
+   },
+   "heaviest, 1.2 Nm/kg, leg of today": [
+    82.0,
+    "guard"
+   ],
+   "heaviest, 1.2 Nm/kg, bright calf wall, washers, titanium pins": [
+    85.7,
+    "board"
+   ],
+   "heaviest, 1.51 Nm/kg, leg of today": [
+    68.5,
+    "guard"
+   ],
+   "heaviest, 1.51 Nm/kg, bright calf wall, washers, titanium pins": [
+    70.4,
+    "winding"
+   ],
+   "kg up to which the face is under 48 and 44 C at the last step, trousers": [
+    59.8,
+    0.0
+   ],
+   "kg up to which the face is under 48 and 44 C at the last step, shorts": [
+    99.0,
+    77.2
+   ]
+  },
+  "1.5 mm, 0.08 W/mK": {
+   "69 kg, trousers, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 51.7,
+     "bare_guard_and_window_C": 53.2,
+     "frame_C": 68.1,
+     "hotter_winding_C": 78.3
+    },
+    "layer_warmest_sitting_C": 51.7,
+    "layer_after": {
+     "1 min": 51.4,
+     "5 min": 49.0,
+     "10 min": 46.2,
+     "20 min": 42.4,
+     "30 min": 40.2
+    },
+    "minutes_until_layer_under": {
+     "48": 7.0,
+     "44": 15.0,
+     "43": 18.0
+    },
+    "minutes_until_outer_guard_under_43": 21.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 40.2,
+      "30 min": 39.4,
+      "highest": 41.2
+     },
+     "two_layers_of_cloth": {
+      "10 min": 38.9,
+      "30 min": 38.7,
+      "highest": 39.1
+     }
+    }
+   },
+   "69 kg, trousers, fans off while sitting": {
+    "last_step": {
+     "layer_C": 51.7,
+     "bare_guard_and_window_C": 53.2,
+     "frame_C": 68.1,
+     "hotter_winding_C": 78.3
+    },
+    "layer_warmest_sitting_C": 54.3,
+    "layer_after": {
+     "1 min": 54.3,
+     "5 min": 53.0,
+     "10 min": 51.1,
+     "20 min": 48.0,
+     "30 min": 45.6
+    },
+    "minutes_until_layer_under": {
+     "48": 20.5,
+     "44": 38.5,
+     "43": 44.5
+    },
+    "minutes_until_outer_guard_under_43": 50.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 42.0,
+      "30 min": 41.8,
+      "highest": 42.4
+     },
+     "two_layers_of_cloth": {
+      "10 min": 40.4,
+      "30 min": 40.7,
+      "highest": 41.1
+     }
+    }
+   },
+   "69 kg, shorts, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 42.8,
+     "bare_guard_and_window_C": 44.9,
+     "frame_C": 63.6,
+     "hotter_winding_C": 73.5
+    },
+    "layer_warmest_sitting_C": 44.9,
+    "layer_after": {
+     "1 min": 44.8,
+     "5 min": 42.9,
+     "10 min": 40.8,
+     "20 min": 37.7,
+     "30 min": 35.8
+    },
+    "minutes_until_layer_under": {
+     "48": 0.0,
+     "44": 3.0,
+     "43": 5.0
+    },
+    "minutes_until_outer_guard_under_43": 7.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 38.7,
+      "30 min": 37.7,
+      "highest": 38.7
+     },
+     "two_layers_of_cloth": {
+      "10 min": 37.8,
+      "30 min": 37.5,
+      "highest": 38.0
+     }
+    }
+   },
+   "69 kg, shorts, fans off while sitting": {
+    "last_step": {
+     "layer_C": 42.8,
+     "bare_guard_and_window_C": 44.9,
+     "frame_C": 63.6,
+     "hotter_winding_C": 73.5
+    },
+    "layer_warmest_sitting_C": 46.8,
+    "layer_after": {
+     "1 min": 46.8,
+     "5 min": 45.8,
+     "10 min": 44.3,
+     "20 min": 41.9,
+     "30 min": 40.1
+    },
+    "minutes_until_layer_under": {
+     "48": 0.0,
+     "44": 11.5,
+     "43": 15.5
+    },
+    "minutes_until_outer_guard_under_43": 20.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 40.7,
+      "30 min": 40.6,
+      "highest": 41.2
+     },
+     "two_layers_of_cloth": {
+      "10 min": 39.5,
+      "30 min": 39.8,
+      "highest": 40.1
+     }
+    }
+   },
+   "80 kg, trousers, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 56.8,
+     "bare_guard_and_window_C": 58.7,
+     "frame_C": 77.1,
+     "hotter_winding_C": 93.5
+    },
+    "layer_warmest_sitting_C": 56.8,
+    "layer_after": {
+     "1 min": 56.5,
+     "5 min": 53.3,
+     "10 min": 49.6,
+     "20 min": 44.4,
+     "30 min": 41.5
+    },
+    "minutes_until_layer_under": {
+     "48": 13.0,
+     "44": 21.0,
+     "43": 24.5
+    },
+    "minutes_until_outer_guard_under_43": 28.0,
+    "skin_C": {
+     "bare": {
+      "10 min": 41.4,
+      "30 min": 40.0,
+      "highest": 43.4
+     },
+     "two_layers_of_cloth": {
+      "10 min": 39.6,
+      "30 min": 39.1,
+      "highest": 39.8
+     }
+    }
+   },
+   "80 kg, trousers, fans off while sitting": {
+    "last_step": {
+     "layer_C": 56.8,
+     "bare_guard_and_window_C": 58.7,
+     "frame_C": 77.1,
+     "hotter_winding_C": 93.5
+    },
+    "layer_warmest_sitting_C": 60.1,
+    "layer_after": {
+     "1 min": 60.1,
+     "5 min": 58.5,
+     "10 min": 56.0,
+     "20 min": 52.0,
+     "30 min": 48.9
+    },
+    "minutes_until_layer_under": {
+     "48": 34.0,
+     "44": 53.5,
+     "43": 60.0
+    },
+    "minutes_until_outer_guard_under_43": 66.0,
+    "skin_C": {
+     "bare": {
+      "10 min": 43.9,
+      "30 min": 43.3,
+      "highest": 44.8
+     },
+     "two_layers_of_cloth": {
+      "10 min": 41.8,
+      "30 min": 41.9,
+      "highest": 42.5
+     }
+    }
+   },
+   "80 kg, shorts, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 45.9,
+     "bare_guard_and_window_C": 48.5,
+     "frame_C": 72.1,
+     "hotter_winding_C": 88.0
+    },
+    "layer_warmest_sitting_C": 48.6,
+    "layer_after": {
+     "1 min": 48.3,
+     "5 min": 46.0,
+     "10 min": 43.2,
+     "20 min": 39.3,
+     "30 min": 36.8
+    },
+    "minutes_until_layer_under": {
+     "48": 2.0,
+     "44": 8.5,
+     "43": 10.5
+    },
+    "minutes_until_outer_guard_under_43": 13.0,
+    "skin_C": {
+     "bare": {
+      "10 min": 39.6,
+      "30 min": 38.2,
+      "highest": 39.9
+     },
+     "two_layers_of_cloth": {
+      "10 min": 38.5,
+      "30 min": 37.9,
+      "highest": 38.6
+     }
+    }
+   },
+   "80 kg, shorts, fans off while sitting": {
+    "last_step": {
+     "layer_C": 45.9,
+     "bare_guard_and_window_C": 48.5,
+     "frame_C": 72.1,
+     "hotter_winding_C": 88.0
+    },
+    "layer_warmest_sitting_C": 51.0,
+    "layer_after": {
+     "1 min": 51.0,
+     "5 min": 49.6,
+     "10 min": 47.7,
+     "20 min": 44.6,
+     "30 min": 42.3
+    },
+    "minutes_until_layer_under": {
+     "48": 9.5,
+     "44": 22.5,
+     "43": 27.0
+    },
+    "minutes_until_outer_guard_under_43": 32.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 42.4,
+      "30 min": 41.9,
+      "highest": 42.8
+     },
+     "two_layers_of_cloth": {
+      "10 min": 40.7,
+      "30 min": 40.8,
+      "highest": 41.3
+     }
+    }
+   },
+   "heaviest, 1.2 Nm/kg, leg of today": [
+    82.0,
+    "guard"
+   ],
+   "heaviest, 1.2 Nm/kg, bright calf wall, washers, titanium pins": [
+    85.7,
+    "board"
+   ],
+   "heaviest, 1.51 Nm/kg, leg of today": [
+    68.5,
+    "guard"
+   ],
+   "heaviest, 1.51 Nm/kg, bright calf wall, washers, titanium pins": [
+    70.4,
+    "winding"
+   ],
+   "kg up to which the face is under 48 and 44 C at the last step, trousers": [
+    57.0,
+    0.0
+   ],
+   "kg up to which the face is under 48 and 44 C at the last step, shorts": [
+    99.0,
+    73.6
+   ]
+  },
+  "2 mm, 0.05 W/mK": {
+   "69 kg, trousers, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 50.2,
+     "bare_guard_and_window_C": 53.2,
+     "frame_C": 68.2,
+     "hotter_winding_C": 78.3
+    },
+    "layer_warmest_sitting_C": 50.2,
+    "layer_after": {
+     "1 min": 50.0,
+     "5 min": 47.8,
+     "10 min": 45.1,
+     "20 min": 41.4,
+     "30 min": 39.5
+    },
+    "minutes_until_layer_under": {
+     "48": 5.0,
+     "44": 12.5,
+     "43": 15.5
+    },
+    "minutes_until_outer_guard_under_43": 21.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 39.4,
+      "30 min": 38.9,
+      "highest": 40.6
+     },
+     "two_layers_of_cloth": {
+      "10 min": 38.5,
+      "30 min": 38.4,
+      "highest": 38.7
+     }
+    }
+   },
+   "69 kg, trousers, fans off while sitting": {
+    "last_step": {
+     "layer_C": 50.2,
+     "bare_guard_and_window_C": 53.2,
+     "frame_C": 68.2,
+     "hotter_winding_C": 78.3
+    },
+    "layer_warmest_sitting_C": 52.6,
+    "layer_after": {
+     "1 min": 52.6,
+     "5 min": 51.4,
+     "10 min": 49.7,
+     "20 min": 46.8,
+     "30 min": 44.6
+    },
+    "minutes_until_layer_under": {
+     "48": 15.5,
+     "44": 33.0,
+     "43": 39.0
+    },
+    "minutes_until_outer_guard_under_43": 51.0,
+    "skin_C": {
+     "bare": {
+      "10 min": 41.1,
+      "30 min": 41.1,
+      "highest": 41.6
+     },
+     "two_layers_of_cloth": {
+      "10 min": 39.9,
+      "30 min": 40.3,
+      "highest": 40.6
+     }
+    }
+   },
+   "69 kg, shorts, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 41.2,
+     "bare_guard_and_window_C": 44.9,
+     "frame_C": 63.7,
+     "hotter_winding_C": 73.6
+    },
+    "layer_warmest_sitting_C": 43.7,
+    "layer_after": {
+     "1 min": 43.5,
+     "5 min": 41.9,
+     "10 min": 39.9,
+     "20 min": 37.1,
+     "30 min": 35.3
+    },
+    "minutes_until_layer_under": {
+     "48": 0.0,
+     "44": 0.0,
+     "43": 2.5
+    },
+    "minutes_until_outer_guard_under_43": 7.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 38.1,
+      "30 min": 37.6,
+      "highest": 38.2
+     },
+     "two_layers_of_cloth": {
+      "10 min": 37.5,
+      "30 min": 37.5,
+      "highest": 37.8
+     }
+    }
+   },
+   "69 kg, shorts, fans off while sitting": {
+    "last_step": {
+     "layer_C": 41.2,
+     "bare_guard_and_window_C": 44.9,
+     "frame_C": 63.7,
+     "hotter_winding_C": 73.6
+    },
+    "layer_warmest_sitting_C": 45.3,
+    "layer_after": {
+     "1 min": 45.3,
+     "5 min": 44.4,
+     "10 min": 43.1,
+     "20 min": 40.9,
+     "30 min": 39.3
+    },
+    "minutes_until_layer_under": {
+     "48": 0.0,
+     "44": 6.5,
+     "43": 10.5
+    },
+    "minutes_until_outer_guard_under_43": 21.0,
+    "skin_C": {
+     "bare": {
+      "10 min": 40.0,
+      "30 min": 40.1,
+      "highest": 40.5
+     },
+     "two_layers_of_cloth": {
+      "10 min": 39.1,
+      "30 min": 39.5,
+      "highest": 39.8
+     }
+    }
+   },
+   "80 kg, trousers, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 54.9,
+     "bare_guard_and_window_C": 58.8,
+     "frame_C": 77.2,
+     "hotter_winding_C": 93.5
+    },
+    "layer_warmest_sitting_C": 54.9,
+    "layer_after": {
+     "1 min": 54.6,
+     "5 min": 51.7,
+     "10 min": 48.3,
+     "20 min": 43.4,
+     "30 min": 40.6
+    },
+    "minutes_until_layer_under": {
+     "48": 10.5,
+     "44": 19.0,
+     "43": 21.5
+    },
+    "minutes_until_outer_guard_under_43": 28.0,
+    "skin_C": {
+     "bare": {
+      "10 min": 40.3,
+      "30 min": 39.4,
+      "highest": 42.6
+     },
+     "two_layers_of_cloth": {
+      "10 min": 39.1,
+      "30 min": 38.8,
+      "highest": 39.3
+     }
+    }
+   },
+   "80 kg, trousers, fans off while sitting": {
+    "last_step": {
+     "layer_C": 54.9,
+     "bare_guard_and_window_C": 58.8,
+     "frame_C": 77.2,
+     "hotter_winding_C": 93.5
+    },
+    "layer_warmest_sitting_C": 57.9,
+    "layer_after": {
+     "1 min": 57.9,
+     "5 min": 56.4,
+     "10 min": 54.2,
+     "20 min": 50.5,
+     "30 min": 47.7
+    },
+    "minutes_until_layer_under": {
+     "48": 29.0,
+     "44": 48.0,
+     "43": 54.5
+    },
+    "minutes_until_outer_guard_under_43": 67.0,
+    "skin_C": {
+     "bare": {
+      "10 min": 42.7,
+      "30 min": 42.5,
+      "highest": 43.9
+     },
+     "two_layers_of_cloth": {
+      "10 min": 41.1,
+      "30 min": 41.4,
+      "highest": 41.8
+     }
+    }
+   },
+   "80 kg, shorts, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 44.1,
+     "bare_guard_and_window_C": 48.6,
+     "frame_C": 72.1,
+     "hotter_winding_C": 88.1
+    },
+    "layer_warmest_sitting_C": 46.9,
+    "layer_after": {
+     "1 min": 46.7,
+     "5 min": 44.6,
+     "10 min": 42.1,
+     "20 min": 38.6,
+     "30 min": 36.3
+    },
+    "minutes_until_layer_under": {
+     "48": 0.0,
+     "44": 6.5,
+     "43": 8.5
+    },
+    "minutes_until_outer_guard_under_43": 13.0,
+    "skin_C": {
+     "bare": {
+      "10 min": 38.9,
+      "30 min": 38.0,
+      "highest": 39.2
+     },
+     "two_layers_of_cloth": {
+      "10 min": 38.1,
+      "30 min": 37.8,
+      "highest": 38.3
+     }
+    }
+   },
+   "80 kg, shorts, fans off while sitting": {
+    "last_step": {
+     "layer_C": 44.1,
+     "bare_guard_and_window_C": 48.6,
+     "frame_C": 72.1,
+     "hotter_winding_C": 88.1
+    },
+    "layer_warmest_sitting_C": 49.0,
+    "layer_after": {
+     "1 min": 49.0,
+     "5 min": 47.8,
+     "10 min": 46.1,
+     "20 min": 43.4,
+     "30 min": 41.3
+    },
+    "minutes_until_layer_under": {
+     "48": 5.0,
+     "44": 17.5,
+     "43": 22.0
+    },
+    "minutes_until_outer_guard_under_43": 33.0,
+    "skin_C": {
+     "bare": {
+      "10 min": 41.4,
+      "30 min": 41.2,
+      "highest": 41.9
+     },
+     "two_layers_of_cloth": {
+      "10 min": 40.1,
+      "30 min": 40.4,
+      "highest": 40.8
+     }
+    }
+   },
+   "heaviest, 1.2 Nm/kg, leg of today": [
+    82.0,
+    "guard"
+   ],
+   "heaviest, 1.2 Nm/kg, bright calf wall, washers, titanium pins": [
+    85.7,
+    "board"
+   ],
+   "heaviest, 1.51 Nm/kg, leg of today": [
+    68.5,
+    "guard"
+   ],
+   "heaviest, 1.51 Nm/kg, bright calf wall, washers, titanium pins": [
+    70.4,
+    "winding"
+   ],
+   "kg up to which the face is under 48 and 44 C at the last step, trousers": [
+    61.8,
+    0.0
+   ],
+   "kg up to which the face is under 48 and 44 C at the last step, shorts": [
+    99.0,
+    79.5
+   ]
+  },
+  "2 mm, 0.08 W/mK": {
+   "69 kg, trousers, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 51.2,
+     "bare_guard_and_window_C": 53.2,
+     "frame_C": 68.1,
+     "hotter_winding_C": 78.3
+    },
+    "layer_warmest_sitting_C": 51.2,
+    "layer_after": {
+     "1 min": 51.0,
+     "5 min": 48.6,
+     "10 min": 45.8,
+     "20 min": 42.1,
+     "30 min": 40.0
+    },
+    "minutes_until_layer_under": {
+     "48": 6.5,
+     "44": 14.5,
+     "43": 17.0
+    },
+    "minutes_until_outer_guard_under_43": 21.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 40.0,
+      "30 min": 39.2,
+      "highest": 41.0
+     },
+     "two_layers_of_cloth": {
+      "10 min": 38.7,
+      "30 min": 38.6,
+      "highest": 39.0
+     }
+    }
+   },
+   "69 kg, trousers, fans off while sitting": {
+    "last_step": {
+     "layer_C": 51.2,
+     "bare_guard_and_window_C": 53.2,
+     "frame_C": 68.1,
+     "hotter_winding_C": 78.3
+    },
+    "layer_warmest_sitting_C": 53.8,
+    "layer_after": {
+     "1 min": 53.8,
+     "5 min": 52.5,
+     "10 min": 50.7,
+     "20 min": 47.6,
+     "30 min": 45.3
+    },
+    "minutes_until_layer_under": {
+     "48": 19.0,
+     "44": 37.0,
+     "43": 43.0
+    },
+    "minutes_until_outer_guard_under_43": 50.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 41.7,
+      "30 min": 41.6,
+      "highest": 42.2
+     },
+     "two_layers_of_cloth": {
+      "10 min": 40.3,
+      "30 min": 40.6,
+      "highest": 40.9
+     }
+    }
+   },
+   "69 kg, shorts, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 42.3,
+     "bare_guard_and_window_C": 44.9,
+     "frame_C": 63.6,
+     "hotter_winding_C": 73.5
+    },
+    "layer_warmest_sitting_C": 44.5,
+    "layer_after": {
+     "1 min": 44.4,
+     "5 min": 42.6,
+     "10 min": 40.5,
+     "20 min": 37.5,
+     "30 min": 35.7
+    },
+    "minutes_until_layer_under": {
+     "48": 0.0,
+     "44": 2.0,
+     "43": 4.5
+    },
+    "minutes_until_outer_guard_under_43": 7.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 38.5,
+      "30 min": 37.7,
+      "highest": 38.5
+     },
+     "two_layers_of_cloth": {
+      "10 min": 37.7,
+      "30 min": 37.5,
+      "highest": 37.9
+     }
+    }
+   },
+   "69 kg, shorts, fans off while sitting": {
+    "last_step": {
+     "layer_C": 42.3,
+     "bare_guard_and_window_C": 44.9,
+     "frame_C": 63.6,
+     "hotter_winding_C": 73.5
+    },
+    "layer_warmest_sitting_C": 46.4,
+    "layer_after": {
+     "1 min": 46.3,
+     "5 min": 45.4,
+     "10 min": 43.9,
+     "20 min": 41.6,
+     "30 min": 39.9
+    },
+    "minutes_until_layer_under": {
+     "48": 0.0,
+     "44": 10.0,
+     "43": 14.0
+    },
+    "minutes_until_outer_guard_under_43": 20.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 40.5,
+      "30 min": 40.4,
+      "highest": 41.0
+     },
+     "two_layers_of_cloth": {
+      "10 min": 39.4,
+      "30 min": 39.7,
+      "highest": 40.0
+     }
+    }
+   },
+   "80 kg, trousers, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 56.2,
+     "bare_guard_and_window_C": 58.7,
+     "frame_C": 77.1,
+     "hotter_winding_C": 93.5
+    },
+    "layer_warmest_sitting_C": 56.2,
+    "layer_after": {
+     "1 min": 55.9,
+     "5 min": 52.8,
+     "10 min": 49.2,
+     "20 min": 44.1,
+     "30 min": 41.2
+    },
+    "minutes_until_layer_under": {
+     "48": 12.0,
+     "44": 20.5,
+     "43": 23.0
+    },
+    "minutes_until_outer_guard_under_43": 28.0,
+    "skin_C": {
+     "bare": {
+      "10 min": 41.0,
+      "30 min": 39.8,
+      "highest": 43.2
+     },
+     "two_layers_of_cloth": {
+      "10 min": 39.5,
+      "30 min": 39.0,
+      "highest": 39.7
+     }
+    }
+   },
+   "80 kg, trousers, fans off while sitting": {
+    "last_step": {
+     "layer_C": 56.2,
+     "bare_guard_and_window_C": 58.7,
+     "frame_C": 77.1,
+     "hotter_winding_C": 93.5
+    },
+    "layer_warmest_sitting_C": 59.4,
+    "layer_after": {
+     "1 min": 59.4,
+     "5 min": 57.8,
+     "10 min": 55.4,
+     "20 min": 51.5,
+     "30 min": 48.5
+    },
+    "minutes_until_layer_under": {
+     "48": 32.5,
+     "44": 52.0,
+     "43": 58.5
+    },
+    "minutes_until_outer_guard_under_43": 66.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 43.5,
+      "30 min": 43.1,
+      "highest": 44.5
+     },
+     "two_layers_of_cloth": {
+      "10 min": 41.6,
+      "30 min": 41.8,
+      "highest": 42.3
+     }
+    }
+   },
+   "80 kg, shorts, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 45.3,
+     "bare_guard_and_window_C": 48.5,
+     "frame_C": 72.1,
+     "hotter_winding_C": 88.0
+    },
+    "layer_warmest_sitting_C": 48.0,
+    "layer_after": {
+     "1 min": 47.8,
+     "5 min": 45.6,
+     "10 min": 42.9,
+     "20 min": 39.1,
+     "30 min": 36.7
+    },
+    "minutes_until_layer_under": {
+     "48": 0.5,
+     "44": 8.0,
+     "43": 10.0
+    },
+    "minutes_until_outer_guard_under_43": 13.0,
+    "skin_C": {
+     "bare": {
+      "10 min": 39.4,
+      "30 min": 38.1,
+      "highest": 39.6
+     },
+     "two_layers_of_cloth": {
+      "10 min": 38.4,
+      "30 min": 37.9,
+      "highest": 38.5
+     }
+    }
+   },
+   "80 kg, shorts, fans off while sitting": {
+    "last_step": {
+     "layer_C": 45.3,
+     "bare_guard_and_window_C": 48.5,
+     "frame_C": 72.1,
+     "hotter_winding_C": 88.0
+    },
+    "layer_warmest_sitting_C": 50.4,
+    "layer_after": {
+     "1 min": 50.3,
+     "5 min": 49.1,
+     "10 min": 47.2,
+     "20 min": 44.2,
+     "30 min": 42.0
+    },
+    "minutes_until_layer_under": {
+     "48": 8.0,
+     "44": 21.0,
+     "43": 25.5
+    },
+    "minutes_until_outer_guard_under_43": 32.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 42.1,
+      "30 min": 41.7,
+      "highest": 42.5
+     },
+     "two_layers_of_cloth": {
+      "10 min": 40.5,
+      "30 min": 40.7,
+      "highest": 41.2
+     }
+    }
+   },
+   "heaviest, 1.2 Nm/kg, leg of today": [
+    82.0,
+    "guard"
+   ],
+   "heaviest, 1.2 Nm/kg, bright calf wall, washers, titanium pins": [
+    85.7,
+    "board"
+   ],
+   "heaviest, 1.51 Nm/kg, leg of today": [
+    68.5,
+    "guard"
+   ],
+   "heaviest, 1.51 Nm/kg, bright calf wall, washers, titanium pins": [
+    70.4,
+    "winding"
+   ],
+   "kg up to which the face is under 48 and 44 C at the last step, trousers": [
+    58.6,
+    0.0
+   ],
+   "kg up to which the face is under 48 and 44 C at the last step, shorts": [
+    99.0,
+    75.8
+   ]
+  },
+  "4 mm, 0.05 W/mK": {
+   "69 kg, trousers, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 47.9,
+     "bare_guard_and_window_C": 53.3,
+     "frame_C": 68.2,
+     "hotter_winding_C": 78.3
+    },
+    "layer_warmest_sitting_C": 47.9,
+    "layer_after": {
+     "1 min": 47.7,
+     "5 min": 45.8,
+     "10 min": 43.4,
+     "20 min": 40.1,
+     "30 min": 38.3
+    },
+    "minutes_until_layer_under": {
+     "48": 0.0,
+     "44": 9.0,
+     "43": 11.5
+    },
+    "minutes_until_outer_guard_under_43": 21.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 38.5,
+      "30 min": 38.4,
+      "highest": 39.6
+     },
+     "two_layers_of_cloth": {
+      "10 min": 37.9,
+      "30 min": 38.1,
+      "highest": 38.3
+     }
+    }
+   },
+   "69 kg, trousers, fans off while sitting": {
+    "last_step": {
+     "layer_C": 47.9,
+     "bare_guard_and_window_C": 53.3,
+     "frame_C": 68.2,
+     "hotter_winding_C": 78.3
+    },
+    "layer_warmest_sitting_C": 49.9,
+    "layer_after": {
+     "1 min": 49.9,
+     "5 min": 48.9,
+     "10 min": 47.4,
+     "20 min": 44.9,
+     "30 min": 43.0
+    },
+    "minutes_until_layer_under": {
+     "48": 8.0,
+     "44": 24.5,
+     "43": 30.0
+    },
+    "minutes_until_outer_guard_under_43": 51.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 40.0,
+      "30 min": 40.3,
+      "highest": 40.5
+     },
+     "two_layers_of_cloth": {
+      "10 min": 39.2,
+      "30 min": 39.8,
+      "highest": 39.9
+     }
+    }
+   },
+   "69 kg, shorts, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 39.4,
+     "bare_guard_and_window_C": 44.9,
+     "frame_C": 63.8,
+     "hotter_winding_C": 73.7
+    },
+    "layer_warmest_sitting_C": 41.8,
+    "layer_after": {
+     "1 min": 41.7,
+     "5 min": 40.3,
+     "10 min": 38.6,
+     "20 min": 36.2,
+     "30 min": 34.6
+    },
+    "minutes_until_layer_under": {
+     "48": 0.0,
+     "44": 0.0,
+     "43": 0.0
+    },
+    "minutes_until_outer_guard_under_43": 7.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 37.5,
+      "30 min": 37.4,
+      "highest": 37.7
+     },
+     "two_layers_of_cloth": {
+      "10 min": 37.2,
+      "30 min": 37.3,
+      "highest": 37.5
+     }
+    }
+   },
+   "69 kg, shorts, fans off while sitting": {
+    "last_step": {
+     "layer_C": 39.4,
+     "bare_guard_and_window_C": 44.9,
+     "frame_C": 63.8,
+     "hotter_winding_C": 73.7
+    },
+    "layer_warmest_sitting_C": 43.1,
+    "layer_after": {
+     "1 min": 43.1,
+     "5 min": 42.4,
+     "10 min": 41.3,
+     "20 min": 39.5,
+     "30 min": 38.1
+    },
+    "minutes_until_layer_under": {
+     "48": 0.0,
+     "44": 0.0,
+     "43": 2.5
+    },
+    "minutes_until_outer_guard_under_43": 21.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 39.1,
+      "30 min": 39.5,
+      "highest": 39.7
+     },
+     "two_layers_of_cloth": {
+      "10 min": 38.5,
+      "30 min": 39.1,
+      "highest": 39.2
+     }
+    }
+   },
+   "80 kg, trousers, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 52.0,
+     "bare_guard_and_window_C": 58.8,
+     "frame_C": 77.2,
+     "hotter_winding_C": 93.6
+    },
+    "layer_warmest_sitting_C": 52.0,
+    "layer_after": {
+     "1 min": 51.8,
+     "5 min": 49.2,
+     "10 min": 46.2,
+     "20 min": 42.0,
+     "30 min": 39.3
+    },
+    "minutes_until_layer_under": {
+     "48": 7.0,
+     "44": 15.0,
+     "43": 17.5
+    },
+    "minutes_until_outer_guard_under_43": 28.0,
+    "skin_C": {
+     "bare": {
+      "10 min": 39.2,
+      "30 min": 38.8,
+      "highest": 41.3
+     },
+     "two_layers_of_cloth": {
+      "10 min": 38.5,
+      "30 min": 38.4,
+      "highest": 38.8
+     }
+    }
+   },
+   "80 kg, trousers, fans off while sitting": {
+    "last_step": {
+     "layer_C": 52.0,
+     "bare_guard_and_window_C": 58.8,
+     "frame_C": 77.2,
+     "hotter_winding_C": 93.6
+    },
+    "layer_warmest_sitting_C": 54.6,
+    "layer_after": {
+     "1 min": 54.6,
+     "5 min": 53.3,
+     "10 min": 51.4,
+     "20 min": 48.2,
+     "30 min": 45.7
+    },
+    "minutes_until_layer_under": {
+     "48": 21.0,
+     "44": 39.0,
+     "43": 45.0
+    },
+    "minutes_until_outer_guard_under_43": 68.0,
+    "skin_C": {
+     "bare": {
+      "10 min": 41.2,
+      "30 min": 41.3,
+      "highest": 42.4
+     },
+     "two_layers_of_cloth": {
+      "10 min": 40.2,
+      "30 min": 40.6,
+      "highest": 40.9
+     }
+    }
+   },
+   "80 kg, shorts, fans at full while sitting": {
+    "last_step": {
+     "layer_C": 41.8,
+     "bare_guard_and_window_C": 48.6,
+     "frame_C": 72.3,
+     "hotter_winding_C": 88.2
+    },
+    "layer_warmest_sitting_C": 44.6,
+    "layer_after": {
+     "1 min": 44.4,
+     "5 min": 42.6,
+     "10 min": 40.5,
+     "20 min": 37.4,
+     "30 min": 35.5
+    },
+    "minutes_until_layer_under": {
+     "48": 0.0,
+     "44": 2.5,
+     "43": 4.5
+    },
+    "minutes_until_outer_guard_under_43": 13.0,
+    "skin_C": {
+     "bare": {
+      "10 min": 38.1,
+      "30 min": 37.7,
+      "highest": 38.2
+     },
+     "two_layers_of_cloth": {
+      "10 min": 37.6,
+      "30 min": 37.6,
+      "highest": 37.9
+     }
+    }
+   },
+   "80 kg, shorts, fans off while sitting": {
+    "last_step": {
+     "layer_C": 41.8,
+     "bare_guard_and_window_C": 48.6,
+     "frame_C": 72.3,
+     "hotter_winding_C": 88.2
+    },
+    "layer_warmest_sitting_C": 46.3,
+    "layer_after": {
+     "1 min": 46.3,
+     "5 min": 45.3,
+     "10 min": 43.9,
+     "20 min": 41.5,
+     "30 min": 39.8
+    },
+    "minutes_until_layer_under": {
+     "48": 0.0,
+     "44": 9.5,
+     "43": 13.5
+    },
+    "minutes_until_outer_guard_under_43": 33.5,
+    "skin_C": {
+     "bare": {
+      "10 min": 40.2,
+      "30 min": 40.4,
+      "highest": 40.7
+     },
+     "two_layers_of_cloth": {
+      "10 min": 39.3,
+      "30 min": 39.8,
+      "highest": 40.1
+     }
+    }
+   },
+   "heaviest, 1.2 Nm/kg, leg of today": [
+    81.9,
+    "guard"
+   ],
+   "heaviest, 1.2 Nm/kg, bright calf wall, washers, titanium pins": [
+    85.7,
+    "board"
+   ],
+   "heaviest, 1.51 Nm/kg, leg of today": [
+    68.4,
+    "guard"
+   ],
+   "heaviest, 1.51 Nm/kg, bright calf wall, washers, titanium pins": [
+    70.4,
+    "winding"
+   ],
+   "kg up to which the face is under 48 and 44 C at the last step, trousers": [
+    69.3,
+    52.1
+   ],
+   "kg up to which the face is under 48 and 44 C at the last step, shorts": [
+    99.0,
+    99.0
+   ]
+  }
+ },
+ "the_48_C_at_69_kg_rests_on": "4 mm of 0.05 W/mK, assumed and not looked up for a product; not pressed flat; all of the fans' air passing behind the guards; the limit of 48 C (1 to 10 minutes) quoted second hand and for plastic; fans running while sitting"
+}

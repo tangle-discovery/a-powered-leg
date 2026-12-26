@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A powered leg, in pieces</title>
+<meta name="description" content="A powered above-knee leg, drawn and calculated, not built. Take it apart to the last ball and put it together again.">
+<style>/*CSS*/</style>
+<main>
+<canvas id="c" tabindex="0" aria-label="The leg. Arrow keys turn it, plus and minus bring it closer. Every piece also stands in the list."></canvas>
+<header><nav id="path" aria-label="Where you are"></nav><p id="state"><span>Nothing here has been built.</span> <button id="limits">Limits</button> <button id="whose">Credits</button></p></header>
+<div id="shade" aria-hidden="true"></div><i id="pull" hidden></i><i id="ring" hidden></i><div id="tags" aria-hidden="true"></div><div id="bar" hidden><i></i><span></span></div>
+<section id="card" aria-live="polite"><button id="more" aria-expanded="false" aria-controls="acts">More</button><h1 id="name"></h1><p id="text"></p><div id="sheet" hidden></div><div id="acts"></div></section>
+<section id="list" hidden aria-labelledby="listname"><div id="listhead"><h2 id="listname">All pieces</h2><button id="listoff">Close</button></div><div id="rows"></div></section>
+<p id="wait" role="status">Loading</p>
+</main>
+<noscript><p>This page draws the leg while you look at it and needs JavaScript for that.</p></noscript>
+<script>window.__files=/*FILES*/</script>
+<script src="app.js?v=APPV"></script>
+</html>

@@ -1,0 +1,154 @@
+{
+ "part": "kdrive/magnet",
+ "name": "Rotor magnet: neodymium, iron, boron",
+ "steps": [
+  {
+   "scale": "atom",
+   "what": "Two neodymium, fourteen iron, one boron: a flat sided crystal cell. The iron's moments stand together, neodymium holds them to one axis.",
+   "why": "One easy axis is why it stays a magnet.",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8183520/"
+  },
+  {
+   "scale": "melt",
+   "what": "Neodymium won from its salt, melted with iron and boron, cast in thin strips.",
+   "why": "Cooled fast, no lumps of soft iron are left.",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8183520/"
+  },
+  {
+   "scale": "powder",
+   "what": "Strips broken with hydrogen, then milled in a gas jet to a few thousandths of a millimetre.",
+   "why": "Each speck shall be one crystal; smaller grains hold their field better.",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8183520/"
+  },
+  {
+   "scale": "field",
+   "what": "Powder turned by a strong field and pressed while it points one way.",
+   "why": "All easy axes in line: the strongest direction.",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8183520/"
+  },
+  {
+   "scale": "grain",
+   "what": "Sintered at 950 to 1100 C; a neodymium rich melt runs between the grains.",
+   "why": "Makes it dense, but it resists reversal only up to .8 to .9 tesla yet.",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8183520/"
+  },
+  {
+   "scale": "grain boundary",
+   "what": "Annealed at 520 to 600 C: a thin skin that is not magnetic closes round every grain.",
+   "why": "A reversed grain no longer tips its neighbour: 25 to 30 % more resistance.",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8183520/"
+  },
+  {
+   "scale": "part",
+   "what": "Ground with water to a curved tile 5.2 wide, 14 long and 1.2 thick, its hollow side on a radius of 16.7; plated with nickel.",
+   "why": "It is brittle like china and rusts from its edges.",
+   "source": "common practice, not looked up"
+  },
+  {
+   "scale": "part",
+   "what": "Magnetised in a pulse, field measured, glued to the rotor, poles by turns.",
+   "why": "Glue .03 to .05 thick gives way when steel and magnet grow differently.",
+   "source": "https://patents.google.com/patent/US7116026B2/en"
+  }
+ ],
+ "table": [
+  {
+   "magnet_C": 20,
+   "annealed": 1.0,
+   "not_annealed": 1.0
+  },
+  {
+   "magnet_C": 60,
+   "annealed": 1.0,
+   "not_annealed": 1.0
+  },
+  {
+   "magnet_C": 80,
+   "annealed": 1.0,
+   "not_annealed": 1.0
+  },
+  {
+   "magnet_C": 100,
+   "annealed": 1.0,
+   "not_annealed": 0.96
+  },
+  {
+   "magnet_C": 120,
+   "annealed": 0.93,
+   "not_annealed": 0.59
+  },
+  {
+   "magnet_C": 140,
+   "annealed": 0.46,
+   "not_annealed": 0.22
+  }
+ ],
+ "spoil": {
+  "step": 5,
+  "title": "Annealing left out",
+  "how": "No skin round the grains. Hot and at full torque the coils' own field turns some of them round for good.",
+  "changes": [
+   {
+    "parameter": "knee.torque_factor",
+    "right": 0.93,
+    "wrong": 0.59,
+    "when": "after one peak torque with magnets at 120 C; at 100 C it is 1.00 against .96, below 80 C nothing"
+   }
+  ],
+  "felt": "Cold: nothing. After hot stairs the same step takes more current, the motor gets hotter, and it does not come back when it cools. At 120 C even the annealed plain magnet loses some: a real motor needs a better grade; which one the maker uses is not published in what was read.",
+  "computed_by": "making/materials.py, magnet()",
+  "assumed": "remanence 1.2 T, gap, fall of .6 % per degree, plain alloy without heavy rare earths"
+ },
+ "checked": {
+  "by": "analysis/leg2/field.py, our own finite elements on a flat slice of the drawn motor, three meshes within .2 %",
+  "rows": [
+   {
+    "what": "torque per ampere, small currents",
+    "ours": 0.04712,
+    "makers_sheet": 0.052,
+    "unit": "Nm/A",
+    "miss_pct": -9.4
+   },
+   {
+    "what": "torque at the rated 10.6 A",
+    "ours": 0.4975,
+    "makers_sheet": 0.54,
+    "unit": "Nm",
+    "miss_pct": -7.9
+   },
+   {
+    "what": "torque at 42 A, his peak",
+    "ours": 1.8646,
+    "makers_sheet": 1.75,
+    "unit": "Nm",
+    "miss_pct": 6.5
+   }
+  ],
+  "source": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf",
+  "assumed": "magnet strength 1.29 T, steel curve, stack 95 % iron. Not tuned to the sheet: our drawn motor is a little weaker than his"
+ },
+ "spoil_table": {
+  "by": "making/materials.py from analysis/leg2/field.json; at the same current of 10.6 A",
+  "note": "per cent: use them on the maker's sheet values, not on our drawn motor's",
+  "rows": [
+   {
+    "id": "magnet_weak_batch",
+    "what": "Magnets of 1.23 T instead of 1.29",
+    "torque_pct": -4.1,
+    "copper_heat_for_the_same_torque_pct": 8.7
+   },
+   {
+    "id": "magnets_at_100C",
+    "what": "Magnets at 100 C instead of 20, copper still at 20; comes back on cooling",
+    "torque_pct": -7.6,
+    "copper_heat_for_the_same_torque_pct": 17.1
+   },
+   {
+    "id": "magnets_and_copper_at_100C",
+    "what": "Magnets and copper at 100 C",
+    "torque_pct": -7.6,
+    "copper_heat_for_the_same_torque_pct": 53.9
+   }
+  ]
+ }
+}

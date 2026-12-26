@@ -1,0 +1,73 @@
+{
+ "solids_of": "6a0df59",
+ "name": "Air past the drive boards' cooling plate, and how warm the plate gets",
+ "unit": "litres a second; degrees",
+ "litres_per_s": {
+  "theirs": 0.95,
+  "low": 0.77,
+  "high": 1.22
+ },
+ "fans_push_Pa": 180,
+ "where_the_push_goes_Pa": {
+  "way in, under the shin's edge": 6,
+  "filter foam, 7 mm": 26,
+  "ribs of the plate": 11,
+  "over the wall and up past the knee's motor": 13,
+  "collar behind the fans, two sides": 21,
+  "gap between frame and guard, two sides": 11,
+  "back in to the ankle's motor": 5,
+  "round the motor and out at the heel": 5
+ },
+ "ribs": {
+  "area": 360.0,
+  "wet": 270.0,
+  "wet_all": 251.0,
+  "L": 104.5
+ },
+ "W_per_degree": 0.49,
+ "W_per_degree_if_air_stayed_cool": 0.65,
+ "plate": {
+  "walking, 80 kg": {
+   "boards_W": 3.2,
+   "plate_over_the_air_coming_in": {
+    "theirs": 6.5,
+    "low": 3.6,
+    "high": 12.7
+   }
+  },
+  "walking, 100 kg": {
+   "boards_W": 4.3,
+   "plate_over_the_air_coming_in": {
+    "theirs": 8.8,
+    "low": 4.9,
+    "high": 17.3
+   }
+  },
+  "stairs, 80 kg": {
+   "boards_W": 5.8,
+   "plate_over_the_air_coming_in": {
+    "theirs": 11.8,
+    "low": 6.5,
+    "high": 23.2
+   }
+  },
+  "stairs, 100 kg": {
+   "boards_W": 7.6,
+   "plate_over_the_air_coming_in": {
+    "theirs": 15.7,
+    "low": 8.6,
+    "high": 30.7
+   }
+  }
+ },
+ "fan": {
+  "P0": 192.0,
+  "Q0": 6.0,
+  "W": 2.04,
+  "n": 2,
+  "what": "40 x 40 x 15 at full 12 V: 192 Pa with no flow, 6.0 l/s with no resistance",
+  "source": "search extract of the maker's table for 9GA0412P7G001; neither the sheet nor its curve could be opened"
+ },
+ "would_worry_me_percent": 35,
+ "note": "over the air that comes in, not over the room: under a trouser leg that air is itself warmer than the room"
+}

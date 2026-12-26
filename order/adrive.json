@@ -1,0 +1,3420 @@
+{
+ "kinds": {
+  "housing": {
+   "does": "Holds the motor, hangs on the frame by two pins; its lip takes every push-off.",
+   "without": "No ankle drive: the foot hangs on its helper spring and stops alone.",
+   "made": [
+    "7075-T6 aluminium bar, d 60 x 60",
+    "turned from both ends, bore 50 and seat 26 in one clamping",
+    "ears, flats and holes milled",
+    "hard anodised grey, seats masked",
+    "bore, seat and pins' line measured"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "bore 50 from the motor's drawing",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/drawing/drawing_ilm50x14_rev.0101.pdf"
+   },
+   "mass_g": null,
+   "looks": "Matt dark grey, dense; turning lines and cutter steps still show through; masked seats bare silver.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "end_cap": {
+   "does": "Closes the motor's end and carries the encoder's board.",
+   "without": "Sweat on the encoder: the ankle goes limp in mid step.",
+   "made": [
+    "7075-T6 aluminium bar",
+    "turned, lugs milled, engraved",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer",
+    "anodised grey"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Satin grey, turning rings and cutter arcs just visible.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "cap_screw": {
+   "does": "Six radial screws hold the cap.",
+   "without": "The cap works loose and the angle is read wrongly.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Deep black with a touch of brown, slightly oily; rolled thread smooth and shining on its crests, socket with a punched floor.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "cap_oring": {
+   "does": "Keeps water out at the cap.",
+   "without": "Rust in the bearings after a wet season.",
+   "made": [
+    "bought",
+    "nitrile rubber",
+    "injection moulded",
+    "sprue cut off",
+    "looked at"
+   ],
+   "size": {
+    "from": "published",
+    "note": "free: inside 49.6, cord 1.0. The chamfer leaves a circle of .82: squeezed .09 at each of three sides, 18 % across. Who says so: NASA SP-8119 table V (page 109), static O-rings: 16.5 to 26 % radial, 19 to 32 % between flat faces, for cord 1.78, taken over to cord 1 in a three-cornered groove",
+    "link": "https://ntrs.nasa.gov/api/citations/19770017247/downloads/19770017247.pdf"
+   },
+   "mass_g": null,
+   "looks": "Even satin from the mould, a hair of a parting line, one small cut mark where the sprue was.",
+   "squeezed": {
+    "free": 1.0,
+    "gap": 0.82,
+    "mm": 0.18,
+    "percent": 18,
+    "by": "NASA SP-8119 table V (page 109), static O-rings: 16.5 to 26 % radial, 19 to 32 % between flat faces, for cord 1.78, taken over to cord 1 in a three-cornered groove",
+    "between": [
+     "adrive/housing",
+     "adrive/end_cap"
+    ]
+   },
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "neck": {
+   "does": "Guides the key so that nut and tube can not turn; keeps hands and cloth off the screw.",
+   "without": "Nothing guides the key, and hands and cloth reach the screw.",
+   "made": [
+    "7075-T6 aluminium bar",
+    "turned, windows and key slot milled",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer",
+    "anodised grey"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Satin grey, turning rings and cutter arcs just visible.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "neck_screw": {
+   "does": "Six hold the neck.",
+   "without": "The neck turns with the key.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Deep black with a touch of brown, slightly oily; rolled thread smooth and shining on its crests, socket with a punched floor.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "neck_dowel": {
+   "does": "Two take the key's turning force.",
+   "without": "The screws alone take it and creep.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "pin turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "wiper": {
+   "does": "Strips dirt off the push tube.",
+   "without": "Nothing today; dirt on the balls after weeks.",
+   "made": [
+    "bought",
+    "polyurethane",
+    "injection moulded",
+    "sprue cut off",
+    "looked at"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "free: lip 27.3, heel 32.3 across; tube 27.8, seat 32.0. Lip bent back .25 all round (1.8 %), heel pressed .15. Who says so: own sum, analysis/leg2/seals.py; no maker's sheet for such a lip could be opened",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Even satin from the mould, a hair of a parting line, one small cut mark where the sprue was.",
+   "squeezed": {
+    "free": 2.5,
+    "gap": 2.1,
+    "mm": 0.4,
+    "percent": 16,
+    "by": "own sum, analysis/leg2/seals.py; no maker's sheet for such a lip could be opened",
+    "between": [
+     "spring/push_tube",
+     "adrive/neck"
+    ]
+   },
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "trunnion_pin": {
+   "does": "The drive hangs and swings on these two.",
+   "without": "The drive drops out of the frame at the first step.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "pin turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "trunnion_washer": {
+   "does": "Keeps housing and frame apart and leads the motor's heat into the frame through a film of grease.",
+   "without": "Put in dry: hotter copper. By how much is not reckoned for the disc as drawn now.",
+   "made": [
+    "bronze sheet .5",
+    "punched",
+    "deburred in a drum",
+    "thickness and flatness checked",
+    "lapped to .42"
+   ],
+   "size": {
+    "from": "computed",
+    "note": ".10 of grease beside it, so that the plates may close: analysis/leg2/trunnions.py",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Rolled faces with a faint grain one way, half bright, half torn edge; corners rounded by the drum.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "trunnion_screw": {
+   "does": "Holds a pin in its ear.",
+   "without": "The pin creeps out sideways.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Deep black with a touch of brown, slightly oily; rolled thread smooth and shining on its crests, socket with a punched floor.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "lamination": {
+   "does": "Leads the magnets' field round the coils.",
+   "without": "No torque.",
+   "made": [
+    "electrical steel strip .35 to .5",
+    "insulated on both faces by its maker",
+    "punched",
+    "annealed",
+    "stacked and glued",
+    "stack height measured"
+   ],
+   "size": {
+    "from": "published",
+    "note": "outside 50 and bore 36.3 from the maker's drawing; 18 teeth and the sheet's thickness assumed",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/drawing/drawing_ilm50x14_rev.0101.pdf"
+   },
+   "mass_g": null,
+   "looks": "Blue grey varnish on the faces, bright sheared edge with a fine burr on one side; thin dark lines of glue between sheets.",
+   "supply": {
+    "as": "bought",
+    "maker": "TQ-Systems, RoboDrive",
+    "number": "ILM50x14, one kit of stator and rotor",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+   }
+  },
+  "slot_liner": {
+   "does": "Paper between copper and iron.",
+   "without": "A wire chafes through on the iron and the housing gets live; the board switches off.",
+   "made": [
+    "aramid paper .2",
+    "cut",
+    "folded over a former",
+    "pushed into the slot",
+    "500 V test against the iron after winding"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Cream paper with fibres, sharp folds.",
+   "supply": {
+    "as": "bought",
+    "maker": "TQ-Systems, RoboDrive",
+    "number": "ILM50x14, one kit of stator and rotor",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+   }
+  },
+  "coil": {
+   "does": "Makes the field that turns the rotor.",
+   "without": "No field, no torque.",
+   "made": [
+    "bought wire",
+    "copper cathode",
+    "cast, rolled, drawn to .5",
+    "annealed",
+    "enamelled in many passes and baked",
+    "wound on the tooth",
+    "resistance and surge test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "turns, wire and tooth count assumed; the maker gives only torque per ampere and resistance",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/drawing/drawing_ilm50x14_rev.0101.pdf"
+   },
+   "mass_g": null,
+   "looks": "Copper red shining through clear enamel, turns lie side by side, small gaps where they cross.",
+   "supply": {
+    "as": "bought",
+    "maker": "TQ-Systems, RoboDrive",
+    "number": "ILM50x14, one kit of stator and rotor",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+   }
+  },
+  "lacing": {
+   "does": "Ties the ends of the coils.",
+   "without": "Coil ends shake and chafe.",
+   "made": [
+    "bought",
+    "polyester yarn",
+    "braided",
+    "waxed",
+    "tied"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Off white flat braid, waxed, pulled into the coils.",
+   "supply": {
+    "as": "bought",
+    "maker": "TQ-Systems, RoboDrive",
+    "number": "ILM50x14, one kit of stator and rotor",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+   }
+  },
+  "lace_knot": {
+   "does": "Holds the lacing.",
+   "without": "The cord comes undone.",
+   "made": [
+    "polyester cord",
+    "tied by hand",
+    "a drop of varnish",
+    "pulled at"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Off white cord, a hard clear drop on the knot.",
+   "supply": {
+    "as": "bought",
+    "maker": "TQ-Systems, RoboDrive",
+    "number": "ILM50x14, one kit of stator and rotor",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+   }
+  },
+  "star_ring": {
+   "does": "Joins the far ends of the three phases in one point: star. Only three leads go out.",
+   "without": "The phases have no common point: no current flows and the leg stays limp.",
+   "made": [
+    "copper strands",
+    "cut",
+    "the three phase ends crimped on",
+    "sleeve shrunk over",
+    "resistance between each two leads compared, .19 ohm"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt black sleeve, tight over bumps of the joints.",
+   "supply": {
+    "as": "bought",
+    "maker": "TQ-Systems, RoboDrive",
+    "number": "ILM50x14, one kit of stator and rotor",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+   }
+  },
+  "splice": {
+   "does": "Joins coil wire and lead.",
+   "without": "A bad crimp gets hot and opens: the motor stops in mid step.",
+   "made": [
+    "copper tube",
+    "cut",
+    "tinned",
+    "crimped",
+    "pulled and measured"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Bright tin, two flats from the crimping jaws.",
+   "supply": {
+    "as": "bought",
+    "maker": "TQ-Systems, RoboDrive",
+    "number": "ILM50x14, one kit of stator and rotor",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+   }
+  },
+  "thermistor": {
+   "does": "Tells the board how hot the copper is.",
+   "without": "The board can not slow down in time; the varnish cooks.",
+   "made": [
+    "ceramic oxide powder pressed and sintered",
+    "leads soldered",
+    "dipped in resin",
+    "measured at two temperatures"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Black glossy drop with two leads.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "magnet": {
+   "does": "Gives the rotor its field.",
+   "without": "One missing: a twentieth less torque, and the rotor catches eighteen times a turn.",
+   "made": [
+    "neodymium, iron, boron melted",
+    "strip cast",
+    "milled to a few thousandths of a millimetre",
+    "pressed in a field",
+    "sintered at about 1000 C",
+    "annealed at 500 to 600 C",
+    "ground to shape",
+    "nickel plated",
+    "magnetised",
+    "field measured"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "20 because the maker states 10 pole pairs; thickness assumed",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+   },
+   "mass_g": null,
+   "looks": "Bright nickel, softly rounded edges, faint grinding lines under it.",
+   "supply": {
+    "as": "bought",
+    "maker": "TQ-Systems, RoboDrive",
+    "number": "ILM50x14, one kit of stator and rotor",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+   }
+  },
+  "stator_spacer": {
+   "does": "Sets how deep the stator stands; leads heat out of the resin.",
+   "without": "The stator slides on, the magnets stand half outside it.",
+   "made": [
+    "aluminium tube",
+    "turned, gap for the leads milled",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine even turning rings, broken edges, light catches in a fan on flat faces.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "lead_u": {
+   "does": "Brings phase U to the winding.",
+   "without": "The motor jerks and has no force.",
+   "made": [
+    "bought",
+    "tinned copper strands, fine, for bending",
+    "bunched",
+    "silicone pressed round them",
+    "cured in hot air",
+    "cut to length, ends stripped",
+    "pulled and rung through"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt silicone with a dusty touch, soft bends, print none; strands bright tin where bare.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "lead_v": {
+   "does": "Brings phase V to the winding.",
+   "without": "The motor jerks and has no force.",
+   "made": [
+    "bought",
+    "tinned copper strands, fine, for bending",
+    "bunched",
+    "silicone pressed round them",
+    "cured in hot air",
+    "cut to length, ends stripped",
+    "pulled and rung through"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt silicone with a dusty touch, soft bends, print none; strands bright tin where bare.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "lead_w": {
+   "does": "Brings phase W to the winding.",
+   "without": "The motor jerks and has no force.",
+   "made": [
+    "bought",
+    "tinned copper strands, fine, for bending",
+    "bunched",
+    "silicone pressed round them",
+    "cured in hot air",
+    "cut to length, ends stripped",
+    "pulled and rung through"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt silicone with a dusty touch, soft bends, print none; strands bright tin where bare.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "stator_resin": {
+   "does": "Holds the end turns still and leads their heat into the can.",
+   "without": "Air is left round the wires: the winding gets hotter.",
+   "made": [
+    "bought",
+    "epoxy resin with mineral filler, two parts",
+    "mixed",
+    "air drawn off under vacuum",
+    "poured round a mandrel d 36.3",
+    "cured in the oven",
+    "bore wiped, 500 V test"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "conductivity 1 to 2 W/mK assumed, no data sheet could be opened; the maker's drawing marks a burr of the mould on the real stator",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/drawing/drawing_ilm50x14_rev.0101.pdf"
+   },
+   "mass_g": null,
+   "looks": "Dull dark grey, level surface with a thin rim creeping up the wires; smooth where the mandrel was.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "grommet": {
+   "does": "Guards the leads at the edge of the housing.",
+   "without": "The edge cuts the insulation; short circuit.",
+   "made": [
+    "bought",
+    "silicone",
+    "injection moulded",
+    "sprue cut off",
+    "looked at"
+   ],
+   "size": {
+    "from": "computed",
+    "note": "free: body 12.6 x 3.8 in a slot 12.2 x 3.4; squeezed .2 a side. Who says so: own sum, analysis/leg2/seals.py; no maker's sheet for such a lip could be opened",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Even satin from the mould, a hair of a parting line, one small cut mark where the sprue was.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "back_iron": {
+   "does": "Closes the field behind the magnets and holds them.",
+   "without": "The field leaks into the aluminium: far less torque.",
+   "made": [
+    "low carbon steel tube",
+    "turned, bore 30 H7",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer"
+   ],
+   "size": {
+    "from": "published",
+    "note": "bore 30 H7; 16.1 long",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/drawing/drawing_ilm50x14_rev.0101.pdf"
+   },
+   "mass_g": null,
+   "looks": "Fine even turning rings, broken edges, light catches in a fan on flat faces.",
+   "supply": {
+    "as": "bought",
+    "maker": "TQ-Systems, RoboDrive",
+    "number": "ILM50x14, one kit of stator and rotor",
+    "link": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf"
+   }
+  },
+  "hub": {
+   "does": "Joins rotor and screw; the nut hides in its bowl.",
+   "without": "The rotor has no hold on the screw.",
+   "made": [
+    "7075-T6 aluminium bar",
+    "turned, taper bored",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer",
+    "balanced with the rotor on"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine even turning rings, broken edges, light catches in a fan on flat faces.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "taper_sleeve": {
+   "does": "Pressed into the hub it grips the shaft all round, without a key.",
+   "without": "The rotor spins on the screw: no drive, only the brake.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "sleeve turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "tab_washer": {
+   "does": "Its tongue sits in the shaft, its tab in the nut: the nut cannot creep.",
+   "without": "Nothing in this walk: no torque passes the nut. It could creep loose over many hours; not computed.",
+   "made": [
+    "spring steel strip .6",
+    "punched",
+    "deburred in a drum",
+    "thickness and flatness checked"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "0.6 thick: no maker's list we opened has it; SKF's MB 0 is 1 thick",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Rolled faces with a faint grain one way, half bright, half torn edge; corners rounded by the drum.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "lock_nut": {
+   "does": "Presses sleeve, hub and collar together so that the taper grips.",
+   "without": "The rotor slips on the screw: no push-off.",
+   "made": [
+    "steel bar d 18",
+    "turned, M10 x .75 cut, four slots milled",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "16.4 across, 3.2 high: no maker's list we opened has it; SKF's KM 0 is 18 across and 4 high and does not fit",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine even turning rings, broken edges, light catches in a fan on flat faces.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "washer_housing": {
+   "does": "Hard track for the needles, on the lip.",
+   "without": "The needles dig into the aluminium in the first walk.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "washer turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "needle": {
+   "does": "Twenty of them carry the pull of every push-off while the screw turns.",
+   "without": "The screw grinds on the lip; no push-off.",
+   "made": [
+    "bought",
+    "bearing steel wire",
+    "cut to length",
+    "hardened and tempered",
+    "ground and lapped for days between plates",
+    "sorted by diameter, looked at under light"
+   ],
+   "size": {
+    "from": "published",
+    "note": "size and ratings of the bought bearing 12 x 26 x 2",
+    "link": "https://www.skf.com/binaries/pub12/Images/0901d196802809de-Rolling-bearings---17000_1-EN_tcm_12-121486.pdf"
+   },
+   "mass_g": null,
+   "looks": "Mirror bright, no lines at all; greasy film.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "needle_cage": {
+   "does": "Keeps the needles pointing at the middle.",
+   "without": "Needles run askew and bind.",
+   "made": [
+    "steel strip",
+    "punched",
+    "deburred in a drum",
+    "thickness and flatness checked"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Rolled faces with a faint grain one way, half bright, half torn edge; corners rounded by the drum.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "washer_shaft": {
+   "does": "Hard track that turns with the screw.",
+   "without": "Needles cut the shim.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "washer turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "bearing_shim": {
+   "does": "Sets the play of the bearing pair.",
+   "without": "A knock at every change from push to pull.",
+   "made": [
+    "hard steel shim",
+    "punched",
+    "deburred in a drum",
+    "thickness and flatness checked"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Rolled faces with a faint grain one way, half bright, half torn edge; corners rounded by the drum.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "keeper": {
+   "does": "Two halves in a groove; they carry the push back of a landing heel.",
+   "without": "At heel strike the screw slides back about a millimetre, then its magnet strikes the angle chip.",
+   "made": [
+    "steel bar d 14",
+    "turned, hardened",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer",
+    "split by wire"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Ground grey, split faces finely matt from the wire.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "pull_outer": {
+   "does": "Outer track of the ball bearing.",
+   "without": "The rotor touches the stator.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "ring turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size"
+   ],
+   "size": {
+    "from": "published",
+    "note": "10 x 22 x 6, 25 degrees: a size sold for machine spindles; outside sizes and static rating (1.06 kN, SKF 71900 ACD/P4A) published by its maker; balls, grooves and shoulders are drawn by us",
+    "link": "https://cdn.skfmediahub.skf.com/api/public/0901d19680495562/pdf_preview_medium/0901d19680495562_pdf_preview_medium.pdf"
+   },
+   "mass_g": null,
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "pull_inner": {
+   "does": "Inner track of the ball bearing.",
+   "without": "The bearing falls apart.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "ring turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size"
+   ],
+   "size": {
+    "from": "published",
+    "note": "10 x 22 x 6, 25 degrees: a size sold for machine spindles; outside sizes and static rating (1.06 kN, SKF 71900 ACD/P4A) published by its maker; balls, grooves and shoulders are drawn by us",
+    "link": "https://cdn.skfmediahub.skf.com/api/public/0901d19680495562/pdf_preview_medium/0901d19680495562_pdf_preview_medium.pdf"
+   },
+   "mass_g": null,
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "pull_ball": {
+   "does": "Eleven of them carry the push of a landing heel and keep the screw in the middle.",
+   "without": "The rotor touches the stator.",
+   "made": [
+    "bought",
+    "bearing steel wire",
+    "cold headed between two cups",
+    "flash ground off",
+    "hardened and tempered",
+    "ground and lapped for days between plates",
+    "sorted by diameter, looked at under light"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Mirror bright, no lines at all; greasy film.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "pull_cage": {
+   "does": "Keeps the balls apart.",
+   "without": "Balls rub on each other, the bearing runs hot.",
+   "made": [
+    "bought",
+    "brass tube",
+    "turned",
+    "pockets drilled",
+    "deburred",
+    "one ball tried in every pocket"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Yellow brass, turning rings, small bright pockets.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "bearing_sleeve": {
+   "does": "Fills the room between the 22 mm bearing and the 26 mm bore.",
+   "without": "The bearing lies loose and the screw whips.",
+   "made": [
+    "bearing steel tube",
+    "sleeve turned",
+    "hardened to about 60 HRC and tempered",
+    "ground and honed",
+    "measured and sorted by size",
+    "a groove round it and three slots to its end ground in, for grease"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Grey mirror: fine lines round it from the wheel, crossed faintly by the hone; edges broken evenly, a film of oil.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "grease_set": {
+   "does": "Closes the hole through which grease reaches the bearings.",
+   "without": "Grease creeps out, dust in.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Deep black with a touch of brown, slightly oily; rolled thread smooth and shining on its crests, socket with a punched floor.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "bearing_nut": {
+   "does": "Holds the whole stack of bearings in the housing.",
+   "without": "At heel strike the screw slides back and the rotor strikes the board.",
+   "made": [
+    "steel bar d 28",
+    "turned, M27 x .75 cut, four slots milled",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "1.65 thick: 1.6 times what a heel landing after a stumble asks, taken as free to tip in its thread; 0.3 clear of the turning hub",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine even turning rings, broken edges, light catches in a fan on flat faces.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "screw": {
+   "does": "Turns the motor's turning into push-off.",
+   "without": "No push-off: the wearer lifts the hip to swing.",
+   "made": [
+    "bearing steel bar",
+    "thread rolled between dies",
+    "hardened by coil and tempered",
+    "journals, collar and groove ground",
+    "lead and run-out measured"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "d 10, lead 4: chosen by us. The parent leg read a bought screw of that size in a catalogue; nobody opened that sheet again. Journals assumed.",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Bright ground seats and groove with fine lines along the thread; the untouched places stay dull brown grey from hardening.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "ball_nut": {
+   "does": "Runs along the screw and carries the push tube.",
+   "without": "The motor turns, the ankle does not move.",
+   "made": [
+    "bearing steel bar d 22",
+    "turned",
+    "three holes for the inserts",
+    "groove ground",
+    "hardened",
+    "play measured"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "21 x 28 from the same reading; three rows of balls inside are assumed",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Bright ground seats and groove with fine lines along the thread; the untouched places stay dull brown grey from hardening.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "grease_set_nut": {
+   "does": "Closes the hole in tube and nut through which grease reaches the balls.",
+   "without": "Dust gets to the balls.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Deep black with a touch of brown, slightly oily; rolled thread smooth and shining on its crests, socket with a punched floor.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "return_insert": {
+   "does": "Lifts each row of balls over the crest and back one turn.",
+   "without": "Balls run out of the nut's end; it jams.",
+   "made": [
+    "bought",
+    "glass filled plastic",
+    "injection moulded",
+    "sprue cut off",
+    "looked at"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Even satin from the mould, a hair of a parting line, one small cut mark where the sprue was.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "ball": {
+   "does": "42 of them carry all the force between nut and screw.",
+   "without": "A row missing: a third less; a hard trip then presses the rest over their rating.",
+   "made": [
+    "bought",
+    "bearing steel wire",
+    "cold headed between two cups",
+    "flash ground off",
+    "hardened and tempered",
+    "ground and lapped for days between plates",
+    "sorted by diameter, looked at under light"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Mirror bright, no lines at all; greasy film.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "nut_wiper": {
+   "does": "Keeps dirt out of the nut.",
+   "without": "Nothing at once; dirt wears the track over weeks.",
+   "made": [
+    "bought",
+    "polyamide",
+    "injection moulded",
+    "sprue cut off",
+    "looked at"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Even satin from the mould, a hair of a parting line, one small cut mark where the sprue was.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "key": {
+   "does": "Slides in the neck's slot: nut and tube can not turn.",
+   "without": "Tube and rod eye twist about 12 degrees until the eye lies hard against its fork; only that holds them from then on.",
+   "made": [
+    "bronze bar 5 x 5",
+    "milled",
+    "drilled",
+    "slid in a gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Bronze, cutter arcs, drilled holes with a broken edge.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "key_screw": {
+   "does": "Two hold the key on the tube.",
+   "without": "The key drops into the neck and jams.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Deep black with a touch of brown, slightly oily; rolled thread smooth and shining on its crests, socket with a punched floor.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "stop_ring": {
+   "does": "Meets the push tube before the end of travel.",
+   "without": "Toes forced down hard: tube strikes the lip, metal on metal, a crack that is heard.",
+   "made": [
+    "polyurethane, two parts",
+    "mixed",
+    "cast in a mould",
+    "cured",
+    "hardness tested"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "free 2.3 thick, glued on the housing's lip. It seals nothing: it is squeezed only at the end of toes-down travel, analysis/leg2/drivejoints.py. stiffness 90 MPa and limit 15 MPa, no data sheet opened",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Smooth orange, slightly glassy, a parting line on the edge.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "enc_holder": {
+   "does": "Holds the encoder's magnet on the screw's end.",
+   "without": "The angle of the rotor is unknown: no torque.",
+   "made": [
+    "brass bar d 9",
+    "turned",
+    "edges broken, washed",
+    "bores and seats measured with plug gauge and micrometer"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Fine even turning rings, broken edges, light catches in a fan on flat faces.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "enc_magnet": {
+   "does": "Its field shows the chip how far the rotor has turned.",
+   "without": "No angle, no torque. Glued in 9 degrees out: full current, no torque.",
+   "made": [
+    "neodymium powder pressed, sintered, ground",
+    "nickel plated",
+    "magnetised across",
+    "field measured"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Bright nickel, slightly rounded edges.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "enc_board": {
+   "does": "Carries the encoder.",
+   "without": "No angle.",
+   "made": [
+    "glass cloth and epoxy with copper foil",
+    "drilled",
+    "plated",
+    "etched",
+    "solder mask",
+    "tested by needles"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Green lacquer over faint copper tracks, sawn edge pale with glass fibres.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "enc_board_screw": {
+   "does": "Three hold the board.",
+   "without": "The board shakes, the motor growls.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Deep black with a touch of brown, slightly oily; rolled thread smooth and shining on its crests, socket with a punched floor.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "enc_chip": {
+   "does": "Reads the magnet's angle and sends it to the drive board over five wires; one more brings the winding sensor.",
+   "without": "The motor does not know when to push.",
+   "made": [
+    "bought",
+    "silicon wafer",
+    "etched and doped",
+    "sawn",
+    "bonded and moulded in",
+    "tested by its maker"
+   ],
+   "size": {
+    "from": "published",
+    "note": "AS5047P; footprint and 3.3 V supply from the moteus n1's own schematic; its field limits are not opened",
+    "link": "https://github.com/mjbots/moteus/blob/main/hw/n1/moteus_n1.sch"
+   },
+   "mass_g": null,
+   "looks": "Matt black, a dimple for the first leg, letters by laser.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "enc_chip_leg": {
+   "does": "Joins chip and board.",
+   "without": "One open joint: the angle jumps.",
+   "made": [
+    "tin, silver, copper paste",
+    "printed",
+    "melted in the oven",
+    "looked at by camera"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Bright silver, hollow curve up the leg, smooth.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "enc_part": {
+   "does": "Steadies the supply of the chips.",
+   "without": "The angle gets noisy: the motor growls.",
+   "made": [
+    "ceramic powder cast to foil",
+    "metal printed",
+    "stacked",
+    "fired",
+    "ends plated",
+    "measured"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Dull ceramic with silver ends.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "enc_conn": {
+   "does": "Lets the encoder be unplugged.",
+   "without": "No repair without soldering.",
+   "made": [
+    "bought",
+    "polyamide",
+    "injection moulded",
+    "sprue cut off",
+    "looked at"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Even satin from the mould, a hair of a parting line, one small cut mark where the sprue was.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "enc_conn_pin": {
+   "does": "Carries the encoder's signals.",
+   "without": "No angle.",
+   "made": [
+    "bought",
+    "copper alloy strip",
+    "punched and folded",
+    "nickel, then gold plated",
+    "crimped on the wire",
+    "pull test on a sample"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Pale gold, sheared edges showing copper colour.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "sensor_lead": {
+   "does": "Joins the sensor to the encoder's board.",
+   "without": "The board sees no temperature and allows only a weak push-off.",
+   "made": [
+    "bought",
+    "tinned copper strands, very fine, two cores",
+    "bunched",
+    "silicone pressed round them",
+    "cured in hot air",
+    "cut to length, ends stripped",
+    "pulled and rung through"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Matt silicone with a dusty touch, soft bends, print none; strands bright tin where bare.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "motor_conn": {
+   "does": "Lets the motor be unplugged.",
+   "without": "The leads must be soldered inside the leg.",
+   "made": [
+    "bought",
+    "glass filled polyamide",
+    "injection moulded",
+    "sprue cut off",
+    "looked at"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Even satin from the mould, a hair of a parting line, one small cut mark where the sprue was.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "motor_conn_pin": {
+   "does": "Carries the phase current.",
+   "without": "One phase dead.",
+   "made": [
+    "bought",
+    "copper alloy strip",
+    "punched and folded",
+    "nickel, then gold plated",
+    "crimped on the wire",
+    "pull test on a sample"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Pale gold, sheared edges showing copper colour.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "motor_conn_screw": {
+   "does": "Two hold the connector on the housing.",
+   "without": "The connector hangs on its leads.",
+   "made": [
+    "bought",
+    "steel wire",
+    "cold headed, socket pressed in",
+    "thread rolled",
+    "hardened and tempered, black oxide",
+    "go and no-go thread gauge"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Deep black with a touch of brown, slightly oily; rolled thread smooth and shining on its crests, socket with a punched floor.",
+   "supply": {
+    "as": "bought"
+   }
+  },
+  "label": {
+   "does": "Says what this is.",
+   "without": "Nothing.",
+   "made": [
+    "polyester film",
+    "printed",
+    "punched",
+    "rubbed with a wet cloth"
+   ],
+   "size": {
+    "from": "assumed",
+    "note": "",
+    "link": ""
+   },
+   "mass_g": null,
+   "looks": "Satin film, rounded corners.",
+   "supply": {
+    "as": "made"
+   }
+  },
+  "trunnion_ball": {
+   "does": "Inner half of the bought ball ring: the ankle drive swings and tilts on it, dry.",
+   "without": "The drive drops out of the frame at the first step.",
+   "made": [
+    "bought",
+    "bearing steel tube",
+    "ball and bore turned",
+    "hardened to about 60 HRC",
+    "ground, hard chromium on the ball"
+   ],
+   "size": {
+    "from": "published",
+    "note": "GE 8 C: 8 x 16 x 8, outer ring 5 wide, dry; read in the maker's catalogue of plain bearings",
+    "link": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf"
+   },
+   "mass_g": null,
+   "looks": "Mirror bright ball with a cold blue tinge, ground end faces, a fine chamfer at the bore.",
+   "supply": {
+    "as": "bought",
+    "maker": "SKF",
+    "number": "GE 8 C",
+    "link": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf"
+   }
+  },
+  "trunnion_race": {
+   "does": "Outer half of the ball ring, pressed into the side frame; its dry lining carries the ball.",
+   "without": "Steel turns on the frame's aluminium and eats it.",
+   "made": [
+    "bought",
+    "steel strip with a sintered bronze layer, PTFE rolled in",
+    "bent round the ball, joint closed",
+    "ground outside",
+    "play measured"
+   ],
+   "size": {
+    "from": "published",
+    "note": "GE 8 C: 8 x 16 x 8, outer ring 5 wide, dry; read in the maker's catalogue of plain bearings",
+    "link": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf"
+   },
+   "mass_g": null,
+   "looks": "Dull bronze lining with grey smears of PTFE, one fine closed joint across the ring.",
+   "flex": {
+    "how": "stays bent",
+    "mm": 1.2
+   },
+   "supply": {
+    "as": "bought",
+    "maker": "SKF",
+    "number": "GE 8 C",
+    "link": "https://cdn.skfmediahub.skf.com/api/public/0901d19680154a05/pdf_preview_medium/0901d19680154a05_pdf_preview_medium.pdf"
+   }
+  }
+ },
+ "steps": [
+  {
+   "id": "adrive.990",
+   "bench": "ankle trunnion ring right",
+   "add": [
+    "adrive/trunnion_ball[1]"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "the shell is closed round it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.991",
+   "bench": "ankle trunnion ring right",
+   "add": [
+    "adrive/trunnion_race[1]"
+   ],
+   "way": "bent",
+   "because": "a sleeve bent round the ball by its maker; what gives: the shell, which closes by about 1.2 mm and stays so",
+   "hand": "by its maker; the ring is bought as one piece",
+   "torque_Nm": null,
+   "why": "the frame's owner presses it into the side frame, right way up either way: it is the same from both sides",
+   "source": "a workshop could",
+   "along": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "adrive.992",
+   "bench": "ankle trunnion ring left",
+   "add": [
+    "adrive/trunnion_ball[0]"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "the shell is closed round it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.993",
+   "bench": "ankle trunnion ring left",
+   "add": [
+    "adrive/trunnion_race[0]"
+   ],
+   "way": "bent",
+   "because": "a sleeve bent round the ball by its maker; what gives: the shell, which closes by about 1.2 mm and stays so",
+   "hand": "by its maker; the ring is bought as one piece",
+   "torque_Nm": null,
+   "why": "the frame's owner presses it into the side frame, right way up either way: it is the same from both sides",
+   "source": "a workshop could",
+   "along": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "adrive.010",
+   "bench": "ankle stator",
+   "add": [
+    "adrive/lamination"
+   ],
+   "along": [
+    0.238222,
+    0.0,
+    0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "sheet after sheet on a mandrel, glue between them",
+   "torque_Nm": null,
+   "why": "thin sheets keep the iron cool",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.012",
+   "bench": "ankle stator",
+   "add": [
+    "adrive/slot_liner"
+   ],
+   "along": [
+    -0.238222,
+    0.0,
+    -0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, from one end of the slot",
+   "torque_Nm": null,
+   "why": "before the wire, which would touch iron",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.014",
+   "bench": "ankle stator",
+   "add": [
+    "adrive/coil"
+   ],
+   "way": "wound",
+   "because": "wire is laid turn by turn through the slot's mouth; what gives: wire d .5 bends round each tooth",
+   "hand": "needle and bone spatula",
+   "torque_Nm": null,
+   "why": "each tooth gets its coil on its paper",
+   "source": "the stator is bought wound: https://www.tq-group.com/filedownloads/files/products/robodrive/drawing/drawing_ilm50x14_rev.0101.pdf"
+  },
+  {
+   "id": "adrive.015",
+   "bench": "ankle stator",
+   "add": [
+    "adrive/lacing",
+    "adrive/lace_knot"
+   ],
+   "way": "laid",
+   "because": "cord sewn round the coil ends; what gives: cord d .64 bends",
+   "hand": "curved needle",
+   "torque_Nm": null,
+   "why": "ties the coil ends before joints are laid on them",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.016",
+   "bench": "ankle stator",
+   "add": [
+    "adrive/star_ring"
+   ],
+   "way": "soldered",
+   "because": "flexible sleeved wires bent to lie on the coil ends, ends crimped; what gives: wire bends to r 20",
+   "hand": "crimping pliers",
+   "torque_Nm": null,
+   "why": "star, as the maker offers it (star-parallel in the data sheet). The far ends only: a near end crimped on here turns that phase round, and the motor jerks",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.018",
+   "bench": "ankle stator",
+   "add": [
+    "adrive/splice"
+   ],
+   "way": "soldered",
+   "because": "crimped on the coil's free wires; what gives: the crimp closes on the wire",
+   "hand": "crimping pliers",
+   "torque_Nm": null,
+   "why": "for the leads",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.020",
+   "bench": "ankle stator",
+   "add": [
+    "adrive/thermistor"
+   ],
+   "along": [
+    -0.238222,
+    0.0,
+    -0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers",
+   "torque_Nm": null,
+   "why": "must touch the copper",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.021",
+   "bench": "ankle stator",
+   "add": [
+    "adrive/sensor_lead"
+   ],
+   "way": "soldered",
+   "because": "fine soft wires soldered to the sensor; what gives: the lead, soft, d under 2, bends",
+   "hand": "iron",
+   "torque_Nm": null,
+   "why": "before the resin",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.030",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/housing"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "stands on its front face",
+   "torque_Nm": null,
+   "why": "everything goes in from behind",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.031",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/stator_spacer"
+   ],
+   "along": [
+    -0.238222,
+    0.0,
+    -0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 48,
+    "l": 80,
+    "at": "head",
+    "bore": 40
+   },
+   "hand": "pushed down, its gap over the port",
+   "torque_Nm": null,
+   "why": "sets the stator's place",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.032",
+   "bench": "ankle drive",
+   "add": [
+    "bench:ankle stator"
+   ],
+   "along": [
+    -0.238222,
+    0.0,
+    -0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "housing warmed, stator lowered on a mandrel, a thin film of glue; its three splices stand under the port",
+   "torque_Nm": null,
+   "why": "glue carries torque and heat",
+   "source": "glued stator: a workshop could; seat d 50 js8: https://www.tq-group.com/filedownloads/files/products/robodrive/drawing/drawing_ilm50x14_rev.0101.pdf"
+  },
+  {
+   "id": "adrive.033",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/grommet"
+   ],
+   "way": "bent",
+   "because": "rubber, pressed through its slot from outside; what gives: its lip, .85 a side, folds",
+   "hand": "blunt pliers",
+   "torque_Nm": null,
+   "why": "before the leads",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.034",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/lead_u",
+    "adrive/lead_v",
+    "adrive/lead_w"
+   ],
+   "way": "bent",
+   "because": "soft leads pushed in through the grommet and crimped to the splices with long pliers through the open end; what gives: the lead, soft, d under 2, bends",
+   "hand": "long pliers",
+   "torque_Nm": null,
+   "why": "before the resin closes the joints in",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.035",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/stator_resin"
+   ],
+   "way": "poured",
+   "because": "poured from behind under vacuum round a greased mandrel, cured in the oven, mandrel pushed out; what gives: liquid until cured",
+   "hand": "syringe with a long needle",
+   "torque_Nm": null,
+   "why": "holds the wires and leads their heat into the housing",
+   "source": "the real stator is moulded: burr marked on https://www.tq-group.com/filedownloads/files/products/robodrive/drawing/drawing_ilm50x14_rev.0101.pdf"
+  },
+  {
+   "id": "adrive.036",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/motor_conn"
+   ],
+   "along": [
+    -0.238222,
+    0.0,
+    -0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push stick",
+    "d": 6,
+    "l": 90,
+    "at": "head"
+   },
+   "hand": "the three bare lead ends are threaded through its holes",
+   "torque_Nm": null,
+   "why": "guides the leads before the pins stop them",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.037",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/motor_conn_pin"
+   ],
+   "way": "soldered",
+   "because": "hollow pins put into the mouth of the connector over the bare lead ends and soldered",
+   "tool": {
+    "name": "iron",
+    "d": 12,
+    "l": 100,
+    "tip": {
+     "d": 1,
+     "l": 15
+    },
+    "at": "part"
+   },
+   "hand": "iron with a long tip",
+   "torque_Nm": null,
+   "why": "the motor can now be tested alone",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.038",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/motor_conn_screw"
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "hex key 1.5",
+    "d": 3.8,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "key",
+   "torque_Nm": 0.25,
+   "why": "holds the connector",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "adrive.039",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/label"
+   ],
+   "along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "glued",
+   "torque_Nm": null,
+   "why": "says what it is",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.040",
+   "bench": "ankle ball bearing",
+   "add": [
+    "adrive/pull_inner"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "ring stands on its high shoulder",
+   "torque_Nm": null,
+   "why": "base of the bearing: everything goes round it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.041",
+   "bench": "ankle ball bearing",
+   "add": [
+    "adrive/pull_cage"
+   ],
+   "along": [
+    -0.238222,
+    0.0,
+    -0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "before the balls, its pockets space them",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.042",
+   "bench": "ankle ball bearing",
+   "add": [
+    "adrive/pull_ball"
+   ],
+   "along": [
+    [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     0.525076,
+     -0.841254,
+     -0.128792
+    ],
+    [
+     0.883444,
+     -0.415415,
+     -0.216694
+    ],
+    [
+     0.961325,
+     0.142315,
+     -0.235797
+    ],
+    [
+     0.733992,
+     0.654861,
+     -0.180036
+    ],
+    [
+     0.273622,
+     0.959493,
+     -0.067115
+    ],
+    [
+     -0.273622,
+     0.959493,
+     0.067115
+    ],
+    [
+     -0.733992,
+     0.654861,
+     0.180036
+    ],
+    [
+     -0.961325,
+     0.142315,
+     0.235797
+    ],
+    [
+     -0.883444,
+     -0.415415,
+     0.216694
+    ],
+    [
+     -0.525076,
+     -0.841254,
+     0.128792
+    ]
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers; each ball from outside through its pocket, grease holds it",
+   "torque_Nm": null,
+   "why": "before the outer ring closes the pockets",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.043",
+   "bench": "ankle ball bearing",
+   "add": [
+    "adrive/pull_outer"
+   ],
+   "along": [
+    -0.238222,
+    0.0,
+    -0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "fingers; its open side goes over the balls",
+   "torque_Nm": null,
+   "why": "last: it has no shoulder on that side, so it passes the balls without force",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.045",
+   "bench": "ankle screw",
+   "add": [
+    "adrive/screw"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "stands on its tail",
+   "torque_Nm": null,
+   "why": "the bearings are stacked on it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.046",
+   "bench": "ankle screw",
+   "add": [
+    "bench:ankle ball bearing"
+   ],
+   "along": [
+    0.238222,
+    0.0,
+    0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 13.5,
+    "l": 190,
+    "at": "part",
+    "bore": 10.2
+   },
+   "hand": "over the thread down to the collar",
+   "torque_Nm": null,
+   "why": "wrong way round it does not hold the push back",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.047",
+   "bench": "ankle screw",
+   "add": [
+    "adrive/bearing_sleeve"
+   ],
+   "along": [
+    0.238222,
+    0.0,
+    0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 25.8,
+    "l": 190,
+    "at": "part",
+    "bore": 22.4
+   },
+   "hand": "over the bearing",
+   "torque_Nm": null,
+   "why": "centres it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.048",
+   "bench": "ankle screw",
+   "add": [
+    "adrive/bearing_shim"
+   ],
+   "along": [
+    0.238222,
+    0.0,
+    0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 13.6,
+    "l": 190,
+    "at": "head",
+    "bore": 10.2
+   },
+   "hand": "thickness chosen after measuring",
+   "torque_Nm": null,
+   "why": "sets the play",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.049",
+   "bench": "ankle screw",
+   "add": [
+    "adrive/washer_shaft"
+   ],
+   "along": [
+    0.238222,
+    0.0,
+    0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 25,
+    "l": 190,
+    "at": "part",
+    "bore": 13
+   },
+   "hand": "over the thread",
+   "torque_Nm": null,
+   "why": "track of the needles",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.050",
+   "bench": "ankle screw",
+   "add": [
+    "adrive/keeper"
+   ],
+   "along": [
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, one from each side",
+   "torque_Nm": null,
+   "why": "the next ring closes round them",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.051",
+   "bench": "ankle needles",
+   "add": [
+    "adrive/needle_cage"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "flat",
+   "torque_Nm": null,
+   "why": "cage first",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.052",
+   "bench": "ankle needles",
+   "add": [
+    "adrive/needle"
+   ],
+   "along": [
+    0.238222,
+    0.0,
+    0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "tweezers, each into its pocket, grease holds it",
+   "torque_Nm": null,
+   "why": "after the cage, whose pockets space them",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.053",
+   "bench": "ankle screw",
+   "add": [
+    "bench:ankle needles"
+   ],
+   "along": [
+    0.238222,
+    0.0,
+    0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 25,
+    "l": 190,
+    "at": "part",
+    "bore": 13
+   },
+   "hand": "greased",
+   "torque_Nm": null,
+   "why": "carries the push-off",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.054",
+   "bench": "ankle screw",
+   "add": [
+    "adrive/washer_housing"
+   ],
+   "along": [
+    0.238222,
+    0.0,
+    0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 25,
+    "l": 190,
+    "at": "part",
+    "bore": 15
+   },
+   "hand": "grease holds it",
+   "torque_Nm": null,
+   "why": "last ring; it meets the lip",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.055",
+   "bench": "ankle drive",
+   "add": [
+    "bench:ankle screw"
+   ],
+   "along": [
+    -0.238222,
+    0.0,
+    -0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 25.5,
+    "l": 120,
+    "at": "part",
+    "bore": 14
+   },
+   "hand": "the thread goes through the lip first",
+   "torque_Nm": null,
+   "why": "the stack is held together by the screw, nothing can fall",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.056",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/bearing_nut"
+   ],
+   "along": [
+    -0.238222,
+    0.0,
+    -0.971211
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "four tooth socket, long",
+    "d": 26,
+    "l": 160,
+    "at": "head",
+    "bore": 19
+   },
+   "hand": "socket on a straight handle",
+   "torque_Nm": 15,
+   "why": "holds the stack",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.060",
+   "bench": "ankle rotor",
+   "add": [
+    "adrive/back_iron"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "on a mandrel",
+   "torque_Nm": null,
+   "why": "the magnets sit on it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.061",
+   "bench": "ankle rotor",
+   "add": [
+    "adrive/magnet"
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push strip",
+    "d": 1.1,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "slid along the iron between plastic combs, poles by turns; glue .05",
+   "torque_Nm": null,
+   "why": "they pull and push each other: slid in from the end, never dropped on",
+   "source": "https://patents.google.com/patent/US7116026B2/en",
+   "along_own": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "adrive.062",
+   "bench": "ankle rotor",
+   "add": [
+    "adrive/hub"
+   ],
+   "along": [
+    0.238222,
+    0.0,
+    0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "glued, .02 slip",
+   "torque_Nm": null,
+   "why": "its rim at the front is the stop",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.063",
+   "bench": "ankle drive",
+   "add": [
+    "bench:ankle rotor"
+   ],
+   "along": [
+    -0.238222,
+    0.0,
+    -0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "guide rod with push sleeve",
+    "d": 27.5,
+    "l": 110,
+    "at": "part",
+    "bore": 21
+   },
+   "hand": "screwed to a guide rod longer than the magnets' reach, so that it can not snap sideways",
+   "torque_Nm": null,
+   "why": "the magnets pull at the iron all the way in",
+   "source": "https://patents.google.com/patent/US6577036B2/en"
+  },
+  {
+   "id": "adrive.064",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/taper_sleeve"
+   ],
+   "along": [
+    -0.238222,
+    0.0,
+    -0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 16,
+    "l": 110,
+    "at": "head",
+    "bore": 10.2
+   },
+   "hand": "slot to the mark",
+   "torque_Nm": null,
+   "why": "grips when the nut presses",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.065",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/tab_washer"
+   ],
+   "along": [
+    -0.238222,
+    0.0,
+    -0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 20,
+    "l": 110,
+    "at": "part",
+    "bore": 13.2
+   },
+   "hand": "tongue into the slot",
+   "torque_Nm": null,
+   "why": "before the nut",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.066",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/lock_nut"
+   ],
+   "along": [
+    -0.238222,
+    0.0,
+    -0.971211
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "four tooth socket, hollow",
+    "d": 16.6,
+    "l": 140,
+    "at": "head",
+    "bore": 11
+   },
+   "hand": "screw held at its tip",
+   "torque_Nm": 8,
+   "why": "presses the taper; then one tab is bent into a slot",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.070",
+   "bench": "ankle magnet",
+   "add": [
+    "adrive/enc_holder"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "on the bench",
+   "torque_Nm": null,
+   "why": "keeps the magnet off the steel",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.071",
+   "bench": "ankle magnet",
+   "add": [
+    "adrive/enc_magnet"
+   ],
+   "along": [
+    -0.238222,
+    0.0,
+    -0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "glued, its mark against the rotor's in a jig",
+   "torque_Nm": null,
+   "why": "nine degrees out and the motor has no torque",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.072",
+   "bench": "ankle drive",
+   "add": [
+    "bench:ankle magnet"
+   ],
+   "along": [
+    -0.238222,
+    0.0,
+    -0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push stick",
+    "d": 7,
+    "l": 80,
+    "at": "part"
+   },
+   "hand": "glued into the screw's end; the angle is then measured and stored",
+   "torque_Nm": null,
+   "why": "gives the angle",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.074",
+   "bench": "ankle encoder",
+   "add": [
+    "adrive/end_cap"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "lies open side up",
+   "torque_Nm": null,
+   "why": "carries the board",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.075",
+   "bench": "ankle board",
+   "add": [
+    "adrive/enc_board"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "carries the chips",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.076",
+   "bench": "ankle board",
+   "add": [
+    "adrive/enc_chip",
+    "adrive/enc_part",
+    "adrive/enc_conn"
+   ],
+   "along": [
+    0.238222,
+    0.0,
+    0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "placed by machine, soldered",
+   "torque_Nm": null,
+   "why": "chip over the middle",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.077",
+   "bench": "ankle board",
+   "add": [
+    "adrive/enc_chip_leg"
+   ],
+   "way": "soldered",
+   "because": "solder melted in the oven",
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "joins chips and board",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.078",
+   "bench": "ankle board",
+   "add": [
+    "adrive/enc_conn_pin"
+   ],
+   "way": "soldered",
+   "because": "soldered to the board's edge",
+   "hand": "by its maker",
+   "torque_Nm": null,
+   "why": "lets the encoder be unplugged",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.079",
+   "bench": "ankle encoder",
+   "add": [
+    "bench:ankle board"
+   ],
+   "along": [
+    0.238222,
+    0.0,
+    0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "on its three posts",
+   "torque_Nm": null,
+   "why": "distance of the chip from the magnet",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.080",
+   "bench": "ankle encoder",
+   "add": [
+    "adrive/enc_board_screw"
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "hex driver .9",
+    "d": 3,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "driver",
+   "torque_Nm": 0.1,
+   "why": "holds the board",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "adrive.081",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/cap_oring"
+   ],
+   "way": "bent",
+   "because": "rubber, laid in the chamfer; what gives: squeezed .09 a side when closed",
+   "hand": "fingers",
+   "torque_Nm": null,
+   "why": "seals the cap",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.082",
+   "bench": "ankle drive",
+   "add": [
+    "bench:ankle encoder"
+   ],
+   "along": [
+    -0.238222,
+    0.0,
+    -0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "the sensor's two wires are plugged in first, then folded away",
+   "torque_Nm": null,
+   "why": "closes the motor",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.083",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/cap_screw"
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "hex driver .9",
+    "d": 3,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "driver",
+   "torque_Nm": 0.15,
+   "why": "holds the cap",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "adrive.090",
+   "bench": "ankle nut",
+   "add": [
+    "adrive/ball_nut"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "on a sleeve as thick as the screw's core",
+   "torque_Nm": null,
+   "why": "the sleeve keeps the balls in",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.091",
+   "bench": "ankle nut",
+   "add": [
+    "adrive/ball"
+   ],
+   "way": "laid",
+   "because": "laid row by row through the three holes, the sleeve turned meanwhile",
+   "hand": "tweezers, sticky grease",
+   "torque_Nm": null,
+   "why": "before the inserts close the holes",
+   "source": "balls fed through a hole while turning: https://patents.google.com/patent/US4597305A/en",
+   "track": "42 balls in the three closed rows of the nut"
+  },
+  {
+   "id": "adrive.092",
+   "bench": "ankle nut",
+   "add": [
+    "adrive/return_insert"
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "press pin",
+    "d": 7,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "pressed in flush",
+   "torque_Nm": null,
+   "why": "closes each row",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "adrive.093",
+   "bench": "ankle nut",
+   "add": [
+    "adrive/nut_wiper"
+   ],
+   "along": [
+    [
+     -0.238222,
+     0.0,
+     -0.971211
+    ],
+    [
+     0.238222,
+     0.0,
+     0.971211
+    ]
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "snapped in at each end",
+   "torque_Nm": null,
+   "why": "keeps dirt out",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.100",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/stop_ring"
+   ],
+   "along": [
+    0.238222,
+    0.0,
+    0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "push sleeve",
+    "d": 25,
+    "l": 100,
+    "at": "head",
+    "bore": 16
+   },
+   "hand": "glued on the lip",
+   "torque_Nm": null,
+   "why": "before the tube hides it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.101",
+   "bench": "ankle drive",
+   "add": [
+    "bench:ankle tube"
+   ],
+   "along": [
+    0.238222,
+    0.0,
+    0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "both hands; the loading sleeve in the nut is held against the screw's tip",
+   "torque_Nm": null,
+   "why": "the nut waits in front of the screw's tip, 50 mm below its place: straight on, the balls would strike the thread",
+   "source": "a workshop could",
+   "turned": {
+    "pivot": [
+     -20,
+     0,
+     198
+    ],
+    "axis": [
+     0.238222,
+     0.0,
+     0.971211
+    ],
+    "deg": -4500,
+    "lead": 4
+   },
+   "held": {
+    "until": "adrive.1011",
+    "by": "both hands"
+   }
+  },
+  {
+   "id": "adrive.1011",
+   "bench": "ankle drive",
+   "move": "bench:ankle tube",
+   "pivot": [
+    -20,
+    0,
+    198
+   ],
+   "axis": [
+    0.238222,
+    0.0,
+    0.971211
+   ],
+   "deg": 4500,
+   "lead": 4,
+   "hand": "turned on, 12 and a half turns; the balls roll from the sleeve into the thread",
+   "why": "a nut goes on its screw only by turning; the neck and its key come after"
+  },
+  {
+   "id": "adrive.102",
+   "bench": "ankle neck",
+   "add": [
+    "adrive/neck"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "mouth up",
+   "torque_Nm": null,
+   "why": "guards the screw",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.104",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/neck_dowel"
+   ],
+   "along": [
+    0.238222,
+    0.0,
+    0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "tool": {
+    "name": "press pin",
+    "d": 1.9,
+    "l": 90,
+    "at": "head"
+   },
+   "hand": "pressed in",
+   "torque_Nm": null,
+   "why": "take the key's force",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.105",
+   "bench": "ankle drive",
+   "add": [
+    "bench:ankle neck"
+   ],
+   "along": [
+    0.238222,
+    0.0,
+    0.971211
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "over the tube, slot to the front",
+   "torque_Nm": null,
+   "why": "before the load cell, whose plug would not pass",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.106",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/neck_screw"
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "hex key 2.5",
+    "d": 5.4,
+    "l": 120,
+    "at": "head"
+   },
+   "hand": "long key, crosswise",
+   "torque_Nm": 1.1,
+   "why": "holds the neck",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "adrive.1065",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/grease_set"
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "hex driver 1.3",
+    "d": 2.4,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "blunt needle against the hole, .1 ml of grease pressed in while the screw is turned; then the set screw",
+   "torque_Nm": 0.4,
+   "why": "after both bearings lie in the housing",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "adrive.107",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/key"
+   ],
+   "along": [
+    -0.971211,
+    0.0,
+    0.238222
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "through the slot into its seat in the tube",
+   "torque_Nm": null,
+   "why": "nut and tube can not turn from now on",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.108",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/key_screw"
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "hex driver 1.3",
+    "d": 3,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "driver",
+   "torque_Nm": 0.15,
+   "why": "holds the key",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "adrive.1085",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/wiper"
+   ],
+   "way": "bent",
+   "because": "rubber, slipped over the tube's free end and snapped into its groove; what gives: folds by .5",
+   "hand": "fingers, grease",
+   "torque_Nm": null,
+   "why": "after the neck: its lip is .25 smaller than the tube and would be dragged along it",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.110",
+   "bench": "ankle drive",
+   "add": [
+    "bench:ankle spring"
+   ],
+   "along": [
+    0.238222,
+    0.0,
+    0.971211
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "strap",
+    "d": 24,
+    "l": 120,
+    "at": "part"
+   },
+   "hand": "cell screwed in to its shoulder, thread glue; strap spanner on tube and cell",
+   "torque_Nm": 20,
+   "why": "the bench gets its load cell and rod end. Then the drive is tried, lying free, nobody in the leg: its rod end is kept from turning; turned by hand the motor must run smoothly and its angle must count; then a tenth of a newton metre outward is ordered, about 130 newtons at the rod end: the rod end must go out. If it comes in, the angle chip's magnet sits a whole pole out; turning by hand alone does not show that",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.112",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/trunnion_washer"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "bonded to the ear with a film of heat-conducting epoxy, pressed flat until set; plain lithium bearing grease, class 2, on the outer face only: no heat paste, its powder would grind",
+   "torque_Nm": null,
+   "why": "keeps housing and frame apart, leads heat",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "adrive.113",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/trunnion_pin"
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "pressed in",
+   "torque_Nm": null,
+   "why": "the drive hangs on them",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "adrive.114",
+   "bench": "ankle drive",
+   "add": [
+    "adrive/trunnion_screw"
+   ],
+   "way": "turns",
+   "because": "",
+   "tool": {
+    "name": "hex key 2",
+    "d": 5.8,
+    "l": 60,
+    "at": "head"
+   },
+   "hand": "key; a drop of medium thread locker on each, then a line of paint across head and pin",
+   "torque_Nm": 1.1,
+   "why": "keeps the pin seated; the pin itself carries the drive. A broken paint line, seen with the frame's cap off, means it has turned",
+   "source": "a workshop could",
+   "along_own": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "adrive.900",
+   "bench": "leg",
+   "add": [
+    "bench:ankle drive"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "hand": "two hands, the eye held back; plugs already mated; a thin film of retaining compound on the pin, none on the ball: it holds the ring's inner half so that only the dry ball moves. The left one gets its film just before the left frame goes on",
+   "torque_Nm": null,
+   "why": "swung back 14 degrees about its pins the eye passes behind the cheeks of the ankle's fork; right pin into its ball ring",
+   "source": "a workshop could",
+   "turned": {
+    "pivot": [
+     -20,
+     0,
+     198
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "deg": 14
+   }
+  },
+  {
+   "id": "adrive.9002",
+   "bench": "leg",
+   "add": [
+    "tool:hold-back rod"
+   ],
+   "along": [
+    0,
+    -1,
+    0
+   ],
+   "way": "straight",
+   "because": "",
+   "held": {
+    "until": "adrive.9008",
+    "by": "a rubber band round both ends"
+   },
+   "hand": "pushed in between push tube and the frames' rear edges, a rubber band round both ends",
+   "torque_Nm": null,
+   "why": "after the left frame; until then a hand holds. It keeps the drive 14 degrees back while the block tips and the spring goes in",
+   "source": "a workshop could"
+  },
+  {
+   "id": "adrive.9008",
+   "bench": "leg",
+   "remove": "tool:hold-back rod",
+   "along": [
+    0,
+    1,
+    0
+   ],
+   "hand": "band off, rod out",
+   "why": "the drive may now swing in"
+  },
+  {
+   "id": "adrive.901",
+   "bench": "leg",
+   "move": "bench:ankle drive",
+   "pivot": [
+    -20,
+    0,
+    198
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "deg": -14,
+   "hand": "one hand on the push tube; a finger lays the loose strap end where the calf shell's plate will come",
+   "why": "the eye swings into the fork's slot, which is open to the rear; it is held there until the fork pin is in"
+  }
+ ],
+ "fits": [
+  {
+   "a": "adrive/housing",
+   "b": "adrive/neck_screw",
+   "kind": "thread",
+   "max_mm3": 8,
+   "why": "M3 cut into the housing"
+  },
+  {
+   "a": "adrive/slot_liner",
+   "b": "adrive/coil",
+   "kind": "soft",
+   "max_mm3": 2,
+   "why": "wire presses its paper"
+  },
+  {
+   "a": "adrive/housing",
+   "b": "adrive/motor_conn_screw",
+   "kind": "thread",
+   "max_mm3": 2,
+   "why": "M2 cut into the housing"
+  },
+  {
+   "a": "adrive/housing",
+   "b": "adrive/bearing_nut",
+   "kind": "thread",
+   "max_mm3": 3,
+   "why": "M27 x .75"
+  },
+  {
+   "a": "adrive/housing",
+   "b": "adrive/trunnion_screw",
+   "kind": "thread",
+   "max_mm3": 4,
+   "why": "M3 cut into the ear and the spigot in its bore, 3 mm of whole thread"
+  },
+  {
+   "a": "adrive/end_cap",
+   "b": "adrive/enc_board_screw",
+   "kind": "thread",
+   "max_mm3": 1,
+   "why": "M1.4 cut into the post"
+  },
+  {
+   "a": "adrive/end_cap",
+   "b": "adrive/cap_screw",
+   "kind": "thread",
+   "max_mm3": 1,
+   "why": "M1.6 cut into the cap"
+  },
+  {
+   "a": "adrive/housing",
+   "b": "adrive/cap_oring",
+   "kind": "soft",
+   "max_mm3": 14,
+   "why": "rubber drawn free, pressed into its gap",
+   "squeeze": {
+    "mm": 0.09,
+    "by": "NASA SP-8119 table V (page 109), static O-rings: 16.5 to 26 % radial, 19 to 32 % between flat faces, for cord 1.78, taken over to cord 1 in a three-cornered groove"
+   }
+  },
+  {
+   "a": "adrive/end_cap",
+   "b": "adrive/cap_oring",
+   "kind": "soft",
+   "max_mm3": 14,
+   "why": "rubber drawn free, pressed into its gap",
+   "squeeze": {
+    "mm": 0.09,
+    "by": "NASA SP-8119 table V (page 109), static O-rings: 16.5 to 26 % radial, 19 to 32 % between flat faces, for cord 1.78, taken over to cord 1 in a three-cornered groove"
+   }
+  },
+  {
+   "a": "spring/push_tube",
+   "b": "adrive/wiper",
+   "kind": "soft",
+   "max_mm3": 20,
+   "why": "rubber drawn free, pressed into its gap",
+   "squeeze": {
+    "mm": 0.25,
+    "by": "own sum, analysis/leg2/seals.py; no maker's sheet for such a lip could be opened"
+   }
+  },
+  {
+   "a": "adrive/neck",
+   "b": "adrive/wiper",
+   "kind": "soft",
+   "max_mm3": 20,
+   "why": "rubber drawn free, pressed into its gap",
+   "squeeze": {
+    "mm": 0.15,
+    "by": "own sum, analysis/leg2/seals.py; no maker's sheet for such a lip could be opened"
+   }
+  },
+  {
+   "a": "adrive/housing",
+   "b": "adrive/grommet",
+   "kind": "soft",
+   "max_mm3": 16,
+   "why": "rubber drawn free, pressed into its gap",
+   "squeeze": {
+    "mm": 0.2,
+    "by": "own sum, analysis/leg2/seals.py; no maker's sheet for such a lip could be opened"
+   }
+  },
+  {
+   "a": "adrive/housing",
+   "b": "adrive/grease_set",
+   "kind": "thread",
+   "max_mm3": 7,
+   "why": "M2.5 in the housing: it only closes a hole"
+  },
+  {
+   "a": "spring/push_tube",
+   "b": "adrive/grease_set_nut",
+   "kind": "thread",
+   "max_mm3": 5,
+   "why": "M2.5 in the tube: it only closes a hole"
+  },
+  {
+   "a": "adrive/back_iron",
+   "b": "adrive/hub",
+   "kind": "glue",
+   "max_mm3": 0.5,
+   "why": "the ring is glued on the hub"
+  },
+  {
+   "a": "adrive/back_iron",
+   "b": "adrive/magnet",
+   "kind": "glue",
+   "max_mm3": 0.5,
+   "why": "twenty magnets glued on"
+  },
+  {
+   "a": "adrive/screw",
+   "b": "adrive/lock_nut",
+   "kind": "thread",
+   "max_mm3": 0.5,
+   "why": "one tab of the washer bent into a slot"
+  },
+  {
+   "a": "adrive/enc_board",
+   "b": "adrive/enc_chip_leg",
+   "kind": "solder",
+   "max_mm3": 0.5,
+   "why": "melted in the oven"
+  },
+  {
+   "a": "adrive/enc_chip",
+   "b": "adrive/enc_chip_leg",
+   "kind": "moulded",
+   "max_mm3": 0.5,
+   "why": "the legs come out of the chip's body"
+  },
+  {
+   "a": "adrive/enc_board",
+   "b": "adrive/enc_part",
+   "kind": "solder",
+   "max_mm3": 0.5,
+   "why": "melted in the oven"
+  },
+  {
+   "a": "adrive/enc_holder",
+   "b": "adrive/enc_magnet",
+   "kind": "glue",
+   "max_mm3": 0.5,
+   "why": "glued into its holder"
+  },
+  {
+   "a": "adrive/lead_u",
+   "b": "adrive/motor_conn_pin",
+   "kind": "solder",
+   "max_mm3": 0.5,
+   "why": "soldered on the bare ends"
+  },
+  {
+   "a": "adrive/housing",
+   "b": "adrive/neck_dowel",
+   "kind": "press",
+   "max_mm3": 0.5,
+   "why": "pressed into the housing"
+  },
+  {
+   "a": "adrive/housing",
+   "b": "adrive/trunnion_washer",
+   "kind": "glue",
+   "max_mm3": 0.5,
+   "why": "bonded to the ear's flat with .03 of heat-conducting epoxy: the disc stays central and only its outer face turns"
+  },
+  {
+   "a": "adrive/trunnion_pin",
+   "b": "adrive/trunnion_ball",
+   "kind": "glue",
+   "max_mm3": 0.5,
+   "why": "a film of retaining compound on the pin: only the dry ball moves"
+  },
+  {
+   "a": "adrive/housing",
+   "b": "adrive/trunnion_pin",
+   "kind": "press",
+   "max_mm3": 0.5,
+   "why": "pressed into the ear"
+  },
+  {
+   "a": "adrive/enc_conn",
+   "b": "adrive/enc_conn_pin",
+   "kind": "moulded",
+   "max_mm3": 0.5,
+   "why": "the housing is moulded round its pins"
+  },
+  {
+   "a": "adrive/enc_board",
+   "b": "adrive/enc_conn_pin",
+   "kind": "solder",
+   "max_mm3": 0.5,
+   "why": "soldered to the board's edge"
+  }
+ ],
+ "tools": {
+  "hold-back rod": {
+   "solids": [
+    {
+     "cylinder": [
+      2.5,
+      70
+     ],
+     "at": [
+      -41.0,
+      0,
+      122
+     ],
+     "turn": [
+      90,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ "touches": [
+  {
+   "a": "spring/push_tube",
+   "b": "adrive/stop_ring",
+   "joint": "ankle",
+   "from": -20.2,
+   "by": -20.6,
+   "why": "toes-down stop, the soft ring first"
+  },
+  {
+   "a": "spring/push_tube",
+   "b": "adrive/housing",
+   "joint": "ankle",
+   "from": -20.6,
+   "by": -21.0,
+   "why": "toes-down stop, metal behind the ring"
+  }
+ ]
+}
